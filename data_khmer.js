@@ -496,7 +496,7 @@ window.KHMER_DATA = [
   {
     "en": "To take - to pick up",
     "km": "យក",
-    "ph": "youk  (or yôk) à vérifier",
+    "ph": "youk  (or yôk)",
     "note": "",
     "examples": [
       {
@@ -636,7 +636,7 @@ window.KHMER_DATA = [
   {
     "en": "To be married",
     "km": "រៀបការ",
-    "ph": "rip kaa  (à vérifier)",
+    "ph": "rip kaa",
     "note": "",
     "examples": [
       {
@@ -972,7 +972,7 @@ window.KHMER_DATA = [
   {
     "en": "Gasoline",
     "km": "sang",
-    "ph": "san (g)  (à vérifier)",
+    "ph": "san (g)",
     "note": "",
     "examples": [
       {
@@ -2519,7 +2519,7 @@ window.KHMER_DATA = [
     "en": "Thin - lean - slim.",
     "km": "ស្គម",
     "ph": "s-kom",
-    "note": "Note: depending on the person, sometimes slim & thin can be negative aspects",
+    "note": "depending on the person, sometimes slim & thin can be negative aspects",
     "examples": [
       {
         "km": "មុនខ្ញុំធាត់ ឥឡូវខ្ញុំស្គម?",
@@ -3129,7 +3129,7 @@ window.KHMER_DATA = [
     "en": "Cutelry (spoon, fork,  knife)",
     "km": "ប្រដាប់ប្រើប្រាស់សម្រាប់ញ៉ាំបាយ",
     "ph": "prǒ dǎp prœ prǎh sǒm rǎp nyǎm bāy",
-    "note": "Note: \n\nSpoon = slāb prīa ស្លាបព្រា \n\nFork = sǒm សម \n\nKnife = kǎm bǐt កាំបិត",
+    "note": "Spoon = slāb prīa ស្លាបព្រា \n\nFork = sǒm សម \n\nKnife = kǎm bǐt កាំបិត",
     "examples": [
       {
         "km": "ប្រដាប់ប្រើប្រាស់សម្រាប់ញ៉ាំបាយនេះមានស្លាបព្រា សម និងកាំបិត",
@@ -3471,7 +3471,7 @@ window.KHMER_DATA = [
     "en": "Hotel",
     "km": "សណ្ឋាគារ",
     "ph": "san-takia",
-    "note": "Note: \nSantheak = a rest \n\nAnkea = a building",
+    "note": "Santheak = a rest \n\nAnkea = a building",
     "examples": [
       {
         "km": "ខ្ញុំបានកក់បន្ទប់នៅសណ្ឋាគារ?",
@@ -3751,7 +3751,7 @@ window.KHMER_DATA = [
     "en": "Living room",
     "km": "ប",
     "ph": "ban tòp dtoo él pnyíev",
-    "note": "Note: Dtoo-él [ទទួល]: to welcome, to receive \n\n \nPnyíev [ភ្ញៀវ]: guest",
+    "note": "Dtoo-él [ទទួល]: to welcome, to receive \n\n \nPnyíev [ភ្ញៀវ]: guest",
     "examples": [
       {
         "km": "បន្ទប់ទទួលភ្ញៀវនេះធំ?",
@@ -3807,7 +3807,7 @@ window.KHMER_DATA = [
     "en": "Supermarket.",
     "km": "psaa toum loup - psaa toum noup.",
     "ph": "psaa toum loup - psaa toum noup.",
-    "note": "Note: Tumnéup [ទំនើប] or toum loup = Modern, sophisticated",
+    "note": "Tumnéup [ទំនើប] or toum loup = Modern, sophisticated",
     "examples": [
       {
         "km": "ខ្ញុំទិញម្ហូបនៅផ្សារទំនើប?",
@@ -4401,7 +4401,7 @@ window.KHMER_DATA = [
     "en": "Before <in the past>",
     "km": "ពីមុន",
     "ph": "pii mun",
-    "note": "Note: Before doing something = mun pelមុនពេល",
+    "note": "Before doing something = mun pelមុនពេល",
     "examples": [
       {
         "km": "ពីមុនខ្ញុំរស់នៅស្រុកខ្មែរ?",
@@ -5277,7 +5277,7 @@ window.KHMER_DATA = [
     "en": "When <for the future>",
     "km": "qankaa - qankal - pél naa  [formal].",
     "ph": "ankô",
-    "note": "Note: \n\nS+V+O+qankal+? (there is no \"tee\" because qankal is already a question verb.\n\nStructure for the future tense S+V+O+អង្កាល?.",
+    "note": "S+V+O+qankal+? (there is no \"tee\" because qankal is already a question verb.\n\nStructure for the future tense S+V+O+អង្កាល?.",
     "examples": [
       {
         "km": "ពេលណាអ្នកទៅ?",
@@ -5729,7 +5729,7 @@ window.KHMER_DATA = [
     "en": "The most",
     "km": "ជាងគេ បំផុត",
     "ph": "chìəng kè - bâm-phòt",
-    "note": "Note: bâm-phòt is more intense or extreme",
+    "note": "bâm-phòt is more intense or extreme",
     "examples": [
       {
         "km": "គាត់ជាមនុស្សខ្ពស់ជាងគេនៅក្នុងក្រុម",
@@ -6397,7 +6397,7 @@ window.KHMER_DATA = [
     "en": "Not so",
     "km": "ponman",
     "ph": "ponman",
-    "note": "Note: mɨn Adj + ponman + tee.មិនសូវ...ប៉ុន្មានទេ. Structure: Not so…",
+    "note": "mɨn Adj + ponman + tee.មិនសូវ...ប៉ុន្មានទេ. Structure: Not so…",
     "examples": [
       {
         "km": "មិនឆ្ងាញ់ប៉ុន្មានទេ?",
@@ -6475,7 +6475,7 @@ window.KHMER_DATA = [
     "en": "To be good at - to be skillful at <ability - skill>",
     "km": "ល្អ",
     "ph": "poukae - prasab [prôsap] -chlat [tchlat]",
-    "note": "Note: S + poukāe + V + O. S +ពូកែ+ V + O. it the structure for telling \"to be good at\"",
+    "note": "S + poukāe + V + O. S +ពូកែ+ V + O. it the structure for telling \"to be good at\"",
     "examples": [
       {
         "km": "គាត់ពូកែនិយាយខ្មែរ?",
@@ -6609,7 +6609,7 @@ window.KHMER_DATA = [
     "en": "Besides - outside of",
     "km": "kraw pii.",
     "ph": "kraw pii",
-    "note": "Note: \nkraw pii V + S + V.\n\nក្រៅពី+ V + S + V. \n\nKraw pii = Besides",
+    "note": "kraw pii V + S + V.\n\nក្រៅពី+ V + S + V. \n\nKraw pii = Besides",
     "examples": [
       {
         "km": "ក្រៅពីនិយាយខ្មែរ គាត់និយាយបារាំង?",
@@ -6659,7 +6659,7 @@ window.KHMER_DATA = [
     "en": "Negative imperative form",
     "km": "អី",
     "ph": "kôm - ey [a softener] [ ]",
-    "note": "Note: One often adds \"ey\" to the end of a negative imperative sentence to soften the tone. \nFor example \"Kôm tov\" (don t go) can sound rude while \"Kôm tov ey\" sounds more like a friendly advice",
+    "note": "One often adds \"ey\" to the end of a negative imperative sentence to soften the tone. \nFor example \"Kôm tov\" (don t go) can sound rude while \"Kôm tov ey\" sounds more like a friendly advice",
     "examples": [
       {
         "km": "កុំភ្លេច!",
@@ -8177,7 +8177,7 @@ window.KHMER_DATA = [
     "en": "To call",
     "km": "haw [formal] - tee [informal].",
     "ph": "haw [formal] - tee [informal]",
-    "note": "Note: to make a phonecall=tee toursasab",
+    "note": "to make a phonecall=tee toursasab",
     "examples": [
       {
         "km": "សូមហៅគាត់មក។",
@@ -11229,7 +11229,7 @@ window.KHMER_DATA = [
     "en": "To worry about",
     "km": "អំពី",
     "ph": "bā lǒm - barôm",
-    "note": "Note about \n\"Bā lǒm + Pī\": \nIn Khmer when you are worried about something, you almost always use the preposition \"pī ពី\" Which literally means \"from\" or \"of\"",
+    "note": "\"Bā lǒm + Pī\": \nIn Khmer when you are worried about something, you almost always use the preposition \"pī ពី\" Which literally means \"from\" or \"of\"",
     "examples": [
       {
         "km": "កុំបារម្ភអី ខ្ញុំនឹងជួយអ្នក។",
@@ -11515,7 +11515,7 @@ window.KHMER_DATA = [
     "en": "Woman",
     "km": "ស្ត្រី ស្រី",
     "ph": "Sotrĕy -Formal--Sɨtrĕy - Srey",
-    "note": "Note: Səh = student",
+    "note": "Səh = student",
     "examples": [
       {
         "km": "គាត់គឺជាស្ត្រីខ្លាំងម្នាក់។",
@@ -12181,7 +12181,7 @@ window.KHMER_DATA = [
     "en": "Second cousin - Distant cousin",
     "km": "បងប្អូនជីដូនពីរ",
     "ph": "Bòng p ōun chí dōn pī",
-    "note": "Note: \n\nChí dōn = grandmother \n\nPēnh věy = adult",
+    "note": "Chí dōn = grandmother \n\nPēnh věy = adult",
     "examples": [
       {
         "km": "គាត់មិនទាន់ជាបុរសពេញវ័យទេ។?",
@@ -12315,7 +12315,7 @@ window.KHMER_DATA = [
     "en": "To get dressed",
     "km": "ស្លៀកពាក់",
     "ph": "Sliek Peak [ ]",
-    "note": "Note: aôy lʉən = quickl",
+    "note": "aôy lʉən = quickl",
     "examples": [
       {
         "km": "ខ្ញុំត្រូវស្លៀកពាក់ឲ្យលឿន។",
@@ -12455,7 +12455,7 @@ window.KHMER_DATA = [
     "en": "Uncomfortable",
     "km": "mɨn sruɘl",
     "ph": "mɨn sruɘl",
-    "note": "Note: \nAa-rôm អារម្មណ៍In = Feeling, emotion or mood",
+    "note": "Aa-rôm អារម្មណ៍In = Feeling, emotion or mood",
     "examples": [
       {
         "km": "កៅអីនេះមិនស្រួលទេ។?",
@@ -12527,7 +12527,7 @@ window.KHMER_DATA = [
     "en": "To turn into - to transform into - to go on - to become",
     "km": "ក្លាយទៅ",
     "ph": "Khlaé tǒu [ ] is a directional verbal phrase used to describe a transition or a shift from one state to another",
-    "note": "Note: \n\nKhlaé [ក្លាយ] = To transform or to change \n\nTǒu [ទៅ] = To go away from the current state",
+    "note": "Khlaé [ក្លាយ] = To transform or to change \n\nTǒu [ទៅ] = To go away from the current state",
     "examples": [
       {
         "km": "ទឹកក្លាយទៅជាទឹកកក។",
@@ -12577,7 +12577,7 @@ window.KHMER_DATA = [
     "en": "Atmosphere - ambiance",
     "km": "បរិយាកាស",
     "ph": "parik yaa kah - boriyakah [ ]",
-    "note": "Note: \n\nBori- [បរិ]: Around, Environnant \n\nyakah [យាកាស]: Espace, air, sky",
+    "note": "Bori- [បរិ]: Around, Environnant \n\nyakah [យាកាស]: Espace, air, sky",
     "examples": [
       {
         "km": "បរិយាកាសនៅទីនេះល្អណាស់។?",
@@ -12605,7 +12605,7 @@ window.KHMER_DATA = [
     "en": "Environment <in a broad ecological and geographical sense >",
     "km": "បរិស្ថាន",
     "ph": "Boristan [ ] - pak rik than",
-    "note": "Note: \n\nBori- [បរិ]: Around, Surrounding \n\nStan [ស្ថាន]: Place or Situation or Status",
+    "note": "Bori- [បរិ]: Around, Surrounding \n\nStan [ស្ថាន]: Place or Situation or Status",
     "examples": [
       {
         "km": "គាត់ធ្វើការនៅក្រសួងបរិស្ថាន។",
@@ -12689,7 +12689,7 @@ window.KHMER_DATA = [
     "en": "Doctor - Physician - Medical professional",
     "km": "គ្រូពេទ្យ",
     "ph": "kroup pét",
-    "note": "Note: chuobជួប= to meet, to see",
+    "note": "chuobជួប= to meet, to see",
     "examples": [
       {
         "km": "អូយ ខ្ញុំត្រូវទៅជួបគ្រូពេទ្យ។ ជួប!",
@@ -13013,7 +13013,7 @@ window.KHMER_DATA = [
     "en": "Classifier for trunk - tree - stem.",
     "km": "ដើម",
     "ph": "daem [ ]",
-    "note": "Note: daem is an extremely versatile classifier for objects that are long cylindrical rigid or anything that possesses a trunk or stem : \n\n1. Plants [Trees and Stem-based Plants] \n\n2. Long and Thin Objects [Office & Writing] Pencil Pen Joss stick - Incense stick \n\n3. Cylindrical Consumer Goods Cigarette Candle \n4. Musical Instruments [Wind or Long Instruments] Daem-khloy [ដើមខ្លុយ]: Flute",
+    "note": "daem is an extremely versatile classifier for objects that are long cylindrical rigid or anything that possesses a trunk or stem : \n\n1. Plants [Trees and Stem-based Plants] \n\n2. Long and Thin Objects [Office & Writing] Pencil Pen Joss stick - Incense stick \n\n3. Cylindrical Consumer Goods Cigarette Candle \n4. Musical Instruments [Wind or Long Instruments] Daem-khloy [ដើមខ្លុយ]: Flute",
     "examples": [
       {
         "km": "ខ្ញុំទិញស្វាយ។",
@@ -13135,7 +13135,7 @@ window.KHMER_DATA = [
     "en": "To shake - to mix - to stir",
     "km": "ក្រឡុក",
     "ph": "krôlok",
-    "note": "Note: dakដាក់= to put,  to add, to place",
+    "note": "dakដាក់= to put,  to add, to place",
     "examples": [
       {
         "km": "សកម្មភាពក្រឡុក",
@@ -13275,7 +13275,7 @@ window.KHMER_DATA = [
     "en": "To increase - an increase",
     "km": "ការឡើង",
     "ph": "ka  leugn",
-    "note": "Note: To decrease = Kar Kayការកាត់",
+    "note": "To decrease = Kar Kayការកាត់",
     "examples": [
       {
         "km": "តម្លៃ ការឡើង។",
@@ -13303,7 +13303,7 @@ window.KHMER_DATA = [
     "en": "To decrease - to cut - down - the cut - the decrease - to reduce",
     "km": "ការកាត់",
     "ph": "kaa kay - kat bontoy",
-    "note": "Note: To increase = kar loeungការឡើង(Phonetics: [ka [r ] leugn])",
+    "note": "To increase = kar loeungការឡើង(Phonetics: [ka [r ] leugn])",
     "examples": [
       {
         "km": "ការកាត់ស្ករ",
@@ -13359,7 +13359,7 @@ window.KHMER_DATA = [
     "en": "To attract - to appeal to <physical marketing >",
     "km": "ទាក់ទាញ",
     "ph": "téak teanh",
-    "note": "Note: \nTeak [ទាក់]: To catch, to trap or to connect (like a hook)\n\nTeanh [ទាញ]: To pull or to drag (like pulling a rope)",
+    "note": "Teak [ទាក់]: To catch, to trap or to connect (like a hook)\n\nTeanh [ទាញ]: To pull or to drag (like pulling a rope)",
     "examples": [
       {
         "km": "ទាក់ទាញភ្ញៀវ",
@@ -13443,7 +13443,7 @@ window.KHMER_DATA = [
     "en": "International",
     "km": "អន្តរជាតិ",
     "ph": "an tara tchiet",
-    "note": "Note: \n\nAn-to [អន្តរ]: A prefix meaning between or among (equivalent to the English prefix inter- ) \n\nReak-cheat [ជាតិ]: This comes from the word \"Cheat\" which means Nation Race or Nationality \n\n\"An-to-reak-cheat\" literally means: Between nations",
+    "note": "An-to [អន្តរ]: A prefix meaning between or among (equivalent to the English prefix inter- ) \n\nReak-cheat [ជាតិ]: This comes from the word \"Cheat\" which means Nation Race or Nationality \n\n\"An-to-reak-cheat\" literally means: Between nations",
     "examples": [
       {
         "km": "ពាណិជ្ជកម្មអន្តរជាតិ",
@@ -13483,7 +13483,7 @@ window.KHMER_DATA = [
     "en": "Camera",
     "km": "ម៉ាស៊ីនថតរូប",
     "ph": "massin thôh-Rou (p)",
-    "note": "Note: \nThot [ថត]: This is the verb meaning to film, to photograph or to record \n\nRoob [រូប]: This means image, picture or photo.\nIt can also mean shape or figure \n\nMa-sin thot-roob literally means: The machine that records images",
+    "note": "Thot [ថត]: This is the verb meaning to film, to photograph or to record \n\nRoob [រូប]: This means image, picture or photo.\nIt can also mean shape or figure \n\nMa-sin thot-roob literally means: The machine that records images",
     "examples": [
       {
         "km": "ម៉ាស៊ីនថតរូបនេះថ្ល?",
@@ -13651,7 +13651,7 @@ window.KHMER_DATA = [
     "en": "Petrol station",
     "km": "កន្លែងចាក់សាំង ការ៉ាសសាំង ស្ថានីយប្រេងឥន្ធនៈ",
     "ph": "Kŏn-lâeŋ chàk săng - Kà-ràs săng - Sthă-nìy prèang ĭn-thŏn-nĕa",
-    "note": "Note: \nSthă-nìy (station) + prèang (oil) + ĭn-thŏn-nĕa (fuel)",
+    "note": "Sthă-nìy (station) + prèang (oil) + ĭn-thŏn-nĕa (fuel)",
     "examples": [
       {
         "km": "ស្ថានីយប្រេងឥន្ធនៈនេះមានសេវាកម្មល្អ?",
@@ -13707,7 +13707,7 @@ window.KHMER_DATA = [
     "en": "To feel happy - to be jooyful - to be in a good mood",
     "km": "អារម្មណ៍សប្បាយចិត្ត",
     "ph": "arom sabbay chett [ ]",
-    "note": "Note: \n\nArom [អារម្មណ៍]:  means feeling, emotion or mood \n\nSabbay [សប្បាយ]:  means happy, fun or enjoyable \n\nChett [ចិត្ត]: means heart or mind.\n\nIn Khmer emotions are often linked to the \"chett Arom-sabbay-chett\" literally means: A feeling of a happy heart-mind",
+    "note": "Arom [អារម្មណ៍]:  means feeling, emotion or mood \n\nSabbay [សប្បាយ]:  means happy, fun or enjoyable \n\nChett [ចិត្ត]: means heart or mind.\n\nIn Khmer emotions are often linked to the \"chett Arom-sabbay-chett\" literally means: A feeling of a happy heart-mind",
     "examples": [
       {
         "km": "ទេសភាពនេះធ្វើឱ្យខ្ញុំអារម្មណ៍សប្បាយចិត្ត។",
@@ -13853,7 +13853,7 @@ window.KHMER_DATA = [
     "en": "Dentist",
     "km": "ពេទ្យធ្មេញ",
     "ph": "pé (t) thmèn",
-    "note": "Note: \n\npét = doctor \n\nThmen [ធ្មេញ]=Tooth",
+    "note": "pét = doctor \n\nThmen [ធ្មេញ]=Tooth",
     "examples": [
       {
         "km": "ខ្ញុំទៅជួបពេទ្យធ្មេញ។",
@@ -13875,7 +13875,7 @@ window.KHMER_DATA = [
     "en": "To be satisfied",
     "km": "ពេញចិត្ត",
     "ph": "pen chett [ ]",
-    "note": "Note: \n\nPen [ពេញ]: Full - Complete \n\nChett [ចិត្ត]: heart,  Mind. \n\nPen-chett means literally \"full heart\" (To be satisfied)\n\n nuvនូវ is a grammatical particle in Khmer. In English it doesn t have a single direct translation but it functions like a connector or a preposition. Example:  \"Khnum penh-chett nuv kar-tveu-ka (I am satisfied with my work)",
+    "note": "Pen [ពេញ]: Full - Complete \n\nChett [ចិត្ត]: heart,  Mind. \n\nPen-chett means literally \"full heart\" (To be satisfied)\n\n nuvនូវ is a grammatical particle in Khmer. In English it doesn t have a single direct translation but it functions like a connector or a preposition. Example:  \"Khnum penh-chett nuv kar-tveu-ka (I am satisfied with my work)",
     "examples": [
       {
         "km": "ភ្ញៀវពេញចិត្តណាស់។?",
@@ -13947,7 +13947,7 @@ window.KHMER_DATA = [
     "en": "Salary",
     "km": "ប្រាក់ខែ",
     "ph": "prô (k) kéi",
-    "note": "Note: \n\nPrak [ប្រាក់]:  means money or cash.  Historically it also refers to the silver metal. \n\nIn Khmer almost every word related to finance or payments starts with \"Prak\". \n\nExample: prak Kae [ខែ]  means salary (monthly salary)",
+    "note": "Prak [ប្រាក់]:  means money or cash.  Historically it also refers to the silver metal. \n\nIn Khmer almost every word related to finance or payments starts with \"Prak\". \n\nExample: prak Kae [ខែ]  means salary (monthly salary)",
     "examples": [
       {
         "km": "ខ្ញុំចង់បានប្រាក់ខែការឡើង។",
@@ -13969,7 +13969,7 @@ window.KHMER_DATA = [
     "en": "To feed - raise - provide for (for example, raising children or supporting one's family).\nTo raise animals (livestock breeding) - to support",
     "km": "ចិញ្ចឹម",
     "ph": "tchègne tchèm",
-    "note": "Note: \n\nkom-trooគាំទ្រ= to support a project, a person, a team, or an idea.",
+    "note": "kom-trooគាំទ្រ= to support a project, a person, a team, or an idea.",
     "examples": [
       {
         "km": "ខ្ញុំចិញ្ចឹមគ្រួសារ។?",
@@ -14103,7 +14103,7 @@ window.KHMER_DATA = [
     "en": "Entertainment.",
     "km": "ការកម្សាន្ត",
     "ph": "kar kŏm săan",
-    "note": "Note: \n\nkar-kŏm-săan = hobby  (very formal use). \n\nIn everyday life- to have fun = kŏm-săanកម្សាន្ត.\n\nExample: I like to have fun = khnhŏm chŏul-chĭt kŏm-săanខ្ញុំចូលចិត្តកម្សាន្ត\n\nan entertainment venue -a park- an arcade- etc.- = kŏn-laeng-kŏm-săanកន្លែងកម្សាន្ត",
+    "note": "kar-kŏm-săan = hobby  (very formal use). \n\nIn everyday life- to have fun = kŏm-săanកម្សាន្ត.\n\nExample: I like to have fun = khnhŏm chŏul-chĭt kŏm-săanខ្ញុំចូលចិត្តកម្សាន្ត\n\nan entertainment venue -a park- an arcade- etc.- = kŏn-laeng-kŏm-săanកន្លែងកម្សាន្ត",
     "examples": [
       {
         "km": "ទីក្រុងនេះមានការកម្សាន្តច្រើ?",
@@ -14181,7 +14181,7 @@ window.KHMER_DATA = [
     "en": "Khmer new year - Khmer new year festival - Cambodian new year",
     "km": "បុណ្យចូលឆ្នាំថ្មី",
     "ph": "Bon Chaul Chnam Thmey [ ]",
-    "note": "Note: Bon [បុណ្យ] means two main meanings:\n- Merit: Spiritual or moral merit earned through good deeds, generosity, and offerings.\n\n- Festival, Ceremony: A celebration or ceremony",
+    "note": "Bon [បុណ្យ] means two main meanings:\n- Merit: Spiritual or moral merit earned through good deeds, generosity, and offerings.\n\n- Festival, Ceremony: A celebration or ceremony",
     "examples": [
       {
         "km": "ជួបគ្នានៅបុណ្យចូលឆ្នាំថ្ម?",
@@ -14265,7 +14265,7 @@ window.KHMER_DATA = [
     "en": "Shoes - footwear",
     "km": "ស្បែកជើង",
     "ph": "sbek choeung [ ]",
-    "note": "Note: \n\nS-bek [ស្បែក]: means leather or skin \n\nChoeung [ជើង]: means foot or leg \n\n\"S-bek-choeung\" literally translates to \" Foot-leather\" or \"Foot-skin\"",
+    "note": "S-bek [ស្បែក]: means leather or skin \n\nChoeung [ជើង]: means foot or leg \n\n\"S-bek-choeung\" literally translates to \" Foot-leather\" or \"Foot-skin\"",
     "examples": [
       {
         "km": "សូមដោះស្បែកជើង។",
@@ -14293,7 +14293,7 @@ window.KHMER_DATA = [
     "en": "Yoghurt",
     "km": "យ៉ាអួ ទឹកដោះគោជូរ",
     "ph": "yaou - teuk da kô tchou",
-    "note": "Note: Chhou [ជូរ] = Sour, acidic",
+    "note": "Chhou [ជូរ] = Sour, acidic",
     "examples": [
       {
         "km": "យ៉ាអួធម្មជាត យ៉ាអួអត់ផ្អែម?",
@@ -14321,7 +14321,7 @@ window.KHMER_DATA = [
     "en": "Ingredients",
     "km": "គ្រឿងផ្សំ គ្រឿងតិច",
     "ph": "kroeung psom [ ] - kroeung-tich [ ] [little or few ingredients]",
-    "note": "Note: \n\nPsom [ផ្សំ] means to mix, to combine or to blend",
+    "note": "Psom [ផ្សំ] means to mix, to combine or to blend",
     "examples": [
       {
         "km": "មានគ្រឿងផ្សំអីខ្លះ?",
@@ -14651,7 +14651,7 @@ window.KHMER_DATA = [
     "en": "To miss <emotional-sentimental>",
     "km": "neuk … soss - neuk - nik",
     "ph": "neuk … soss - neuk - nik",
-    "note": "Note: Sossសោះ= really",
+    "note": "Sossសោះ= really",
     "examples": [
       {
         "km": "ខ្ញុំនឹកម៉ាក់ណាស់។?",
@@ -15141,7 +15141,7 @@ window.KHMER_DATA = [
     "en": "Bath towel",
     "km": "កន្សែងជូតខ្លួន",
     "ph": "Konseng chut khluon",
-    "note": "Note: \n\nkhluen = body \n\nChut [ជូត] = to wipe, to clean, to rub",
+    "note": "khluen = body \n\nChut [ជូត] = to wipe, to clean, to rub",
     "examples": [
       {
         "km": "ប្រើកន្សែងជូតខ្លួ?",
@@ -15169,7 +15169,7 @@ window.KHMER_DATA = [
     "en": "Face towel",
     "km": "ន្សែងជូតមុខ",
     "ph": "Konseng chut mukh",
-    "note": "Note: mukh [កន្សែងជូតមុខ] = face",
+    "note": "mukh [កន្សែងជូតមុខ] = face",
     "examples": [
       {
         "km": "នេះគឺជាកន្សែងជូតមុ?",
@@ -15197,7 +15197,7 @@ window.KHMER_DATA = [
     "en": "Scarf",
     "km": "កន្សែងបង់ក",
     "ph": "Konseng bong ko",
-    "note": "Note: bong-ko [កន្សែងបង់ក] means around the neck",
+    "note": "bong-ko [កន្សែងបង់ក] means around the neck",
     "examples": [
       {
         "km": "រុំកន្សែងបង់?",
@@ -15281,7 +15281,7 @@ window.KHMER_DATA = [
     "en": "Luggage - travel bag",
     "km": "ហឹបអីវ៉ាន់",
     "ph": "hib qey van [ ]",
-    "note": "Note: Qey van [អីវ៉ាន់]: This is the universal Khmer word for stuff goods belongings or merchandise",
+    "note": "Qey van [អីវ៉ាន់]: This is the universal Khmer word for stuff goods belongings or merchandise",
     "examples": [
       {
         "km": "រៀបចំហិបអីវ៉ាន?",
@@ -15449,7 +15449,7 @@ window.KHMER_DATA = [
     "en": "Delivery person",
     "km": "អ្នកដឹកជញ្ជូន",
     "ph": "Neak deuk chun choun [ ]",
-    "note": "Note: Neak [អ្នក]: Person (A respectful way)\n\nDeuk [ដឹក]: To lead,  transport or drive (usually a vehicle)\n\nChun-choun [ជញ្ជូន]: To move or carry items from one place to another",
+    "note": "Neak [អ្នក]: Person (A respectful way)\n\nDeuk [ដឹក]: To lead,  transport or drive (usually a vehicle)\n\nChun-choun [ជញ្ជូន]: To move or carry items from one place to another",
     "examples": [
       {
         "km": "អ្នកដឹកជញ្ជូនមកដល់ហើ?",
@@ -15589,7 +15589,7 @@ window.KHMER_DATA = [
     "en": "Location",
     "km": "ទីតាំង",
     "ph": "ti tang [ ]",
-    "note": "Note: \nTèuតើ: marking that a question is starting it s like a bracket with the tee at the end of the question",
+    "note": "Tèuតើ: marking that a question is starting it s like a bracket with the tee at the end of the question",
     "examples": [
       {
         "km": "ខ្ញុំនឹងផ្ញើទីតាំងឲ្យអ្នក។",
@@ -15639,7 +15639,7 @@ window.KHMER_DATA = [
     "en": "To turn",
     "km": "បត់",
     "ph": "bôt",
-    "note": "Note: \nTèuតើ: marking that a question is starting it s like a bracket with the tee at the end of the question",
+    "note": "Tèuតើ: marking that a question is starting it s like a bracket with the tee at the end of the question",
     "examples": [
       {
         "km": "សូមបត់ស្តាំនៅមុខ។",
@@ -15667,7 +15667,7 @@ window.KHMER_DATA = [
     "en": "Road corner",
     "km": "ផ្លូវកែង",
     "ph": "plôw kang",
-    "note": "Note: Plov [ផ្លូវ] = Road, street\n\nKaeng [កែង] = Corner, elbow",
+    "note": "Plov [ផ្លូវ] = Road, street\n\nKaeng [កែង] = Corner, elbow",
     "examples": [
       {
         "km": "សូមឈប់នៅផ្លូវកែងខាងមុខ។",
@@ -15695,7 +15695,7 @@ window.KHMER_DATA = [
     "en": "Including",
     "km": "គិតទាំង",
     "ph": "Ket Teang",
-    "note": "Note: \n\nKet [គិត] = To think, to calculate, to count\n\nTeang [ទាំង] = Both,  all, Including\n\n\nTèuតើ: marking that a question is starting it's like a bracket with the \"tee\" at the end of the question",
+    "note": "Ket [គិត] = To think, to calculate, to count\n\nTeang [ទាំង] = Both,  all, Including\n\n\nTèuតើ: marking that a question is starting it's like a bracket with the \"tee\" at the end of the question",
     "examples": [
       {
         "km": "តើថ្លៃនេះគិតទាំងសេវាផ្ញើទេ តើ?",
@@ -15891,7 +15891,7 @@ window.KHMER_DATA = [
     "en": "From … to … - from … until",
     "km": "រហូតដល់",
     "ph": "rŏ hôt … dól [ ]",
-    "note": "Note: \n\nRŏ-hôt [រហូត] = \"Continually\" or \"All the way\" or \"Forever\" \n\nDól [ដល់] = To reach,  to arrive, until",
+    "note": "Rŏ-hôt [រហូត] = \"Continually\" or \"All the way\" or \"Forever\" \n\nDól [ដល់] = To reach,  to arrive, until",
     "examples": [
       {
         "km": "សូមបើកត្រង់រហូតដល់ផ្លូវកែង។",
@@ -16669,7 +16669,7 @@ window.KHMER_DATA = [
     "en": "To sink - to drown <for a person> - Figurative Meaning <Falling in Love>",
     "km": "លង់ទឹក",
     "ph": "lougn teuk",
-    "note": "Note: \n\nphong is a politeness particle \n\nJouy! = help! \n\n\"Jouy phong!\" = help me please!, Please assist!, Urgent Please!",
+    "note": "phong is a politeness particle \n\nJouy! = help! \n\n\"Jouy phong!\" = help me please!, Please assist!, Urgent Please!",
     "examples": [
       {
         "km": "ក្មេងៗលង់ទឹកនៅទន្លេ!",
@@ -17089,7 +17089,7 @@ window.KHMER_DATA = [
     "en": "Nevertheless",
     "km": "ទោះយ៉ាងណាក៏ដោយ",
     "ph": "tou yeu na ka daouy",
-    "note": "Note: \n\neven though = Tuoh-bei-chea... kor-doy -ទោះបីជា...ក៏ដោយ",
+    "note": "even though = Tuoh-bei-chea... kor-doy -ទោះបីជា...ក៏ដោយ",
     "examples": [
       {
         "km": "មេឃភ្លៀង ជះយ៉ាងណាក៏ដោយ ខ្ញុំនៅតែទៅសាលា។?",
@@ -17117,7 +17117,7 @@ window.KHMER_DATA = [
     "en": "To prefer",
     "km": "ជាង",
     "ph": "chéang",
-    "note": "Note: \n\nchéang (ជាង)  functions as a comparative, meaning \"more than\".  \n\nTo say I prefer we use the structure: A+choul-chett+chéang+B (I prefer A to B)\n\nA+ ចូលចិត្ត(choul-chett + ជាង(chéang) + B",
+    "note": "chéang (ជាង)  functions as a comparative, meaning \"more than\".  \n\nTo say I prefer we use the structure: A+choul-chett+chéang+B (I prefer A to B)\n\nA+ ចូលចិត្ត(choul-chett + ជាង(chéang) + B",
     "examples": [
       {
         "km": "ខ្ញុំចូលចិត្តអង្គុយជាងឈរ។",
@@ -17425,7 +17425,7 @@ window.KHMER_DATA = [
     "en": "King",
     "km": "ស្តេច",
     "ph": "sté(k )",
-    "note": "Note: Pronunciation: sté[k]",
+    "note": "Pronunciation: sté[k]",
     "examples": [
       {
         "km": "ស្តេចគង់នៅក្នុងវាំ?",
@@ -20847,7 +20847,7 @@ window.KHMER_DATA = [
     "en": "Picture",
     "km": "រូប",
     "ph": "roup - ruek - ruɘb pheap",
-    "note": "Note: Photo = ruɘb thoat",
+    "note": "Photo = ruɘb thoat",
     "examples": [
       {
         "km": "រូបថតនេះស្អាតណាស់។?",
@@ -21329,7 +21329,7 @@ window.KHMER_DATA = [
     "en": "To meet (refers to a gathering of people getting together, such as a family reunion, a get-together among friends, or the fact of being together for a happy event.)",
     "km": "ជួបជុំ",
     "ph": "cueb coum",
-    "note": "Note: \na business meeting = pro-chumប្រជុំ",
+    "note": "a business meeting = pro-chumប្រជុំ",
     "examples": [
       {
         "km": "គ្រួសារយើងនឹងមានការជួបជុំគ្នានៅចុងសប្តាហ៍។",
@@ -21895,7 +21895,7 @@ window.KHMER_DATA = [
     "en": "To swallow",
     "km": "laeb.",
     "ph": "lép",
-    "note": "Note: to take medicine = Laeb thnam",
+    "note": "to take medicine = Laeb thnam",
     "examples": [
       {
         "km": "ខ្ញុំលេបថ្នាំ",
@@ -22007,7 +22007,7 @@ window.KHMER_DATA = [
     "en": "Plan",
     "km": "គម្រោង",
     "ph": "koum raoung",
-    "note": "Note: \n\nphaen-kaaផែនការ = plan, proposition",
+    "note": "phaen-kaaផែនការ = plan, proposition",
     "examples": [
       {
         "km": "ខ្ញុំមានគម្រោងថ្មី",
@@ -22109,7 +22109,7 @@ window.KHMER_DATA = [
     "en": "To educate",
     "km": "អប់រំ",
     "ph": "qaoub roum",
-    "note": "Note: education = kaa qaoub roum การអប់រំ",
+    "note": "education = kaa qaoub roum การអប់រំ",
     "examples": [
       {
         "km": "ខ្ញុំធ្វើការនៅគរុកោសល្យ",
@@ -22255,7 +22255,7 @@ window.KHMER_DATA = [
     "en": "Character - a letter refers to a symbol or character of an alphabet used to write a language.",
     "km": "អក្សរ",
     "ph": "ah sô",
-    "note": "Note: a letter, a written or printed message addressed to a person or organization and usually sent by mail = Sŏm-bŏt សំបុត្រ",
+    "note": "a letter, a written or printed message addressed to a person or organization and usually sent by mail = Sŏm-bŏt សំបុត្រ",
     "examples": [
       {
         "km": "គាត់ចេះសរសេរ អក្សរ ស្អាត។",
@@ -22289,7 +22289,7 @@ window.KHMER_DATA = [
     "en": "To block - to obstruct - or to hinder. - to stop",
     "km": "រាំង",
     "ph": "Rèng",
-    "note": "Note: \n\nRaeng = to block, to obstruct or to hinder\n\nUse ch-hŏp ឈប់ if you want to tell a person or a car to stop moving. \n\nUse răng រាំង if you are talking about an object that is obstructing or blocking something else.",
+    "note": "Raeng = to block, to obstruct or to hinder\n\nUse ch-hŏp ឈប់ if you want to tell a person or a car to stop moving. \n\nUse răng រាំង if you are talking about an object that is obstructing or blocking something else.",
     "examples": [
       {
         "km": "ដើមឈើនោះរាំងពន្លឺថ្ងៃ?",
@@ -22681,7 +22681,7 @@ window.KHMER_DATA = [
     "en": "Customer service",
     "km": "bom raɘ sie vaa kam phniev.",
     "ph": "bom raɘ sie vaa kam phniev",
-    "note": "Note: \n\nbom-rae = to serve. \n\nsé vaa kam = service",
+    "note": "bom-rae = to serve. \n\nsé vaa kam = service",
     "examples": [
       {
         "km": "ខ្ញុំធ្វើការនៅបណ្ណសារកម្មភ្ញៀវ",
@@ -23185,7 +23185,7 @@ window.KHMER_DATA = [
     "en": "Professional meeting - business meeting",
     "km": "ប្រជុំ",
     "ph": "brô tchoum",
-    "note": "Note: \na persons gathering, a crowd = cueb coumជួបជុំ",
+    "note": "a persons gathering, a crowd = cueb coumជួបជុំ",
     "examples": [
       {
         "km": "ខ្ញុំធ្វើប្រជុំនៅសាលម្សិលមិញ",
@@ -23375,7 +23375,7 @@ window.KHMER_DATA = [
     "en": "Myself - Yourself - Himself - Herself - Themselves <Reflexive pronoun>",
     "km": "ខ្លួនឯង",
     "ph": "khluon-aeng",
-    "note": "Note: \n\"khluôn-aéng\" is used to emphasize that an action is done by the person themselves or to indicate \"own\"",
+    "note": "\"khluôn-aéng\" is used to emphasize that an action is done by the person themselves or to indicate \"own\"",
     "examples": [
       {
         "km": "គិតខ្លួនឯង",
@@ -23691,7 +23691,7 @@ window.KHMER_DATA = [
     "en": "To sew",
     "km": "ដេរ",
     "ph": "dēe",
-    "note": "Note: \n\nsewing =ការដេរKāa dēe",
+    "note": "sewing =ការដេរKāa dēe",
     "examples": [
       {
         "km": "ខ្ញុំកំពុងដេរខោអាវ។",
@@ -23747,7 +23747,7 @@ window.KHMER_DATA = [
     "en": "Before <doing something>",
     "km": "ពីមុន",
     "ph": "pii mun",
-    "note": "Note: \n\nBefore doing something = mun pelមុនពេល",
+    "note": "Before doing something = mun pelមុនពេល",
     "examples": [
       {
         "km": "មុនពេលញ៉ាំបាយ ខ្ញុំលាងដៃ។",
@@ -23831,7 +23831,7 @@ window.KHMER_DATA = [
     "en": "Fridge - refrigerator",
     "km": "ទូទឹកកក",
     "ph": "tu tŭk kŏr",
-    "note": "Note: \nThe word \"tu ទូ\" means cabinet or wardrobe or cupboard.",
+    "note": "The word \"tu ទូ\" means cabinet or wardrobe or cupboard.",
     "examples": [
       {
         "km": "ទឹកត្រជាក់គឺ ទឹកត្រជាក់យើងឌីម៉ាសទូបសេនឃ្យាល",
@@ -24189,7 +24189,7 @@ window.KHMER_DATA = [
     "en": "Skirt",
     "km": "សំពត់",
     "ph": "samphot",
-    "note": "Note: \nwearing a skirt = sliek samphot",
+    "note": "wearing a skirt = sliek samphot",
     "examples": [
       {
         "km": "ខ្ញុំចូលចិត្តសំពត់ឌីមានបន្ទុកព័ណ៌ព៌",
@@ -24411,7 +24411,7 @@ window.KHMER_DATA = [
     "en": "To entrust someone with something - To entrust something to someone - To leave something with someone",
     "km": "ផ្ញើ",
     "ph": "phnhœr - phnae",
-    "note": "Note: \n\nphnae  ផ្ញើ : This verb means also \"to send\"",
+    "note": "phnae  ផ្ញើ : This verb means also \"to send\"",
     "examples": [
       {
         "km": "តើខ្ញុំអាចផ្ញើម៉ូតូនៅទីនេះបានទេ?",
@@ -24881,7 +24881,7 @@ window.KHMER_DATA = [
     "en": "To develop",
     "km": "រីកចម្រើន អភិវឌ្ឍ",
     "ph": "rik com raen - aphivoath",
-    "note": "Note: \n\ndevelopment = Kar rik-chmrœnការរីកចម្រើន: It is a noun meaning progress, growth, or development (the abstract concept or result of progressing).\n\nA-phi-vĭt អភិវឌ្ឍ: A more formal verb meaning to develop (typically used in institutional, governmental, or technical contexts, such as developing a country, economy, or official project).",
+    "note": "development = Kar rik-chmrœnការរីកចម្រើន: It is a noun meaning progress, growth, or development (the abstract concept or result of progressing).\n\nA-phi-vĭt អភិវឌ្ឍ: A more formal verb meaning to develop (typically used in institutional, governmental, or technical contexts, such as developing a country, economy, or official project).",
     "examples": [
       {
         "km": "ខ្ញុំចង់អភិវឌ្ឍបទពិសោធន៍អោយរីកចម្រើន",
@@ -25647,7 +25647,7 @@ window.KHMER_DATA = [
     "en": "Independance monument",
     "km": "វិមានឯករាជ្យ",
     "ph": "Vimean Ekareach",
-    "note": "Note: \n\nvimeanវិមាន= palace, monumental building or memorial. \n\nekareachឯករាជ្យ= independence.",
+    "note": "vimeanវិមាន= palace, monumental building or memorial. \n\nekareachឯករាជ្យ= independence.",
     "examples": [
       {
         "km": "វិមានឯករាជ្យ មាន ទីតាំង នៅ ចំ កណ្តាល ទីក្រុង។",
@@ -26137,7 +26137,7 @@ window.KHMER_DATA = [
     "en": "Especially",
     "km": "ជាពិសេស",
     "ph": "tchia pi(k) sé(h)",
-    "note": "Note: \n\nspecial (adjective) = pik saekពិសេស",
+    "note": "special (adjective) = pik saekពិសេស",
     "examples": [
       {
         "km": "គាត់ ចូលចិត្ត អាន សៀវភៅ ប្រវត្តិសាស្ត្រ ជាពិសេស គឺ សម័យ អង្គរ?",
@@ -26469,7 +26469,7 @@ window.KHMER_DATA = [
     "en": "To give an advice - to advise",
     "km": "ផ្ដល់ដំបូន្មាន",
     "ph": "phdol dombo-mean",
-    "note": "Note: \n\nphdolផ្ដល់= to give or to offer",
+    "note": "phdolផ្ដល់= to give or to offer",
     "examples": [
       {
         "km": "ឪពុកម្ដាយ តែងតែ ផ្ដល់ដំបូន្មាន ដល់ កូនៗ ឱ្យ ក្លាយ ជា មនុស្ស ល្អ។",
@@ -26513,7 +26513,7 @@ window.KHMER_DATA = [
     "en": "Pharmacy",
     "km": "ហាងលក់ថ្នាំ",
     "ph": "Hang luɘk thnam",
-    "note": "Note: \n\nhang ហាង = shop \n\nluɘkលក់ = to sell\n \nthnamថ្នាំ = medicine",
+    "note": "hang ហាង = shop \n\nluɘkលក់ = to sell\n \nthnamថ្នាំ = medicine",
     "examples": [
       {
         "km": "ខ្ញុំ ត្រូវ ទៅ ហាងលក់ថ្នាំ ដើម្បី ទិញ ថ្នាំ",
@@ -26591,7 +26591,7 @@ window.KHMER_DATA = [
     "en": "To hurt",
     "km": "ឈឺចាប់",
     "ph": "tchou tchap",
-    "note": "Note: chɨɨ = to be sick",
+    "note": "chɨɨ = to be sick",
     "examples": [
       {
         "km": "ឈឺចាប់ក្នុងពេលដើរលេងជើង។",
@@ -26619,7 +26619,7 @@ window.KHMER_DATA = [
     "en": "Sensitive",
     "km": "ចាប់ឈឺចាប់",
     "ph": "chab chɨɨ cab",
-    "note": "Note: Chab = quickly",
+    "note": "Chab = quickly",
     "examples": [
       {
         "km": "ខ្ញុំចាប់ឈឺចាប់នេះពេលនិយាយហើយ។?",
@@ -28251,7 +28251,7 @@ window.KHMER_DATA = [
     "en": "To choose - to select - to hire - to sort - to filter",
     "km": "raec.",
     "ph": "rou - tchrou rou",
-    "note": "Note: \"cruerues\" (formal) means also to choose",
+    "note": "\"cruerues\" (formal) means also to choose",
     "examples": [
       {
         "km": "ក្រុមហ៊ុនរើសបុគ្គលិកថ្មី។",
@@ -28749,7 +28749,7 @@ window.KHMER_DATA = [
     "en": "Special (adjective)",
     "km": "ពិសេស",
     "ph": "pi(k) sé(h)",
-    "note": "Note: especially = cie pik saekជាពិសេស.",
+    "note": "especially = cie pik saekជាពិសេស.",
     "examples": [
       {
         "km": "ថ្ងៃនេះជាថ្ងៃ ពិសេស សម្រាប់ខ្ញុំ។?",
@@ -29025,7 +29025,7 @@ window.KHMER_DATA = [
     "en": "Nothing",
     "km": "គ្មាន ទទេ",
     "ph": "khmiĕn / kmean / kméan - tôtê",
-    "note": "Note: here, \"khmiĕn\" and \"tôtê\" mean  \"empty\" or \"nothing\"",
+    "note": "here, \"khmiĕn\" and \"tôtê\" mean  \"empty\" or \"nothing\"",
     "examples": [
       {
         "km": "គ្មានអីនៅផ្ទះទេ។?",
@@ -29071,7 +29071,7 @@ window.KHMER_DATA = [
     "en": "Empty",
     "km": "គ្មាន ទទេ",
     "ph": "khmiĕn / kmean / kméan - tôtê",
-    "note": "Note: here, \"khmiĕn\" and \"tôtê\" mean  \"empty\" or \"nothing\"",
+    "note": "here, \"khmiĕn\" and \"tôtê\" mean  \"empty\" or \"nothing\"",
     "examples": [
       {
         "km": "ដបនេះគ្មានទេ។?",
@@ -29201,7 +29201,7 @@ window.KHMER_DATA = [
     "en": "Real estate - immovable property, or property/properties",
     "km": "អចលនទ្រព្យ",
     "ph": "a sân hă ră vă tă",
-    "note": "Note: \n\nA-sân-hă-ră-vă (or A-chan-la-na): Immobile / Non-moving\n\na-: prefix meaning 'not' or 'without' (negation).\n\nân hă ră: Movement, moving, or mobile.\n\na sân hă ră: Immobile or 'that which cannot move'.\n\nVă-tă: Property / Wealth / Possessions:\nRefers to goods, assets.",
+    "note": "A-sân-hă-ră-vă (or A-chan-la-na): Immobile / Non-moving\n\na-: prefix meaning 'not' or 'without' (negation).\n\nân hă ră: Movement, moving, or mobile.\n\na sân hă ră: Immobile or 'that which cannot move'.\n\nVă-tă: Property / Wealth / Possessions:\nRefers to goods, assets.",
     "examples": [
       {
         "km": "គាត់ជាអ្នកជំនាញអចលនទ្រព្យ។?",
@@ -29229,7 +29229,7 @@ window.KHMER_DATA = [
     "en": "To contact - to get in touch - to connect - to be related - to be connected to.\n\nMain Usages\nFor Communication: Used when reaching out to someone via phone, email, or in person (e.g., contacting a company or a person).\n\nFor Relationships/Relevance: Used to express that a topic, issue, or question is related or connected to something else.",
     "km": "ទាក់ទង",
     "ph": "taek toung",
-    "note": "Note: \n\nTaek (ទាក់): To hook, bind, catch, or engage.\n\nToung (ទង): A stem, vine, or connecting link (like what connects a fruit to a branch).",
+    "note": "Taek (ទាក់): To hook, bind, catch, or engage.\n\nToung (ទង): A stem, vine, or connecting link (like what connects a fruit to a branch).",
     "examples": [
       {
         "km": "ខ្ញុំត្រូវទាក់ទងនឹងក្រុមហ៊ុននេះ។",
@@ -29409,7 +29409,7 @@ window.KHMER_DATA = [
     "en": "To cooperate - to collaborate",
     "km": "សហការ",
     "ph": "sa hak kaa - sahakkar",
-    "note": "Note: \n\ncooperation = Sahakkarpheapសហការភាព",
+    "note": "cooperation = Sahakkarpheapសហការភាព",
     "examples": [
       {
         "km": "យើងសហការគ្ន ក្នុងការងារ",
@@ -29437,7 +29437,7 @@ window.KHMER_DATA = [
     "en": "Cooperation",
     "km": "សហការភាព",
     "ph": "Sahakkarpheap",
-    "note": "Note: \n\nto cooperate = sa hak kaa (sahakkar) សហការ.",
+    "note": "to cooperate = sa hak kaa (sahakkar) សហការ.",
     "examples": [
       {
         "km": "យើងត្រូវការសហការភាពថ្មី។",
@@ -29549,7 +29549,7 @@ window.KHMER_DATA = [
     "en": "Client",
     "km": "អតិថិជន",
     "ph": "ah té(k) té(k) tchoun",
-    "note": "Note: popular meaning of customer =ភ្ញៀវPhniev",
+    "note": "popular meaning of customer =ភ្ញៀវPhniev",
     "examples": [
       {
         "km": "អតិថិជននេះទិញទំនិញច្រើន។",
@@ -29793,7 +29793,7 @@ window.KHMER_DATA = [
     "en": "Signature",
     "km": "ហត្ថលេខា",
     "ph": "hât thă lé kha",
-    "note": "Note: \n\n\"hât thă lé kha\" is a compound word derived from Sanskrit roots \"hât-thă\" (hand) and \"lé-kha\" (writing or line), literally meaning \"handwriting\" or \"signature\".\n\nFor everyday or informal contexts, native speakers also frequently use the loanword derived from French \"sii nie\" ស៊ីញ៉េ, but \"hât-thă-lé-kha\" is standard for official documents, contracts, and administrative paperwork.",
+    "note": "\"hât thă lé kha\" is a compound word derived from Sanskrit roots \"hât-thă\" (hand) and \"lé-kha\" (writing or line), literally meaning \"handwriting\" or \"signature\".\n\nFor everyday or informal contexts, native speakers also frequently use the loanword derived from French \"sii nie\" ស៊ីញ៉េ, but \"hât-thă-lé-kha\" is standard for official documents, contracts, and administrative paperwork.",
     "examples": [
       {
         "km": "គាត់ដាក់ហត្ថលេខាលើកិច្ចសន្យា។",
@@ -29923,7 +29923,7 @@ window.KHMER_DATA = [
     "en": "To resign",
     "km": "លាឈប់",
     "ph": "lie choub - lea chhob",
-    "note": "Note: \nresignation = kaa lea chhobការលាឈប់",
+    "note": "resignation = kaa lea chhobការលាឈប់",
     "examples": [
       {
         "km": "គាត់លាឈប់ពីការងារថ្ងៃនេះ។",
@@ -30519,7 +30519,7 @@ window.KHMER_DATA = [
     "en": "Cheers",
     "km": "ជល់កែវ ជូនពរ",
     "ph": "Chul kaev ! - Choun por !",
-    "note": "Note: \n\nchulជល់= to bump, to hit, to collide.\n\nChounជូន= To give, to offer, or to present. \n\nPorពរ= A blessing, a wish, or good fortune.",
+    "note": "chulជល់= to bump, to hit, to collide.\n\nChounជូន= To give, to offer, or to present. \n\nPorពរ= A blessing, a wish, or good fortune.",
     "examples": [
       {
         "km": "មកយើងជល់កែវសម្រាប់ការសម្រេចដោយមែន!",
@@ -30683,7 +30683,7 @@ window.KHMER_DATA = [
     "en": "Have a nice trip",
     "km": "ទៅដើរឱ្យសុខសប្បាយ",
     "ph": "tov daer oy sok sabay",
-    "note": "Note: \n\n\"tov daer oy sok sabay\" ទៅដើរឱ្យសុខសប្បាយ literally means: \"Go walk/travel and be peaceful and happy.\"",
+    "note": "\"tov daer oy sok sabay\" ទៅដើរឱ្យសុខសប្បាយ literally means: \"Go walk/travel and be peaceful and happy.\"",
     "examples": [
       {
         "km": "ទៅដើរឱ្យសុខសប្បាយ ណា កុំបារម្ភពីការងារទេ!",
@@ -31057,7 +31057,7 @@ window.KHMER_DATA = [
     "en": "To be jealous - to be possessive",
     "km": "ប្រចណ្ឌ",
     "ph": "praa can",
-    "note": "Note: \nTo be envious (of someone) or To envy (someone) = chro-naenច្រណែន",
+    "note": "To be envious (of someone) or To envy (someone) = chro-naenច្រណែន",
     "examples": [
       {
         "km": "គាត់ប្រចណ្ឌប្រពន្ធរបស់គាត់ណាស់។?",
@@ -31083,18 +31083,36 @@ window.KHMER_DATA = [
   },
   {
     "en": "So cool!",
-    "km": "លុយណាស់",
-    "ph": "louy nah ! !",
+    "km": "ឡូយណាស់",
+    "ph": "loy nah ! !",
     "note": "",
     "examples": [
       {
-        "km": "លុយណាស់!",
-        "ph": "loy nah!",
-        "en": "So much money!"
+        "km": "អាវនេះឡូយណាស់ !",
+        "ph": "aav nih loy nah !",
+        "en": "This shirt is so cool!"
+      },
+      {
+        "km": "ម៉េចក៏ឡូយណាស់អ៊ីចឹង ?",
+        "ph": "mech kor loy nah ey-cheung ?",
+        "en": "How can it be so cool like that?!"
+      },
+      {
+        "km": "កាន់តែយូរ កាន់តែឡូយណាស់ !",
+        "ph": "kan-tae yuu kan-tae loy nah !",
+        "en": "The longer it goes, the cooler it gets!"
+      },
+      {
+        "km": "អ្នកណាបង្រៀន ទើបឡូយណាស់ម្ល៉េះ ?",
+        "ph": "neak-naa bong-rien teup loy nah mleh ?",
+        "en": "Who taught you for it to be so cool?!"
       }
     ],
     "tts": [
-      "លុយណាស់!"
+      "អាវនេះឡូយណាស់ !",
+      "ម៉េចក៏ឡូយណាស់អ៊ីចឹង ?",
+      "កាន់តែយូរ កាន់តែឡូយណាស់ !",
+      "អ្នកណាបង្រៀន ទើបឡូយណាស់ម្ល៉េះ ?"
     ]
   },
   {
@@ -31641,7 +31659,7 @@ window.KHMER_DATA = [
     "en": "To be envious (of someone) or To envy (someone)",
     "km": "ច្រណែន",
     "ph": "chro-naen",
-    "note": "Note: to be jealous, to be possessive = praa canប្រចណ្ឌ",
+    "note": "to be jealous, to be possessive = praa canប្រចណ្ឌ",
     "examples": [
       {
         "km": "គាត់ច្រណែនអ្នកផ្សេងដែលមានការងារល្អ។?",
@@ -31737,7 +31755,7 @@ window.KHMER_DATA = [
     "en": "Even though",
     "km": "ទោះបីជា ក៏ដោយ",
     "ph": "Tuoh-bei-chea ... kor-doy",
-    "note": "Note: Nevertheless = tou yea nang ka doyទោះយ៉ាងណាក៏ដោយ",
+    "note": "Nevertheless = tou yea nang ka doyទោះយ៉ាងណាក៏ដោយ",
     "examples": [
       {
         "km": "ទោះបីពិបាក ក៏ខ្ញុំនៅតែធ្វើដែរ។?",
