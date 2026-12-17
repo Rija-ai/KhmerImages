@@ -33,7 +33,6 @@
       --danger-soft: rgba(239, 68, 68, 0.18);
       --danger-border: rgba(239, 68, 68, 0.58);
 
-      /* Reliefs 3D sculptés */
       --btn-3d-dark:
         0 6px 0 #050507,
         0 12px 22px rgba(0, 0, 0, 0.9),
@@ -181,7 +180,7 @@
     }
 
     .sync-status {
-      font-size: 0.76rem;
+      font-size: 0.78rem;
       color: var(--muted);
       min-height: 1em;
     }
@@ -200,7 +199,7 @@
       border: 1px solid #3c3c4e;
       background: linear-gradient(180deg, #242431 0%, #111118 100%);
       color: var(--text);
-      font-size: 0.9rem;
+      font-size: 0.92rem;
       font-weight: 600;
       padding: 10px 15px;
       border-radius: 14px;
@@ -238,7 +237,7 @@
     button#btn-see-answer,
     button#btn-next {
       width: 100%;
-      font-size: 0.92rem;
+      font-size: 0.95rem;
       padding: 10px 16px;
       flex-shrink: 0;
     }
@@ -251,7 +250,7 @@
     }
 
     button#btn-menu {
-      font-size: 0.76rem;
+      font-size: 0.8rem;
       padding: 6px 12px;
       border-radius: 12px;
       color: var(--text-secondary);
@@ -268,7 +267,7 @@
       background: linear-gradient(180deg, rgba(247, 220, 121, 0.3) 0%, rgba(212, 175, 55, 0.12) 100%);
       color: var(--accent-bright);
       padding: 6px 14px;
-      font-size: 0.8rem;
+      font-size: 0.84rem;
       border-radius: 13px;
       box-shadow: var(--btn-3d-gold);
     }
@@ -289,7 +288,7 @@
     }
 
     button.note-mini-btn {
-      font-size: 0.74rem;
+      font-size: 0.8rem;
       padding: 6px 12px;
       border-radius: 12px;
       border: 1px solid var(--accent-border);
@@ -332,7 +331,7 @@
       border-radius: 14px;
       padding: 10px 12px;
       text-align: left;
-      font-size: 0.78rem;
+      font-size: 0.8rem;
       line-height: 1.35;
       color: var(--text);
       box-shadow: var(--btn-3d-dark);
@@ -362,32 +361,33 @@
       box-shadow: var(--panel-3d);
     }
 
-    /* Titres bien visibles, couleur bleue du logo, au-dessus de l'expression */
+    /* Style unique, grand et lisible pour tous les titres de section en bleu du logo */
     .section-heading-blue {
-      font-size: 0.82rem;
+      font-size: 0.94rem;
       font-weight: 700;
-      letter-spacing: 0.03em;
+      letter-spacing: 0.02em;
       color: var(--logo-blue-bright);
-      text-shadow: 0 2px 8px rgba(56, 189, 248, 0.35), 0 1px 2px rgba(0, 0, 0, 0.9);
+      text-shadow: 0 2px 8px rgba(56, 189, 248, 0.35), 0 1px 2px rgba(0, 0, 0, 0.92);
       margin: 0 0 3px;
+      line-height: 1.25;
       display: block;
     }
 
     .field-tag {
-      font-size: 0.72rem;
+      font-size: 0.82rem;
       font-weight: 600;
-      color: var(--muted);
+      color: var(--text-secondary);
       margin: 0 0 2px;
     }
 
     .word-scroll-box {
       width: 100%;
-      max-height: 62px;
+      max-height: 64px;
       overflow-y: auto;
       padding: 6px 10px;
       border-radius: 13px;
       background: linear-gradient(180deg, #090c12 0%, #141822 100%);
-      border: 1px solid rgba(56, 189, 248, 0.28);
+      border: 1px solid rgba(56, 189, 248, 0.32);
       box-shadow:
         inset 0 4px 8px rgba(0, 0, 0, 0.9),
         0 1px 0 rgba(125, 211, 252, 0.12);
@@ -399,7 +399,7 @@
     }
 
     .english-word {
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       font-weight: 700;
       color: var(--text);
       margin: 0;
@@ -430,20 +430,20 @@
     .khmer-scroll-box {
       flex: 1;
       min-width: 0;
-      max-height: 70px;
+      max-height: 74px;
       overflow-y: auto;
       text-align: left;
       padding: 6px 10px;
       border-radius: 13px;
       background: linear-gradient(180deg, #090c12 0%, #141822 100%);
-      border: 1px solid rgba(56, 189, 248, 0.28);
+      border: 1px solid rgba(56, 189, 248, 0.32);
       box-shadow:
         inset 0 4px 8px rgba(0, 0, 0, 0.9),
         0 1px 0 rgba(125, 211, 252, 0.12);
     }
 
     .khmer-answer {
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       font-weight: 700;
       color: var(--accent-bright);
       margin: 0;
@@ -452,7 +452,7 @@
     }
 
     .khmer-phonetic-sub {
-      font-size: 0.74rem;
+      font-size: 0.78rem;
       color: var(--text-secondary);
       margin: 2px 0 0;
       line-height: 1.2;
@@ -462,7 +462,7 @@
     .empty-note-banner {
       width: 100%;
       text-align: center;
-      font-size: 0.74rem;
+      font-size: 0.78rem;
       font-weight: 600;
       color: var(--accent-bright);
       background: linear-gradient(180deg, rgba(247, 220, 121, 0.24) 0%, rgba(212, 175, 55, 0.11) 100%);
@@ -475,8 +475,8 @@
 
     .image-wrapper {
       width: 100%;
-      max-width: 96px;
-      max-height: 96px;
+      max-width: 92px;
+      max-height: 92px;
       aspect-ratio: 1 / 1;
       border-radius: 15px;
       overflow: hidden;
@@ -496,8 +496,8 @@
     .image-wrapper img {
       width: 100%;
       height: 100%;
-      max-width: 96px;
-      max-height: 96px;
+      max-width: 92px;
+      max-height: 92px;
       object-fit: contain;
       display: block;
       transform-origin: center center;
@@ -528,7 +528,7 @@
     }
 
     .audio-status {
-      font-size: 0.72rem;
+      font-size: 0.76rem;
       color: var(--muted);
       min-height: 0.9em;
     }
@@ -554,17 +554,8 @@
       flex-shrink: 0;
     }
 
-    .examples-title {
-      font-size: 0.7rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--logo-blue);
-      margin: 0;
-    }
-
     .more-sentences-btn {
-      font-size: 0.66rem;
+      font-size: 0.74rem;
       padding: 3px 9px;
       border-radius: 9px;
       box-shadow: 0 3px 0 #050507, 0 6px 12px rgba(0, 0, 0, 0.7);
@@ -587,7 +578,7 @@
       width: 100%;
       max-width: 100%;
       margin: 0;
-      padding: 6px 10px;
+      padding: 7px 10px;
       border-radius: 14px;
       border: 1px solid #323244;
       background: linear-gradient(180deg, #1d1d28 0%, #101017 100%);
@@ -598,7 +589,7 @@
         inset 0 1px 0 rgba(255, 255, 255, 0.12);
       display: flex;
       flex-direction: column;
-      gap: 2px;
+      gap: 3px;
       transition: transform 0.18s ease, opacity 0.18s ease, border-color 0.18s ease, background 0.18s ease, box-shadow 0.18s ease;
     }
 
@@ -619,26 +610,29 @@
         inset 0 1px 0 rgba(255, 248, 200, 0.45);
     }
 
+    /* 1. Caractères khmer */
     .example-khmer {
       color: var(--text);
       font-weight: 600;
-      font-size: 0.84rem;
+      font-size: 0.86rem;
       line-height: 1.25;
       overflow-wrap: anywhere;
     }
 
+    /* 2. Phonétique khmer */
     .example-phonetic {
       color: var(--accent-bright);
       font-weight: 500;
-      font-size: 0.74rem;
+      font-size: 0.78rem;
       line-height: 1.2;
       overflow-wrap: anywhere;
     }
 
+    /* 3. Traduction anglaise */
     .example-english {
       color: var(--muted);
       font-weight: 400;
-      font-size: 0.73rem;
+      font-size: 0.76rem;
       line-height: 1.2;
       overflow-wrap: anywhere;
     }
@@ -690,16 +684,15 @@
     }
 
     .note-modal-title {
-      font-size: 0.85rem;
+      font-size: 0.94rem;
       font-weight: 700;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
+      letter-spacing: 0.03em;
       color: var(--accent-bright);
       margin: 0;
     }
 
     .note-modal-body {
-      font-size: 0.88rem;
+      font-size: 0.9rem;
       line-height: 1.45;
       color: var(--text);
       overflow-y: auto;
@@ -710,7 +703,7 @@
 
     .note-close-btn {
       padding: 6px 14px;
-      font-size: 0.8rem;
+      font-size: 0.82rem;
       border-radius: 12px;
       border: 1px solid var(--accent-border);
       background: linear-gradient(180deg, rgba(247, 220, 121, 0.34) 0%, rgba(212, 175, 55, 0.15) 100%);
@@ -791,7 +784,7 @@
 
             <div id="examples-box" class="examples-box">
               <div class="examples-header">
-                <p class="examples-title">Example sentences</p>
+                <h3 class="section-heading-blue">Example sentences</h3>
                 <button id="btn-toggle-more" type="button" class="more-sentences-btn hidden">+ More</button>
               </div>
               <div id="examples-list" class="examples-scroll"></div>
@@ -831,7 +824,7 @@
       const REMOTE_DATA_URL = "https://raw.githubusercontent.com/Rija-ai/KhmerEcho/main/data_khmer.js";
       const REMOTE_HTML_URL = "https://rija-ai.github.io/KhmerEcho/KhmerEcho.html";
       const LOCAL_LOGO_FALLBACK = "KhmerEcho Logo1 détouré.png";
-      const CACHE_KEY = "khmerecho_cached_data_v8";
+      const CACHE_KEY = "khmerecho_cached_data_v9";
       const MAX_EXAMPLES = 6;
 
       let deferredPrompt = null;
@@ -1022,41 +1015,85 @@
         });
       }
 
+      /* Extraction déterministe des colonnes E à V (1 à 6) :
+         Ligne 1 = Caractère khmer (E, H, K, N, Q, T)
+         Ligne 2 = Phonétique khmer (F, I, L, O, R, U)
+         Ligne 3 = Traduction anglaise (G, J, M, P, S, V) */
       function normalizeSentenceEntry(ex) {
+        if (Array.isArray(ex)) {
+          return {
+            km: String(ex[0] || "").trim(),
+            ph: String(ex[1] || "").trim(),
+            en: String(ex[2] || "").trim()
+          };
+        }
         if (ex && typeof ex === "object") {
           return {
-            km: String(ex.km || ex.khmer || "").trim(),
-            ph: String(ex.ph || ex.phonetic || "").trim(),
-            en: String(ex.en || ex.english || "").trim()
+            km: String(ex.km ?? ex.khmer ?? ex.e ?? ex.h ?? ex.k ?? ex.n ?? ex.q ?? ex.t ?? "").trim(),
+            ph: String(ex.ph ?? ex.phonetic ?? ex.f ?? ex.i ?? ex.l ?? ex.o ?? ex.r ?? ex.u ?? "").trim(),
+            en: String(ex.en ?? ex.english ?? ex.g ?? ex.j ?? ex.m ?? ex.p ?? ex.s ?? ex.v ?? "").trim()
           };
         }
         const raw = String(ex || "").trim();
-        const parts = raw.split(/\s*(?:—|–|\s-\s|\n|\|)\s*/).filter(Boolean);
+        const lines = raw.split(/\r?\n|\s*\|\s*/).map(s => s.trim()).filter(Boolean);
+        if (lines.length >= 2) {
+          return {
+            km: lines[0] || "",
+            ph: lines[1] || "",
+            en: lines.slice(2).join(" ") || ""
+          };
+        }
         return {
-          km: parts[0] || raw,
-          ph: parts[1] || "",
-          en: parts.slice(2).join(" — ") || ""
+          km: raw,
+          ph: "",
+          en: ""
         };
       }
 
-      function createExampleCard(ex) {
-        const data = normalizeSentenceEntry(ex);
+      /* Construit les 6 phrases (colonnes E à V) depuis l'item si présentes séparément ou via item.examples */
+      function getAllSentencesForItem(item) {
+        if (!item || typeof item !== "object") return [];
+        const colTriplets = [
+          [item.e, item.f, item.g],
+          [item.h, item.i, item.j],
+          [item.k, item.l, item.m],
+          [item.n, item.o, item.p],
+          [item.q, item.r, item.s],
+          [item.t, item.u, item.v]
+        ];
+        const fromCols = colTriplets
+          .map(([km, ph, en]) => ({
+            km: String(km || "").trim(),
+            ph: String(ph || "").trim(),
+            en: String(en || "").trim()
+          }))
+          .filter(s => s.km || s.ph || s.en);
+
+        if (fromCols.length > 0) {
+          return fromCols.slice(0, MAX_EXAMPLES);
+        }
+
+        const list = Array.isArray(item.examples) ? item.examples : [];
+        return list.slice(0, MAX_EXAMPLES).map(normalizeSentenceEntry);
+      }
+
+      function createExampleCard(data) {
         const div = document.createElement("div");
         div.className = "example-item";
 
         const kmEl = document.createElement("span");
         kmEl.className = "example-khmer";
-        kmEl.textContent = data.km || "";
+        kmEl.textContent = data.km || "—";
         div.appendChild(kmEl);
 
         const phEl = document.createElement("span");
         phEl.className = "example-phonetic";
-        phEl.textContent = data.ph || "";
+        phEl.textContent = data.ph || "—";
         div.appendChild(phEl);
 
         const enEl = document.createElement("span");
         enEl.className = "example-english";
-        enEl.textContent = data.en || "";
+        enEl.textContent = data.en || "—";
         div.appendChild(enEl);
 
         return div;
@@ -1149,12 +1186,12 @@
       }
 
       function getVisibleExamples(item) {
-        const list = Array.isArray(item.examples) ? item.examples.slice(0, MAX_EXAMPLES) : [];
-        return showAllSix ? list : list.slice(0, 3);
+        const allList = getAllSentencesForItem(item);
+        return showAllSix ? allList : allList.slice(0, 3);
       }
 
       function renderExamplesList(item) {
-        const allList = Array.isArray(item.examples) ? item.examples.slice(0, MAX_EXAMPLES) : [];
+        const allList = getAllSentencesForItem(item);
         const visibleList = getVisibleExamples(item);
         examplesList.innerHTML = "";
 
@@ -1169,8 +1206,8 @@
 
         if (visibleList.length > 0) {
           examplesBox.classList.remove("hidden");
-          visibleList.forEach(ex => {
-            examplesList.appendChild(createExampleCard(ex));
+          visibleList.forEach(data => {
+            examplesList.appendChild(createExampleCard(data));
           });
         } else {
           examplesBox.classList.add("hidden");
@@ -1180,7 +1217,7 @@
       function getTtsListForItem(item) {
         const visibleExamples = getVisibleExamples(item);
         const fromExamples = visibleExamples
-          .map(ex => normalizeSentenceEntry(ex).km)
+          .map(data => data.km)
           .filter(Boolean);
         if (fromExamples.length > 0) return fromExamples.slice(0, MAX_EXAMPLES);
         if (Array.isArray(item.tts) && item.tts.length > 0) {

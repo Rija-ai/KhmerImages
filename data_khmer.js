@@ -10884,10 +10884,10 @@ window.KHMER_DATA = [
     ]
   },
   {
-    "en": "Break - disconnection - completion: 1. In Business: Selling We'll or sold out - 2. physical or technical: broken or cut - 3. Time: The End of - 4. Financial-Living Condition: Broke or Starving <cut of from resources>",
+    "en": "Break, disconnection, completion",
     "km": "ដាច់",
     "ph": "da (t)",
-    "note": "",
+    "note": "1. In Business: Selling We'll or sold out - \n\n2. physical or technical: broken or cut \n\n3. Time: The End of \n\n4. Financial-Living Condition: Broke or Starving (cut of from resources)",
     "examples": [
       {
         "km": "ដាច់ណាស លក់ដាច់ណាស់?",
