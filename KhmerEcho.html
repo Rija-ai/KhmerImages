@@ -362,7 +362,6 @@
       box-shadow: var(--panel-3d);
     }
 
-    /* Bandeau bleu professionnel : majuscules + police blanche + fond bleu dégradé */
     .section-title-badge {
       display: inline-flex;
       align-items: center;
@@ -626,7 +625,6 @@
         inset 0 1px 0 rgba(255, 248, 200, 0.45);
     }
 
-    /* 1. Caractères khmer en BLANC + saut de ligne */
     .example-khmer {
       display: block;
       color: #ffffff;
@@ -636,7 +634,6 @@
       overflow-wrap: anywhere;
     }
 
-    /* 2. Phonétique khmer en JAUNE + saut de ligne */
     .example-phonetic {
       display: block;
       color: var(--accent-bright);
@@ -646,7 +643,6 @@
       overflow-wrap: anywhere;
     }
 
-    /* 3. Traduction anglaise en BLANC */
     .example-english {
       display: block;
       color: #ffffff;
@@ -843,10 +839,11 @@
       const REMOTE_DATA_URL = "https://raw.githubusercontent.com/Rija-ai/KhmerEcho/main/data_khmer.js";
       const REMOTE_HTML_URL = "https://rija-ai.github.io/KhmerEcho/KhmerEcho.html";
       const LOCAL_LOGO_FALLBACK = "KhmerEcho Logo1 détouré.png";
-      const CACHE_KEY = "khmerecho_cached_data_v12";
+      const CACHE_KEY = "khmerecho_cached_data_v14";
       const MAX_EXAMPLES = 6;
+      const INTER_SENTENCE_PAUSE_MS = 500;
 
-      /* Mapping strict des 6 phrases issues uniquement des colonnes E à V :
+      /* Colonnes E à V uniquement :
          Phrase 1 : E (km), F (ph), G (en)
          Phrase 2 : H (km), I (ph), J (en)
          Phrase 3 : K (km), L (ph), M (en)
@@ -861,6 +858,9 @@
         ["q", "r", "s"],
         ["t", "u", "v"]
       ];
+
+      /* Colonnes d'audio uniquement : E, H, K, N, Q, T */
+      const AUDIO_KM_COLUMNS = ["e", "h", "k", "n", "q", "t"];
 
       let deferredPrompt = null;
       try {
@@ -1051,14 +1051,12 @@
       }
 
       function readColField(obj, key) {
+        if (!obj || typeof obj !== "object") return "";
         const val = obj[key] ?? obj[key.toUpperCase()];
         return val == null ? "" : String(val).trim();
       }
 
-      /* Lit exclusivement les colonnes E à V (phrases 1 à 6) :
-         - Caractères khmer : E, H, K, N, Q, T
-         - Phonétique khmer : F, I, L, O, R, U
-         - Traduction anglaise : G, J, M, P, S, V */
+      /* Retourne uniquement les phrases issues des colonnes E à V */
       function getAllSentencesForItem(item) {
         if (!item || typeof item !== "object") return [];
         const result = [];
@@ -1071,21 +1069,24 @@
 
           if (km || ph || en) {
             result.push({ km, ph, en });
-            continue;
-          }
-
-          if (Array.isArray(item.examples) && item.examples[i] && typeof item.examples[i] === "object") {
-            const ex = item.examples[i];
-            const exKm = String(ex.km ?? ex.khmer ?? "").trim();
-            const exPh = String(ex.ph ?? ex.phonetic ?? "").trim();
-            const exEn = String(ex.en ?? ex.english ?? "").trim();
-            if (exKm || exPh || exEn) {
-              result.push({ km: exKm, ph: exPh, en: exEn });
-            }
           }
         }
 
         return result.slice(0, MAX_EXAMPLES);
+      }
+
+      /* Retourne uniquement les caractères khmer des colonnes E, H, K, N, Q, T pour l'audio */
+      function getAudioKmListForItem(item) {
+        if (!item || typeof item !== "object") return [];
+        const cols = showAllSix ? AUDIO_KM_COLUMNS : AUDIO_KM_COLUMNS.slice(0, 3);
+        const list = [];
+        for (const col of cols) {
+          const km = readColField(item, col);
+          if (km) {
+            list.push(km);
+          }
+        }
+        return list.slice(0, MAX_EXAMPLES);
       }
 
       function createExampleCard(data) {
@@ -1225,14 +1226,6 @@
         }
       }
 
-      function getTtsListForItem(item) {
-        const visibleExamples = getVisibleExamples(item);
-        return visibleExamples
-          .map(data => data.km)
-          .filter(Boolean)
-          .slice(0, MAX_EXAMPLES);
-      }
-
       function revealAnswer() {
         if (modalOpen) return;
         const item = words[order[currentIndex]];
@@ -1259,7 +1252,7 @@
         khmerPhoneticEl.textContent = item.ph ? `(${item.ph})` : "";
 
         renderExamplesList(item);
-        playSentences(getTtsListForItem(item));
+        playSentences(getAudioKmListForItem(item));
       }
 
       function updateAudioButton() {
@@ -1406,7 +1399,7 @@
           if (audioStatusEl) audioStatusEl.textContent = `Reading sentence ${i + 1} of ${sentences.length}...`;
           await speakOneSentence(sentences[i], myToken);
           if (myToken === playbackToken && i < sentences.length - 1) {
-            await new Promise(r => setTimeout(r, 400));
+            await new Promise(r => setTimeout(r, INTER_SENTENCE_PAUSE_MS));
           }
         }
 
@@ -1542,7 +1535,7 @@
             stopAudio();
           } else {
             const item = words[order[currentIndex]];
-            if (item) playSentences(getTtsListForItem(item));
+            if (item) playSentences(getAudioKmListForItem(item));
           }
         });
       }
