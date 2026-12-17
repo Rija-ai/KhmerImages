@@ -1,10 +1,8 @@
 window.KHMER_DATA = [
   {
-    "id": "1",
-    "en": "1",
-    "km": "tinh ទិញ",
-    "ph": "teugn",
-    "note": "To buy",
+    "en": "tinh ទិញ",
+    "km": "To buy",
+    "note": "",
     "e": "ខ្ញុំចង់ទិញផ្លែឈើ។",
     "f": "khnhom châng tinh phlae-chheu.",
     "g": "I want to buy fruit.",
@@ -25,11 +23,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "2",
-    "en": "2",
-    "km": "ចុះថ្លៃ (coh thlay)",
-    "ph": "tchôh tlaï",
-    "note": "Discount",
+    "en": "ចុះថ្លៃ (coh thlay)",
+    "km": "Discount",
+    "note": "",
     "e": "ខ្ញុំសុំចុះថ្លៃបានទេ?",
     "f": "khnhom som cŏh thlaï ban te?",
     "g": "Can I ask for a discount?",
@@ -50,11 +46,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "3",
-    "en": "3",
-    "km": "តថ្លៃ (taa thlay)",
-    "ph": "tô tlaï",
-    "note": "Bargain",
+    "en": "តថ្លៃ (taa thlay)",
+    "km": "Bargain",
+    "note": "",
     "e": "គាត់ចូលចិត្តតថ្លៃណាស់។?",
     "f": "koat chol-chett tô thlaï nah?",
     "g": "He likes to bargain a lot.",
@@ -75,11 +69,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "4",
-    "en": "4",
-    "km": "ថោក (thaouk)",
-    "ph": "thaouk",
-    "note": "Cheap",
+    "en": "ថោក (thaouk)",
+    "km": "Cheap",
+    "note": "",
     "e": "អីវ៉ាន់នេះថោកណាស់។?",
     "f": "ey-van nih thaouk nah?",
     "g": "This stuff is very cheap?",
@@ -100,11 +92,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "5",
-    "en": "5",
-    "km": "តម្លៃ (domlay)",
-    "ph": "domlay",
-    "note": "Price",
+    "en": "តម្លៃ (domlay)",
+    "km": "Price",
+    "note": "",
     "e": "តើវាមានតម្លៃប៉ុន្មាន?",
     "f": "tae vea mean domlay pon-mīan?",
     "g": "How much does it cost?",
@@ -125,11 +115,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "6",
-    "en": "6",
-    "km": "ទឹកអប់ (tik qob)",
-    "ph": "teuk ô (p)",
-    "note": "Perfume",
+    "en": "ទឹកអប់ (tik qob)",
+    "km": "Perfume",
+    "note": "",
     "e": "ទឹកអប់នេះក្រអូបណាស់។?",
     "f": "teuk ôp nih kro-ob nah?",
     "g": "Is this perfume very fragrant?",
@@ -150,11 +138,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "7",
-    "en": "7",
-    "km": "គុណភាព (kun na pheab)",
-    "ph": "koun na pip",
-    "note": "Quality",
+    "en": "គុណភាព (kun na pheab)",
+    "km": "Quality",
+    "note": "",
     "e": "អាវនេះមានគុណភាពល្អ។?",
     "f": "av nih mean koun-na-pheap lo-or?",
     "g": "Is this shirt good quality?",
@@ -175,11 +161,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "8",
-    "en": "8",
-    "km": "អាវយឺត (qav yit)",
-    "ph": "aw yout",
-    "note": "T-shirt",
+    "en": "អាវយឺត (qav yit)",
+    "km": "T-shirt",
+    "note": "",
     "e": "ខ្ញុំពាក់អាវយឺតពណ៌ស។",
     "f": "khnhom peak aw yout po-so.",
     "g": "I am wearing a white T-shirt.",
@@ -200,11 +184,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "9",
-    "en": "9",
-    "km": "ខូច (kouch)",
-    "ph": "kôou (k)",
-    "note": "To break down - to be broken",
+    "en": "ខូច (kouch)",
+    "km": "To break down - to be broken",
+    "note": "",
     "e": "ឡានរបស់ខ្ញុំខូចហើយ។",
     "f": "lan ro-boh khnhom kôou k haey.",
     "g": "My car is broken.",
@@ -225,11 +207,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "10",
-    "en": "10",
-    "km": "ផ្លូវបំបែក (plov kaeng)",
-    "ph": "plôw keng",
-    "note": "Crossroad",
+    "en": "ផ្លូវបំបែក (plov kaeng)",
+    "km": "Crossroad",
+    "note": "",
     "e": "បត់ឆ្វេងនៅផ្លូវកែង",
     "f": "bt chhveng nov phlouv kaeng",
     "g": "Turn left at the corner.",
@@ -250,11 +230,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "11",
-    "en": "11",
-    "km": "sin - mun baȠqah - \nDŏm-boung ដំបូង",
-    "ph": "seun - moun beun ah",
-    "note": "Firstly - first of all",
+    "en": "sin - mun baȠqah - \nDŏm-boung ដំបូង",
+    "km": "Firstly - first of all",
+    "note": "",
     "e": "ដំបូងយើងត្រូវរៀបចំផែនការ។",
     "f": "dom boung yeung trov rieb chom phaen ka.",
     "g": "First, we need to make a plan.",
@@ -275,11 +253,9 @@ window.KHMER_DATA = [
     "v": "This is the first step.?"
   },
   {
-    "id": "12",
-    "en": "12",
-    "km": "ចុងក្រោយគេ (kroy banqah)",
-    "ph": "kraou beun ah",
-    "note": "Last of all",
+    "en": "ចុងក្រោយគេ (kroy banqah)",
+    "km": "Last of all",
+    "note": "",
     "e": "គាត់មកដល់ក្រោយបង្អស់។?",
     "f": "koat mok dol kraoybngs?",
     "g": "He arrived last.?",
@@ -300,11 +276,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "13",
-    "en": "13",
-    "km": "ដឹង (ding - deng)",
-    "ph": "deng",
-    "note": "To know",
+    "en": "ដឹង (ding - deng)",
+    "km": "To know",
+    "note": "",
     "e": "ខ្ញុំដឹងរឿងនេះហើយ។",
     "f": "khnhom doeng reuang nih haey.",
     "g": "I know this.",
@@ -325,11 +299,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "14",
-    "en": "14",
-    "km": "ស្តាប់ (sdab)",
-    "ph": "sdap",
-    "note": "To listen",
+    "en": "ស្តាប់ (sdab)",
+    "km": "To listen",
+    "note": "",
     "e": "សូមស្ដាប់ខ្ញុំសិន។",
     "f": "soum sdab khnhom sen.",
     "g": "Please listen to me.",
@@ -350,11 +322,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "15",
-    "en": "15",
-    "km": "baekបុកឡាន - bake ba បុកបរ",
-    "ph": "baouk - bake bô",
-    "note": "To open something - to drive <a car>",
+    "en": "baekបុកឡាន - bake ba បុកបរ",
+    "km": "To open something - to drive <a car>",
+    "note": "",
     "e": "សូមបើកទ្វារឲ្យខ្ញុំ។?",
     "f": "soum baeuk tvar oy khnhom?",
     "g": "Please open the door for me.?",
@@ -375,11 +345,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "16",
-    "en": "16",
-    "km": "បិទ (bɘt)",
-    "ph": "beut",
-    "note": "To close",
+    "en": "បិទ (bɘt)",
+    "km": "To close",
+    "note": "",
     "e": "សូមបិទបង្អួចផង",
     "f": "soum betb nguoch phng",
     "g": "Please close the window.",
@@ -400,11 +368,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "17",
-    "en": "17",
-    "km": "prɘɘ ប្រើ - praw",
-    "ph": "praaw (pronounced in a long manner)",
-    "note": "To use",
+    "en": "prɘɘ ប្រើ - praw",
+    "km": "To use",
+    "note": "",
     "e": "ខ្ញុំប្រើប៊ិចនេះសម្រាប់ការប្រឡង។",
     "f": "khnhom braeu bech nihs mrab ka brlng.",
     "g": "I use this pen for exams.",
@@ -425,11 +391,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "18",
-    "en": "18",
-    "km": "យក (youk  [for things] - noem  [for persons or animals])",
-    "ph": "youk  (or yôk)",
-    "note": "To take - to pick up",
+    "en": "យក (youk  [for things] - noem  [for persons or animals])",
+    "km": "To take - to pick up",
+    "note": "",
     "e": "ខ្ញុំយកកាបូបទៅ។",
     "f": "khnhomykka boub tov.",
     "g": "I'll take the bag.",
@@ -450,11 +414,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "19",
-    "en": "19",
-    "km": "រស់នៅ (ros niw)",
-    "ph": "rou now",
-    "note": "To live in",
+    "en": "រស់នៅ (ros niw)",
+    "km": "To live in",
+    "note": "",
     "e": "ខ្ញុំរស់នៅភ្នំពេញ។",
     "f": "khnhomrs nov phnom penh.",
     "g": "I live in Phnom Penh.",
@@ -475,11 +437,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "20",
-    "en": "20",
-    "km": "រ (rok)",
-    "ph": "rô (k)",
-    "note": "To find - to look for",
+    "en": "រ (rok)",
+    "km": "To find - to look for",
+    "note": "",
     "e": "ខ្ញុំរកមិនឃើញសោទេ។?",
     "f": "khnhom rok min khaeunh sao te?",
     "g": "I can't find the key.?",
@@ -500,11 +460,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "21",
-    "en": "21",
-    "km": "អំពី (qam pii)",
-    "ph": "ôm pii",
-    "note": "About",
+    "en": "អំពី (qam pii)",
+    "km": "About",
+    "note": "",
     "e": "បងនិយាយអំពីអី",
     "f": "bngne yayom pei e",
     "g": "What are you talking about?",
@@ -525,11 +483,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "22",
-    "en": "22",
-    "km": "ប្អូនប្រុស (phoun bro)",
-    "ph": "poun pro",
-    "note": "Young brother",
+    "en": "ប្អូនប្រុស (phoun bro)",
+    "km": "Young brother",
+    "note": "",
     "e": "ប្អូនប្រុសលោក រៀបការជាមួយនរណា?",
     "f": "boun bros laok rieb ka chea muoynrna?",
     "g": "Who is your brother married to?",
@@ -550,11 +506,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "23",
-    "en": "23",
-    "km": "រៀបការ (reab kaa)",
-    "ph": "rip kaa",
-    "note": "To be married",
+    "en": "រៀបការ (reab kaa)",
+    "km": "To be married",
+    "note": "",
     "e": "ប្អូនប្រុសលោក រៀបការជាមួយនរណា?",
     "f": "boun bros laok rieb ka chea muoynrna?",
     "g": "Who is your brother married to?",
@@ -575,11 +529,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "24",
-    "en": "24",
-    "km": "ការធ្វើដំណើរ (kaa twɘɘ domnaɘ)",
-    "ph": "kaa tweu domnaw",
-    "note": "A travel",
+    "en": "ការធ្វើដំណើរ (kaa twɘɘ domnaɘ)",
+    "km": "A travel",
+    "note": "",
     "e": "ការធ្វើដំណើរយូរណាស់?",
     "f": "ka thveu dom naeur your nah?",
     "g": "Very long trip?",
@@ -600,11 +552,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "25",
-    "en": "25",
-    "km": "ធ្វើដំណើរ (twɘɘ domnaɘ)",
-    "ph": "tweu domnaw",
-    "note": "To travel",
+    "en": "ធ្វើដំណើរ (twɘɘ domnaɘ)",
+    "km": "To travel",
+    "note": "",
     "e": "ខ្ញុំចូលចិត្តធ្វើដំណើរ?",
     "f": "khnhom chol-chett thveu dom naeur?",
     "g": "Do I like to travel?",
@@ -625,11 +575,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "26",
-    "en": "26",
-    "km": "ប្រាសាទ (braa sat)",
-    "ph": "prô sat",
-    "note": "Temple",
+    "en": "ប្រាសាទ (braa sat)",
+    "km": "Temple",
+    "note": "",
     "e": "ប្រាសាទអង្គរវត្តធំណាស់?",
     "f": "bra sat ngkrvtt thom nah?",
     "g": "Is Angkor Wat very big?",
@@ -650,11 +598,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "27",
-    "en": "27",
-    "km": "ទេសចរណ៍ជាតិ (tech saa caa ciet)",
-    "ph": "té sa tchô tchit",
-    "note": "National tourism",
+    "en": "ទេសចរណ៍ជាតិ (tech saa caa ciet)",
+    "km": "National tourism",
+    "note": "",
     "e": "ទេសចរណ៍ជាតិមានសារៈសំខាន់?",
     "f": "te schrn cheate meansara som-khan?",
     "g": "Is national tourism important?",
@@ -675,11 +621,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "28",
-    "en": "28",
-    "km": "ម៉ាស៊ីនថតរូប (masin that rueb)",
-    "ph": "massin tha (t) roua (p)",
-    "note": "Camera",
+    "en": "ម៉ាស៊ីនថតរូប (masin that rueb)",
+    "km": "Camera",
+    "note": "",
     "e": "ម៉ាស៊ីនថតរូបនេះថ្លៃណាស់?",
     "f": "ma sein tht roub nih thlai nah?",
     "g": "Is this camera very expensive?",
@@ -700,11 +644,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "29",
-    "en": "29",
-    "km": "ឆ័ត្រ (chaat)",
-    "ph": "tchat",
-    "note": "Umbrella",
+    "en": "ឆ័ត្រ (chaat)",
+    "km": "Umbrella",
+    "note": "",
     "e": "យកឆ័ត្រមកជាមួយផង?",
     "f": "yk chh trmk chea muoy phng?",
     "g": "Bring an umbrella with you?",
@@ -725,11 +667,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "30",
-    "en": "30",
-    "km": "ទៅលេង (tuech saa na)",
-    "ph": "toua (k) sa na",
-    "note": "To visit",
+    "en": "ទៅលេង (tuech saa na)",
+    "km": "To visit",
+    "note": "",
     "e": "ខ្ញុំចង់ទៅទស្សនាភ្នំពេញ?",
     "f": "khnhom châng tovtssna phnom penh?",
     "g": "I want to visit Phnom Penh?",
@@ -750,11 +690,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "31",
-    "en": "31",
-    "km": "សំខាន់ (somkhan)",
-    "ph": "sômkhan",
-    "note": "Important",
+    "en": "សំខាន់ (somkhan)",
+    "km": "Important",
+    "note": "",
     "e": "វាជាការងារសំ ាន់?",
     "f": "vea chea ka ngar soman?",
     "g": "Is it a serious job?",
@@ -775,11 +713,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "32",
-    "en": "32",
-    "km": "វ៉ាលី (va lii)",
-    "ph": "vwa lii",
-    "note": "Suitcase",
+    "en": "វ៉ាលី (va lii)",
+    "km": "Suitcase",
+    "note": "",
     "e": "វ៉ាលីខ្ញុំធ្ងន់ណាស់?",
     "f": "va lei khnhom thngn nah?",
     "g": "Is my suitcase too heavy?",
@@ -800,11 +736,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "33",
-    "en": "33",
-    "km": "prŏ-nyŏap ប្រញាប់",
-    "ph": "",
-    "note": "To be in a hurry",
+    "en": "prŏ-nyŏap ប្រញាប់",
+    "km": "To be in a hurry",
+    "note": "",
     "e": "អ្នកប្រញាប់រវល់នេះ ធ្វើឱ្យខ្ញុំធ្វើការខុសខ្លះ។",
     "f": "neakbr nhabrvl nih thveuy khnhom thveu ka khos khlah.",
     "g": "This busyness is making me do some mistakes.",
@@ -825,11 +759,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "34",
-    "en": "34",
-    "km": "sathaa nii",
-    "ph": "stani",
-    "note": "Station",
+    "en": "sathaa nii",
+    "km": "Station",
+    "note": "",
     "e": "ជួបគ្នានៅស្ថានីយ?",
     "f": "chuob kna nov stha neiy?",
     "g": "Meet me at the station?",
@@ -850,11 +782,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "35",
-    "en": "35",
-    "km": "sang",
-    "ph": "san (g)",
-    "note": "Gasoline",
+    "en": "sang",
+    "km": "Gasoline",
+    "note": "",
     "e": "ឡានអស់សាំងហើយ?",
     "f": "lans saomng haey?",
     "g": "Is the car out of gas?",
@@ -875,11 +805,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "36",
-    "en": "36",
-    "km": "taeng tae",
-    "ph": "taeng tai",
-    "note": "Always",
+    "en": "taeng tae",
+    "km": "Always",
+    "note": "",
     "e": "ខ្ញុំតែងតែញ៉ាំបាយនៅផ្ទះ?",
     "f": "khnhom taeng tae nhaom bay nov phtah?",
     "g": "Do I always eat at home?",
@@ -900,11 +828,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "37",
-    "en": "37",
-    "km": "way",
-    "ph": "way",
-    "note": "To hit",
+    "en": "way",
+    "km": "To hit",
+    "note": "",
     "e": "កុំវាយឆ្កែ?",
     "f": "kom veay chhkae?",
     "g": "Don't hit the dog?",
@@ -925,11 +851,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "38",
-    "en": "38",
-    "km": "brab",
-    "ph": "prap",
-    "note": "To tell",
+    "en": "brab",
+    "km": "To tell",
+    "note": "",
     "e": "ប្រាប់ខ្ញុំតាមត្រង់?",
     "f": "brab khnhom tamtrng?",
     "g": "Tell me honestly?",
@@ -950,11 +874,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "39",
-    "en": "39",
-    "km": "bueh caoul",
-    "ph": "bouh côl",
-    "note": "To throw",
+    "en": "bueh caoul",
+    "km": "To throw",
+    "note": "",
     "e": "បោះចោលសម្រាមក្នុងធុង?",
     "f": "baoah chaols mram knong thong?",
     "g": "Throwing garbage in the bin?",
@@ -975,11 +897,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "40",
-    "en": "40",
-    "km": "lieng",
-    "ph": "lie-n",
-    "note": "To wash",
+    "en": "lieng",
+    "km": "To wash",
+    "note": "",
     "e": "លាងដៃមុនញ៉ាំបាយ?",
     "f": "lang dai moun nhaom bay?",
     "g": "Wash your hands before eating?",
@@ -1000,11 +920,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "41",
-    "en": "41",
-    "km": "som aat",
-    "ph": "som-at",
-    "note": "To clean",
+    "en": "som aat",
+    "km": "To clean",
+    "note": "",
     "e": "ខ្ញុំសម្អាតបន្ទប់?",
     "f": "khnhoms matbntb?",
     "g": "I clean the room?",
@@ -1025,11 +943,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "42",
-    "en": "42",
-    "km": "ពេលវេលា (you haey)",
-    "ph": "you haouy",
-    "note": "Long time ago",
+    "en": "ពេលវេលា (you haey)",
+    "km": "Long time ago",
+    "note": "",
     "e": "ខ្ញុំមកដល់យូរហើយ?",
     "f": "khnhom mok dol your haey?",
     "g": "Have I been here long?",
@@ -1050,11 +966,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "43",
-    "en": "43",
-    "km": "ចាស់ (cah)",
-    "ph": "tchah",
-    "note": "Old <person>",
+    "en": "ចាស់ (cah)",
+    "km": "Old <person>",
+    "note": "",
     "e": "គាត់អត់បានវាយបាល់យូរហើយ ពីព្រោះគាត់ចាស់ណាស់?",
     "f": "koatt ban veaybal your haey pei praoah koat chas nah?",
     "g": "He hasn't played football in a long time because he's so old?",
@@ -1075,11 +989,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "44",
-    "en": "44",
-    "km": "សៀវភៅ (tumpua)",
-    "ph": "toumpoua",
-    "note": "Page <of a book>",
+    "en": "សៀវភៅ (tumpua)",
+    "km": "Page <of a book>",
+    "note": "",
     "e": "សូមបើកទំព័រនេះ?",
     "f": "soum baeuk tompr nih?",
     "g": "Please open this page?",
@@ -1100,11 +1012,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "45",
-    "en": "45",
-    "km": "klie",
-    "ph": "kli (a)",
-    "note": "Sentence",
+    "en": "klie",
+    "km": "Sentence",
+    "note": "",
     "e": "សូម ឃ្លាមួយណា?",
     "f": "soum khla muoyna?",
     "g": "Which phrase please?",
@@ -1125,11 +1035,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "46",
-    "en": "46",
-    "km": "សំណួរ (sue somnue)",
-    "ph": "sou somnou",
-    "note": "To ask a question",
+    "en": "សំណួរ (sue somnue)",
+    "km": "To ask a question",
+    "note": "",
     "e": "ខ្ញុំចង់សួរសំណួរ?",
     "f": "khnhom châng suor som nuor?",
     "g": "I want to ask a question?",
@@ -1150,11 +1058,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "47",
-    "en": "47",
-    "km": "piek",
-    "ph": "pik",
-    "note": "Word",
+    "en": "piek",
+    "km": "Word",
+    "note": "",
     "e": "ខ្ញុំមិនយល់ពាក្យខ្លះទេ?",
     "f": "khnhom minylpaky khlah te?",
     "g": "I don't understand some words?",
@@ -1175,11 +1081,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "48",
-    "en": "48",
-    "km": "tean ah knia",
-    "ph": "teagn ah knia",
-    "note": "Altogether - together",
+    "en": "tean ah knia",
+    "km": "Altogether - together",
+    "note": "",
     "e": "សូមថាតាមទាំងអស់គ្នា?",
     "f": "soum tha tam taomngs kna?",
     "g": "Please follow everyone?",
@@ -1200,11 +1104,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "49",
-    "en": "49",
-    "km": "cia muey knie",
-    "ph": "tchi mouy knia",
-    "note": "Altogether - with all",
+    "en": "cia muey knie",
+    "km": "Altogether - with all",
+    "note": "",
     "e": "រស់នៅជាមួយគ្នា?",
     "f": "rs nov chea muoy kna?",
     "g": "Living together?",
@@ -1225,11 +1127,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "50",
-    "en": "50",
-    "km": "taam",
-    "ph": "tam",
-    "note": "To follow - after",
+    "en": "taam",
+    "km": "To follow - after",
+    "note": "",
     "e": "សូមថាតាមខ្ញុំ?",
     "f": "soum tha tam khnhom?",
     "g": "Please follow me?",
@@ -1250,11 +1150,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "51",
-    "en": "51",
-    "km": "ទឹក (tik crueh)",
-    "ph": "teuk tchrou (ah)",
-    "note": "Spring <of water>",
+    "en": "ទឹក (tik crueh)",
+    "km": "Spring <of water>",
+    "note": "",
     "e": "ទឹកជ្រោះនេះត្រជាក់?",
     "f": "toek chraoah nihtr cheak?",
     "g": "Is this waterfall cold?",
@@ -1275,11 +1173,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "52",
-    "en": "52",
-    "km": "preuy -  preuy chaɘ",
-    "ph": "preuy",
-    "note": "Forest",
+    "en": "preuy -  preuy chaɘ",
+    "km": "Forest",
+    "note": "",
     "e": "ព្រៃនេះធំណាស់?",
     "f": "prai nih thom nah?",
     "g": "Is this forest very big?",
@@ -1300,11 +1196,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "53",
-    "en": "53",
-    "km": "somrap សម្រាប់ - compuch / chom-pôh / tchompou ចំពោះ",
-    "ph": "somrap - tchompu(ch)",
-    "note": "For - for the purpose",
+    "en": "somrap សម្រាប់ - compuch / chom-pôh / tchompou ចំពោះ",
+    "km": "For - for the purpose",
+    "note": "",
     "e": "សម្រាប់ខ្ញុំវាស្រួល?",
     "f": "s mrab khnhom vea sruol?",
     "g": "Is it easy for me?",
@@ -1325,11 +1219,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "54",
-    "en": "54",
-    "km": "ផ្កា (deum phka)",
-    "ph": "deum pka",
-    "note": "Flower plant",
+    "en": "ផ្កា (deum phka)",
+    "km": "Flower plant",
+    "note": "",
     "e": "ខ្ញុំស្រឡាញ់ដើមផ្កានេះ?",
     "f": "khnhomsrlanh daeum phka nih?",
     "g": "I love this flower?",
@@ -1350,11 +1242,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "55",
-    "en": "55",
-    "km": "suon chba",
-    "ph": "suon tchba",
-    "note": "Garden",
+    "en": "suon chba",
+    "km": "Garden",
+    "note": "",
     "e": "សួនច្បារនៅក្រោយផ្ទះ?",
     "f": "suon chbar nov kraoy phtah?",
     "g": "A garden in the backyard?",
@@ -1375,11 +1265,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "56",
-    "en": "56",
-    "km": "kom siev",
-    "ph": "kom siw",
-    "note": "Pot - kettle",
+    "en": "kom siev",
+    "km": "Pot - kettle",
+    "note": "",
     "e": "ទឹកពុះក្នុងកំសៀវ?",
     "f": "toek poah knong kom siev?",
     "g": "Boiling water in a kettle?",
@@ -1400,11 +1288,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "57",
-    "en": "57",
-    "km": "thloab",
-    "ph": "tlôap",
-    "note": "To be used to",
+    "en": "thloab",
+    "km": "To be used to",
+    "note": "",
     "e": "ខ្ញុំធ្លាប់ទៅទីនេះ?",
     "f": "khnhom thlab tov ti-nih?",
     "g": "Have I been here before?",
@@ -1425,11 +1311,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "58",
-    "en": "58",
-    "km": "ruek",
-    "ph": "roua (k)",
-    "note": "To finish",
+    "en": "ruek",
+    "km": "To finish",
+    "note": "",
     "e": "កាលណាយើងលេងកីឡារួច យើងនឹងទៅវត្ត?",
     "f": "kalna yeung leng keila ruoch yeung noeng tovvtt?",
     "g": "When we finish playing sports, will we go to the temple?",
@@ -1450,11 +1334,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "59",
-    "en": "59",
-    "km": "សាលារៀន (vie cie lay)",
-    "ph": "wia tchi (e) lay",
-    "note": "High school",
+    "en": "សាលារៀន (vie cie lay)",
+    "km": "High school",
+    "note": "",
     "e": "ខ្ញុំរៀននៅវិទ្យាល័យ?",
     "f": "khnhom rien novve tyaly?",
     "g": "I'm in high school?",
@@ -1475,11 +1357,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "60",
-    "en": "60",
-    "km": "toum loeb",
-    "ph": "toum loup",
-    "note": "Habit - custom - routine",
+    "en": "toum loeb",
+    "km": "Habit - custom - routine",
+    "note": "",
     "e": "គាត់មានទម្លាប់ធ្វើការខ្លាំងណាស់?",
     "f": "koat meant mlab thveu ka khlang nah?",
     "g": "Is he used to working very hard?",
@@ -1500,11 +1380,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "61",
-    "en": "61",
-    "km": "braa cam",
-    "ph": "bra tcham",
-    "note": "Regular - regularly",
+    "en": "braa cam",
+    "km": "Regular - regularly",
+    "note": "",
     "e": "ខ្ញុំហាត់ប្រាណប្រចាំថ្ងៃ?",
     "f": "khnhomhat branbr chaom thngai?",
     "g": "Do I exercise daily?",
@@ -1525,11 +1403,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "62",
-    "en": "62",
-    "km": "toum neup",
-    "ph": "toum neup",
-    "note": "Modern",
+    "en": "toum neup",
+    "km": "Modern",
+    "note": "",
     "e": "ខ្ញុំស្រឡាញ់ស្រុកខ្មែរទំនើប?",
     "f": "khnhomsrlanh srok khmaer tom naeub?",
     "g": "Do I love modern Cambodia?",
@@ -1550,11 +1426,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "63",
-    "en": "63",
-    "km": "srolanh",
-    "ph": "srôlan",
-    "note": "To love",
+    "en": "srolanh",
+    "km": "To love",
+    "note": "",
     "e": "ខ្ញុំស្រឡាញ់អ្នក?",
     "f": "khnhomsrlanh neak?",
     "g": "I love you?",
@@ -1575,11 +1449,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "64",
-    "en": "64",
-    "km": "yut - yit",
-    "ph": "yout",
-    "note": "To be late",
+    "en": "yut - yit",
+    "km": "To be late",
+    "note": "",
     "e": "ខ្ញុំសុំទោស ខ្ញុំមកយឺត?",
     "f": "khnhom som taos khnhom mok yeut?",
     "g": "I'm sorry, am I late?",
@@ -1600,11 +1472,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "65",
-    "en": "65",
-    "km": "qayuk",
-    "ph": "ayouk",
-    "note": "Age",
+    "en": "qayuk",
+    "km": "Age",
+    "note": "",
     "e": "តើអ្នកអាយុប៉ុន្មាន?",
     "f": "tae neakayo pon-mīan?",
     "g": "How old are you?",
@@ -1625,11 +1495,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "66",
-    "en": "66",
-    "km": "sakal vie cie lay",
-    "ph": "saka wi tchi lay",
-    "note": "College - university",
+    "en": "sakal vie cie lay",
+    "km": "College - university",
+    "note": "",
     "e": "ខ្ញុំរៀននៅសាកលវិទ្យាល័យ?",
     "f": "khnhom rien nov saklve tyaly?",
     "g": "I study at university?",
@@ -1650,11 +1518,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "67",
-    "en": "67",
-    "km": "reab com",
-    "ph": "réab chom",
-    "note": "To prepare",
+    "en": "reab com",
+    "km": "To prepare",
+    "note": "",
     "e": "ខ្ញុំកំពុងរៀបចំទួរថ្មីនៅភ្នំពេញ?",
     "f": "khnhom kom pong rieb chom tuor thmei nov phnom penh?",
     "g": "I'm preparing a new tour in Phnom Penh?",
@@ -1675,11 +1541,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "68",
-    "en": "68",
-    "km": "pniou - pniew",
-    "ph": "pniou",
-    "note": "Guest - customer",
+    "en": "pniou - pniew",
+    "km": "Guest - customer",
+    "note": "",
     "e": "ភ្ញៀវថ្មីនឹងមកដល់ក្នុងពេលឆាប់ៗនេះ?",
     "f": "phnhiev thmei noeng mok dol knong pel chhab nih?",
     "g": "New guests arriving soon?",
@@ -1700,11 +1564,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "69",
-    "en": "69",
-    "km": "ពេលវេលា (tumne - pel toumne)",
-    "ph": "toumné",
-    "note": "Free time",
+    "en": "ពេលវេលា (tumne - pel toumne)",
+    "km": "Free time",
+    "note": "",
     "e": "ខ្ញុំទំនេរពេលព្រឹកនេះ?",
     "f": "khnhom tom ner pel proek nih?",
     "g": "Am I free this morning?",
@@ -1725,11 +1587,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "70",
-    "en": "70",
-    "km": "vaek kat  វះកាត់ - veah kat]",
-    "ph": "wéa ka (t)",
-    "note": "To make a surgery - to have a surgery",
+    "en": "vaek kat  វះកាត់ - veah kat]",
+    "km": "To make a surgery - to have a surgery",
+    "note": "",
     "e": "ខ្ញុំត្រូវវះកាត់ខ្នង ពីព្រោះខ្ញុំឈឺណាស់?",
     "f": "khnhom trov vahkat khnng pei praoah khnhom chheu nah?",
     "g": "I need back surgery because I'm in so much pain?",
@@ -1750,11 +1610,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "71",
-    "en": "71",
-    "km": "dae phsaa",
-    "ph": "da psa",
-    "note": "To do shopping",
+    "en": "dae phsaa",
+    "km": "To do shopping",
+    "note": "",
     "e": "ខ្ញុំទៅដើរផ្សារ?",
     "f": "khnhom tov daeur phsa?",
     "g": "I'm going to the market?",
@@ -1775,11 +1633,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "72",
-    "en": "72",
-    "km": "យក (chliet pel)",
-    "ph": "tchliet pel",
-    "note": "To take time",
+    "en": "យក (chliet pel)",
+    "km": "To take time",
+    "note": "",
     "e": "ខ្ញុំឆ្លៀតពេលរៀនភាសាខ្មែរប្រចាំថ្ងៃ?",
     "f": "khnhom chhliet pel rien phasa khmaerbr chaom thngai?",
     "g": "Do I take the time to learn Khmer every day?",
@@ -1800,11 +1656,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "73",
-    "en": "73",
-    "km": "hat prann  [ហាត់ប្រាណ]",
-    "ph": "hat prann",
-    "note": "To exercise - to work out",
+    "en": "hat prann  [ហាត់ប្រាណ]",
+    "km": "To exercise - to work out",
+    "note": "",
     "e": "ហាត់ប្រាណជាទម្លាប់ល្អណាស់?",
     "f": "hat bran cheat mlab lo-or nah?",
     "g": "Is exercise a good habit?",
@@ -1825,11 +1679,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "74",
-    "en": "74",
-    "km": "bonna lay",
-    "ph": "bonalay",
-    "note": "Library",
+    "en": "bonna lay",
+    "km": "Library",
+    "note": "",
     "e": "ខ្ញុំទៅបណ្ណាល័យ?",
     "f": "khnhom tovb nnaly?",
     "g": "I go to the library?",
@@ -1850,11 +1702,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "75",
-    "en": "75",
-    "km": "braa voet",
-    "ph": "prô woet",
-    "note": "History",
+    "en": "braa voet",
+    "km": "History",
+    "note": "",
     "e": "ខ្ញុំរៀនប្រវត្តិ?",
     "f": "khnhom rien brv tte?",
     "g": "Am I learning history?",
@@ -1875,11 +1725,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "76",
-    "en": "76",
-    "km": "cii vit",
-    "ph": "tchi wvit",
-    "note": "Life (daily life - destiny - etc)",
+    "en": "cii vit",
+    "km": "Life (daily life - destiny - etc)",
+    "note": "",
     "e": "ខ្ញុំស្រឡាញ់ជីវិតនៅស្រុកខ្មែរ?",
     "f": "khnhomsrlanh chei vet nov srok khmaer?",
     "g": "Do I love life in Cambodia?",
@@ -1900,11 +1748,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "77",
-    "en": "77",
-    "km": "ស (sakam ma pheab)",
-    "ph": "saka (m) ma piep",
-    "note": "Activity",
+    "en": "ស (sakam ma pheab)",
+    "km": "Activity",
+    "note": "",
     "e": "ខ្ញុំមានសកម្មភាពច្រើន?",
     "f": "khnhom meanskmm phap chreun?",
     "g": "Do I have a lot of activity?",
@@ -1925,11 +1771,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "78",
-    "en": "78",
-    "km": "bonta tiet",
-    "ph": "Bon-tô tiét",
-    "note": "To continue - to keep going - furthermore",
+    "en": "bonta tiet",
+    "km": "To continue - to keep going - furthermore",
+    "note": "",
     "e": "ខ្ញុំរៀនភាសាខ្មែរបន្តទៀត?",
     "f": "khnhom rien phasa khmaerbnt tiet?",
     "g": "Should I continue learning Khmer?",
@@ -1950,11 +1794,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "79",
-    "en": "79",
-    "km": "kec kaa",
-    "ph": "ké ka",
-    "note": "Task",
+    "en": "kec kaa",
+    "km": "Task",
+    "note": "",
     "e": "ខ្ញុំធ្វើការនេះ?",
     "f": "khnhom thveu ka nih?",
     "g": "Am I doing this?",
@@ -1975,11 +1817,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "80",
-    "en": "80",
-    "km": "cbab qaknuh yat",
-    "ph": "tchbap agnunat",
-    "note": "Permission",
+    "en": "cbab qaknuh yat",
+    "km": "Permission",
+    "note": "",
     "e": "សូមច្បាប់អនុញ្ញាត?",
     "f": "soum chbabno nhnhat?",
     "g": "Is the law allowed?",
@@ -2000,11 +1840,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "81",
-    "en": "81",
-    "km": "konleagn",
-    "ph": "konlaign",
-    "note": "Place",
+    "en": "konleagn",
+    "km": "Place",
+    "note": "",
     "e": "កន្លែងនេះស្អាតណាស់?",
     "f": "k nlaeng nih sat nah?",
     "g": "Is this place beautiful?",
@@ -2025,11 +1863,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "82",
-    "en": "82",
-    "km": "kuey qaouy can គួរឱ្យចង់ - kuey qaouy cong",
-    "ph": "kou aouy jong",
-    "note": "To be worthy of - should make <one> want to do something <You use it as an adjective before or after a noun to describe something that attracts you>",
+    "en": "kuey qaouy can គួរឱ្យចង់ - kuey qaouy cong",
+    "km": "To be worthy of - should make <one> want to do something <You use it as an adjective before or after a noun to describe something that attracts you>",
+    "note": "",
     "e": "ម្ហូបនេះគួរឱ្យចង់ញ៉ាំណាស់?",
     "f": "mhoub nih kuor ychng nhaom nah?",
     "g": "Is this food delicious?",
@@ -2050,11 +1886,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "83",
-    "en": "83",
-    "km": "ជួប (rik reay ban choup bong)",
-    "ph": "rik réy ban tchoup bong",
-    "note": "Nice to meet you",
+    "en": "ជួប (rik reay ban choup bong)",
+    "km": "Nice to meet you",
+    "note": "",
     "e": "រីករាយដែលបានជួបបង?",
     "f": "reik ray dael ban chuob bng?",
     "g": "Nice to meet you?",
@@ -2075,11 +1909,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "84",
-    "en": "84",
-    "km": "ទៅ (tah)",
-    "ph": "tah",
-    "note": "Let s go",
+    "en": "ទៅ (tah)",
+    "km": "Let s go",
+    "note": "",
     "e": "តោះយើងទៅ?",
     "f": "taoah yeung tov?",
     "g": "Shall we go?",
@@ -2100,11 +1932,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "85",
-    "en": "85",
-    "km": "អំពី (juh bong winh ?)",
-    "ph": "chôh bong winh ?",
-    "note": "What about you",
+    "en": "អំពី (juh bong winh ?)",
+    "km": "What about you",
+    "note": "",
     "e": "ខ្ញុំសុខសប្បាយ ចុះបងវិញ",
     "f": "khnhom sokhs bbay choahbng venh",
     "g": "I am fine, how about you?",
@@ -2125,11 +1955,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "86",
-    "en": "86",
-    "km": "kaghaa - កញ្ញា",
-    "ph": "Kanh Nha",
-    "note": "Miss <a young lady>",
+    "en": "kaghaa - កញ្ញា",
+    "km": "Miss <a young lady>",
+    "note": "",
     "e": "កញ្ញា សុខា គឺជាគ្រូបង្រៀនភាសាខ្មែររបស់ខ្ញុំ។",
     "f": "k nhnhaso kha keu chea kroub ngrien phasa khmaer ro-boh khnhom.",
     "g": "Ms. Sokha is my Khmer language teacher.",
@@ -2150,11 +1978,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "87",
-    "en": "87",
-    "km": "via",
-    "ph": "wia",
-    "note": "It",
+    "en": "via",
+    "km": "It",
+    "note": "",
     "e": "វានៅទីនេះ?",
     "f": "vea nov ti-nih?",
     "g": "Is it here?",
@@ -2175,11 +2001,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "88",
-    "en": "88",
-    "km": "ធាត់ (thôat)",
-    "ph": "tôat",
-    "note": "To be overweight - to be fat - to be chubby - to be obese",
+    "en": "ធាត់ (thôat)",
+    "km": "To be overweight - to be fat - to be chubby - to be obese",
+    "note": "",
     "e": "មុនខ្ញុំធាត់ ឥឡូវខ្ញុំស្គម?",
     "f": "moun khnhom thoat ei-lov khnhom skom?",
     "g": "Before I was fat, now I'm thin?",
@@ -2200,11 +2024,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "89",
-    "en": "89",
-    "km": "Rieng",
-    "ph": "rieng",
-    "note": "Aligned - arranged - appearance - shape",
+    "en": "Rieng",
+    "km": "Aligned - arranged - appearance - shape",
+    "note": "",
     "e": "ស្វាយរៀង?",
     "f": "svay rieng?",
     "g": "Svay Rieng?",
@@ -2225,11 +2047,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "90",
-    "en": "90",
-    "km": "ស្គម (s-kom.)",
-    "ph": "s-kom",
-    "note": "Thin - lean - slim.",
+    "en": "ស្គម (s-kom.)",
+    "km": "Thin - lean - slim.",
+    "note": "depending on the person, sometimes slim & thin can be negative aspects",
     "e": "មុនខ្ញុំធាត់ ឥឡូវខ្ញុំស្គម?",
     "f": "moun khnhom thoat ei-lov khnhom skom?",
     "g": "Before I was fat, now I'm thin?",
@@ -2250,11 +2070,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "91",
-    "en": "91",
-    "km": "chlang ឆ្លង",
-    "ph": "",
-    "note": "To cross",
+    "en": "chlang ឆ្លង",
+    "km": "To cross",
+    "note": "",
     "e": "វាពិបាកឆ្លងផ្លូវ។",
     "f": "veape bak chhlng phlouv.",
     "g": "It's difficult to cross the road.",
@@ -2275,11 +2093,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "92",
-    "en": "92",
-    "km": "Ta  [តា]",
-    "ph": "ta",
-    "note": "Grandfather <or a respected elderly man>",
+    "en": "Ta  [តា]",
+    "km": "Grandfather <or a respected elderly man>",
+    "note": "",
     "e": "តារស់នៅទីនេះ?",
     "f": "tars nov ti-nih?",
     "g": "Do you live here?",
@@ -2300,11 +2116,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "93",
-    "en": "93",
-    "km": "Keo  [កែវ]",
-    "ph": "kéo",
-    "note": "Glass crystal or figuratively a precious stone <something dear to the heart>",
+    "en": "Keo  [កែវ]",
+    "km": "Glass crystal or figuratively a precious stone <something dear to the heart>",
+    "note": "",
     "e": "កែវនេះថ្លៃ?",
     "f": "kaev nih thlai?",
     "g": "Is this glass expensive?",
@@ -2325,11 +2139,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "94",
-    "en": "94",
-    "km": "Yeay   [យាយ]",
-    "ph": "Yé-aille",
-    "note": "Grand mother",
+    "en": "Yeay   [យាយ]",
+    "km": "Grand mother",
+    "note": "",
     "e": "យាយស្រឡាញ់កូន?",
     "f": "yaysrlanh koun?",
     "g": "Grandma loves you?",
@@ -2350,11 +2162,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "95",
-    "en": "95",
-    "km": "Pouk néak",
-    "ph": "pou néak",
-    "note": "You <plural - casual>",
+    "en": "Pouk néak",
+    "km": "You <plural - casual>",
+    "note": "",
     "e": "ពួកអ្នកទៅណា?",
     "f": "puok neak tovna?",
     "g": "Where are you going?",
@@ -2375,11 +2185,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "96",
-    "en": "96",
-    "km": "lok -  louk",
-    "ph": "louk",
-    "note": "You <with respect>",
+    "en": "lok -  louk",
+    "km": "You <with respect>",
+    "note": "",
     "e": "លោកសុខសប្បាយទេ",
     "f": "laok sokhs bbay te",
     "g": "How are you?",
@@ -2400,11 +2208,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "97",
-    "en": "97",
-    "km": "Lok srey",
-    "ph": "louk sréy",
-    "note": "You <plural women - with respect>",
+    "en": "Lok srey",
+    "km": "You <plural women - with respect>",
+    "note": "",
     "e": "លោកស្រីស្រឡាញ់ផ្កា?",
     "f": "laok sreisrlanh phka?",
     "g": "Do you love flowers?",
@@ -2425,11 +2231,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "98",
-    "en": "98",
-    "km": "lok",
-    "ph": "louk",
-    "note": "You <plural men - with respect>",
+    "en": "lok",
+    "km": "You <plural men - with respect>",
+    "note": "",
     "e": "លោកចូលចិត្តទីនេះ?",
     "f": "laok chol-chett ti-nih?",
     "g": "Do you like it here?",
@@ -2450,11 +2254,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "99",
-    "en": "99",
-    "km": "bong poun",
-    "ph": "bong poun",
-    "note": "You <plural mixed men & women with respect>",
+    "en": "bong poun",
+    "km": "You <plural mixed men & women with respect>",
+    "note": "",
     "e": "បងប្អូនសុខសប្បាយទេ",
     "f": "bng boun sokhs bbay te",
     "g": "How are you?",
@@ -2475,11 +2277,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "100",
-    "en": "100",
-    "km": "vie",
-    "ph": "vie",
-    "note": "It",
+    "en": "vie",
+    "km": "It",
+    "note": "",
     "e": "វានៅជិតនេះ?",
     "f": "vea nov chet nih?",
     "g": "Is it close?",
@@ -2500,11 +2300,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "101",
-    "en": "101",
-    "km": "knong ក្នុង",
-    "ph": "knong - klong",
-    "note": "In",
+    "en": "knong ក្នុង",
+    "km": "In",
+    "note": "",
     "e": "ខ្ញុំនៅក្នុងផ្ទះ?",
     "f": "khnhom nov knong phtah?",
     "g": "Am I at home?",
@@ -2525,11 +2323,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "102",
-    "en": "102",
-    "km": "khan knong",
-    "ph": "khan knong",
-    "note": "Inside",
+    "en": "khan knong",
+    "km": "Inside",
+    "note": "",
     "e": "នៅខាងក្នុង?",
     "f": "nov khang knong?",
     "g": "Inside?",
@@ -2550,11 +2346,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "103",
-    "en": "103",
-    "km": "kraou",
-    "ph": "kraou",
-    "note": "Out",
+    "en": "kraou",
+    "km": "Out",
+    "note": "",
     "e": "នៅខាងក្រៅ?",
     "f": "nov khang krau?",
     "g": "Outside?",
@@ -2575,11 +2369,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "104",
-    "en": "104",
-    "km": "lee",
-    "ph": "lôu",
-    "note": "On, up,  above",
+    "en": "lee",
+    "km": "On, up,  above",
+    "note": "",
     "e": "នៅលើតុ?",
     "f": "nov laeuto?",
     "g": "On the table?",
@@ -2600,11 +2392,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "105",
-    "en": "105",
-    "km": "khang lee",
-    "ph": "khang lôu",
-    "note": "Upside",
+    "en": "khang lee",
+    "km": "Upside",
+    "note": "",
     "e": "នៅខាងលើ?",
     "f": "nov khang laeu?",
     "g": "At the top?",
@@ -2625,11 +2415,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "106",
-    "en": "106",
-    "km": "kraoum",
-    "ph": "kraoum",
-    "note": "Under",
+    "en": "kraoum",
+    "km": "Under",
+    "note": "",
     "e": "នៅក្រោមតុ?",
     "f": "nov kraomto?",
     "g": "Under the table?",
@@ -2650,11 +2438,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "107",
-    "en": "107",
-    "km": "trong",
-    "ph": "",
-    "note": "Straight <direction>",
+    "en": "trong",
+    "km": "Straight <direction>",
+    "note": "",
     "e": "ទៅត្រង់?",
     "f": "tovtrng?",
     "g": "Go straight?",
@@ -2675,11 +2461,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "108",
-    "en": "108",
-    "km": "ថ្ងៃ (khang sdam day - khang sdam)",
-    "ph": "",
-    "note": "Right side",
+    "en": "ថ្ងៃ (khang sdam day - khang sdam)",
+    "km": "Right side",
+    "note": "",
     "e": "នៅខាងស្តាំ?",
     "f": "nov khang staom?",
     "g": "On the right?",
@@ -2700,11 +2484,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "109",
-    "en": "109",
-    "km": "ថ្ងៃ (khang chvieng day - khang chvieng)",
-    "ph": "kagn tchwein",
-    "note": "Left side",
+    "en": "ថ្ងៃ (khang chvieng day - khang chvieng)",
+    "km": "Left side",
+    "note": "",
     "e": "នៅខាងឆ្វេង?",
     "f": "nov khang chhveng?",
     "g": "On the left?",
@@ -2725,11 +2507,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "110",
-    "en": "110",
-    "km": "khang kraouy",
-    "ph": "",
-    "note": "Behind",
+    "en": "khang kraouy",
+    "km": "Behind",
+    "note": "",
     "e": "នៅខាងក្រោយ?",
     "f": "nov khang kraoy?",
     "g": "In the back?",
@@ -2750,11 +2530,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "111",
-    "en": "111",
-    "km": "mouk - khang mouk",
-    "ph": "",
-    "note": "In front of",
+    "en": "mouk - khang mouk",
+    "km": "In front of",
+    "note": "",
     "e": "នៅខាងមុខ?",
     "f": "nov khang mokh?",
     "g": "In front?",
@@ -2775,11 +2553,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "112",
-    "en": "112",
-    "km": "prǒ dǎp prœ prǎh sǒm rǎp nyǎm bāy  ប្រដាប់ប្រើប្រាស់សម្រាប់ញ៉ាំបាយ",
-    "ph": "",
-    "note": "Cutelry (spoon, fork,  knife)",
+    "en": "prǒ dǎp prœ prǎh sǒm rǎp nyǎm bāy  ប្រដាប់ប្រើប្រាស់សម្រាប់ញ៉ាំបាយ",
+    "km": "Cutelry (spoon, fork,  knife)",
+    "note": "Spoon = slāb prīa ស្លាបព្រា \n\nFork = sǒm សម \n\nKnife = kǎm bǐt កាំបិត",
     "e": "ប្រដាប់ប្រើប្រាស់សម្រាប់ញ៉ាំបាយនេះមានស្លាបព្រា សម និងកាំបិត",
     "f": "brdab braeu brass mrab nhaom bay nih mean slab prasm ning kaom bet",
     "g": "This rice eating utensil has a spoon, fork, and knife.",
@@ -2800,11 +2576,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "113",
-    "en": "113",
-    "km": "ប (bot)",
-    "ph": "bat",
-    "note": "To turn",
+    "en": "ប (bot)",
+    "km": "To turn",
+    "note": "",
     "e": "បត់ស្តាំ?",
     "f": "bt staom?",
     "g": "Turn right?",
@@ -2825,11 +2599,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "114",
-    "en": "114",
-    "km": "ទៅ (tiw winh)",
-    "ph": "",
-    "note": "Go back",
+    "en": "ទៅ (tiw winh)",
+    "km": "Go back",
+    "note": "",
     "e": "ទៅវិញ?",
     "f": "tov venh?",
     "g": "Back?",
@@ -2850,11 +2622,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "115",
-    "en": "115",
-    "km": "មក (mok winh)",
-    "ph": "",
-    "note": "Come back",
+    "en": "មក (mok winh)",
+    "km": "Come back",
+    "note": "",
     "e": "មកវិញឆាប់ៗ?",
     "f": "mok venh chhab?",
     "g": "Come back soon?",
@@ -2875,11 +2645,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "116",
-    "en": "116",
-    "km": "ភ្ញាក់ពីគេង (phniak bikè)",
-    "ph": "",
-    "note": "To wake up",
+    "en": "ភ្ញាក់ពីគេង (phniak bikè)",
+    "km": "To wake up",
+    "note": "",
     "e": "ខ្ញុំភ្ញាក់ពីគេង?",
     "f": "khnhom phnhak pei keng?",
     "g": "Am I awake?",
@@ -2900,11 +2668,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "117",
-    "en": "117",
-    "km": "គេង (keng)",
-    "ph": "keign à verifier",
-    "note": "To sleep",
+    "en": "គេង (keng)",
+    "km": "To sleep",
+    "note": "",
     "e": "ខ្ញុំចង់គេង?",
     "f": "khnhom châng keng?",
     "g": "Do I want to sleep?",
@@ -2925,11 +2691,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "118",
-    "en": "118",
-    "km": "daə",
-    "ph": "daə ( r )",
-    "note": "To walk to",
+    "en": "daə",
+    "km": "To walk to",
+    "note": "",
     "e": "ខ្ញុំដើរទៅសាលា?",
     "f": "khnhom daeur tovsala?",
     "g": "I walk to school?",
@@ -2950,11 +2714,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "119",
-    "en": "119",
-    "km": "chlaey",
-    "ph": "tchlaoui",
-    "note": "To reply",
+    "en": "chlaey",
+    "km": "To reply",
+    "note": "",
     "e": "សូមឆ្លើយសំណួរ?",
     "f": "soum chhlaeuy som nuor?",
     "g": "Please answer the question?",
@@ -2975,11 +2737,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "120",
-    "en": "120",
-    "km": "ruut",
-    "ph": "ruôt",
-    "note": "To run",
+    "en": "ruut",
+    "km": "To run",
+    "note": "",
     "e": "ខ្ញុំរត់ហាត់ប្រាណ?",
     "f": "khnhomrthat bran?",
     "g": "Am I exercising?",
@@ -3000,11 +2760,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "121",
-    "en": "121",
-    "km": "yum",
-    "ph": "youm",
-    "note": "To cry",
+    "en": "yum",
+    "km": "To cry",
+    "note": "",
     "e": "កុំយំ?",
     "f": "kom yom?",
     "g": "Don't cry?",
@@ -3025,11 +2783,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "122",
-    "en": "122",
-    "km": "ជួយ (cuey)",
-    "ph": "tchuey",
-    "note": "To help",
+    "en": "ជួយ (cuey)",
+    "km": "To help",
+    "note": "",
     "e": "ជួយខ្ញុំផង?",
     "f": "chuoy khnhom phng?",
     "g": "Help me?",
@@ -3050,11 +2806,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "123",
-    "en": "123",
-    "km": "ធនាគារ (thor neikei)",
-    "ph": "thor nirkir",
-    "note": "Bank",
+    "en": "ធនាគារ (thor neikei)",
+    "km": "Bank",
+    "note": "",
     "e": "ធនាគារនៅឯណា?",
     "f": "thna kar nov-ae na?",
     "g": "Where is the bank?",
@@ -3075,11 +2829,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "124",
-    "en": "124",
-    "km": "សណ្ឋាគារ (Santhéak-ankia .)",
-    "ph": "san-takia",
-    "note": "Hotel",
+    "en": "សណ្ឋាគារ (Santhéak-ankia .)",
+    "km": "Hotel",
+    "note": "Santheak = a rest \n\nAnkea = a building",
     "e": "ខ្ញុំបានកក់បន្ទប់នៅសណ្ឋាគារ?",
     "f": "khnhom bankkbntb novs ntha kar?",
     "g": "I booked a hotel room?",
@@ -3100,11 +2852,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "125",
-    "en": "125",
-    "km": "ផ្ទះ (pteah som neak)",
-    "ph": "ptéah somnak",
-    "note": "Guest house",
+    "en": "ផ្ទះ (pteah som neak)",
+    "km": "Guest house",
+    "note": "",
     "e": "ផ្ទះសំណាក់នៅជិតនេះ?",
     "f": "phtah somnak nov chet nih?",
     "g": "Is there a guesthouse nearby?",
@@ -3125,11 +2875,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "126",
-    "en": "126",
-    "km": "មន្ទីរពេទ្យ (moun tii pbêt)",
-    "ph": "",
-    "note": "Hospital",
+    "en": "មន្ទីរពេទ្យ (moun tii pbêt)",
+    "km": "Hospital",
+    "note": "",
     "e": "ទៅមន្ទីរពេទ្យ?",
     "f": "tovm nteirpety?",
     "g": "Go to the hospital?",
@@ -3150,11 +2898,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "127",
-    "en": "127",
-    "km": "reah vihea",
-    "ph": "",
-    "note": "Church",
+    "en": "reah vihea",
+    "km": "Church",
+    "note": "",
     "e": "ព្រះវិហារស្អាតណាស់?",
     "f": "prahve har sat nah?",
     "g": "Is the church very beautiful?",
@@ -3175,11 +2921,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "128",
-    "en": "128",
-    "km": "kaareeyaa lay",
-    "ph": "",
-    "note": "Office",
+    "en": "kaareeyaa lay",
+    "km": "Office",
+    "note": "",
     "e": "ខ្ញុំនៅការិយាល័យ?",
     "f": "khnhom nov kaeyaly?",
     "g": "Am I in the office?",
@@ -3200,11 +2944,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "129",
-    "en": "129",
-    "km": "ទីក្រុង (tiikrong - krong)",
-    "ph": "",
-    "note": "City",
+    "en": "ទីក្រុង (tiikrong - krong)",
+    "km": "City",
+    "note": "",
     "e": "ក្រុងភ្នំពេញ?",
     "f": "krong phnom penh?",
     "g": "Phnom Penh?",
@@ -3225,11 +2967,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "130",
-    "en": "130",
-    "km": "khaet",
-    "ph": "",
-    "note": "Province",
+    "en": "khaet",
+    "km": "Province",
+    "note": "",
     "e": "ខេត្តសៀមរាប?",
     "f": "khett siem rab?",
     "g": "Siem Reap?",
@@ -3250,11 +2990,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "131",
-    "en": "131",
-    "km": "krôm hun",
-    "ph": "krôm houn",
-    "note": "Company",
+    "en": "krôm hun",
+    "km": "Company",
+    "note": "",
     "e": "ក្រុមហ៊ុនខ្ញុំ?",
     "f": "krom hon khnhom?",
     "g": "My company?",
@@ -3275,11 +3013,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "132",
-    "en": "132",
-    "km": "orkaa - ankô",
-    "ph": "ankô",
-    "note": "NGO <Non-Government Organization>",
+    "en": "orkaa - ankô",
+    "km": "NGO <Non-Government Organization>",
+    "note": "",
     "e": "ខ្ញុំធ្វើការនៅអង្គការ?",
     "f": "khnhom thveu ka nov ngk ka?",
     "g": "I work at an organization?",
@@ -3300,11 +3036,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "133",
-    "en": "133",
-    "km": "rotha pei baal",
-    "ph": "rotha pii baal",
-    "note": "Government",
+    "en": "rotha pei baal",
+    "km": "Government",
+    "note": "",
     "e": "គាត់ធ្វើការនៅរដ្ឋាភិបាល?",
     "f": "koat thveu ka novr dtha phe bal?",
     "g": "Does he work for the government?",
@@ -3325,11 +3059,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "134",
-    "en": "134",
-    "km": "ប (ban tòp dtoo él pnyíev.)",
-    "ph": "",
-    "note": "Living room",
+    "en": "ប (ban tòp dtoo él pnyíev.)",
+    "km": "Living room",
+    "note": "Dtoo-él [ទទួល]: to welcome, to receive \n\n \nPnyíev [ភ្ញៀវ]: guest",
     "e": "បន្ទប់ទទួលភ្ញៀវនេះធំ?",
     "f": "bntbt tuol phnhiev nih thom?",
     "g": "Is this living room big?",
@@ -3350,11 +3082,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "135",
-    "en": "135",
-    "km": "saareah mountii",
-    "ph": "",
-    "note": "Museum",
+    "en": "saareah mountii",
+    "km": "Museum",
+    "note": "",
     "e": "ខ្ញុំទៅសារមន្ទីរ?",
     "f": "khnhom tov sarm nteir?",
     "g": "I go to the museum?",
@@ -3375,11 +3105,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "136",
-    "en": "136",
-    "km": "psaa toum loup - psaa toum noup.",
-    "ph": "psaa toum loup - psaa toum noup.",
-    "note": "Supermarket.",
+    "en": "psaa toum loup - psaa toum noup.",
+    "km": "Supermarket.",
+    "note": "Tumnéup [ទំនើប] or toum loup = Modern, sophisticated",
     "e": "ខ្ញុំទិញម្ហូបនៅផ្សារទំនើប?",
     "f": "khnhom tinh mhoub nov phsa tom naeub?",
     "g": "I buy food at the supermarket?",
@@ -3400,11 +3128,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "137",
-    "en": "137",
-    "km": "moet tonle",
-    "ph": "",
-    "note": "Riverside",
+    "en": "moet tonle",
+    "km": "Riverside",
+    "note": "",
     "e": "មាត់ទន្លេស្អាតណាស់?",
     "f": "matt nle sat nah?",
     "g": "The river is very beautiful, isn't it?",
@@ -3425,11 +3151,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "138",
-    "en": "138",
-    "km": "phoum",
-    "ph": "poum",
-    "note": "Village",
+    "en": "phoum",
+    "km": "Village",
+    "note": "",
     "e": "ភូមិនេះមានផ្ទះច្រើន?",
     "f": "phou mineah mean phtah chreun?",
     "g": "Does this village have many houses?",
@@ -3450,11 +3174,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "139",
-    "en": "139",
-    "km": "neak naa",
-    "ph": "",
-    "note": "Who",
+    "en": "neak naa",
+    "km": "Who",
+    "note": "",
     "e": "តើអ្នកណាម្ក?",
     "f": "tae neaknamk?",
     "g": "Who is it?",
@@ -3475,11 +3197,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "140",
-    "en": "140",
-    "km": "qakrac - ah krak អាក្រក់",
-    "ph": "akro (k)",
-    "note": "Bad",
+    "en": "qakrac - ah krak អាក្រក់",
+    "km": "Bad",
+    "note": "",
     "e": "ម្ហូបនេះអាក្រក់?",
     "f": "mhoub nihakrk?",
     "g": "Is this food bad?",
@@ -3500,11 +3220,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "141",
-    "en": "141",
-    "km": "qakrac ciɘȠ",
-    "ph": "",
-    "note": "Worse",
+    "en": "qakrac ciɘȠ",
+    "km": "Worse",
+    "note": "",
     "e": "ម្ហូបនេះអាក្រក់?",
     "f": "mhoub nihakrk?",
     "g": "Is this food bad?",
@@ -3525,11 +3243,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "142",
-    "en": "142",
-    "km": "yit",
-    "ph": "yout",
-    "note": "Slow - late",
+    "en": "yit",
+    "km": "Slow - late",
+    "note": "",
     "e": "ឡានក្រុងយឺតណាស់?",
     "f": "lan krong yeut nah?",
     "g": "Is the bus very late?",
@@ -3550,11 +3266,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "143",
-    "en": "143",
-    "km": "vêeng",
-    "ph": "vwéign",
-    "note": "Long",
+    "en": "vêeng",
+    "km": "Long",
+    "note": "",
     "e": "តុនេះវែងណាស់?",
     "f": "to nih vaeng nah?",
     "g": "Is this table very long?",
@@ -3575,11 +3289,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "144",
-    "en": "144",
-    "km": "plov ផ្លូវ - dong plov ង់ផ្លូវ",
-    "ph": "plôw",
-    "note": "Road - street",
+    "en": "plov ផ្លូវ - dong plov ង់ផ្លូវ",
+    "km": "Road - street",
+    "note": "",
     "e": "នេះជាផ្លូវវែងជាងគេនៅភ្នំពេញ?",
     "f": "nih chea phlouv vaeng cheangke nov phnom penh?",
     "g": "Is this the longest street in Phnom Penh?",
@@ -3600,11 +3312,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "145",
-    "en": "145",
-    "km": "sàk",
-    "ph": "sa (k)",
-    "note": "Hair",
+    "en": "sàk",
+    "km": "Hair",
+    "note": "",
     "e": "សក់ខ្ញុំវែង?",
     "f": "sk khnhom vaeng?",
     "g": "Is my hair long?",
@@ -3625,11 +3335,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "146",
-    "en": "146",
-    "km": "kpueah",
-    "ph": "kpoua",
-    "note": "Tall - high",
+    "en": "kpueah",
+    "km": "Tall - high",
+    "note": "",
     "e": "បងប្រុសខ្ញុំខ្ពស់ជាងខ្ញុំ?",
     "f": "bng bros khnhom khpuos cheang khnhom?",
     "g": "Is my brother taller than me?",
@@ -3650,11 +3358,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "147",
-    "en": "147",
-    "km": "â kīa",
-    "ph": "O-kii-a",
-    "note": "Building",
+    "en": "â kīa",
+    "km": "Building",
+    "note": "",
     "e": "អគារនេះខ្ពស់?",
     "f": "kar nih khpuos?",
     "g": "Is this building tall?",
@@ -3675,11 +3381,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "148",
-    "en": "148",
-    "km": "មនុស្ស (tieb)",
-    "ph": "tiip",
-    "note": "Short <person>",
+    "en": "មនុស្ស (tieb)",
+    "km": "Short <person>",
+    "note": "",
     "e": "គាត់ទាបណាស់?",
     "f": "koat tab nah?",
     "g": "Is he very short?",
@@ -3700,11 +3404,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "149",
-    "en": "149",
-    "km": "khlay",
-    "ph": "",
-    "note": "Short <thing>",
+    "en": "khlay",
+    "km": "Short <thing>",
+    "note": "",
     "e": "ខោនេះខ្លី?",
     "f": "khao nih khlei?",
     "g": "Are these pants short?",
@@ -3725,11 +3427,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "150",
-    "en": "150",
-    "km": "សោកសៅ (pii baak jet)",
-    "ph": "",
-    "note": "Sad",
+    "en": "សោកសៅ (pii baak jet)",
+    "km": "Sad",
+    "note": "",
     "e": "ខ្ញុំពិបាកចិត្តណាស់?",
     "f": "khnhompe bak chett nah?",
     "g": "I'm so upset?",
@@ -3750,11 +3450,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "151",
-    "en": "151",
-    "km": "sraal",
-    "ph": "",
-    "note": "Light <weight>",
+    "en": "sraal",
+    "km": "Light <weight>",
+    "note": "",
     "e": "វ៉ាលីនេះស្រាល?",
     "f": "va lei nih sral?",
     "g": "Is this suitcase light?",
@@ -3775,11 +3473,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "152",
-    "en": "152",
-    "km": "thngòan",
-    "ph": "tgnouan",
-    "note": "Heavy <weight>",
+    "en": "thngòan",
+    "km": "Heavy <weight>",
+    "note": "",
     "e": "វ៉ាលីខ្ញុំធ្ងន់ណាស់?",
     "f": "va lei khnhom thngn nah?",
     "g": "Is my suitcase too heavy?",
@@ -3800,11 +3496,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "153",
-    "en": "153",
-    "km": "ruɘc haey",
-    "ph": "roui (k) haouy",
-    "note": "And then",
+    "en": "ruɘc haey",
+    "km": "And then",
+    "note": "",
     "e": "ខ្ញុំញ៉ាំបាយ រួចហើយខ្ញុំផឹកកាហ្វេ?",
     "f": "khnhom nhaom bay ruoch haey khnhom phoekka hve?",
     "g": "I eat rice and then I drink coffee?",
@@ -3825,11 +3519,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "154",
-    "en": "154",
-    "km": "bântoăp pī nùh - ruɘc pii nuh",
-    "ph": "",
-    "note": "After that",
+    "en": "bântoăp pī nùh - ruɘc pii nuh",
+    "km": "After that",
+    "note": "",
     "e": "យើងញ៉ាំបាយជាមួយគ្នា បន្ទាប់ពីនោះយើងត្រឡប់ទៅវិញ?",
     "f": "yeung nhaom bay chea muoy knab ntab pei naoah yeung trlb tov venh?",
     "g": "We eat together and then we go back?",
@@ -3850,11 +3542,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "155",
-    "en": "155",
-    "km": "āach sâm-rēak - sâm-rēak  [more used]",
-    "ph": "a (ch) somrea (k) - somreak",
-    "note": "To have a rest - a rest",
+    "en": "āach sâm-rēak - sâm-rēak  [more used]",
+    "km": "To have a rest - a rest",
+    "note": "",
     "e": "អ្នកអាចសម្រាកនៅទីនេះ?",
     "f": "neak achs mrak nov ti-nih?",
     "g": "Can you rest here?",
@@ -3875,11 +3565,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "156",
-    "en": "156",
-    "km": "rô haut dol - dol",
-    "ph": "rô hô daoul",
-    "note": "Until",
+    "en": "rô haut dol - dol",
+    "km": "Until",
+    "note": "",
     "e": "ខ្ញុំធ្វើការដល់យប់?",
     "f": "khnhom thveu kadlyb?",
     "g": "I work until night?",
@@ -3900,11 +3588,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "157",
-    "en": "157",
-    "km": "pii mun ពីមុន.",
-    "ph": "",
-    "note": "Before <in the past>",
+    "en": "pii mun ពីមុន.",
+    "km": "Before <in the past>",
+    "note": "Before doing something = mun pelមុនពេល",
     "e": "ពីមុនខ្ញុំរស់នៅស្រុកខ្មែរ?",
     "f": "pei moun khnhomrs nov srok khmaer?",
     "g": "I used to live in Cambodia?",
@@ -3925,11 +3611,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "158",
-    "en": "158",
-    "km": "niyeay aajeag",
-    "ph": "nik yei andjang",
-    "note": "By the way",
+    "en": "niyeay aajeag",
+    "km": "By the way",
+    "note": "",
     "e": "និយាយអញ្ចឹង តើអ្នកសុខសប្បាយទេ?",
     "f": "ne yay nhchoeng tae neak sokhs bbay te?",
     "g": "By the way, how are you?",
@@ -3950,11 +3634,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "159",
-    "en": "159",
-    "km": "leuk laen tae",
-    "ph": "leuk laegn tay",
-    "note": "Except",
+    "en": "leuk laen tae",
+    "km": "Except",
+    "note": "",
     "e": "ទាំងអស់គ្នាទៅ លើកលែងតែខ្ញុំ?",
     "f": "taomngs kna tov laeuk laeng tae khnhom?",
     "g": "Everyone goes except me?",
@@ -3975,11 +3657,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "160",
-    "en": "160",
-    "km": "ខែ (khae)",
-    "ph": "",
-    "note": "Month",
+    "en": "ខែ (khae)",
+    "km": "Month",
+    "note": "",
     "e": "ខែនេះក្ដៅណាស់?",
     "f": "khae nih kdau nah?",
     "g": "Is this month very hot?",
@@ -4000,11 +3680,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "161",
-    "en": "161",
-    "km": "cie tou tiw",
-    "ph": "tchia tou tôw",
-    "note": "Generally",
+    "en": "cie tou tiw",
+    "km": "Generally",
+    "note": "",
     "e": "ជាទូទៅខ្ញុំញ៉ាំបាយនៅផ្ទះ?",
     "f": "chea tou tov khnhom nhaom bay nov phtah?",
     "g": "Do I usually eat at home?",
@@ -4025,11 +3703,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "162",
-    "en": "162",
-    "km": "kroen tae - krontai … tee",
-    "ph": "kroan tai",
-    "note": "Just",
+    "en": "kroen tae - krontai … tee",
+    "km": "Just",
+    "note": "",
     "e": "ខ្ញុំគ្រាន់តែចង់ដឹង?",
     "f": "khnhom kran taechng doeng?",
     "g": "I just want to know?",
@@ -4050,11 +3726,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "163",
-    "en": "163",
-    "km": "tae  [តែ] -  ponnoh  [ប៉ុណ្ណោះ]",
-    "ph": "tai - pônnôh",
-    "note": "Only",
+    "en": "tae  [តែ] -  ponnoh  [ប៉ុណ្ណោះ]",
+    "km": "Only",
+    "note": "",
     "e": "ខ្ញុំមានបងស្រីតែម្នាក់ប៉ុណ្ណោះ?",
     "f": "khnhom mean bng srei tae mnakbo nnaoah?",
     "g": "I only have one sister?",
@@ -4075,11 +3749,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "164",
-    "en": "164",
-    "km": "taen tae",
-    "ph": "",
-    "note": "Always",
+    "en": "taen tae",
+    "km": "Always",
+    "note": "",
     "e": "គាត់តែងតែមកយឺត?",
     "f": "koat taeng taemk yeut?",
     "g": "Is he always late?",
@@ -4100,11 +3772,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "165",
-    "en": "165",
-    "km": "niek noep",
-    "ph": "nik noap",
-    "note": "Often - more often",
+    "en": "niek noep",
+    "km": "Often - more often",
+    "note": "",
     "e": "ខ្ញុំទៅផ្សារញឹកញាប់?",
     "f": "khnhom tov phsa nhoek nhab?",
     "g": "Do I go to the market often?",
@@ -4125,11 +3795,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "166",
-    "en": "166",
-    "km": "chab chab nih- bantuec tiet",
-    "ph": "",
-    "note": "Soon",
+    "en": "chab chab nih- bantuec tiet",
+    "km": "Soon",
+    "note": "",
     "e": "យើងនឹងជួបគ្នាឆាប់ៗនេះ?",
     "f": "yeung noeng chuob kna chhab nih?",
     "g": "Will we meet soon?",
@@ -4150,11 +3818,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "167",
-    "en": "167",
-    "km": "thmay thmay nih",
-    "ph": "",
-    "note": "Recently",
+    "en": "thmay thmay nih",
+    "km": "Recently",
+    "note": "",
     "e": "ថ្មីៗនេះខ្ញុំរៀនខ្មែរ?",
     "f": "thmei nih khnhom rien khmaer?",
     "g": "I recently learned Khmer?",
@@ -4175,11 +3841,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "168",
-    "en": "168",
-    "km": "kom raa",
-    "ph": "kôm rôô",
-    "note": "Rarely",
+    "en": "kom raa",
+    "km": "Rarely",
+    "note": "",
     "e": "ខ្ញុំកម្រទៅមាត់ទន្លេ?",
     "f": "khnhomkmr tovmatt nle?",
     "g": "I rarely go to the river?",
@@ -4200,11 +3864,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "169",
-    "en": "169",
-    "km": "ពេលវេលា (you you madong)",
-    "ph": "",
-    "note": "Ocasionally - from time to time",
+    "en": "ពេលវេលា (you you madong)",
+    "km": "Ocasionally - from time to time",
+    "note": "",
     "e": "គាត់មកលេងយូរៗម្ដង?",
     "f": "koat mok leng your mdng?",
     "g": "Does he come to visit every now and then?",
@@ -4225,11 +3887,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "170",
-    "en": "170",
-    "km": "sab tgnay nih",
-    "ph": "",
-    "note": "These days - nowadays",
+    "en": "sab tgnay nih",
+    "km": "These days - nowadays",
+    "note": "",
     "e": "សព្វថ្ងៃនេះជីវិតពិបាក?",
     "f": "spv thngai-nih chei vetpe bak?",
     "g": "Is life difficult today?",
@@ -4250,11 +3910,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "171",
-    "en": "171",
-    "km": "ឥឡូវ (taɘb taɘ)",
-    "ph": "",
-    "note": "Just now",
+    "en": "ឥឡូវ (taɘb taɘ)",
+    "km": "Just now",
+    "note": "",
     "e": "គាត់ទើបតែមកដល់?",
     "f": "koat taeub taemkdl?",
     "g": "He just arrived?",
@@ -4275,11 +3933,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "172",
-    "en": "172",
-    "km": "mei rean",
-    "ph": "mei rin",
-    "note": "Lesson",
+    "en": "mei rean",
+    "km": "Lesson",
+    "note": "",
     "e": "មេរៀននេះសំខាន់?",
     "f": "me rien nih som-khan?",
     "g": "Is this lesson important?",
@@ -4300,11 +3956,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "173",
-    "en": "173",
-    "km": "sik  [សិស្ស]",
-    "ph": "seu (k)",
-    "note": "Schoolar",
+    "en": "sik  [សិស្ស]",
+    "km": "Schoolar",
+    "note": "",
     "e": "សិស្សរៀនភាសាបារាំង?",
     "f": "sess rien phasaba raomng?",
     "g": "Students learning French?",
@@ -4325,11 +3979,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "174",
-    "en": "174",
-    "km": "Niqsat  [និស្សិត] - Sih សិស្ស",
-    "ph": "nik seu (t) - seuh  (ni-k- seuh  - seuh)",
-    "note": "Student in the university",
+    "en": "Niqsat  [និស្សិត] - Sih សិស្ស",
+    "km": "Student in the university",
+    "note": "",
     "e": "ខ្ញុំជានិស្សិតនៅសាលានេះ?",
     "f": "khnhom cheane sset novsala nih?",
     "g": "Am I a student at this school?",
@@ -4350,11 +4002,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "175",
-    "en": "175",
-    "km": "pél tgnay",
-    "ph": "",
-    "note": "Noon",
+    "en": "pél tgnay",
+    "km": "Noon",
+    "note": "",
     "e": "ខ្ញុំញ៉ាំបាយពេលថ្ងៃ?",
     "f": "khnhom nhaom bay pel thngai?",
     "g": "Do I eat during the day?",
@@ -4375,11 +4025,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "176",
-    "en": "176",
-    "km": "ពេលយប់ (pél youb)",
-    "ph": "",
-    "note": "Night",
+    "en": "ពេលយប់ (pél youb)",
+    "km": "Night",
+    "note": "",
     "e": "ពេលយប់ខ្ញុំសម្រាក?",
     "f": "pelyb khnhoms mrak?",
     "g": "When do I rest at night?",
@@ -4400,11 +4048,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "177",
-    "en": "177",
-    "km": "youb nih - pel youb",
-    "ph": "",
-    "note": "Tonight",
+    "en": "youb nih - pel youb",
+    "km": "Tonight",
+    "note": "",
     "e": "យប់នេះខ្ញុំទំនេរ?",
     "f": "yb nih khnhom tom ner?",
     "g": "Am I free tonight?",
@@ -4425,11 +4071,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "178",
-    "en": "178",
-    "km": "Monday: ថ្ងៃចន្ទ  [thngai chăn] - Tuesday: ថ្ងៃអង្គារ  [thngai ǎng-kea] - Wednesday: ថ្ងៃពុធ  [thngai pŭt] - Thursday: ថ្ងៃព្រហស្បតិ៍  [thngai prŏh-hĕah] - Friday: ថ្ងៃសុក្រ  [thngai sŏk] - Saturday: ថ្ងៃសៅរ៍  [thngai săo] - Sunday: ថ្ងៃអាទិត្យ  [thngai ādĭt]",
-    "ph": "",
-    "note": "Days of the week",
+    "en": "Monday: ថ្ងៃចន្ទ  [thngai chăn] - Tuesday: ថ្ងៃអង្គារ  [thngai ǎng-kea] - Wednesday: ថ្ងៃពុធ  [thngai pŭt] - Thursday: ថ្ងៃព្រហស្បតិ៍  [thngai prŏh-hĕah] - Friday: ថ្ងៃសុក្រ  [thngai sŏk] - Saturday: ថ្ងៃសៅរ៍  [thngai săo] - Sunday: ថ្ងៃអាទិត្យ  [thngai ādĭt]",
+    "km": "Days of the week",
+    "note": "",
     "e": "ខ្ញុំធ្វើការថ្ងៃចន្ទ ថ្ងៃអង្គារ និងថ្ងៃពុធ។",
     "f": "khnhom thveu ka thngaichnt thngai ngkar ning thngai poth.",
     "g": "I work Monday, Tuesday, and Wednesday.",
@@ -4450,11 +4094,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "179",
-    "en": "179",
-    "km": "សប្តាហ៍ (cong qatit)",
-    "ph": "djong anteut",
-    "note": "Week end",
+    "en": "សប្តាហ៍ (cong qatit)",
+    "km": "Week end",
+    "note": "",
     "e": "ខ្ញុំទៅលេងនៅចុងអាទិត្យ?",
     "f": "khnhom tov leng nov chongatety?",
     "g": "I'm going to play on Sunday?",
@@ -4475,11 +4117,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "180",
-    "en": "180",
-    "km": "សប្តាហ៍ (qatit kraouy)",
-    "ph": "",
-    "note": "Next week",
+    "en": "សប្តាហ៍ (qatit kraouy)",
+    "km": "Next week",
+    "note": "",
     "e": "យើងជួបគ្នាអាទិត្យក្រោយ?",
     "f": "yeung chuob knaatety kraoy?",
     "g": "Shall we meet next Sunday?",
@@ -4500,11 +4140,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "181",
-    "en": "181",
-    "km": "ចុងក្រោយ (qatit mun)",
-    "ph": "anteut moun",
-    "note": "Last week",
+    "en": "ចុងក្រោយ (qatit mun)",
+    "km": "Last week",
+    "note": "",
     "e": "អាទិត្យមុនខ្ញុំរស់នៅទីនេះ?",
     "f": "atety moun khnhomrs nov ti-nih?",
     "g": "Last week I lived here?",
@@ -4525,11 +4163,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "182",
-    "en": "182",
-    "km": "knea",
-    "ph": "knia",
-    "note": "Together",
+    "en": "knea",
+    "km": "Together",
+    "note": "",
     "e": "យើងទៅជាមួយគ្នា?",
     "f": "yeung tov chea muoy kna?",
     "g": "Shall we go together?",
@@ -4550,11 +4186,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "183",
-    "en": "183",
-    "km": "kuey tiev",
-    "ph": "kouy tiw",
-    "note": "Chinese noodle",
+    "en": "kuey tiev",
+    "km": "Chinese noodle",
+    "note": "",
     "e": "ខ្ញុំចង់ញ៉ាំគុយទាវ?",
     "f": "khnhom châng nhaom koy tav?",
     "g": "I want to eat noodles?",
@@ -4575,11 +4209,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "184",
-    "en": "184",
-    "km": "mii",
-    "ph": "",
-    "note": "Noodle",
+    "en": "mii",
+    "km": "Noodle",
+    "note": "",
     "e": "ខ្ញុំញ៉ាំមីនៅពេលយប់?",
     "f": "khnhom nhaom mei nov pelyb?",
     "g": "Do I eat noodles at night?",
@@ -4600,11 +4232,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "185",
-    "en": "185",
-    "km": "muey naa",
-    "ph": "",
-    "note": "Which",
+    "en": "muey naa",
+    "km": "Which",
+    "note": "",
     "e": "មួយណាជារបស់អ្នក?",
     "f": "muoyna chea ro-boh neak?",
     "g": "Which one is yours?",
@@ -4625,11 +4255,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "186",
-    "en": "186",
-    "km": "somnaq  [formal] - snak  [informal]",
-    "ph": "",
-    "note": "To stay",
+    "en": "somnaq  [formal] - snak  [informal]",
+    "km": "To stay",
+    "note": "",
     "e": "ខ្ញុំសំណាក់នៅសណ្ឋាគារ?",
     "f": "khnhom somnak novs ntha kar?",
     "g": "Am I staying at a hotel?",
@@ -4650,11 +4278,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "187",
-    "en": "187",
-    "km": "mƐƐn",
-    "ph": "mèn",
-    "note": "Right - to be right",
+    "en": "mƐƐn",
+    "km": "Right - to be right",
+    "note": "",
     "e": "មិនមែនទេ?",
     "f": "min men te?",
     "g": "Isn't it?",
@@ -4675,11 +4301,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "188",
-    "en": "188",
-    "km": "tik kôw",
-    "ph": "",
-    "note": "Ice",
+    "en": "tik kôw",
+    "km": "Ice",
+    "note": "",
     "e": "សូមទឹកកកតិចៗ?",
     "f": "soum toekkk tech?",
     "g": "Please, some ice?",
@@ -4700,11 +4324,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "189",
-    "en": "189",
-    "km": "cɘn",
-    "ph": "djèn",
-    "note": "To leave",
+    "en": "cɘn",
+    "km": "To leave",
+    "note": "",
     "e": "ខ្ញុំចេញទៅផ្សារ?",
     "f": "khnhom chenh tov phsa?",
     "g": "I go to the market?",
@@ -4725,11 +4347,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "190",
-    "en": "190",
-    "km": "qankaa - qankal - pél naa  [formal].",
-    "ph": "ankô",
-    "note": "When <for the future>",
+    "en": "qankaa - qankal - pél naa  [formal].",
+    "km": "When <for the future>",
+    "note": "S+V+O+qankal+? (there is no \"tee\" because qankal is already a question verb.\n\nStructure for the future tense S+V+O+អង្កាល?.",
     "e": "ពេលណាអ្នកទៅ?",
     "f": "pelna neak tov?",
     "g": "When are you going?",
@@ -4750,11 +4370,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "191",
-    "en": "191",
-    "km": "pii qankaa kāl ṇā កាលណា  [formal] - kaal niw",
-    "ph": "pii ankal kaa (l) naa - kal now",
-    "note": "When <in the past>",
+    "en": "pii qankaa kāl ṇā កាលណា  [formal] - kaal niw",
+    "km": "When <in the past>",
+    "note": "",
     "e": "ពីអង្កាលអ្នកមកដល់",
     "f": "pei ngkal neak mok dol",
     "g": "Since you arrived",
@@ -4775,11 +4393,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "192",
-    "en": "192",
-    "km": "pel naa",
-    "ph": "",
-    "note": "When",
+    "en": "pel naa",
+    "km": "When",
+    "note": "",
     "e": "បងទៅសៀមរាបពេលណា?",
     "f": "bng tov siem rab pelna?",
     "g": "When are you going to Siem Reap?",
@@ -4800,11 +4416,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "193",
-    "en": "193",
-    "km": "cap",
-    "ph": "tchap",
-    "note": "To begin",
+    "en": "cap",
+    "km": "To begin",
+    "note": "",
     "e": "ខ្ញុំចាប់ធ្វើការ?",
     "f": "khnhom chab thveu ka?",
     "g": "I started working?",
@@ -4825,11 +4439,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "194",
-    "en": "194",
-    "km": "cap phadaɘm",
-    "ph": "tchap adaoum",
-    "note": "To start",
+    "en": "cap phadaɘm",
+    "km": "To start",
+    "note": "",
     "e": "ចាប់ផ្ដើមមេរៀនថ្មី?",
     "f": "chab phdaeumme rien thmei?",
     "g": "Starting a new lesson?",
@@ -4850,11 +4462,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "195",
-    "en": "195",
-    "km": "ចាស់ (cah)",
-    "ph": "tcha (h)",
-    "note": "Old <things & persons>",
+    "en": "ចាស់ (cah)",
+    "km": "Old <things & persons>",
+    "note": "",
     "e": "ផ្ទះនេះចាស់ណាស់?",
     "f": "phtah nih chas nah?",
     "g": "Is this house very old?",
@@ -4875,11 +4485,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "196",
-    "en": "196",
-    "km": "ថ្មី (thmey)",
-    "ph": "thmay",
-    "note": "New <thing>",
+    "en": "ថ្មី (thmey)",
+    "km": "New <thing>",
+    "note": "",
     "e": "ឡាននេះថ្មី?",
     "f": "lan nih thmei?",
     "g": "Is this car new?",
@@ -4900,11 +4508,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "197",
-    "en": "197",
-    "km": "k-mêng ក្មេង",
-    "ph": "",
-    "note": "Young <people>",
+    "en": "k-mêng ក្មេង",
+    "km": "Young <people>",
+    "note": "",
     "e": "គាត់នៅក្មេង?",
     "f": "koat nov kmeng?",
     "g": "Is he young?",
@@ -4925,11 +4531,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "198",
-    "en": "198",
-    "km": "het ey ហេតុអី - mek kaa ម៉េចក៏ - moul laa haet qey - mŭl lĕa hèts ĕy មូលហេតុអ្វី -",
-    "ph": "hêt ey - mek kô",
-    "note": "Why",
+    "en": "het ey ហេតុអី - mek kaa ម៉េចក៏ - moul laa haet qey - mŭl lĕa hèts ĕy មូលហេតុអ្វី -",
+    "km": "Why",
+    "note": "",
     "e": "ហេតុអីបងឆ្លើយមិនបាន",
     "f": "heto e bng chhlaeuy min ban",
     "g": "Why didn't you answer?",
@@ -4950,11 +4554,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "199",
-    "en": "199",
-    "km": "yaȠ mɘc - mɘc",
-    "ph": "yang mék -  mék",
-    "note": "How",
+    "en": "yaȠ mɘc - mɘc",
+    "km": "How",
+    "note": "",
     "e": "ធ្វើយ៉ាងម៉េច?",
     "f": "thveu yang mech?",
     "g": "How to do it?",
@@ -4975,11 +4577,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "200",
-    "en": "200",
-    "km": "rabuɘh neak naa របស់នាក់ណា",
-    "ph": "robeuh neak naa",
-    "note": "Whose",
+    "en": "rabuɘh neak naa របស់នាក់ណា",
+    "km": "Whose",
+    "note": "",
     "e": "នេះជារបស់នរណា?",
     "f": "nih chea ro-bohnrna?",
     "g": "Whose is this?",
@@ -5000,11 +4600,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "201",
-    "en": "201",
-    "km": "ពេលវេលា (maoung pram bai dop pram niatii)",
-    "ph": "",
-    "note": "Time <hour>: 08h15mn",
+    "en": "ពេលវេលា (maoung pram bai dop pram niatii)",
+    "km": "Time <hour>: 08h15mn",
+    "note": "",
     "e": "ម៉ោងប្រាំបីដប់ប្រាំនាទីហើយ?",
     "f": "maong pram bei dop pramna tei haey?",
     "g": "It's fifteen minutes past eight?",
@@ -5025,11 +4623,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "202",
-    "en": "202",
-    "km": "mun",
-    "ph": "moun",
-    "note": "Ago",
+    "en": "mun",
+    "km": "Ago",
+    "note": "",
     "e": "ខ្ញុំបានរៀនបើកម៉ូតូពីឆ្នាំមុន?",
     "f": "khnhom ban rien baeuk mou tou pei chhnaom moun?",
     "g": "I learned to drive a motorbike last year?",
@@ -5050,11 +4646,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "203",
-    "en": "203",
-    "km": "ពេលវេលា (dal pey)",
-    "ph": "",
-    "note": "It s time to",
+    "en": "ពេលវេលា (dal pey)",
+    "km": "It s time to",
+    "note": "",
     "e": "ដល់ពេលញ៉ាំបាយហើយ?",
     "f": "dl pel nhaom bay haey?",
     "g": "Is it time to eat?",
@@ -5075,11 +4669,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "204",
-    "en": "204",
-    "km": "haɘy niw",
-    "ph": "haey now",
-    "note": "Yet",
+    "en": "haɘy niw",
+    "km": "Yet",
+    "note": "",
     "e": "បងញ៉ាំបាយហើយនៅ",
     "f": "bng nhaom bay haey nov",
     "g": "I have already eaten.",
@@ -5100,11 +4692,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "205",
-    "en": "205",
-    "km": "ot toan … niw laey - niw laey",
-    "ph": "",
-    "note": "Not yet - still",
+    "en": "ot toan … niw laey - niw laey",
+    "km": "Not yet - still",
+    "note": "",
     "e": "ខ្ញុំអត់ទាន់ញ៉ាំបាយទេ?",
     "f": "khnhomttan nhaom bay te?",
     "g": "I haven't eaten yet?",
@@ -5125,11 +4715,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "206",
-    "en": "206",
-    "km": "l-aaou ciɘȠ",
-    "ph": "",
-    "note": "Better",
+    "en": "l-aaou ciɘȠ",
+    "km": "Better",
+    "note": "",
     "e": "នេះល្អជាង?",
     "f": "nih lo-or cheang?",
     "g": "Is this better?",
@@ -5150,11 +4738,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "207",
-    "en": "207",
-    "km": "ជ (ciɘȠ kei)",
-    "ph": "",
-    "note": "The most",
+    "en": "ជ (ciɘȠ kei)",
+    "km": "The most",
+    "note": "",
     "e": "នេះល្អជាងគេ?",
     "f": "nih lo-or cheangke?",
     "g": "Is this the best?",
@@ -5175,11 +4761,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "208",
-    "en": "208",
-    "km": "tic",
-    "ph": "tèk",
-    "note": "A little bit",
+    "en": "tic",
+    "km": "A little bit",
+    "note": "",
     "e": "រៀនតិចៗ?",
     "f": "rien tech?",
     "g": "Learn a little?",
@@ -5200,11 +4784,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "209",
-    "en": "209",
-    "km": "craɘn",
-    "ph": "",
-    "note": "More",
+    "en": "craɘn",
+    "km": "More",
+    "note": "",
     "e": "អរគុណច្រើន?",
     "f": "r kon chreun?",
     "g": "Thank you very much?",
@@ -5225,11 +4807,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "210",
-    "en": "210",
-    "km": "chìəng kè ជាងគេ - bâm-phòt បំផុត.",
-    "ph": "",
-    "note": "The most",
+    "en": "chìəng kè ជាងគេ - bâm-phòt បំផុត.",
+    "km": "The most",
+    "note": "bâm-phòt is more intense or extreme",
     "e": "គាត់ជាមនុស្សខ្ពស់ជាងគេនៅក្នុងក្រុម",
     "f": "koat cheamnoss khpuos cheangke nov knong krom",
     "g": "He is the tallest person in the group.",
@@ -5250,11 +4830,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "211",
-    "en": "211",
-    "km": "ការងារ (kaaȠia)",
-    "ph": "kagnia",
-    "note": "Job",
+    "en": "ការងារ (kaaȠia)",
+    "km": "Job",
+    "note": "",
     "e": "នេះគឺជាការងារខ្ញុំ?",
     "f": "nih keu chea ka ngar khnhom?",
     "g": "Is this my job?",
@@ -5275,11 +4853,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "212",
-    "en": "212",
-    "km": "tôw   [at the end of the sentence]",
-    "ph": "",
-    "note": "Imperative form in a sentence",
+    "en": "tôw   [at the end of the sentence]",
+    "km": "Imperative form in a sentence",
+    "note": "",
     "e": "ទៅទៅ?",
     "f": "tov tov?",
     "g": "Go?",
@@ -5300,11 +4876,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "213",
-    "en": "213",
-    "km": "niȠ   [like the future tense]",
-    "ph": "",
-    "note": "Conditional form",
+    "en": "niȠ   [like the future tense]",
+    "km": "Conditional form",
+    "note": "",
     "e": "ខ្ញុំនឹងទៅ?",
     "f": "khnhom noeng tov?",
     "g": "Will I go?",
@@ -5325,11 +4899,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "214",
-    "en": "214",
-    "km": "ភោជនីយដ្ឋាន (neak bomrae)",
-    "ph": "neak boumrae",
-    "note": "Waiter <restaurant>",
+    "en": "ភោជនីយដ្ឋាន (neak bomrae)",
+    "km": "Waiter <restaurant>",
+    "note": "",
     "e": "អ្នកបម្រើស្អាត?",
     "f": "neakb mraeu sat?",
     "g": "Beautiful maid?",
@@ -5350,11 +4922,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "215",
-    "en": "215",
-    "km": "chae kuh",
-    "ph": "tcheu kouh",
-    "note": "Matches",
+    "en": "chae kuh",
+    "km": "Matches",
+    "note": "",
     "e": "សូមឈើគូស?",
     "f": "soum chhaeu kous?",
     "g": "Matches, please?",
@@ -5375,11 +4945,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "216",
-    "en": "216",
-    "km": "daek keh",
-    "ph": "dai kéh",
-    "note": "Lighter",
+    "en": "daek keh",
+    "km": "Lighter",
+    "note": "",
     "e": "ខ្ញុំមានដែកកេះ?",
     "f": "khnhom mean daek keah?",
     "g": "Do I have a trigger?",
@@ -5400,11 +4968,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "217",
-    "en": "217",
-    "km": "phlaɘȠ",
-    "ph": "ploungh",
-    "note": "Light",
+    "en": "phlaɘȠ",
+    "km": "Light",
+    "note": "",
     "e": "ភ្លើងស្អាតណាស់?",
     "f": "phlaeung sat nah?",
     "g": "The fire is very beautiful?",
@@ -5425,11 +4991,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "218",
-    "en": "218",
-    "km": "អំពី (chouk bong winh ?)",
-    "ph": "",
-    "note": "And how about you?",
+    "en": "អំពី (chouk bong winh ?)",
+    "km": "And how about you?",
+    "note": "",
     "e": "ខ្ញុំសុខសប្បាយ ចុះបងវិញ",
     "f": "khnhom sokhs bbay choahbng venh",
     "g": "I am fine, how about you?",
@@ -5450,11 +5014,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "219",
-    "en": "219",
-    "km": "dal",
-    "ph": "",
-    "note": "To arrive",
+    "en": "dal",
+    "km": "To arrive",
+    "note": "",
     "e": "ផ្ទះខ្ញុំទើបតែមកដល់?",
     "f": "phtah khnhom taeub taemkdl?",
     "g": "My house just arrived?",
@@ -5475,11 +5037,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "220",
-    "en": "220",
-    "km": "ដឹង (cɘh)",
-    "ph": "tchéh",
-    "note": "To know to do something",
+    "en": "ដឹង (cɘh)",
+    "km": "To know to do something",
+    "note": "",
     "e": "ខ្ញុំចេះនិយាយខ្មែរ?",
     "f": "khnhom cheahne yay khmaer?",
     "g": "Do I speak Khmer?",
@@ -5500,11 +5060,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "221",
-    "en": "221",
-    "km": "ដឹង (skoal)",
-    "ph": "",
-    "note": "To know a person - a place",
+    "en": "ដឹង (skoal)",
+    "km": "To know a person - a place",
+    "note": "",
     "e": "ខ្ញុំស្គាល់គាត់?",
     "f": "khnhom skal koat?",
     "g": "Do I know him?",
@@ -5525,11 +5083,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "222",
-    "en": "222",
-    "km": "ដឹង (diȠ)",
-    "ph": "dègn",
-    "note": "To know information",
+    "en": "ដឹង (diȠ)",
+    "km": "To know information",
+    "note": "",
     "e": "ខ្ញុំដឹងមេរៀននេះ?",
     "f": "khnhom doengme rien nih?",
     "g": "Do I know this lesson?",
@@ -5550,11 +5106,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "223",
-    "en": "223",
-    "km": "មិត្តភក្តិ (puah-maak  [informal] - mit [meut]  [formal] -  mit pheak [meut péak]  [formal])",
-    "ph": "",
-    "note": "Friend",
+    "en": "មិត្តភក្តិ (puah-maak  [informal] - mit [meut]  [formal] -  mit pheak [meut péak]  [formal])",
+    "km": "Friend",
+    "note": "",
     "e": "នេះគឺជាភឿកម៉ាកខ្ញុំ?",
     "f": "nih keu chea pheuak mak khnhom?",
     "g": "Is this my brand?",
@@ -5575,11 +5129,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "224",
-    "en": "224",
-    "km": "min dael - ot dael",
-    "ph": "",
-    "note": "Never",
+    "en": "min dael - ot dael",
+    "km": "Never",
+    "note": "",
     "e": "ខ្ញុំមិនដែលទៅទីនេះ?",
     "f": "khnhom min dael tov ti-nih?",
     "g": "I've never been here?",
@@ -5600,11 +5152,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "225",
-    "en": "225",
-    "km": "tiehien",
-    "ph": "",
-    "note": "Soldier",
+    "en": "tiehien",
+    "km": "Soldier",
+    "note": "",
     "e": "គាត់ជាទាហាន?",
     "f": "koat cheata han?",
     "g": "Is he a soldier?",
@@ -5625,11 +5175,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "226",
-    "en": "226",
-    "km": "cɘmnuen",
-    "ph": "thoumnouan",
-    "note": "Trade",
+    "en": "cɘmnuen",
+    "km": "Trade",
+    "note": "",
     "e": "ជំនួញនេះសំខាន់?",
     "f": "chom nuonh nih som-khan?",
     "g": "Is this business important?",
@@ -5650,11 +5198,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "227",
-    "en": "227",
-    "km": "neak cɘmnuen",
-    "ph": "",
-    "note": "Businessman",
+    "en": "neak cɘmnuen",
+    "km": "Businessman",
+    "note": "",
     "e": "គាត់ជាអ្នកជំនួញ?",
     "f": "koat chea neak chom nuonh?",
     "g": "Is he a businessman?",
@@ -5675,11 +5221,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "228",
-    "en": "228",
-    "km": "ពេលវេលា (ciɘ yuu nah mↄↄk haey)",
-    "ph": "",
-    "note": "For a long time",
+    "en": "ពេលវេលា (ciɘ yuu nah mↄↄk haey)",
+    "km": "For a long time",
+    "note": "",
     "e": "ខ្ញុំចង់ឃើញអង្គរវត្តយូរណាស់មកហើយ?",
     "f": "khnhom châng khaeunh ngkrvtt your nah mok haey?",
     "g": "I have wanted to see Angkor Wat for a long time.",
@@ -5700,11 +5244,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "229",
-    "en": "229",
-    "km": "ciɘ",
-    "ph": "",
-    "note": "For",
+    "en": "ciɘ",
+    "km": "For",
+    "note": "",
     "e": "នេះគឺសម្រាប់អ្នក?",
     "f": "nih keus mrab neak?",
     "g": "Is this for you?",
@@ -5725,11 +5267,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "230",
-    "en": "230",
-    "km": "daɘl",
-    "ph": "",
-    "note": "To have ever",
+    "en": "daɘl",
+    "km": "To have ever",
+    "note": "",
     "e": "ខ្ញុំទៅលេងពីរដង?",
     "f": "khnhom tov leng pi dng?",
     "g": "I play twice?",
@@ -5750,11 +5290,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "231",
-    "en": "231",
-    "km": "daaȠ",
-    "ph": "dongn",
-    "note": "Occasion - occurrence -time",
+    "en": "daaȠ",
+    "km": "Occasion - occurrence -time",
+    "note": "",
     "e": "ខ្ញុំ បាន ជួប គេ ដង មួយ ឆ្ងាយ ឆ្ងាយ ។",
     "f": "khnhom ban chuobke dng muoy chhngay chhngay.",
     "g": "I met him once, far away.",
@@ -5775,11 +5313,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "232",
-    "en": "232",
-    "km": "yuu haey rɨɨ ?",
-    "ph": "you haouy rou",
-    "note": "How long?",
+    "en": "yuu haey rɨɨ ?",
+    "km": "How long?",
+    "note": "",
     "e": "អ្នកនៅទីនេះយូរហើយឬ?",
     "f": "neak nov ti-nih your haey reu?",
     "g": "Have you been here long?",
@@ -5800,11 +5336,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "233",
-    "en": "233",
-    "km": "mahoub sakmot",
-    "ph": "mahô (p) sa (k)môt",
-    "note": "Seafood",
+    "en": "mahoub sakmot",
+    "km": "Seafood",
+    "note": "",
     "e": "ខ្ញុំចូលចិត្តម្ហូបសមុទ្រ?",
     "f": "khnhom chol-chett mhoubsmotr?",
     "g": "Do I like seafood?",
@@ -5825,11 +5359,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "234",
-    "en": "234",
-    "km": "bœng",
-    "ph": "boung",
-    "note": "Lake",
+    "en": "bœng",
+    "km": "Lake",
+    "note": "",
     "e": "ទឹកបឹងនេះថ្លានិងត្រជាក់ខ្លាំងណាស់?",
     "f": "toek boeng nih thla ningtr cheak khlang nah?",
     "g": "Is the water in this lake very clear and cold?",
@@ -5850,11 +5382,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "235",
-    "en": "235",
-    "km": "sahaq roɘt",
-    "ph": "",
-    "note": "State <only for the usa>",
+    "en": "sahaq roɘt",
+    "km": "State <only for the usa>",
+    "note": "",
     "e": "គាត់មកពីសហរដ្ឋ?",
     "f": "koat mok peishr dth?",
     "g": "Is he from the United States?",
@@ -5875,11 +5405,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "236",
-    "en": "236",
-    "km": "ponman",
-    "ph": "",
-    "note": "Not so",
+    "en": "ponman",
+    "km": "Not so",
+    "note": "mɨn Adj + ponman + tee.មិនសូវ...ប៉ុន្មានទេ. Structure: Not so…",
     "e": "មិនឆ្ងាញ់ប៉ុន្មានទេ?",
     "f": "min chhnganh pon-mīan te?",
     "g": "Isn't it delicious?",
@@ -5900,11 +5428,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "237",
-    "en": "237",
-    "km": "noep  [informal] - loun  [formal] - rↄhah",
-    "ph": "",
-    "note": "Fast",
+    "en": "noep  [informal] - loun  [formal] - rↄhah",
+    "km": "Fast",
+    "note": "",
     "e": "ខ្ញុំញ៉ាំយាប់?",
     "f": "khnhom nhaomyab?",
     "g": "Did I eat well?",
@@ -5925,11 +5451,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "238",
-    "en": "238",
-    "km": "ស្តាប់ (sdaap)",
-    "ph": "",
-    "note": "To listen - to understand",
+    "en": "ស្តាប់ (sdaap)",
+    "km": "To listen - to understand",
+    "note": "",
     "e": "សូមស្ដាប់ខ្ញុំ?",
     "f": "soum sdab khnhom?",
     "g": "Please listen to me?",
@@ -5950,11 +5474,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "239",
-    "en": "239",
-    "km": "ល្អ (poukae - prasab [prôsap] -chlat [tchlat].)",
-    "ph": "",
-    "note": "To be good at - to be skillful at <ability - skill>",
+    "en": "ល្អ (poukae - prasab [prôsap] -chlat [tchlat].)",
+    "km": "To be good at - to be skillful at <ability - skill>",
+    "note": "S + poukāe + V + O. S +ពូកែ+ V + O. it the structure for telling \"to be good at\"",
     "e": "គាត់ពូកែនិយាយខ្មែរ?",
     "f": "koat pou kaene yay khmaer?",
     "g": "Does he speak Khmer well?",
@@ -5975,11 +5497,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "240",
-    "en": "240",
-    "km": "chlat [tchlat] ឆ្លាត",
-    "ph": "",
-    "note": "Clever - smart",
+    "en": "chlat [tchlat] ឆ្លាត",
+    "km": "Clever - smart",
+    "note": "",
     "e": "កូននេះឆ្លាតណាស់?",
     "f": "koun nih chhlat nah?",
     "g": "Is this child very smart?",
@@ -6000,11 +5520,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "241",
-    "en": "241",
-    "km": "kaa dae - kaa - phaaȠ",
-    "ph": "kôô dai - kôô  - phôgn",
-    "note": "Also",
+    "en": "kaa dae - kaa - phaaȠ",
+    "km": "Also",
+    "note": "",
     "e": "ចនក៏និយាយភាសាបារាំងដែរ?",
     "f": "chn kone yay phasaba raomng dae?",
     "g": "Does John also speak French?",
@@ -6025,11 +5543,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "242",
-    "en": "242",
-    "km": "dae",
-    "ph": "dai",
-    "note": "Too",
+    "en": "dae",
+    "km": "Too",
+    "note": "",
     "e": "ខ្ញុំចូលចិត្តនេះដែរ?",
     "f": "khnhom chol-chett nih dae?",
     "g": "Do I like this too?",
@@ -6050,11 +5566,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "243",
-    "en": "243",
-    "km": "ទីក្រុង (kroȠ)",
-    "ph": "",
-    "note": "City",
+    "en": "ទីក្រុង (kroȠ)",
+    "km": "City",
+    "note": "",
     "e": "ក្រុងភ្នំពេញ?",
     "f": "krong phnom penh?",
     "g": "Phnom Penh?",
@@ -6075,11 +5589,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "244",
-    "en": "244",
-    "km": "kraw pii.",
-    "ph": "",
-    "note": "Besides - outside of",
+    "en": "kraw pii.",
+    "km": "Besides - outside of",
+    "note": "kraw pii V + S + V.\n\nក្រៅពី+ V + S + V. \n\nKraw pii = Besides",
     "e": "ក្រៅពីនិយាយខ្មែរ គាត់និយាយបារាំង?",
     "f": "krau peine yay khmaer koatne yayba raomng?",
     "g": "Besides speaking Khmer, does he speak French?",
@@ -6100,11 +5612,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "245",
-    "en": "245",
-    "km": "ទេសចរណ៍ (teesacaa kromhoun)",
-    "ph": "",
-    "note": "Tourism company",
+    "en": "ទេសចរណ៍ (teesacaa kromhoun)",
+    "km": "Tourism company",
+    "note": "",
     "e": "ខ្ញុំធ្វើការនៅទីភ្នាក់ងារក្រុមហ៊ុន។",
     "f": "khnhom thveu ka nov tei phnak ngar krom hon.",
     "g": "I work at a corporate agency.",
@@ -6125,11 +5635,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "246",
-    "en": "246",
-    "km": "kôm  -  ey  [a softener]   [អី]",
-    "ph": "",
-    "note": "Negative imperative form",
+    "en": "kôm  -  ey  [a softener]   [អី]",
+    "km": "Negative imperative form",
+    "note": "One often adds \"ey\" to the end of a negative imperative sentence to soften the tone. \nFor example \"Kôm tov\" (don t go) can sound rude while \"Kôm tov ey\" sounds more like a friendly advice",
     "e": "កុំភ្លេច!",
     "f": "kom phlech!",
     "g": "Don't forget!",
@@ -6150,11 +5658,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "247",
-    "en": "247",
-    "km": "phlic  [ភ្លេច]",
-    "ph": "",
-    "note": "To forget",
+    "en": "phlic  [ភ្លេច]",
+    "km": "To forget",
+    "note": "",
     "e": "ខ្ញុំភ្លេចសោ។",
     "f": "khnhom phlech sao.",
     "g": "I forgot the key.",
@@ -6175,11 +5681,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "248",
-    "en": "248",
-    "km": "kbal",
-    "ph": "",
-    "note": "Classifier for animal",
+    "en": "kbal",
+    "km": "Classifier for animal",
+    "note": "",
     "e": "ឆ្កែមួយក្បាល។?",
     "f": "chhkae muoy kbal?",
     "g": "A dog?",
@@ -6200,11 +5704,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "249",
-    "en": "249",
-    "km": "neak",
-    "ph": "",
-    "note": "Classifier for persons",
+    "en": "neak",
+    "km": "Classifier for persons",
+    "note": "",
     "e": "មិត្តភក្តិជាច្រើននាក់",
     "f": "me ttph kte chea chreunnak",
     "g": "Many friends",
@@ -6225,11 +5727,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "250",
-    "en": "250",
-    "km": "ផ្លែឈើ (lou)",
-    "ph": "",
-    "note": "Classifier for fruits - eggs <dozen>",
+    "en": "ផ្លែឈើ (lou)",
+    "km": "Classifier for fruits - eggs <dozen>",
+    "note": "",
     "e": "មួយឡូ។",
     "f": "muoy lou.",
     "g": "One lot.",
@@ -6250,11 +5750,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "251",
-    "en": "251",
-    "km": "bac",
-    "ph": "",
-    "note": "Classifier - a sheaf of wheat",
+    "en": "bac",
+    "km": "Classifier - a sheaf of wheat",
+    "note": "",
     "e": "ផ្កាមួយបាច់។",
     "f": "phka muoybach.",
     "g": "A bunch of flowers.",
@@ -6275,11 +5773,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "252",
-    "en": "252",
-    "km": "daap",
-    "ph": "",
-    "note": "Classifier of beer <and bottle>",
+    "en": "daap",
+    "km": "Classifier of beer <and bottle>",
+    "note": "",
     "e": "ប៊ីយែរមួយដប។",
     "f": "bei yaer muoydb.",
     "g": "A bottle of beer.",
@@ -6300,11 +5796,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "253",
-    "en": "253",
-    "km": "ស្ករ (dom - skaa muey dom)",
-    "ph": "",
-    "note": "Classifier for a lump of sugar",
+    "en": "ស្ករ (dom - skaa muey dom)",
+    "km": "Classifier for a lump of sugar",
+    "note": "",
     "e": "ស្ករមួយដុំ។?",
     "f": "skr muoy doom?",
     "g": "A piece of sugar?",
@@ -6325,11 +5819,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "254",
-    "en": "254",
-    "km": "snɘt - ceik muey snɘt",
-    "ph": "",
-    "note": "Classifier for a hand of bananas",
+    "en": "snɘt - ceik muey snɘt",
+    "km": "Classifier for a hand of bananas",
+    "note": "",
     "e": "ចេកមួយស្និត។",
     "f": "chek muoy snet.",
     "g": "A banana.",
@@ -6350,11 +5842,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "255",
-    "en": "255",
-    "km": "daɘm",
-    "ph": "",
-    "note": "Classifier - stick <numpaȠ or pencil>",
+    "en": "daɘm",
+    "km": "Classifier - stick <numpaȠ or pencil>",
+    "note": "",
     "e": "ខ្មៅដៃមួយដើម។",
     "f": "khmau dai muoy daeum.",
     "g": "A pencil.",
@@ -6375,11 +5865,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "256",
-    "en": "256",
-    "km": "khlin",
-    "ph": "klèn",
-    "note": "Smell",
+    "en": "khlin",
+    "km": "Smell",
+    "note": "",
     "e": "ក្លិនឆ្ងាញ់ណាស់។?",
     "f": "klen chhnganh nah?",
     "g": "Smells delicious.",
@@ -6400,11 +5888,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "257",
-    "en": "257",
-    "km": "rosciɘt រសជាតិ",
-    "ph": "routchiɘt",
-    "note": "Taste",
+    "en": "rosciɘt រសជាតិ",
+    "km": "Taste",
+    "note": "",
     "e": "រសជាតិឆ្ងាញ់។",
     "f": "rs cheate chhnganh.",
     "g": "Delicious.",
@@ -6425,11 +5911,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "258",
-    "en": "258",
-    "km": "រ (phluk)",
-    "ph": "plou (k)",
-    "note": "To taste",
+    "en": "រ (phluk)",
+    "km": "To taste",
+    "note": "",
     "e": "សូមភ្លក់នេះ។",
     "f": "soum phlk nih.",
     "g": "Please taste this.",
@@ -6450,11 +5934,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "259",
-    "en": "259",
-    "km": "mokh  [មុខ]",
-    "ph": "mo (kh)",
-    "note": "Classifier - kind <of food>",
+    "en": "mokh  [មុខ]",
+    "km": "Classifier - kind <of food>",
+    "note": "",
     "e": "ម្ហូបបីមុខ។",
     "f": "mhoub bei mokh.",
     "g": "Three dishes.",
@@ -6475,11 +5957,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "260",
-    "en": "260",
-    "km": "douch",
-    "ph": "",
-    "note": "As - like",
+    "en": "douch",
+    "km": "As - like",
+    "note": "",
     "e": "ភាសាអង់គ្លេសមិនពិបាកដូចភាសាចិនទេ។?",
     "f": "phasang kles minpe bak douch phasa chen te?",
     "g": "English is not as difficult as Chinese.",
@@ -6500,11 +5980,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "261",
-    "en": "261",
-    "km": "Bət  [បិទ]",
-    "ph": "",
-    "note": "To close <a door - a shop - etc>",
+    "en": "Bət  [បិទ]",
+    "km": "To close <a door - a shop - etc>",
+    "note": "",
     "e": "តើអ្នកបិទម៉ោងប៉ុន្មាន?",
     "f": "tae neak bet maong pon-mīan?",
     "g": "What time do you close?",
@@ -6525,11 +6003,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "262",
-    "en": "262",
-    "km": "khmaw day ខ្មៅដៃ  Literally  a pencil is called  black hand   It s a direct reference to the fact that historically  writing with charcoal or graphite would inevitably end up staining and blackening your fingers!",
-    "ph": "",
-    "note": "Pencil",
+    "en": "khmaw day ខ្មៅដៃ  Literally  a pencil is called  black hand   It s a direct reference to the fact that historically  writing with charcoal or graphite would inevitably end up staining and blackening your fingers!",
+    "km": "Pencil",
+    "note": "",
     "e": "ខ្ញុំទិញខ្មៅដៃ។",
     "f": "khnhom tinh khmau dai.",
     "g": "I bought a pencil.",
@@ -6550,11 +6026,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "263",
-    "en": "263",
-    "km": "khmaw ខ្មៅ",
-    "ph": "",
-    "note": "Black - dark",
+    "en": "khmaw ខ្មៅ",
+    "km": "Black - dark",
+    "note": "",
     "e": "គាត់ចូលចិត្តពណ៌ខ្មៅ។",
     "f": "koat chol-chettpn khmau.",
     "g": "He likes black.",
@@ -6575,11 +6049,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "264",
-    "en": "264",
-    "km": "day ដៃ",
-    "ph": "",
-    "note": "Hand",
+    "en": "day ដៃ",
+    "km": "Hand",
+    "note": "",
     "e": "ដៃខ្ញុំឈឺ។",
     "f": "dai khnhom chheu.",
     "g": "My hand hurts.",
@@ -6600,11 +6072,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "265",
-    "en": "265",
-    "km": "Kanhchap  [កញ្ចប់]",
-    "ph": "Kan-tchap",
-    "note": "Pack - package <non rigid> - bundle",
+    "en": "Kanhchap  [កញ្ចប់]",
+    "km": "Pack - package <non rigid> - bundle",
+    "note": "",
     "e": "បារីមួយកញ្ចប់។",
     "f": "ba rei muoyk nhchb.",
     "g": "A pack of cigarettes.",
@@ -6625,11 +6095,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "266",
-    "en": "266",
-    "km": "Chap  [ខ្ចប់]",
-    "ph": "",
-    "note": "To pack",
+    "en": "Chap  [ខ្ចប់]",
+    "km": "To pack",
+    "note": "",
     "e": "ខ្ញុំច្រកអីវ៉ាន់។",
     "f": "khnhom chrk ey-van.",
     "g": "I'm packing.",
@@ -6650,11 +6118,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "267",
-    "en": "267",
-    "km": "prɘqap - Prâ ap  [ប្រអប់]",
-    "ph": "Prô (r)-ap",
-    "note": "Box <rigid>",
+    "en": "prɘqap - Prâ ap  [ប្រអប់]",
+    "km": "Box <rigid>",
+    "note": "",
     "e": "ប្រអប់ដាក់ម្ហូប",
     "f": "brbdak mhoub",
     "g": "Food box",
@@ -6675,11 +6141,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "268",
-    "en": "268",
-    "km": "តុ (tok)",
-    "ph": "",
-    "note": "Table",
+    "en": "តុ (tok)",
+    "km": "Table",
+    "note": "",
     "e": "អីវ៉ាន់នៅលើតុ។",
     "f": "ey-van nov laeuto.",
     "g": "Things on the table.",
@@ -6700,11 +6164,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "269",
-    "en": "269",
-    "km": "កៅអី (kawqey)",
-    "ph": "",
-    "note": "Chair",
+    "en": "កៅអី (kawqey)",
+    "km": "Chair",
+    "note": "",
     "e": "មានកៅអីច្រើន។",
     "f": "mean kau e chreun.",
     "g": "There are many chairs.",
@@ -6725,11 +6187,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "270",
-    "en": "270",
-    "km": "tii",
-    "ph": "",
-    "note": "Ordinal numeral - number",
+    "en": "tii",
+    "km": "Ordinal numeral - number",
+    "note": "",
     "e": "ថ្ងៃទីបី។",
     "f": "thngai tei bei.",
     "g": "Third day.",
@@ -6750,11 +6210,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "271",
-    "en": "271",
-    "km": "Krueang  [គ្រឿង]",
-    "ph": "Kreu-eung",
-    "note": "Classifier for cars and all machines",
+    "en": "Krueang  [គ្រឿង]",
+    "km": "Classifier for cars and all machines",
+    "note": "",
     "e": "ឡានមួយគ្រឿង។",
     "f": "lan muoy kreuang.",
     "g": "A car.",
@@ -6775,11 +6233,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "272",
-    "en": "272",
-    "km": "Chaan  [ចាន]",
-    "ph": "djaan",
-    "note": "Dish - dish",
+    "en": "Chaan  [ចាន]",
+    "km": "Dish - dish",
+    "note": "",
     "e": "ចានមួយ។",
     "f": "chan muoy.",
     "g": "A plate.",
@@ -6800,11 +6256,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "273",
-    "en": "273",
-    "km": "cham",
-    "ph": "djam",
-    "note": "To remember",
+    "en": "cham",
+    "km": "To remember",
+    "note": "",
     "e": "ខ្ញុំចាំអ្នក។",
     "f": "khnhom chaom neak.",
     "g": "I remember you.",
@@ -6825,11 +6279,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "274",
-    "en": "274",
-    "km": "ciɘ",
-    "ph": "",
-    "note": "For",
+    "en": "ciɘ",
+    "km": "For",
+    "note": "",
     "e": "សម្រាប់ខ្ញុំជាភ្ញៀវ។",
     "f": "s mrab khnhom chea phnhiev.",
     "g": "For me, a guest.",
@@ -6850,11 +6302,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "275",
-    "en": "275",
-    "km": "tam pii t tang pii",
-    "ph": "",
-    "note": "Since",
+    "en": "tam pii t tang pii",
+    "km": "Since",
+    "note": "",
     "e": "តាំងពីឆ្នាំមុន។",
     "f": "taomng pei chhnaom moun.",
     "g": "Since last year.",
@@ -6875,11 +6325,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "276",
-    "en": "276",
-    "km": "ទឹកដោះគោ (tik soday)",
-    "ph": "",
-    "note": "Soy milk",
+    "en": "ទឹកដោះគោ (tik soday)",
+    "km": "Soy milk",
+    "note": "",
     "e": "ខ្ញុំភ្លក់ទឹកសណ្តែក។",
     "f": "khnhom phlk toeks ntaek.",
     "g": "I tasted the soy sauce.",
@@ -6900,11 +6348,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "277",
-    "en": "277",
-    "km": "គ្មាន (baat tee - ot tee)",
-    "ph": "",
-    "note": "No",
+    "en": "គ្មាន (baat tee - ot tee)",
+    "km": "No",
+    "note": "",
     "e": "អត់ទេ ខ្ញុំមិនទៅ។",
     "f": "t te khnhom min tov.",
     "g": "No, I'm not going.",
@@ -6925,11 +6371,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "278",
-    "en": "278",
-    "km": "ឃ្លាន (kliɘn)",
-    "ph": "",
-    "note": "Hungry",
+    "en": "ឃ្លាន (kliɘn)",
+    "km": "Hungry",
+    "note": "",
     "e": "ខ្ញុំឃ្លានបាយណាស់។?",
     "f": "khnhom khlan bay nah?",
     "g": "I'm very hungry.",
@@ -6950,11 +6394,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "279",
-    "en": "279",
-    "km": "យក (yↄↄk)",
-    "ph": "",
-    "note": "To take - to bring",
+    "en": "យក (yↄↄk)",
+    "km": "To take - to bring",
+    "note": "",
     "e": "សូមយកនេះទៅ។",
     "f": "soumyk nih tov.",
     "g": "Please take this.",
@@ -6975,11 +6417,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "280",
-    "en": "280",
-    "km": "taeȠ qah - krueb",
-    "ph": "",
-    "note": "All",
+    "en": "taeȠ qah - krueb",
+    "km": "All",
+    "note": "",
     "e": "ម្ហូបទាំងអស់។",
     "f": "mhoub taomngs.",
     "g": "All the food.",
@@ -7000,11 +6440,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "281",
-    "en": "281",
-    "km": "tumpↄa",
-    "ph": "toumpoa",
-    "note": "Page",
+    "en": "tumpↄa",
+    "km": "Page",
+    "note": "",
     "e": "ទំព័រទីប្រាំ។",
     "f": "tompr tei pram.",
     "g": "Page five.",
@@ -7025,11 +6463,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "282",
-    "en": "282",
-    "km": "ព (mun pel)",
-    "ph": "",
-    "note": "Before doing something",
+    "en": "ព (mun pel)",
+    "km": "Before doing something",
+    "note": "",
     "e": "មុនពេលរៀន។",
     "f": "moun pel rien.",
     "g": "Before learning.",
@@ -7050,11 +6486,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "283",
-    "en": "283",
-    "km": "យក (Ƞuɘt tik)",
-    "ph": "nui (t) teu (k)",
-    "note": "To take a shower - to have a bath",
+    "en": "យក (Ƞuɘt tik)",
+    "km": "To take a shower - to have a bath",
+    "note": "",
     "e": "ខ្ញុំទៅងូតទឹក។",
     "f": "khnhom tov ngout toek.",
     "g": "I'm going to take a shower.",
@@ -7075,11 +6509,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "284",
-    "en": "284",
-    "km": "som … mↄↄk",
-    "ph": "",
-    "note": "Please <polite>",
+    "en": "som … mↄↄk",
+    "km": "Please <polite>",
+    "note": "",
     "e": "សូមឆ្លើយមក។",
     "f": "soum chhlaeuy mok.",
     "g": "Please answer.",
@@ -7100,11 +6532,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "285",
-    "en": "285",
-    "km": "kaa ... dae",
-    "ph": "kôô … dae",
-    "note": "Also <polite>",
+    "en": "kaa ... dae",
+    "km": "Also <polite>",
+    "note": "",
     "e": "ខ្ញុំក៏ទៅដែរ។",
     "f": "khnhom ko tov dae.",
     "g": "I'm going too.",
@@ -7125,11 +6555,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "286",
-    "en": "286",
-    "km": "lemom  [informal] - krob kroan  [formal]",
-    "ph": "",
-    "note": "Enough",
+    "en": "lemom  [informal] - krob kroan  [formal]",
+    "km": "Enough",
+    "note": "",
     "e": "ល្មមហើយ។",
     "f": "lmm haey.",
     "g": "Enough.",
@@ -7150,11 +6578,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "287",
-    "en": "287",
-    "km": "rahout dal",
-    "ph": "rahôt dal",
-    "note": "Until",
+    "en": "rahout dal",
+    "km": "Until",
+    "note": "",
     "e": "តាំងពីម៉ោងមួយរហូតដល់ម៉ោងពីរ។",
     "f": "taomng pei maong muoyr houtdl maong pi.",
     "g": "From one o'clock until two o'clock.",
@@ -7175,11 +6601,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "288",
-    "en": "288",
-    "km": "taȠpii",
-    "ph": "",
-    "note": "From",
+    "en": "taȠpii",
+    "km": "From",
+    "note": "",
     "e": "តាំងពីម៉ោងមួយរហូតដល់ម៉ោងពីរ",
     "f": "taomng pei maong muoyr houtdl maong pi",
     "g": "From one o'clock until two o'clock",
@@ -7200,11 +6624,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "289",
-    "en": "289",
-    "km": "thnak rin",
-    "ph": "thnak rin",
-    "note": "Classroom",
+    "en": "thnak rin",
+    "km": "Classroom",
+    "note": "",
     "e": "ខ្ញុំនៅក្នុងថ្នាក់រៀន។",
     "f": "khnhom nov knong thnak rien.",
     "g": "I am in class.",
@@ -7225,11 +6647,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "290",
-    "en": "290",
-    "km": "thaa",
-    "ph": "",
-    "note": "To say",
+    "en": "thaa",
+    "km": "To say",
+    "note": "",
     "e": "សូមថាតាមខ្ញុំ។?",
     "f": "soum tha tam khnhom?",
     "g": "Please follow me.?",
@@ -7250,11 +6670,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "291",
-    "en": "291",
-    "km": "1 - thaa ថា: that  [of communication]  E g: Khnhom kɨt thaa viə l â : I think that it s good  2 - dael ដែល: – The  that   [of Description  -Relative Pronoun]  It always follows the noun it is describing  English Equivalent:  The car that I drive     or  The man who-that lives here     E g: Səuphŏu dael khnhom baan tinh   : the book that I have bought   -   3 -  oy ឱ្យ:  that   [of Intention or Purpose . oy  literally means  to give ] when you want someone to do something  Key Verbs: To want  [châng]  to tell someone to do something  [práp oy]  to order  English Equivalent:  I want that you go   [I want you to go]  Khnhom châng oy neak tǒu : I want you to go E g: Khnhom châng oy neak riən phiesaa khmer : I want that you learn [you to learn] the Khmer language",
-    "ph": "",
-    "note": "That",
+    "en": "1 - thaa ថា: that  [of communication]  E g: Khnhom kɨt thaa viə l â : I think that it s good  2 - dael ដែល: – The  that   [of Description  -Relative Pronoun]  It always follows the noun it is describing  English Equivalent:  The car that I drive     or  The man who-that lives here     E g: Səuphŏu dael khnhom baan tinh   : the book that I have bought   -   3 -  oy ឱ្យ:  that   [of Intention or Purpose . oy  literally means  to give ] when you want someone to do something  Key Verbs: To want  [châng]  to tell someone to do something  [práp oy]  to order  English Equivalent:  I want that you go   [I want you to go]  Khnhom châng oy neak tǒu : I want you to go E g: Khnhom châng oy neak riən phiesaa khmer : I want that you learn [you to learn] the Khmer language",
+    "km": "That",
+    "note": "",
     "e": "ខ្ញុំគិតថាវាល្អ។?",
     "f": "khnhom ket tha vea lo-or?",
     "g": "I think it's good.",
@@ -7275,11 +6693,9 @@ window.KHMER_DATA = [
     "v": "Work for me."
   },
   {
-    "id": "292",
-    "en": "292",
-    "km": "taam",
-    "ph": "",
-    "note": "To follow - after",
+    "en": "taam",
+    "km": "To follow - after",
+    "note": "",
     "e": "សូមថាតាមខ្ញុំ?",
     "f": "soum tha tam khnhom?",
     "g": "Please follow me?",
@@ -7300,11 +6716,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "293",
-    "en": "293",
-    "km": "kit",
-    "ph": "keut",
-    "note": "To think",
+    "en": "kit",
+    "km": "To think",
+    "note": "",
     "e": "អ្នកគិតយ៉ាងម៉េច?",
     "f": "neak ket yang mech?",
     "g": "What do you think?",
@@ -7325,11 +6739,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "294",
-    "en": "294",
-    "km": "traw",
-    "ph": "trôw",
-    "note": "To be correct - exact",
+    "en": "traw",
+    "km": "To be correct - exact",
+    "note": "",
     "e": "នេះគឺជាការបកប្រែត្រូវ។",
     "f": "nih keu chea kabk brae trov.",
     "g": "This is the correct translation.",
@@ -7350,11 +6762,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "295",
-    "en": "295",
-    "km": "kniɘ",
-    "ph": "",
-    "note": "Together",
+    "en": "kniɘ",
+    "km": "Together",
+    "note": "",
     "e": "ញ៉ាំបាយគ្នា។",
     "f": "nhaom bay kna.",
     "g": "Eat together.",
@@ -7375,11 +6785,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "296",
-    "en": "296",
-    "km": "lɨɨ",
-    "ph": "lou",
-    "note": "To hear",
+    "en": "lɨɨ",
+    "km": "To hear",
+    "note": "",
     "e": "ខ្ញុំឮច្បាស់ណាស់។?",
     "f": "khnhom chbas nah?",
     "g": "I hear you clearly?",
@@ -7400,11 +6808,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "297",
-    "en": "297",
-    "km": "mɘc",
-    "ph": "mèk",
-    "note": "How - what",
+    "en": "mɘc",
+    "km": "How - what",
+    "note": "",
     "e": "អ្នកធ្វើយ៉ាងម៉េច?",
     "f": "neak thveu yang mech?",
     "g": "How are you doing?",
@@ -7425,11 +6831,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "298",
-    "en": "298",
-    "km": "qah haey",
-    "ph": "",
-    "note": "That s all",
+    "en": "qah haey",
+    "km": "That s all",
+    "note": "",
     "e": "បាយអស់ហើយ។",
     "f": "bays haey.",
     "g": "The rice is gone.",
@@ -7450,11 +6854,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "299",
-    "en": "299",
-    "km": "តែ (teaȠ nuh)",
-    "ph": "",
-    "note": "These",
+    "en": "តែ (teaȠ nuh)",
+    "km": "These",
+    "note": "",
     "e": "អីវ៉ាន់ទាំងនោះ។",
     "f": "ey-van taomng naoah.",
     "g": "Those things.",
@@ -7475,11 +6877,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "300",
-    "en": "300",
-    "km": "haw [formal] - tee [informal].",
-    "ph": "",
-    "note": "To call",
+    "en": "haw [formal] - tee [informal].",
+    "km": "To call",
+    "note": "to make a phonecall=tee toursasab",
     "e": "សូមហៅគាត់មក។",
     "f": "soum hau koat mok.",
     "g": "Please call him.",
@@ -7500,11 +6900,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "301",
-    "en": "301",
-    "km": "cↄa loup",
-    "ph": "tchôa loup",
-    "note": "Eraser - to erase",
+    "en": "cↄa loup",
+    "km": "Eraser - to erase",
+    "note": "",
     "e": "សូមយកជ័រលុបមក។",
     "f": "soumyk chr lob mok.",
     "g": "Please bring an eraser.",
@@ -7525,11 +6923,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "302",
-    "en": "302",
-    "km": "tik loup",
-    "ph": "teuk loup",
-    "note": "Correction pen - corrector pen",
+    "en": "tik loup",
+    "km": "Correction pen - corrector pen",
+    "note": "",
     "e": "ខ្ញុំទិញទឹកលុប។",
     "f": "khnhom tinh toek lob.",
     "g": "I bought some water.",
@@ -7550,11 +6946,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "303",
-    "en": "303",
-    "km": "dadael",
-    "ph": "dôdail",
-    "note": "The same",
+    "en": "dadael",
+    "km": "The same",
+    "note": "",
     "e": "ខ្ញុំចង់បានប៊ិកដដែល។",
     "f": "khnhom châng ban bekd dael.",
     "g": "I want the same pen.",
@@ -7575,11 +6969,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "304",
-    "en": "304",
-    "km": "bantoɘb",
-    "ph": "ban-toap",
-    "note": "Next",
+    "en": "bantoɘb",
+    "km": "Next",
+    "note": "",
     "e": "បន្ទាប់ពីនេះ។",
     "f": "b ntab pei nih.",
     "g": "After this.",
@@ -7600,11 +6992,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "305",
-    "en": "305",
-    "km": "Chhob  [ឈប់]",
-    "ph": "tchoup",
-    "note": "To stop",
+    "en": "Chhob  [ឈប់]",
+    "km": "To stop",
+    "note": "",
     "e": "ឡានឈប់។",
     "f": "lan chhb.",
     "g": "The car stopped.",
@@ -7625,11 +7015,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "306",
-    "en": "306",
-    "km": "praɘ  [informal] -  bok praɘ  [formal]",
-    "ph": "praï bô (k) praï",
-    "note": "To translate",
+    "en": "praɘ  [informal] -  bok praɘ  [formal]",
+    "km": "To translate",
+    "note": "",
     "e": "អ្នកអាចបកប្រែឃ្លានេះបានទេ?",
     "f": "neak achbk brae khla nih ban te?",
     "g": "Can you translate this phrase?",
@@ -7650,11 +7038,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "307",
-    "en": "307",
-    "km": "Ekka sar  [ឯកសារ]",
-    "ph": "(ekka sa (r))",
-    "note": "Document",
+    "en": "Ekka sar  [ឯកសារ]",
+    "km": "Document",
+    "note": "",
     "e": "ឯកសារបង្រៀន។",
     "f": "k sarb ngrien.",
     "g": "Teaching materials.",
@@ -7675,11 +7061,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "308",
-    "en": "308",
-    "km": "ចម្លើយ (chlaey)",
-    "ph": "tchlaoui",
-    "note": "To answer",
+    "en": "ចម្លើយ (chlaey)",
+    "km": "To answer",
+    "note": "",
     "e": "សូមឆ្លើយសំណួរ។",
     "f": "soum chhlaeuy som nuor.",
     "g": "Please answer the question.",
@@ -7700,11 +7084,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "309",
-    "en": "309",
-    "km": "qañcɘn អញ្ចឹង[informal] - douch chneh  ដូច្នេះ[formal]",
-    "ph": "andjoun - dô (k) tchnah",
-    "note": "Then - so - therefore",
+    "en": "qañcɘn អញ្ចឹង[informal] - douch chneh  ដូច្នេះ[formal]",
+    "km": "Then - so - therefore",
+    "note": "",
     "e": "អ៊ីចឹងអ្នកទៅណា?",
     "f": "ei choeng neak tovna?",
     "g": "So where are you going?",
@@ -7725,11 +7107,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "310",
-    "en": "310",
-    "km": "Choul  [ចូល]",
-    "ph": "tchô (l)",
-    "note": "Imperative form",
+    "en": "Choul  [ចូល]",
+    "km": "Imperative form",
+    "note": "",
     "e": "ចូលមក!",
     "f": "choul mok!",
     "g": "Come in!",
@@ -7750,11 +7130,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "311",
-    "en": "311",
-    "km": "មនុស្ស (manuh piibɘy)",
-    "ph": "",
-    "note": "Few people",
+    "en": "មនុស្ស (manuh piibɘy)",
+    "km": "Few people",
+    "note": "",
     "e": "មានមនុស្សពីរបី។",
     "f": "meanmnoss pi bei.",
     "g": "There are a few people.",
@@ -7775,11 +7153,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "312",
-    "en": "312",
-    "km": "មនុស្ស (manuh bɘy buɘn)",
-    "ph": "",
-    "note": "Several people",
+    "en": "មនុស្ស (manuh bɘy buɘn)",
+    "km": "Several people",
+    "note": "",
     "e": "មនុស្សបីបួនធ្វើការ។?",
     "f": "mnoss bei buon thveu ka?",
     "g": "Three or four people working?",
@@ -7800,11 +7176,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "313",
-    "en": "313",
-    "km": "qaey cbab",
-    "ph": "",
-    "note": "Clear - clearly",
+    "en": "qaey cbab",
+    "km": "Clear - clearly",
+    "note": "",
     "e": "និយាយឲ្យច្បាស់។",
     "f": "ne yay oy chbas.",
     "g": "To be clear.",
@@ -7825,11 +7199,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "314",
-    "en": "314",
-    "km": "creɘȠ",
-    "ph": "tchrin",
-    "note": "To sing",
+    "en": "creɘȠ",
+    "km": "To sing",
+    "note": "",
     "e": "គាត់ច្រៀងឆ្ងាញ់។",
     "f": "koat chrieng chhnganh.",
     "g": "He sings beautifully.",
@@ -7850,11 +7222,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "315",
-    "en": "315",
-    "km": "yuɘ",
-    "ph": "",
-    "note": "To carry by hand",
+    "en": "yuɘ",
+    "km": "To carry by hand",
+    "note": "",
     "e": "សូមយួរថង់នេះ។",
     "f": "soum yuorthng nih.",
     "g": "Please carry this bag.",
@@ -7875,11 +7245,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "316",
-    "en": "316",
-    "km": "lii",
-    "ph": "lii",
-    "note": "To carry on the back",
+    "en": "lii",
+    "km": "To carry on the back",
+    "note": "",
     "e": "លីកញ្ចប់នេះ។",
     "f": "leik nhchb nih.",
     "g": "This package.",
@@ -7900,11 +7268,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "317",
-    "en": "317",
-    "km": "raɘk",
-    "ph": "rèk",
-    "note": "To carry on the shoulder",
+    "en": "raɘk",
+    "km": "To carry on the shoulder",
+    "note": "",
     "e": "រែកនេះទៅផ្សារ។",
     "f": "raek nih tov phsa.",
     "g": "This one goes to the market.",
@@ -7925,11 +7291,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "318",
-    "en": "318",
-    "km": "bɘy",
-    "ph": "bay",
-    "note": "To carry and keep in the hand",
+    "en": "bɘy",
+    "km": "To carry and keep in the hand",
+    "note": "",
     "e": "គាត់បីថង់។",
     "f": "koat beithng.",
     "g": "He has three bags.",
@@ -7950,11 +7314,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "319",
-    "en": "319",
-    "km": "toul",
-    "ph": "toul",
-    "note": "To carry on the head",
+    "en": "toul",
+    "km": "To carry on the head",
+    "note": "",
     "e": "ទូលនេះលើក្បាល។",
     "f": "toul nih laeu kbal.",
     "g": "Put this on your head.",
@@ -7975,11 +7337,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "320",
-    "en": "320",
-    "km": "lieng",
-    "ph": "",
-    "note": "To wash <one s hands>",
+    "en": "lieng",
+    "km": "To wash <one s hands>",
+    "note": "",
     "e": "សូមលាងដៃ។",
     "f": "soum lang dai.",
     "g": "Please wash your hands.",
@@ -8000,11 +7360,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "321",
-    "en": "321",
-    "km": "ខោអាវ (baouk)",
-    "ph": "",
-    "note": "To wash clothes",
+    "en": "ខោអាវ (baouk)",
+    "km": "To wash clothes",
+    "note": "",
     "e": "ខ្ញុំបោកខោអាវ។",
     "f": "khnhom baok khao-av.",
     "g": "I wash clothes.",
@@ -8025,11 +7383,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "322",
-    "en": "322",
-    "km": "kak sǎk",
-    "ph": "kô (k) sô(k)",
-    "note": "To wash one s hair",
+    "en": "kak sǎk",
+    "km": "To wash one s hair",
+    "note": "",
     "e": "ខ្ញុំកក់សក់។",
     "f": "khnhomkksk.",
     "g": "I wash my hair.",
@@ -8050,11 +7406,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "323",
-    "en": "323",
-    "km": "loup",
-    "ph": "lou (p)",
-    "note": "To wash one s face",
+    "en": "loup",
+    "km": "To wash one s face",
+    "note": "",
     "e": "ខ្ញុំលុបមុខ។",
     "f": "khnhom lob mokh.",
     "g": "I wipe my face.",
@@ -8075,11 +7429,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "324",
-    "en": "324",
-    "km": "phlas",
-    "ph": "phla (s)",
-    "note": "To move",
+    "en": "phlas",
+    "km": "To move",
+    "note": "",
     "e": "ផ្លាស់អីវ៉ាន់។",
     "f": "phlas ey-van.",
     "g": "Move things.",
@@ -8100,11 +7452,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "325",
-    "en": "325",
-    "km": "ruen",
-    "ph": "roun",
-    "note": "To push",
+    "en": "ruen",
+    "km": "To push",
+    "note": "",
     "e": "រុញឡាននេះ។",
     "f": "ronh lan nih.",
     "g": "Push this car.",
@@ -8125,11 +7475,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "326",
-    "en": "326",
-    "km": "laek  - leak qeywan",
-    "ph": "leuk",
-    "note": "To lift",
+    "en": "laek  - leak qeywan",
+    "km": "To lift",
+    "note": "",
     "e": "លើកម្ហូបនេះ។",
     "f": "laeuk mhoub nih.",
     "g": "Lift this dish.",
@@ -8150,11 +7498,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "327",
-    "en": "327",
-    "km": "somran",
-    "ph": "",
-    "note": "Trash",
+    "en": "somran",
+    "km": "Trash",
+    "note": "",
     "e": "យកសម្រាមទៅចោល។",
     "f": "yks mram tov chaol.",
     "g": "Take out the trash.",
@@ -8175,11 +7521,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "328",
-    "en": "328",
-    "km": "naa tee",
-    "ph": "",
-    "note": "Any?",
+    "en": "naa tee",
+    "km": "Any?",
+    "note": "",
     "e": "មិនមានណាទេ។?",
     "f": "min meanna te?",
     "g": "Is there none?",
@@ -8200,11 +7544,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "329",
-    "en": "329",
-    "km": "tik thlak",
-    "ph": "teuk thléa (k)",
-    "note": "Waterfall",
+    "en": "tik thlak",
+    "km": "Waterfall",
+    "note": "",
     "e": "ទៅលេងទឹកធ្លាក់។",
     "f": "tov leng toek thlak.",
     "g": "Go to the waterfall.",
@@ -8225,11 +7567,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "330",
-    "en": "330",
-    "km": "daɘl",
-    "ph": "",
-    "note": "Where",
+    "en": "daɘl",
+    "km": "Where",
+    "note": "",
     "e": "នៅកន្លែងដែ",
     "f": "novk nlaeng dae",
     "g": "In that place",
@@ -8250,11 +7590,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "331",
-    "en": "331",
-    "km": "dam",
-    "ph": "",
-    "note": "To plant - to grow <plant>",
+    "en": "dam",
+    "km": "To plant - to grow <plant>",
+    "note": "",
     "e": "ដាំផ្កា។",
     "f": "daom phka.",
     "g": "Plant flowers.",
@@ -8275,11 +7613,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "332",
-    "en": "332",
-    "km": "they min baan  [why not] - nin haey - meɘn qey ប្រាកដជា",
-    "ph": "",
-    "note": "Of course",
+    "en": "they min baan  [why not] - nin haey - meɘn qey ប្រាកដជា",
+    "km": "Of course",
+    "note": "",
     "e": "ហេតុអ្វីមិនបានធ្វើ?",
     "f": "heto vei min ban thveu?",
     "g": "Why not?",
@@ -8300,11 +7636,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "333",
-    "en": "333",
-    "km": "chqae",
-    "ph": "tchaou",
-    "note": "Roasted",
+    "en": "chqae",
+    "km": "Roasted",
+    "note": "",
     "e": "ម្ហូបឆ្អើរ។",
     "f": "mhoub chhaeur.",
     "g": "Delicious food.",
@@ -8325,11 +7659,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "334",
-    "en": "334",
-    "km": "ស (coat)",
-    "ph": "tchôat",
-    "note": "To park",
+    "en": "ស (coat)",
+    "km": "To park",
+    "note": "",
     "e": "ចតឡាននៅទីនេះ។",
     "f": "cht lan nov ti-nih.",
     "g": "Park the car here.",
@@ -8350,11 +7682,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "335",
-    "en": "335",
-    "km": "comnot",
-    "ph": "",
-    "note": "A place of parking",
+    "en": "comnot",
+    "km": "A place of parking",
+    "note": "",
     "e": "នៅចំណតឡាន។",
     "f": "nov chomnt lan.",
     "g": "At the parking lot.",
@@ -8375,11 +7705,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "336",
-    "en": "336",
-    "km": "ឡាន (comnot laan)",
-    "ph": "",
-    "note": "Car parking",
+    "en": "ឡាន (comnot laan)",
+    "km": "Car parking",
+    "note": "",
     "e": "ទៅចំណតឡាន។",
     "f": "tov chomnt lan.",
     "g": "Go to the parking lot.",
@@ -8400,11 +7728,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "337",
-    "en": "337",
-    "km": "comȠay",
-    "ph": "",
-    "note": "Distance",
+    "en": "comȠay",
+    "km": "Distance",
+    "note": "",
     "e": "ចម្ងាយប៉ុន្មាន?",
     "f": "ch mngay pon-mīan?",
     "g": "How far?",
@@ -8425,11 +7751,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "338",
-    "en": "338",
-    "km": "min sɘw+Adjective",
-    "ph": "",
-    "note": "Not so+Adjective",
+    "en": "min sɘw+Adjective",
+    "km": "Not so+Adjective",
+    "note": "",
     "e": "មិនសូវឆ្ងាញ់។",
     "f": "min souv chhnganh.",
     "g": "Not very tasty.",
@@ -8450,11 +7774,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "339",
-    "en": "339",
-    "km": "sou - somleiȠ",
-    "ph": "",
-    "note": "Sound - voice",
+    "en": "sou - somleiȠ",
+    "km": "Sound - voice",
+    "note": "",
     "e": "ឮសូរ។",
     "f": "sour.",
     "g": "Hear the sound.",
@@ -8475,11 +7797,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "340",
-    "en": "340",
-    "km": "klaȠ",
-    "ph": "",
-    "note": "Strong",
+    "en": "klaȠ",
+    "km": "Strong",
+    "note": "",
     "e": "និយាយខ្លាំង។",
     "f": "ne yay khlang.",
     "g": "Speak loudly.",
@@ -8500,11 +7820,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "341",
-    "en": "341",
-    "km": "kaal niw pii touc",
-    "ph": "",
-    "note": "When I was young",
+    "en": "kaal niw pii touc",
+    "km": "When I was young",
+    "note": "",
     "e": "កាលនៅពីតូច ខ្ញុំរៀន។",
     "f": "kal nov pei touch khnhom rien.",
     "g": "When I was little, I learned.",
@@ -8525,11 +7843,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "342",
-    "en": "342",
-    "km": "ស (sȠuɘt)",
-    "ph": "",
-    "note": "To be dry",
+    "en": "ស (sȠuɘt)",
+    "km": "To be dry",
+    "note": "",
     "e": "ខោអាវស្ងួតហើយ។",
     "f": "khao-av snguot haey.",
     "g": "The clothes are dry.",
@@ -8550,11 +7866,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "343",
-    "en": "343",
-    "km": "saɘm",
-    "ph": "",
-    "note": "To be wet",
+    "en": "saɘm",
+    "km": "To be wet",
+    "note": "",
     "e": "អាវខ្ញុំសើម។",
     "f": "av khnhom saeum.",
     "g": "My shirt is wet.",
@@ -8575,11 +7889,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "344",
-    "en": "344",
-    "km": "taqtik",
-    "ph": "tôteuk",
-    "note": "To be soaked - to be drenched",
+    "en": "taqtik",
+    "km": "To be soaked - to be drenched",
+    "note": "",
     "e": "ខ្ញុំទទឹកទឹកភ្លៀង!",
     "f": "khnhomt toek toek phlieng!",
     "g": "I'm drinking rainwater!",
@@ -8600,11 +7912,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "345",
-    "en": "345",
-    "km": "douc cie",
-    "ph": "",
-    "note": "To seem",
+    "en": "douc cie",
+    "km": "To seem",
+    "note": "",
     "e": "អូ ទឹកនេះដូចជាជ្រៅណាស់!",
     "f": "ou toek nih douch chea chrau nah!",
     "g": "Oh, this water seems so deep!",
@@ -8625,11 +7935,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "346",
-    "en": "346",
-    "km": "ជួយ (cuɘy)",
-    "ph": "",
-    "note": "To help",
+    "en": "ជួយ (cuɘy)",
+    "km": "To help",
+    "note": "",
     "e": "ជួយឪពុកម្តាយ។",
     "f": "chuoy pok mtay.",
     "g": "Help parents.",
@@ -8650,11 +7958,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "347",
-    "en": "347",
-    "km": "ឪ (qawpuk mday)",
-    "ph": "",
-    "note": "Parents",
+    "en": "ឪ (qawpuk mday)",
+    "km": "Parents",
+    "note": "",
     "e": "ខ្ញុំស្រឡាញ់ឪពុកម្តាយ។",
     "f": "khnhomsrlanh pok mtay.",
     "g": "I love my parents.",
@@ -8675,11 +7981,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "348",
-    "en": "348",
-    "km": "baaȠ pqom",
-    "ph": "bogn phôm",
-    "note": "Siblings",
+    "en": "baaȠ pqom",
+    "km": "Siblings",
+    "note": "",
     "e": "ខ្ញុំមានបងប្អូនបីនាក់។",
     "f": "khnhom mean bng boun beinak.",
     "g": "I have three siblings.",
@@ -8700,11 +8004,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "349",
-    "en": "349",
-    "km": "luɘk",
-    "ph": "",
-    "note": "To sell",
+    "en": "luɘk",
+    "km": "To sell",
+    "note": "",
     "e": "លក់អីវ៉ាន់។",
     "f": "lk ey-van.",
     "g": "Sell ​​goods.",
@@ -8725,11 +8027,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "350",
-    "en": "350",
-    "km": "qah praqk អស់ប្រាក់",
-    "ph": "",
-    "note": "Not to have money - to be broke - to run out of money",
+    "en": "qah praqk អស់ប្រាក់",
+    "km": "Not to have money - to be broke - to run out of money",
+    "note": "",
     "e": "ខ្ញុំអស់ប្រាក់ហើយ។",
     "f": "khnhoms brak haey.",
     "g": "I'm out of money.",
@@ -8750,11 +8050,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "351",
-    "en": "351",
-    "km": "Ah komlang អស់កម្លាំង",
-    "ph": "",
-    "note": "To be tired <run out of energy>",
+    "en": "Ah komlang អស់កម្លាំង",
+    "km": "To be tired <run out of energy>",
+    "note": "",
     "e": "ខ្ញុំអស់កម្លាំងណាស់។?",
     "f": "khnhomsk mlaomng nah?",
     "g": "I'm very tired.",
@@ -8775,11 +8073,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "352",
-    "en": "352",
-    "km": "cuɘl - qaoy cuel",
-    "ph": "",
-    "note": "To rent",
+    "en": "cuɘl - qaoy cuel",
+    "km": "To rent",
+    "note": "",
     "e": "ខ្ញុំជួលផ្ទះនេះ",
     "f": "khnhom chuol phtah nih",
     "g": "I rent this house.",
@@ -8800,11 +8096,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "353",
-    "en": "353",
-    "km": "kcɘy",
-    "ph": "",
-    "note": "To borrow",
+    "en": "kcɘy",
+    "km": "To borrow",
+    "note": "",
     "e": "ខ្ញុំសូមខ្ចីលុយ",
     "f": "khnhom soum khchei loy",
     "g": "I would like to borrow money.",
@@ -8825,11 +8119,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "354",
-    "en": "354",
-    "km": "លុយ (prak  [formal] - leuy  [informal])",
-    "ph": "",
-    "note": "Money",
+    "en": "លុយ (prak  [formal] - leuy  [informal])",
+    "km": "Money",
+    "note": "",
     "e": "ខ្ញុំសុំអនុញ្ញាតខ្ចីប្រាក់",
     "f": "khnhom somno nhnhat khchei brak",
     "g": "I would like to borrow money.",
@@ -8850,11 +8142,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "355",
-    "en": "355",
-    "km": "ឡាន (cueh-cuel  [formal] - twee ban lan  [informal])",
-    "ph": "",
-    "note": "To repair a car <have succeed to repair the car>",
+    "en": "ឡាន (cueh-cuel  [formal] - twee ban lan  [informal])",
+    "km": "To repair a car <have succeed to repair the car>",
+    "note": "",
     "e": "គាត់ចង់ជួសជុលឡាន",
     "f": "koat châng chuos chol lan",
     "g": "He wants to repair the car.",
@@ -8875,11 +8165,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "356",
-    "en": "356",
-    "km": "ទូក (tuuk)",
-    "ph": "",
-    "note": "Boat",
+    "en": "ទូក (tuuk)",
+    "km": "Boat",
+    "note": "",
     "e": "ជិះទូកលេង",
     "f": "cheah touk leng",
     "g": "Boating",
@@ -8900,11 +8188,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "357",
-    "en": "357",
-    "km": "muk taɘ",
-    "ph": "",
-    "note": "Probably",
+    "en": "muk taɘ",
+    "km": "Probably",
+    "note": "",
     "e": "គាត់មុខជានិយាយខ្មែរបានច្បាស់។?",
     "f": "koat mokh cheane yay khmaer ban chbas?",
     "g": "Does he speak Khmer clearly?",
@@ -8925,11 +8211,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "358",
-    "en": "358",
-    "km": "ភ្លៀង (heak plieȠ)",
-    "ph": "",
-    "note": "To fall <rain>",
+    "en": "ភ្លៀង (heak plieȠ)",
+    "km": "To fall <rain>",
+    "note": "",
     "e": "ហេតុភ្លៀង ខ្ញុំមិនទៅទេ?",
     "f": "heto phlieng khnhom min tov te?",
     "g": "Why can't I go when it rains?",
@@ -8950,11 +8234,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "359",
-    "en": "359",
-    "km": "បោះបង់  [baôh bâng] - ក្អួត  [k’uŏt]",
-    "ph": "",
-    "note": "To vomit",
+    "en": "បោះបង់  [baôh bâng] - ក្អួត  [k’uŏt]",
+    "km": "To vomit",
+    "note": "",
     "e": "គាត់ចង់រអួត",
     "f": "koat chângr uot",
     "g": "He wants to brag.",
@@ -8975,11 +8257,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "360",
-    "en": "360",
-    "km": "kasaet",
-    "ph": "",
-    "note": "Newspaper",
+    "en": "kasaet",
+    "km": "Newspaper",
+    "note": "",
     "e": "អានកាសែត",
     "f": "anka saet",
     "g": "Read the newspaper.",
@@ -9000,11 +8280,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "361",
-    "en": "361",
-    "km": "ស (sliɘk peak)",
-    "ph": "",
-    "note": "To get dressed",
+    "en": "ស (sliɘk peak)",
+    "km": "To get dressed",
+    "note": "",
     "e": "ស្លៀកពាក់ខោអាវ",
     "f": "sliek peak khao-av",
     "g": "Dressed in clothes",
@@ -9025,11 +8303,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "362",
-    "en": "362",
-    "km": "sɘt sak",
-    "ph": "seut sô (k)",
-    "note": "To comb one s hair",
+    "en": "sɘt sak",
+    "km": "To comb one s hair",
+    "note": "",
     "e": "ខ្ញុំសិតសក់",
     "f": "khnhom setsk",
     "g": "I comb my hair.",
@@ -9050,11 +8326,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "363",
-    "en": "363",
-    "km": "krah sit sak",
-    "ph": "khrah seut sô (k)",
-    "note": "A comb",
+    "en": "krah sit sak",
+    "km": "A comb",
+    "note": "",
     "e": "នេះគឺជាក្រាសសិតសក់",
     "f": "nih keu chea kras setsk",
     "g": "This is a hairbrush.",
@@ -9075,11 +8349,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "364",
-    "en": "364",
-    "km": "dɘy",
-    "ph": "",
-    "note": "Ground - soil",
+    "en": "dɘy",
+    "km": "Ground - soil",
+    "note": "",
     "e": "ដីខ្មែរ",
     "f": "dei khmaer",
     "g": "Khmer land",
@@ -9100,11 +8372,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "365",
-    "en": "365",
-    "km": "tiet rii ?",
-    "ph": "tiet rou ?",
-    "note": "Or not?",
+    "en": "tiet rii ?",
+    "km": "Or not?",
+    "note": "",
     "e": "យកអ្វីទៀតឬ?",
     "f": "yk vei tiet reu?",
     "g": "What else do you want?",
@@ -9125,11 +8395,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "366",
-    "en": "366",
-    "km": "cit dael haey",
-    "ph": "",
-    "note": "Nearly arrived",
+    "en": "cit dael haey",
+    "km": "Nearly arrived",
+    "note": "",
     "e": "ធ្វើការជិតដាច់ហើយ",
     "f": "thveu ka chetdach haey",
     "g": "Almost finished.",
@@ -9150,11 +8418,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "367",
-    "en": "367",
-    "km": "sah",
-    "ph": "",
-    "note": "At all",
+    "en": "sah",
+    "km": "At all",
+    "note": "",
     "e": "មិនដឹងសោះ",
     "f": "min doeng saoah",
     "g": "I don't know.",
@@ -9175,11 +8441,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "368",
-    "en": "368",
-    "km": "ធំ (kanout - kapal)",
-    "ph": "kanout - kôpal",
-    "note": "Big ship",
+    "en": "ធំ (kanout - kapal)",
+    "km": "Big ship",
+    "note": "",
     "e": "ខ្ញុំឃើញកាណូត",
     "f": "khnhom khaeunhka nout",
     "g": "I see a boat.",
@@ -9200,11 +8464,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "369",
-    "en": "369",
-    "km": "taam moɘt tunlee",
-    "ph": "",
-    "note": "By the riverside",
+    "en": "taam moɘt tunlee",
+    "km": "By the riverside",
+    "note": "",
     "e": "ដើរតាមមាត់ទន្លេ",
     "f": "daeur tammatt nle",
     "g": "Walk along the riverbank.",
@@ -9225,11 +8487,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "370",
-    "en": "370",
-    "km": "neak dɘmnaɘ",
-    "ph": "",
-    "note": "Passenger - traveler",
+    "en": "neak dɘmnaɘ",
+    "km": "Passenger - traveler",
+    "note": "",
     "e": "មានអ្នកដំណើរច្រើន",
     "f": "mean neak dom naeur chreun",
     "g": "There are many passengers.",
@@ -9250,11 +8510,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "371",
-    "en": "371",
-    "km": "យន្តហោះ (yun hah - kɘpal hah)",
-    "ph": "youn hôh - kopal hôh",
-    "note": "Airplane",
+    "en": "យន្តហោះ (yun hah - kɘpal hah)",
+    "km": "Airplane",
+    "note": "",
     "e": "ជិះយន្តហោះ",
     "f": "cheahynt haoah",
     "g": "Flying",
@@ -9275,11 +8533,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "372",
-    "en": "372",
-    "km": "បាយ (baay mouey chnaȠ)",
-    "ph": "",
-    "note": "Pot of rice",
+    "en": "បាយ (baay mouey chnaȠ)",
+    "km": "Pot of rice",
+    "note": "",
     "e": "ញ៉ាំបាយមួយឆ្ងាញ់",
     "f": "nhaom bay muoy chhnganh",
     "g": "Eat a delicious meal.",
@@ -9300,11 +8556,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "373",
-    "en": "373",
-    "km": "ល្បែង (leeȠ lbɘȠ)",
-    "ph": "léign lbaigne",
-    "note": "To play game",
+    "en": "ល្បែង (leeȠ lbɘȠ)",
+    "km": "To play game",
+    "note": "",
     "e": "ក្មេងៗលេងល្បែង",
     "f": "kmeng leng lbaeng",
     "g": "Children playing games",
@@ -9325,11 +8579,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "374",
-    "en": "374",
-    "km": "lbɘȠ praa cie priy  ល្បែងប្រជាប្រិយ",
-    "ph": "",
-    "note": "Popular game",
+    "en": "lbɘȠ praa cie priy  ល្បែងប្រជាប្រិយ",
+    "km": "Popular game",
+    "note": "",
     "e": "ជួបគ្នានៅបុណ្យចូលឆ្នាំ យើងលេងល្បែងប្រជាប្រិយ។",
     "f": "chuob kna novbony choul chhnaom yeung leng lbaengbr chea brey.",
     "g": "We meet at New Year's Eve and play folk games.",
@@ -9350,11 +8602,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "375",
-    "en": "375",
-    "km": "យក (cuum -or- noem  [formal])",
-    "ph": "tchoum",
-    "note": "To take someone <to go somewhere> - to pick up someone",
+    "en": "យក (cuum -or- noem  [formal])",
+    "km": "To take someone <to go somewhere> - to pick up someone",
+    "note": "",
     "e": "ជួយជូនខ្ញុំទៅ?",
     "f": "chuoy choun khnhom tov?",
     "g": "Can you help me?",
@@ -9375,11 +8625,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "376",
-    "en": "376",
-    "km": "kue qaey coȠ+V",
-    "ph": "",
-    "note": "To make someone do something",
+    "en": "kue qaey coȠ+V",
+    "km": "To make someone do something",
+    "note": "",
     "e": "ម្ហូបនេះធ្វើឱ្យខ្ញុំចង់ញ៉ាំទៀតណាស់។?",
     "f": "mhoub nih thveuy khnhom châng nhaom tiet nah?",
     "g": "This dish makes me want to eat more.",
@@ -9400,11 +8648,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "377",
-    "en": "377",
-    "km": "sarakmontii cɨɘt សារមន្ទីរជាតិ",
-    "ph": "sara (k)monti tchit",
-    "note": "National museum",
+    "en": "sarakmontii cɨɘt សារមន្ទីរជាតិ",
+    "km": "National museum",
+    "note": "",
     "e": "ទៅលេងសារមន្ទីរជាតិ",
     "f": "tov leng sarm nteir cheate",
     "g": "Visit the National Museum",
@@ -9425,11 +8671,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "378",
-    "en": "378",
-    "km": "cɨɘt",
-    "ph": "",
-    "note": "Nation",
+    "en": "cɨɘt",
+    "km": "Nation",
+    "note": "",
     "e": "បុណ្យជាតិ",
     "f": "bony cheate",
     "g": "National holiday",
@@ -9450,11 +8694,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "379",
-    "en": "379",
-    "km": "douc cie … cie daem",
-    "ph": "",
-    "note": "Such as - to enumerate several things",
+    "en": "douc cie … cie daem",
+    "km": "Such as - to enumerate several things",
+    "note": "",
     "e": "មានផ្លែឈើដូចជា ស្វាយ ចេក ជាដើ",
     "f": "mean phlae-chheu douch chea svay chek chea daeu",
     "g": "There are fruits like mangoes, bananas, etc.",
@@ -9475,11 +8717,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "380",
-    "en": "380",
-    "km": "ចាស់ (psaa cah)",
-    "ph": "",
-    "note": "Old market",
+    "en": "ចាស់ (psaa cah)",
+    "km": "Old market",
+    "note": "",
     "e": "ទៅផ្សារចាស់",
     "f": "tov phsa chas",
     "g": "Go to the old market",
@@ -9500,11 +8740,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "381",
-    "en": "381",
-    "km": "ចុងក្រោយ (kraouy baȠqah)",
-    "ph": "kraouy beun-ah",
-    "note": "The last <of all>",
+    "en": "ចុងក្រោយ (kraouy baȠqah)",
+    "km": "The last <of all>",
+    "note": "",
     "e": "ជួរក្រោយបង្អស់",
     "f": "chuor kraoybngs",
     "g": "Last row",
@@ -9525,11 +8763,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "382",
-    "en": "382",
-    "km": "មុនបង្អស់ (mun baȠqah)",
-    "ph": "moun ben-ah",
-    "note": "The first <of all>",
+    "en": "មុនបង្អស់ (mun baȠqah)",
+    "km": "The first <of all>",
+    "note": "",
     "e": "ទៅមុនបង្អស់",
     "f": "tov moun beun-a",
     "g": "Go first.",
@@ -9550,11 +8786,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "383",
-    "en": "383",
-    "km": "អាវ (qaaw)",
-    "ph": "",
-    "note": "Shirt",
+    "en": "អាវ (qaaw)",
+    "km": "Shirt",
+    "note": "",
     "e": "ស្លៀកអាវ",
     "f": "sliekav",
     "g": "Wear a shirt",
@@ -9575,11 +8809,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "384",
-    "en": "384",
-    "km": "អាវយឺត (qaaw yit)",
-    "ph": "aw yout",
-    "note": "T-shirt",
+    "en": "អាវយឺត (qaaw yit)",
+    "km": "T-shirt",
+    "note": "",
     "e": "ខ្ញុំទិញអាវយឺត",
     "f": "khnhom tinh aw yout",
     "g": "I bought a T-shirt.",
@@ -9600,11 +8832,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "385",
-    "en": "385",
-    "km": "yit",
-    "ph": "yout",
-    "note": "Slow late",
+    "en": "yit",
+    "km": "Slow late",
+    "note": "",
     "e": "យឺតណាស់?",
     "f": "yeut nah?",
     "g": "Very slow?",
@@ -9625,11 +8855,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "386",
-    "en": "386",
-    "km": "yum",
-    "ph": "youm",
-    "note": "To cry",
+    "en": "yum",
+    "km": "To cry",
+    "note": "",
     "e": "កុំយំ",
     "f": "kom yom",
     "g": "Don't cry.",
@@ -9650,11 +8878,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "387",
-    "en": "387",
-    "km": "dael",
-    "ph": "",
-    "note": "That - which",
+    "en": "dael",
+    "km": "That - which",
+    "note": "",
     "e": "សៀវភៅដែលខ្ញុំទិញ",
     "f": "siev phau dael khnhom tinh",
     "g": "The book I bought",
@@ -9675,11 +8901,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "388",
-    "en": "388",
-    "km": "khpueh",
-    "ph": "khpouah",
-    "note": "Tall",
+    "en": "khpueh",
+    "km": "Tall",
+    "note": "",
     "e": "ភ្នំខ្ពស់",
     "f": "phnom khpuos",
     "g": "High mountain",
@@ -9700,11 +8924,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "389",
-    "en": "389",
-    "km": "cbab",
-    "ph": "",
-    "note": "Law - rule",
+    "en": "cbab",
+    "km": "Law - rule",
+    "note": "",
     "e": "គោរពច្បាប់",
     "f": "kaorp chbab",
     "g": "Respect the law",
@@ -9725,11 +8947,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "390",
-    "en": "390",
-    "km": "qaknunaat",
-    "ph": "a-nougnat",
-    "note": "To permit - to allow",
+    "en": "qaknunaat",
+    "km": "To permit - to allow",
+    "note": "",
     "e": "សុំច្បាប់អនុញ្ញាត",
     "f": "som chbabno nhnhat",
     "g": "Ask for permission.",
@@ -9750,11 +8970,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "391",
-    "en": "391",
-    "km": "caaraca",
-    "ph": "tchôratchô",
-    "note": "Traffic <cars>",
+    "en": "caaraca",
+    "km": "Traffic <cars>",
+    "note": "",
     "e": "ស្ទះចរាចរណ៍",
     "f": "stahch rachrn",
     "g": "Traffic jam",
@@ -9775,11 +8993,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "392",
-    "en": "392",
-    "km": "cbab caaraca",
-    "ph": "tchbap tchôratchô",
-    "note": "Traffic rules",
+    "en": "cbab caaraca",
+    "km": "Traffic rules",
+    "note": "",
     "e": "យល់ដឹងពីច្បាប់ចរាចរណ៍",
     "f": "yl doeng pei chba bch rachrn",
     "g": "Understand traffic laws",
@@ -9800,11 +9016,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "393",
-    "en": "393",
-    "km": "steah plov   [informal] - steah caaraca   [formal]",
-    "ph": "stéah plôw - stéah tchôratchô",
-    "note": "Traffic jam",
+    "en": "steah plov   [informal] - steah caaraca   [formal]",
+    "km": "Traffic jam",
+    "note": "",
     "e": "ថ្ងៃនេះស្ទះផ្លូវណាស់?",
     "f": "thngai-nih stah phlouv nah?",
     "g": "Is the road very busy today?",
@@ -9825,11 +9039,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "394",
-    "en": "394",
-    "km": "steah",
-    "ph": "",
-    "note": "Blocked - Clogged - Stuck",
+    "en": "steah",
+    "km": "Blocked - Clogged - Stuck",
+    "note": "",
     "e": "ផ្លូវស្ទះខ្លាំងណាស់?",
     "f": "phlouv stah khlang nah?",
     "g": "Is the road very congested?",
@@ -9850,11 +9062,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "395",
-    "en": "395",
-    "km": "luɘk dou លក់ដូរ",
-    "ph": "lou ək dôou",
-    "note": "To do business",
+    "en": "luɘk dou លក់ដូរ",
+    "km": "To do business",
+    "note": "",
     "e": "គាត់ធ្វើការលក់ដូរនៅផ្សារ។",
     "f": "koat thveu kalk dour nov phsa.",
     "g": "He works as a trader in the market.",
@@ -9875,11 +9085,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "396",
-    "en": "396",
-    "km": "bŏn-tŏan បន្ទាន់",
-    "ph": "",
-    "note": "Urgent",
+    "en": "bŏn-tŏan បន្ទាន់",
+    "km": "Urgent",
+    "note": "",
     "e": "ការងារនេះមានភាពបន្ទាន់ខ្លាំងណាស់?",
     "f": "ka ngar nih mean phapb ntan khlang nah?",
     "g": "Is this work very urgent?",
@@ -9900,11 +9108,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "397",
-    "en": "397",
-    "km": "dăch  [ដាច់]",
-    "ph": "da (t)",
-    "note": "Break, disconnection, completion",
+    "en": "dăch  [ដាច់]",
+    "km": "Break, disconnection, completion",
+    "note": "1. In Business: Selling We'll or sold out - \n\n2. physical or technical: broken or cut \n\n3. Time: The End of \n\n4. Financial-Living Condition: Broke or Starving (cut of from resources)",
     "e": "ដាច់ណាស លក់ដាច់ណាស់?",
     "f": "dach naslkdach nah?",
     "g": "Is it sold out?",
@@ -9925,11 +9131,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "398",
-    "en": "398",
-    "km": "Soum + Subject + soum + cbab aanugnaat + Verb + Object        - Cbab  [ច្បាប់] = Law - Rule        - Aanugnaat  [អនុញ្ញាត] = To permit - authorize",
-    "ph": "",
-    "note": "To ask for permission to do something <very formal>",
+    "en": "Soum + Subject + soum + cbab aanugnaat + Verb + Object        - Cbab  [ច្បាប់] = Law - Rule        - Aanugnaat  [អនុញ្ញាត] = To permit - authorize",
+    "km": "To ask for permission to do something <very formal>",
+    "note": "",
     "e": "ចូលក្នុងនេះ",
     "f": "choul knong nih",
     "g": "Enter here.",
@@ -9950,11 +9154,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "399",
-    "en": "399",
-    "km": "ពេលយប់ (psaa riɘtrɘy)",
-    "ph": "",
-    "note": "Night market",
+    "en": "ពេលយប់ (psaa riɘtrɘy)",
+    "km": "Night market",
+    "note": "",
     "e": "ញុំចង់ទៅផ្សាររាត្រីដើម្បីទិញអាវយឺតថ្ម?",
     "f": "nhoomchng tov phsara trei daeu mbei tinh aw yout thm?",
     "g": "I want to go to the night market to buy a rock t-shirt?",
@@ -9975,11 +9177,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "400",
-    "en": "400",
-    "km": "rɔɔk  [រក]",
-    "ph": "r-aw-k",
-    "note": "To find - to look for",
+    "en": "rɔɔk  [រក]",
+    "km": "To find - to look for",
+    "note": "",
     "e": "ខ្ញុំកំពុងរកសោរបស់ខ្ញុំ។",
     "f": "khnhom kom pong rok saorbs khnhom.",
     "g": "I am looking for my keys.",
@@ -10000,11 +9200,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "401",
-    "en": "401",
-    "km": "robōh របស់.",
-    "ph": "rôbeuh",
-    "note": "Of <possessive article>",
+    "en": "robōh របស់.",
+    "km": "Of <possessive article>",
+    "note": "",
     "e": "សោររបស់ខ្ញុំ?",
     "f": "saor ro-boh khnhom?",
     "g": "My keys?",
@@ -10025,11 +9223,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "402",
-    "en": "402",
-    "km": "ទៅលេង (tɨw leeȠ)",
-    "ph": "tôw léign",
-    "note": "To visit <a place - a person>",
+    "en": "ទៅលេង (tɨw leeȠ)",
+    "km": "To visit <a place - a person>",
+    "note": "",
     "e": "ខ្ញុំចង់ទៅដើរលេងនៅផ្សាររាត្រី?",
     "f": "khnhom châng tov daeur leng nov phsara trei?",
     "g": "I want to go for a walk at the night market?",
@@ -10050,11 +9246,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "403",
-    "en": "403",
-    "km": "ធ្វើការ (hat braan)",
-    "ph": "hât praan",
-    "note": "To exercice - to work out",
+    "en": "ធ្វើការ (hat braan)",
+    "km": "To exercice - to work out",
+    "note": "",
     "e": "ខ្ញុំចូលចិត្តហាត់ប្រា?",
     "f": "khnhom chol-chetthat bra?",
     "g": "Do I like to exercise?",
@@ -10075,11 +9269,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "404",
-    "en": "404",
-    "km": "ប្រាណ  [Pran] - The Poetic or Formal Body  - ខ្លួន  [Kluen] - The Everyday Body",
-    "ph": "praan - klouan",
-    "note": "Body",
+    "en": "ប្រាណ  [Pran] - The Poetic or Formal Body  - ខ្លួន  [Kluen] - The Everyday Body",
+    "km": "Body",
+    "note": "",
     "e": "ខ្ញុំឈឺខ្លួន។",
     "f": "khnhom chheu khluon.",
     "g": "I feel sick.",
@@ -10100,11 +9292,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "405",
-    "en": "405",
-    "km": "មួក (hat)",
-    "ph": "hât",
-    "note": "To practice",
+    "en": "មួក (hat)",
+    "km": "To practice",
+    "note": "",
     "e": "ខ្ញុំហាត់និយាយភាសាខ្មែ?",
     "f": "khnhomhatne yay phasa khmae?",
     "g": "I practice speaking Khmer?",
@@ -10125,11 +9315,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "406",
-    "en": "406",
-    "km": "pheak rↄↄy",
-    "ph": "pii rôy",
-    "note": "Percent - percentage",
+    "en": "pheak rↄↄy",
+    "km": "Percent - percentage",
+    "note": "",
     "e": "មួយរយ",
     "f": "muoyry",
     "g": "One hundred",
@@ -10150,11 +9338,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "407",
-    "en": "407",
-    "km": "kuɘ - kuɘ taɘ",
-    "ph": "",
-    "note": "Should",
+    "en": "kuɘ - kuɘ taɘ",
+    "km": "Should",
+    "note": "",
     "e": "អ្នកគួរតែទៅហាត់ប្រា?",
     "f": "neak kuor tae tovhat bra?",
     "g": "Should you go to the gym?",
@@ -10175,11 +9361,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "408",
-    "en": "408",
-    "km": "mɨn bac មិនបាច់  Structure : Mìn bāch + Verb + tē",
-    "ph": "meun ba (k)",
-    "note": "Not necessary - no need",
+    "en": "mɨn bac មិនបាច់  Structure : Mìn bāch + Verb + tē",
+    "km": "Not necessary - no need",
+    "note": "",
     "e": "មិនបាច់ទៅទេ។?",
     "f": "minbach tov te?",
     "g": "No need to go?",
@@ -10200,11 +9384,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "409",
-    "en": "409",
-    "km": "អំពី (bā lǒm - barôm)",
-    "ph": "",
-    "note": "To worry about",
+    "en": "អំពី (bā lǒm - barôm)",
+    "km": "To worry about",
+    "note": "\"Bā lǒm + Pī\": \nIn Khmer when you are worried about something, you almost always use the preposition \"pī ពី\" Which literally means \"from\" or \"of\"",
     "e": "កុំបារម្ភអី ខ្ញុំនឹងជួយអ្នក។",
     "f": "kom bar mph e khnhom noeng chuoy neak.",
     "g": "Don't worry, I'll help you.",
@@ -10225,11 +9407,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "410",
-    "en": "410",
-    "km": "tǒu ទៅ  Verb +tǒu",
-    "ph": "tiw - tah",
-    "note": "Let s+Verb",
+    "en": "tǒu ទៅ  Verb +tǒu",
+    "km": "Let s+Verb",
+    "note": "",
     "e": "ញ៉ាំបាយទៅ!",
     "f": "nhaom bay tov!",
     "g": "Eat rice!",
@@ -10250,11 +9430,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "411",
-    "en": "411",
-    "km": "tômnēe pēel thngāy tráng",
-    "ph": "",
-    "note": "To be free at noon",
+    "en": "tômnēe pēel thngāy tráng",
+    "km": "To be free at noon",
+    "note": "",
     "e": "តើអ្នកទំនេរពេលថ្ងៃត្រង់ទេ?",
     "f": "tae neak tom ner pel thngaitrng te?",
     "g": "Are you free at noon?",
@@ -10275,11 +9453,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "412",
-    "en": "412",
-    "km": "ទំនេរពេញមួយថ្ងៃ Tùmnē pēnh mūoy thgnāy",
-    "ph": "",
-    "note": "To be free all day long",
+    "en": "ទំនេរពេញមួយថ្ងៃ Tùmnē pēnh mūoy thgnāy",
+    "km": "To be free all day long",
+    "note": "",
     "e": "ថ្ងៃនេះខ្ញុំទំនេរពេញមួយថ្ងៃ។",
     "f": "thngai-nih khnhom tom ner penh muoy thngai.",
     "g": "I have the whole day free today.",
@@ -10300,11 +9476,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "413",
-    "en": "413",
-    "km": "Prákât  ប្រាកដ - cbah ច្បាស់",
-    "ph": "pra-ka (t)",
-    "note": "For sure, sure",
+    "en": "Prákât  ប្រាកដ - cbah ច្បាស់",
+    "km": "For sure, sure",
+    "note": "",
     "e": "ខ្ញុំដឹងប្រាកដ។",
     "f": "khnhom doeng brakd.",
     "g": "I know for sure.",
@@ -10325,11 +9499,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "414",
-    "en": "414",
-    "km": "Tūom  [ទុំ]",
-    "ph": "",
-    "note": "Ripe <fruit>",
+    "en": "Tūom  [ទុំ]",
+    "km": "Ripe <fruit>",
+    "note": "",
     "e": "ផ្លែចេកទុំ",
     "f": "phlae chek toom",
     "g": "Ripe banana",
@@ -10350,11 +9522,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "415",
-    "en": "415",
-    "km": "Khchĕy  [ខ្ចី]",
-    "ph": "",
-    "note": "Unripe <fruit>",
+    "en": "Khchĕy  [ខ្ចី]",
+    "km": "Unripe <fruit>",
+    "note": "",
     "e": "ខ្ញុំចូលចិត្តញ៉ាំល្ហុងខ្ចី។",
     "f": "khnhom chol-chett nhaom lhong khchei.",
     "g": "I like to eat young papaya.",
@@ -10375,11 +9545,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "416",
-    "en": "416",
-    "km": "Boroh បុរស - Pū-rōh",
-    "ph": "",
-    "note": "Man <official description in the administration>",
+    "en": "Boroh បុរស - Pū-rōh",
+    "km": "Man <official description in the administration>",
+    "note": "",
     "e": "បុរសនោះខ្ពស?",
     "f": "bors naoah khps?",
     "g": "Is that man a fool?",
@@ -10400,11 +9568,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "417",
-    "en": "417",
-    "km": "Mǒh  មនុស្ស",
-    "ph": "",
-    "note": "Man",
+    "en": "Mǒh  មនុស្ស",
+    "km": "Man",
+    "note": "",
     "e": "ខ្ញុំមិនស្គាល់មនុស្សនោះទ?",
     "f": "khnhom min skalmnoss naoaht?",
     "g": "I don't know that person.",
@@ -10425,11 +9591,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "418",
-    "en": "418",
-    "km": "Chɨə - chā គឺជា",
-    "ph": "",
-    "note": "To be <identity-role>",
+    "en": "Chɨə - chā គឺជា",
+    "km": "To be <identity-role>",
+    "note": "",
     "e": "នោះគឺជាផ្ទះខ្ញុ?",
     "f": "naoah keu chea phtah khnho?",
     "g": "Is that my house?",
@@ -10450,11 +9614,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "419",
-    "en": "419",
-    "km": "Sotrĕy ស្ត្រី -Formal--Sɨtrĕy - Srey ស្រី",
-    "ph": "",
-    "note": "Woman",
+    "en": "Sotrĕy ស្ត្រី -Formal--Sɨtrĕy - Srey ស្រី",
+    "km": "Woman",
+    "note": "Səh = student",
     "e": "គាត់គឺជាស្ត្រីខ្លាំងម្នាក់។",
     "f": "koat keu chea strei khlang mnak.",
     "g": "She is a strong woman.",
@@ -10475,11 +9637,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "420",
-    "en": "420",
-    "km": "បុរស (komluh - komleuh)",
-    "ph": "",
-    "note": "Single <man> - unmarried - bachelor",
+    "en": "បុរស (komluh - komleuh)",
+    "km": "Single <man> - unmarried - bachelor",
+    "note": "",
     "e": "គាត់នៅកំលោះទេ។?",
     "f": "koat nov kom laoah te?",
     "g": "Is he still a young man?",
@@ -10500,11 +9660,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "421",
-    "en": "421",
-    "km": "ន (nǒv taɘ - nɨw taɘ)",
-    "ph": "",
-    "note": "Still",
+    "en": "ន (nǒv taɘ - nɨw taɘ)",
+    "km": "Still",
+    "note": "",
     "e": "គាត់នៅតែស្រឡាញ់អ្នក។",
     "f": "koat nov taesrlanh neak.",
     "g": "He still loves you.",
@@ -10525,11 +9683,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "422",
-    "en": "422",
-    "km": "som …  mok",
-    "ph": "",
-    "note": "Please … could",
+    "en": "som …  mok",
+    "km": "Please … could",
+    "note": "",
     "e": "សុំលេខទូរស័ព្ទមក។",
     "f": "som lekh tou-ro-sap mok.",
     "g": "Please give me your phone number.",
@@ -10550,11 +9706,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "423",
-    "en": "423",
-    "km": "qom srɘy",
-    "ph": "ôm srey",
-    "note": "Older aunt",
+    "en": "qom srɘy",
+    "km": "Older aunt",
+    "note": "",
     "e": "គាត់គឺជាអ៊ុំស្រីរបស់ខ្ញុ?",
     "f": "koat keu chea oom sreirbs khnho?",
     "g": "Is she my aunt?",
@@ -10575,11 +9729,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "424",
-    "en": "424",
-    "km": "miȠ",
-    "ph": "min",
-    "note": "Younger aunt",
+    "en": "miȠ",
+    "km": "Younger aunt",
+    "note": "",
     "e": "មីងមកលេងផ្ទ?",
     "f": "meing mok leng pht?",
     "g": "Aunty come to visit?",
@@ -10600,11 +9752,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "425",
-    "en": "425",
-    "km": "qom bros",
-    "ph": "ôm pro",
-    "note": "Older uncle",
+    "en": "qom bros",
+    "km": "Older uncle",
+    "note": "",
     "e": "អ៊ុំប្រុសមានឡា?",
     "f": "oom bros meanla?",
     "g": "Uncle, do you have a car?",
@@ -10625,11 +9775,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "426",
-    "en": "426",
-    "km": "pou",
-    "ph": "pou",
-    "note": "Younger uncle",
+    "en": "pou",
+    "km": "Younger uncle",
+    "note": "",
     "e": "ពូបើកបរយន្តហោ?",
     "f": "pou baeukbrynt hao?",
     "g": "Uncle drives a motorcycle?",
@@ -10650,11 +9798,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "427",
-    "en": "427",
-    "km": "ប្អូនស្រី (p oun srey)",
-    "ph": "",
-    "note": "Younger sister",
+    "en": "ប្អូនស្រី (p oun srey)",
+    "km": "Younger sister",
+    "note": "",
     "e": "ប្អូនស្រីរៀនភាសាខ្មែ?",
     "f": "boun srei rien phasa khmae?",
     "g": "Are you learning Khmer?",
@@ -10675,11 +9821,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "428",
-    "en": "428",
-    "km": "ប្អូនប្រុស (p oun bros)",
-    "ph": "p-oun pro",
-    "note": "Younger brother",
+    "en": "ប្អូនប្រុស (p oun bros)",
+    "km": "Younger brother",
+    "note": "",
     "e": "ប្អូនប្រុសលេងល្បែ?",
     "f": "boun bros leng lbae?",
     "g": "Are you kidding me?",
@@ -10700,11 +9844,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "429",
-    "en": "429",
-    "km": "យក (thaɘ roɘk saa  - meel thaɘ)",
-    "ph": "taï rék saa",
-    "note": "To take care of",
+    "en": "យក (thaɘ roɘk saa  - meel thaɘ)",
+    "km": "To take care of",
+    "note": "",
     "e": "សូមថែរក្សាសុខភាពផង។",
     "f": "soum thaer ksa sokh phap phng.",
     "g": "Please take care of your health.",
@@ -10725,11 +9867,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "430",
-    "en": "430",
-    "km": "កូនប្រុស (kon bros)",
-    "ph": "kôn prô",
-    "note": "Son",
+    "en": "កូនប្រុស (kon bros)",
+    "km": "Son",
+    "note": "",
     "e": "គាត់មានកូនប្រុសពីរនាក?",
     "f": "koat mean koun bros pi nak?",
     "g": "He has two sons?",
@@ -10750,11 +9890,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "431",
-    "en": "431",
-    "km": "កូនស្រី (kon srey)",
-    "ph": "",
-    "note": "Daughter",
+    "en": "កូនស្រី (kon srey)",
+    "km": "Daughter",
+    "note": "",
     "e": "កូនស្រីស្លៀកពាក់ស្អា?",
     "f": "koun srei sliek peaksa?",
     "g": "Is the daughter dressed nicely?",
@@ -10775,11 +9913,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "432",
-    "en": "432",
-    "km": "qayouk",
-    "ph": "ayou (k)",
-    "note": "Age",
+    "en": "qayouk",
+    "km": "Age",
+    "note": "",
     "e": "អាយុច្រើនណាស?",
     "f": "ayo chreun nas?",
     "g": "How old are you?",
@@ -10800,11 +9936,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "433",
-    "en": "433",
-    "km": "គ្រួសារ (kruɘsaa)",
-    "ph": "",
-    "note": "Family",
+    "en": "គ្រួសារ (kruɘsaa)",
+    "km": "Family",
+    "note": "",
     "e": "ខ្ញុំស្រឡាញ់គ្រួសា?",
     "f": "khnhomsrlanh kruosa?",
     "g": "I love my family?",
@@ -10825,11 +9959,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "434",
-    "en": "434",
-    "km": "មុនបង្អស់ (muɘy phlaɘt    [muɘy phlaɘt  comes sometimes with  sɨn  meaning  first])",
-    "ph": "",
-    "note": "A moment - a little while",
+    "en": "មុនបង្អស់ (muɘy phlaɘt    [muɘy phlaɘt  comes sometimes with  sɨn  meaning  first])",
+    "km": "A moment - a little while",
+    "note": "",
     "e": "ចាំមួយភ្លែតសិន។",
     "f": "chaom muoy phlaet sen.",
     "g": "Wait a moment.",
@@ -10850,11 +9982,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "435",
-    "en": "435",
-    "km": "bong phoun cii duɘn muɘy បងប្អូនជីដូនមួយ",
-    "ph": "Bòng p ōun chí dōn mūoy",
-    "note": "Cousin <in general>",
+    "en": "bong phoun cii duɘn muɘy បងប្អូនជីដូនមួយ",
+    "km": "Cousin <in general>",
+    "note": "",
     "e": "គាត់គឺជាបងប្អូនជីដូនមួយខ្ញុ?",
     "f": "koat keu chea bng boun chei doun muoy khnho?",
     "g": "Is he my cousin?",
@@ -10875,11 +10005,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "436",
-    "en": "436",
-    "km": "Bòng p ōun prōh chí dōn mūoy  បងប្អូនប្រុសជីដូនមួយ",
-    "ph": "",
-    "note": "Male cousin",
+    "en": "Bòng p ōun prōh chí dōn mūoy  បងប្អូនប្រុសជីដូនមួយ",
+    "km": "Male cousin",
+    "note": "",
     "e": "គាត់គឺជាបងប្អូនប្រុសជីដូនមួយរបស់ខ្ញុំ។",
     "f": "koat keu chea bng boun bros chei doun muoy ro-boh khnhom.",
     "g": "He is my cousin.",
@@ -10900,11 +10028,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "437",
-    "en": "437",
-    "km": "Bòng p ōun srəy chí dōn mūoy   បងប្អូនស្រីជីដូនមួយ",
-    "ph": "",
-    "note": "Female cousin",
+    "en": "Bòng p ōun srəy chí dōn mūoy   បងប្អូនស្រីជីដូនមួយ",
+    "km": "Female cousin",
+    "note": "",
     "e": "ខ្ញុំទៅជួបបងប្អូនស្រីជីដូនមួយមួយភ្លែតសិន។",
     "f": "khnhom tov chuob bng boun srei chei doun muoy muoy phlaet sen.",
     "g": "I'm going to see my cousin for a moment.",
@@ -10925,11 +10051,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "438",
-    "en": "438",
-    "km": "Bòng chí dōn mūoy  [បងជីដូនមួយ]",
-    "ph": "Bòng chí dōn mūoy",
-    "note": "Older male cousin",
+    "en": "Bòng chí dōn mūoy  [បងជីដូនមួយ]",
+    "km": "Older male cousin",
+    "note": "",
     "e": "ខ្ញុំសួរបងជីដូនមួ?",
     "f": "khnhom suor bng chei doun muo?",
     "g": "I asked my grandmother?",
@@ -10950,11 +10074,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "439",
-    "en": "439",
-    "km": "bòun-pròuh cie-dòun-mouy  ប្អូនប្រុសជីដូនមួយ",
-    "ph": "P ōun pro chí dōn mūoy",
-    "note": "Younger male cousin",
+    "en": "bòun-pròuh cie-dòun-mouy  ប្អូនប្រុសជីដូនមួយ",
+    "km": "Younger male cousin",
+    "note": "",
     "e": "ប្អូនប្រុសជីដូនមួយរបស់ខ្ញុំរៀនសូត្រនៅសាលារៀនបឋម។?",
     "f": "boun bros chei doun muoy ro-boh khnhom rien soutr novsala rien bthm?",
     "g": "My cousin is studying in primary school.?",
@@ -10975,11 +10097,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "440",
-    "en": "440",
-    "km": "k-muoy - kmūəy - ក្មួយ",
-    "ph": "",
-    "note": "Niece or nephew",
+    "en": "k-muoy - kmūəy - ក្មួយ",
+    "km": "Niece or nephew",
+    "note": "",
     "e": "គាត់ស្រឡាញ់ក្មួ?",
     "f": "koatsrlanh kmuo?",
     "g": "Does he love you?",
@@ -11000,11 +10120,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "441",
-    "en": "441",
-    "km": "រៀបការ (riebkaa)",
-    "ph": "ripkaa",
-    "note": "To be married",
+    "en": "រៀបការ (riebkaa)",
+    "km": "To be married",
+    "note": "",
     "e": "ខ្ញុំមិនទាន់រៀបការទេ។?",
     "f": "khnhom mintan rieb ka te?",
     "g": "I'm not married yet.",
@@ -11025,11 +10143,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "442",
-    "en": "442",
-    "km": "men thoan -   min thoan",
-    "ph": "",
-    "note": "Not yet",
+    "en": "men thoan -   min thoan",
+    "km": "Not yet",
+    "note": "",
     "e": "ខ្ញុំមិនទាន់រៀបការទេ។ មិនទាន់រួចរាល់ទ?",
     "f": "khnhom mintan rieb ka te mintan ruochralt?",
     "g": "I'm not married yet. Not ready yet?",
@@ -11050,11 +10166,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "443",
-    "en": "443",
-    "km": "Bòng p ōun chí dōn pī បងប្អូនជីដូនពីរ",
-    "ph": "",
-    "note": "Second cousin - Distant cousin",
+    "en": "Bòng p ōun chí dōn pī បងប្អូនជីដូនពីរ",
+    "km": "Second cousin - Distant cousin",
+    "note": "Chí dōn = grandmother \n\nPēnh věy = adult",
     "e": "គាត់មិនទាន់ជាបុរសពេញវ័យទេ។?",
     "f": "koat mintan chea bors penhvy te?",
     "g": "He's not a grown man yet.",
@@ -11075,11 +10189,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "444",
-    "en": "444",
-    "km": "look taa",
-    "ph": "",
-    "note": "Grandfather",
+    "en": "look taa",
+    "km": "Grandfather",
+    "note": "",
     "e": "លោកតាអានកាសែ?",
     "f": "laoktaanka sae?",
     "g": "Grandpa read the newspaper?",
@@ -11100,11 +10212,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "445",
-    "en": "445",
-    "km": "look yaey [formel] - yaey",
-    "ph": "look yey",
-    "note": "Grandmother",
+    "en": "look yaey [formel] - yaey",
+    "km": "Grandmother",
+    "note": "",
     "e": "លោកតាអានកាសែ?",
     "f": "laoktaanka sae?",
     "g": "Grandpa read the newspaper?",
@@ -11125,11 +10235,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "446",
-    "en": "446",
-    "km": "ba ma - Ovpuk m’day  [ឪពុកម្តាយ]",
-    "ph": "pa ma - Ŏwpouk m’dāy",
-    "note": "Parents",
+    "en": "ba ma - Ovpuk m’day  [ឪពុកម្តាយ]",
+    "km": "Parents",
+    "note": "",
     "e": "នេះគឺជាឪពុកម្តាយខ្ញុ?",
     "f": "nih keu chea pok mtay khnho?",
     "g": "Are these my parents?",
@@ -11150,11 +10258,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "447",
-    "en": "447",
-    "km": "daɘm bɘy",
-    "ph": "",
-    "note": "In order to",
+    "en": "daɘm bɘy",
+    "km": "In order to",
+    "note": "",
     "e": "គាត់ធ្វើការច្រើន ដើម្បីជួយឪពុកម្តាយ។",
     "f": "koat thveu ka chreun daeu mbei chuoy pok mtay.",
     "g": "He works a lot to help his parents.",
@@ -11175,11 +10281,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "448",
-    "en": "448",
-    "km": "Sliek Peak  [ស្លៀកពាក់]",
-    "ph": "",
-    "note": "To get dressed",
+    "en": "Sliek Peak  [ស្លៀកពាក់]",
+    "km": "To get dressed",
+    "note": "aôy lʉən = quickl",
     "e": "ខ្ញុំត្រូវស្លៀកពាក់ឲ្យលឿន។",
     "f": "khnhom trov sliek peak oy leuan.",
     "g": "I need to get dressed quickly.",
@@ -11200,11 +10304,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "449",
-    "en": "449",
-    "km": "aôy lʉən",
-    "ph": "",
-    "note": "Quickly",
+    "en": "aôy lʉən",
+    "km": "Quickly",
+    "note": "",
     "e": "ដើរឱ្យលឿនបន្តិចមក។",
     "f": "daeury leuanb ntech mok.",
     "g": "Walk a little faster.",
@@ -11225,11 +10327,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "450",
-    "en": "450",
-    "km": "kraouk pii keegn",
-    "ph": "",
-    "note": "To get up",
+    "en": "kraouk pii keegn",
+    "km": "To get up",
+    "note": "",
     "e": "ខ្ញុំក្រោកពីគេងម៉ោង?",
     "f": "khnhom kraok pei keng maong?",
     "g": "What time do I wake up?",
@@ -11250,11 +10350,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "451",
-    "en": "451",
-    "km": "គ្រែ (pniak bike)",
-    "ph": "",
-    "note": "To wake up <without getting out of bed>",
+    "en": "គ្រែ (pniak bike)",
+    "km": "To wake up <without getting out of bed>",
+    "note": "",
     "e": "ខ្ញុំភ្ញាក់ពីគេងហើ?",
     "f": "khnhom phnhak pei keng haeu?",
     "g": "I woke up, huh?",
@@ -11275,11 +10373,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "452",
-    "en": "452",
-    "km": "roumpheab រំភើប",
-    "ph": "",
-    "note": "To be excited",
+    "en": "roumpheab រំភើប",
+    "km": "To be excited",
+    "note": "",
     "e": "ខ្ញុំរំភើបណាស?",
     "f": "khnhom rom phaeub nas?",
     "g": "Why am I excited?",
@@ -11300,11 +10396,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "453",
-    "en": "453",
-    "km": "mɨn sruɘl",
-    "ph": "",
-    "note": "Uncomfortable",
+    "en": "mɨn sruɘl",
+    "km": "Uncomfortable",
+    "note": "Aa-rôm អារម្មណ៍In = Feeling, emotion or mood",
     "e": "កៅអីនេះមិនស្រួលទេ។?",
     "f": "kau e nih min sruol te?",
     "g": "Is this chair uncomfortable?",
@@ -11325,11 +10419,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "454",
-    "en": "454",
-    "km": "qarôm  [អារម្មណ៍]",
-    "ph": "arôm",
-    "note": "Feeling - Emotion - Mood",
+    "en": "qarôm  [អារម្មណ៍]",
+    "km": "Feeling - Emotion - Mood",
+    "note": "",
     "e": "ខ្ញុំមានអារម្មណ៍ល្អណាស់។?",
     "f": "khnhom meanarmmn lo-or nah?",
     "g": "I feel very good.?",
@@ -11350,11 +10442,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "455",
-    "en": "455",
-    "km": "khlaɘ ciɘ  [ក្លាយជា]",
-    "ph": "",
-    "note": "To become",
+    "en": "khlaɘ ciɘ  [ក្លាយជា]",
+    "km": "To become",
+    "note": "",
     "e": "គាត់បានក្លាយជាមិត្តភក្តិរបស់ខ្ញុំ។",
     "f": "koat ban klay cheame ttph kterbs khnhom.",
     "g": "He became my friend.",
@@ -11375,11 +10465,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "456",
-    "en": "456",
-    "km": "Khlaé tǒu  [ក្លាយទៅ] is a directional verbal phrase used to describe a transition or a shift from one state to another",
-    "ph": "",
-    "note": "To turn into - to transform into - to go on - to become",
+    "en": "Khlaé tǒu  [ក្លាយទៅ] is a directional verbal phrase used to describe a transition or a shift from one state to another",
+    "km": "To turn into - to transform into - to go on - to become",
+    "note": "Khlaé [ក្លាយ] = To transform or to change \n\nTǒu [ទៅ] = To go away from the current state",
     "e": "ទឹកក្លាយទៅជាទឹកកក។",
     "f": "toek klay tov chea toekkk.",
     "g": "Water becomes ice.",
@@ -11400,11 +10488,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "457",
-    "en": "457",
-    "km": "qah",
-    "ph": "ah  (អស់)",
-    "note": "Without",
+    "en": "qah",
+    "km": "Without",
+    "note": "",
     "e": "អស់កម្លាំង",
     "f": "sk mlaomng",
     "g": "Tired",
@@ -11425,11 +10511,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "458",
-    "en": "458",
-    "km": "parik yaa kah - boriyakah  [បរិយាកាស]",
-    "ph": "",
-    "note": "Atmosphere - ambiance",
+    "en": "parik yaa kah - boriyakah  [បរិយាកាស]",
+    "km": "Atmosphere - ambiance",
+    "note": "Bori- [បរិ]: Around, Environnant \n\nyakah [យាកាស]: Espace, air, sky",
     "e": "បរិយាកាសនៅទីនេះល្អណាស់។?",
     "f": "breya kas nov ti-nih lo-or nah?",
     "g": "The atmosphere here is very good.?",
@@ -11450,11 +10534,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "459",
-    "en": "459",
-    "km": "Boristan  [បរិស្ថាន]  - pak rik than.",
-    "ph": "",
-    "note": "Environment <in a broad ecological and geographical sense >",
+    "en": "Boristan  [បរិស្ថាន]  - pak rik than.",
+    "km": "Environment <in a broad ecological and geographical sense >",
+    "note": "Bori- [បរិ]: Around, Surrounding \n\nStan [ស្ថាន]: Place or Situation or Status",
     "e": "គាត់ធ្វើការនៅក្រសួងបរិស្ថាន។",
     "f": "koat thveu ka novkr suongbre sthan.",
     "g": "He works at the Ministry of Environment.",
@@ -11475,11 +10557,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "460",
-    "en": "460",
-    "km": "bon tor  [បន្ត]",
-    "ph": "",
-    "note": "To continue - to proceed - to carry on",
+    "en": "bon tor  [បន្ត]",
+    "km": "To continue - to proceed - to carry on",
+    "note": "",
     "e": "យើងត្រូវបន្តដំណើរ។",
     "f": "yeung trovbnt dom naeur.",
     "g": "We must continue our journey.",
@@ -11500,11 +10580,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "461",
-    "en": "461",
-    "km": "saka ma pheap  [សកម្មភាព]",
-    "ph": "",
-    "note": "Activity",
+    "en": "saka ma pheap  [សកម្មភាព]",
+    "km": "Activity",
+    "note": "",
     "e": "សកម្មភាពថ្ងៃនេះ",
     "f": "skmm phap thngai-nih",
     "g": "Today's activities",
@@ -11525,11 +10603,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "462",
-    "en": "462",
-    "km": "kru pét  [គ្រូពេទ្យ]",
-    "ph": "kroup pét",
-    "note": "Doctor - Physician - Medical professional",
+    "en": "kru pét  [គ្រូពេទ្យ]",
+    "km": "Doctor - Physician - Medical professional",
+    "note": "chuobជួប= to meet, to see",
     "e": "អូយ ខ្ញុំត្រូវទៅជួបគ្រូពេទ្យ។ ជួប!",
     "f": "ouy khnhom trov tov chuob kroupety chuob!",
     "g": "Oh, I have to go see the doctor. See you!",
@@ -11550,11 +10626,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "463",
-    "en": "463",
-    "km": "cheap pek ses  [ជាពិសេស]",
-    "ph": "tchiap peu-k- sé (s)",
-    "note": "Especially - particularly",
+    "en": "cheap pek ses  [ជាពិសេស]",
+    "km": "Especially - particularly",
+    "note": "",
     "e": "ខ្ញុំចូលចិត្តផ្លែឈើ ជាពិសេសស្វាយ។",
     "f": "khnhom chol-chett phlae-chheu cheape ses svay.",
     "g": "I like fruits, especially mangoes.",
@@ -11575,11 +10649,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "464",
-    "en": "464",
-    "km": "a ka sa thiet  [អាកាសធាតុ]",
-    "ph": "",
-    "note": "Weather",
+    "en": "a ka sa thiet  [អាកាសធាតុ]",
+    "km": "Weather",
+    "note": "",
     "e": "ខ្ញុំចូលចិត្តអាកាសធាតុត្រជាក់។",
     "f": "khnhom chol-chetta kas thatotr cheak.",
     "g": "I like cold weather.",
@@ -11600,11 +10672,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "465",
-    "en": "465",
-    "km": "a sray leu  [អាស្រ័យលើ]",
-    "ph": "a sray leu",
-    "note": "To depend on - based on",
+    "en": "a sray leu  [អាស្រ័យលើ]",
+    "km": "To depend on - based on",
+    "note": "",
     "e": "អាស្រ័យលើអាកាសធាតុ។",
     "f": "a sry laeua kas thato.",
     "g": "Depending on the weather.",
@@ -11625,11 +10695,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "466",
-    "en": "466",
-    "km": "tum hum  [ទំហំ]",
-    "ph": "",
-    "note": "Size - volume - dimension",
+    "en": "tum hum  [ទំហំ]",
+    "km": "Size - volume - dimension",
+    "note": "",
     "e": "ខ្ញុំចង់បានទំហំធំ។",
     "f": "khnhom châng ban tom hom thom.",
     "g": "I want a large size.",
@@ -11650,11 +10718,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "467",
-    "en": "467",
-    "km": "sros  [ស្រស់]",
-    "ph": "",
-    "note": "Fresh - bright - radiant",
+    "en": "sros  [ស្រស់]",
+    "km": "Fresh - bright - radiant",
+    "note": "",
     "e": "ផ្លែឈើនេះស្រស់ណាស់។?",
     "f": "phlae-chheu nihsrs nah?",
     "g": "Is this fruit very fresh?",
@@ -11675,11 +10741,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "468",
-    "en": "468",
-    "km": "Tho mo cheat  [ធម្មជាតិ]",
-    "ph": "thô ma tchiet",
-    "note": "Nature - natural",
+    "en": "Tho mo cheat  [ធម្មជាតិ]",
+    "km": "Nature - natural",
+    "note": "",
     "e": "ខ្ញុំចូលចិត្តធម្មជាតិ។",
     "f": "khnhom chol-chettthmm cheate.",
     "g": "I like nature.",
@@ -11700,11 +10764,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "469",
-    "en": "469",
-    "km": "Domlay  [តម្លៃ]",
-    "ph": "",
-    "note": "Price - value - cost",
+    "en": "Domlay  [តម្លៃ]",
+    "km": "Price - value - cost",
+    "note": "",
     "e": "តម្លៃប៉ុណ្ណា?",
     "f": "domlaybo nna?",
     "g": "How much does it cost?",
@@ -11725,11 +10787,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "470",
-    "en": "470",
-    "km": "domrey",
-    "ph": "",
-    "note": "Elephant",
+    "en": "domrey",
+    "km": "Elephant",
+    "note": "",
     "e": "ខ្ញុំចង់ជិះដំរ?",
     "f": "khnhom châng cheah domr?",
     "g": "I want to ride a bike?",
@@ -11750,11 +10810,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "471",
-    "en": "471",
-    "km": "rouk kha cheat  [រុក្ខជាតិ]",
-    "ph": "",
-    "note": "Plant - vegetation - flora",
+    "en": "rouk kha cheat  [រុក្ខជាតិ]",
+    "km": "Plant - vegetation - flora",
+    "note": "",
     "e": "រុក្ខជាតិធម្មជាតិ",
     "f": "ro kkh chea tethmm cheate",
     "g": "Natural plants",
@@ -11775,11 +10833,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "472",
-    "en": "472",
-    "km": "Daem chheu  [ដើមឈើ]",
-    "ph": "",
-    "note": "Tree",
+    "en": "Daem chheu  [ដើមឈើ]",
+    "km": "Tree",
+    "note": "",
     "e": "ដើមឈើធម្មជាតិ",
     "f": "daeum chhaeuthmm cheate",
     "g": "Natural tree",
@@ -11800,11 +10856,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "473",
-    "en": "473",
-    "km": "cham kar  [ចំការ]",
-    "ph": "tcham ka",
-    "note": "Plantation - farm <all plantation except rice culture>",
+    "en": "cham kar  [ចំការ]",
+    "km": "Plantation - farm <all plantation except rice culture>",
+    "note": "",
     "e": "ចំការធម្មជាតិ",
     "f": "chom kathmm cheate",
     "g": "Natural plantation",
@@ -11825,11 +10879,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "474",
-    "en": "474",
-    "km": "daem  [ដើម].",
-    "ph": "",
-    "note": "Classifier for trunk - tree - stem.",
+    "en": "daem  [ដើម].",
+    "km": "Classifier for trunk - tree - stem.",
+    "note": "daem is an extremely versatile classifier for objects that are long cylindrical rigid or anything that possesses a trunk or stem : \n\n1. Plants [Trees and Stem-based Plants] \n\n2. Long and Thin Objects [Office & Writing] Pencil Pen Joss stick - Incense stick \n\n3. Cylindrical Consumer Goods Cigarette Candle \n4. Musical Instruments [Wind or Long Instruments] Daem-khloy [ដើមខ្លុយ]: Flute",
     "e": "ខ្ញុំទិញស្វាយ។",
     "f": "khnhom tinh svay.",
     "g": "I bought mangoes.",
@@ -11850,11 +10902,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "475",
-    "en": "475",
-    "km": "Trâ baek  [ត្របែក]",
-    "ph": "trô baek",
-    "note": "Guava",
+    "en": "Trâ baek  [ត្របែក]",
+    "km": "Guava",
+    "note": "",
     "e": "ខ្ញុំចូលចិត្តញ៉ាំត្របែ?",
     "f": "khnhom chol-chett nhaomtr bae?",
     "g": "I like to eat beans?",
@@ -11875,11 +10925,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "476",
-    "en": "476",
-    "km": "ka rem  [ការ៉េម]",
-    "ph": "ka rèm",
-    "note": "Ice cream",
+    "en": "ka rem  [ការ៉េម]",
+    "km": "Ice cream",
+    "note": "",
     "e": "ការ៉េមស្វាយស្រស់ ការ៉េមធម្មជាតិ",
     "f": "kaem svaysrs kae mthmm cheate",
     "g": "Fresh mango ice cream, natural ice cream",
@@ -11900,11 +10948,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "477",
-    "en": "477",
-    "km": "domnab",
-    "ph": "",
-    "note": "Jam",
+    "en": "domnab",
+    "km": "Jam",
+    "note": "",
     "e": "ខ្ញុំញ៉ាំនំបុ័ងជាមួយដំណាប?",
     "f": "khnhom nhaom nom bong chea muoy dom nab?",
     "g": "I eat bread with the house?",
@@ -11925,11 +10971,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "478",
-    "en": "478",
-    "km": "Teuk krolok  [ទឹកក្រឡុក]",
-    "ph": "teuk krô lok",
-    "note": "Smoothie",
+    "en": "Teuk krolok  [ទឹកក្រឡុក]",
+    "km": "Smoothie",
+    "note": "",
     "e": "ខ្ញុំចង់បានទឹកក្រឡុកត្របែក។",
     "f": "khnhom châng ban toekkr loktr baek.",
     "g": "I want a grapefruit smoothie.",
@@ -11950,11 +10994,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "479",
-    "en": "479",
-    "km": "Krolok  [ក្រឡុក]",
-    "ph": "krôlok",
-    "note": "To shake - to mix - to stir",
+    "en": "Krolok  [ក្រឡុក]",
+    "km": "To shake - to mix - to stir",
+    "note": "dakដាក់= to put,  to add, to place",
     "e": "សកម្មភាពក្រឡុក",
     "f": "skmm phapkr lok",
     "g": "Cocktail activity",
@@ -11975,11 +11017,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "480",
-    "en": "480",
-    "km": "dak  [ដាក់]",
-    "ph": "",
-    "note": "To put - to add - to place",
+    "en": "dak  [ដាក់]",
+    "km": "To put - to add - to place",
+    "note": "",
     "e": "ដាក់ទឹកកក",
     "f": "dak toekkk",
     "g": "Put ice",
@@ -12000,11 +11040,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "481",
-    "en": "481",
-    "km": "ke bae  [ក្បែរ]  Object+ke-bae+place",
-    "ph": "",
-    "note": "Next to - beside",
+    "en": "ke bae  [ក្បែរ]  Object+ke-bae+place",
+    "km": "Next to - beside",
+    "note": "",
     "e": "ក្បែរដើមឈើ",
     "f": "kbaer daeum chhaeu",
     "g": "Near the tree",
@@ -12025,11 +11063,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "482",
-    "en": "482",
-    "km": "kom dav  [កំដៅ]",
-    "ph": "",
-    "note": "Heat - to heat",
+    "en": "kom dav  [កំដៅ]",
+    "km": "Heat - to heat",
+    "note": "",
     "e": "តើអ្នកអាចកំដៅសាច់គោនេះបានទេ?",
     "f": "tae neak ach kom dau sach kao nih ban te?",
     "g": "Can you heat this beef?",
@@ -12050,11 +11086,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "483",
-    "en": "483",
-    "km": "Phaen dey  [ផែនដី]",
-    "ph": "pèn deï",
-    "note": "Earth",
+    "en": "Phaen dey  [ផែនដី]",
+    "km": "Earth",
+    "note": "",
     "e": "ផែនដីនេះធំណាស់។?",
     "f": "phaen dei nih thom nah?",
     "g": "Is the earth very big?",
@@ -12075,11 +11109,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "484",
-    "en": "484",
-    "km": "kar loeung ការឡើង - kaa laɘȠ.",
-    "ph": "ka  leugn",
-    "note": "To increase - an increase",
+    "en": "kar loeung ការឡើង - kaa laɘȠ.",
+    "km": "To increase - an increase",
+    "note": "To decrease = Kar Kayការកាត់",
     "e": "តម្លៃ ការឡើង។",
     "f": "domlay ka laeung.",
     "g": "Price, rise.",
@@ -12100,11 +11132,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "485",
-    "en": "485",
-    "km": "kar kay  [ការកាត់] - kat bontoy.",
-    "ph": "kaa kay - kat bontoy",
-    "note": "To decrease - to cut - down - the cut - the decrease - to reduce",
+    "en": "kar kay  [ការកាត់] - kat bontoy.",
+    "km": "To decrease - to cut - down - the cut - the decrease - to reduce",
+    "note": "To increase = kar loeungការឡើង(Phonetics: [ka [r ] leugn])",
     "e": "ការកាត់ស្ករ",
     "f": "kakat skr",
     "g": "Sugar cutting",
@@ -12125,11 +11155,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "486",
-    "en": "486",
-    "km": "bam phlan  [បំផ្លាញ]",
-    "ph": "bôm phlan",
-    "note": "To destroy - to ruin - to damage - to waste",
+    "en": "bam phlan  [បំផ្លាញ]",
+    "km": "To destroy - to ruin - to damage - to waste",
+    "note": "",
     "e": "បំផ្លាញដើមឈើ",
     "f": "bom phlanh daeum chhaeu",
     "g": "Destroy trees",
@@ -12150,11 +11178,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "487",
-    "en": "487",
-    "km": "teak teanh  [ទាក់ទាញ]",
-    "ph": "téak teanh",
-    "note": "To attract - to appeal to <physical marketing >",
+    "en": "teak teanh  [ទាក់ទាញ]",
+    "km": "To attract - to appeal to <physical marketing >",
+    "note": "Teak [ទាក់]: To catch, to trap or to connect (like a hook)\n\nTeanh [ទាញ]: To pull or to drag (like pulling a rope)",
     "e": "ទាក់ទាញភ្ញៀវ",
     "f": "tak tanh phnhiev",
     "g": "Attract guests",
@@ -12175,11 +11201,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "488",
-    "en": "488",
-    "km": "pniev teachsaacaa ciet",
-    "ph": "",
-    "note": "National tourist",
+    "en": "pniev teachsaacaa ciet",
+    "km": "National tourist",
+    "note": "",
     "e": "មានភ្ញៀវទេសចរជាតិច្រើ?",
     "f": "mean phnhiev te schr cheate chraeu?",
     "g": "Are there any domestic tourists?",
@@ -12200,11 +11224,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "489",
-    "en": "489",
-    "km": "pniev",
-    "ph": "pniew",
-    "note": "Tourist - guest",
+    "en": "pniev",
+    "km": "Tourist - guest",
+    "note": "",
     "e": "ភ្ញៀវមកដល់ហើ?",
     "f": "phnhiev mok dol haeu?",
     "g": "Are the guests arriving?",
@@ -12225,11 +11247,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "490",
-    "en": "490",
-    "km": "an to reak cheat  [អន្តរជាតិ]",
-    "ph": "an tara tchiet",
-    "note": "International",
+    "en": "an to reak cheat  [អន្តរជាតិ]",
+    "km": "International",
+    "note": "An-to [អន្តរ]: A prefix meaning between or among (equivalent to the English prefix inter- ) \n\nReak-cheat [ជាតិ]: This comes from the word \"Cheat\" which means Nation Race or Nationality \n\n\"An-to-reak-cheat\" literally means: Between nations",
     "e": "ពាណិជ្ជកម្មអន្តរជាតិ",
     "f": "pane chchkmm ntr cheate",
     "g": "International trade",
@@ -12250,11 +11270,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "491",
-    "en": "491",
-    "km": "masin thot roob  [ម៉ាស៊ីនថតរូប]",
-    "ph": "massin thôh-Rou (p)",
-    "note": "Camera",
+    "en": "masin thot roob  [ម៉ាស៊ីនថតរូប]",
+    "km": "Camera",
+    "note": "Thot [ថត]: This is the verb meaning to film, to photograph or to record \n\nRoob [រូប]: This means image, picture or photo.\nIt can also mean shape or figure \n\nMa-sin thot-roob literally means: The machine that records images",
     "e": "ម៉ាស៊ីនថតរូបនេះថ្ល?",
     "f": "ma sein tht roub nih thl?",
     "g": "How much does this camera cost?",
@@ -12275,11 +11293,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "492",
-    "en": "492",
-    "km": "leay លាប",
-    "ph": "ley",
-    "note": "To paint - to rub on - to apply <paint> - to coat Lotion <noun> or cream <noun>",
+    "en": "leay លាប",
+    "km": "To paint - to rub on - to apply <paint> - to coat Lotion <noun> or cream <noun>",
+    "note": "",
     "e": "លាបពណ៌",
     "f": "labpn",
     "g": "Paint",
@@ -12300,11 +11316,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "493",
-    "en": "493",
-    "km": "thnam  [ថ្នាំ]",
-    "ph": "",
-    "note": "Medicine",
+    "en": "thnam  [ថ្នាំ]",
+    "km": "Medicine",
+    "note": "",
     "e": "ញ៉ាំថ្នាំនេ?",
     "f": "nhaom thnaomne?",
     "g": "Take this medicine?",
@@ -12325,11 +11339,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "494",
-    "en": "494",
-    "km": "teak sa pheap  [ទេសភាព]",
-    "ph": "téy (k) sa Piip",
-    "note": "View",
+    "en": "teak sa pheap  [ទេសភាព]",
+    "km": "View",
+    "note": "",
     "e": "ទេសភាពស្រស់ស្អាត។",
     "f": "tes phapsrs sat.",
     "g": "Beautiful scenery.",
@@ -12350,11 +11362,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "495",
-    "en": "495",
-    "km": "Sang  [សាំង] :",
-    "ph": "",
-    "note": "Gasoline - petrol",
+    "en": "Sang  [សាំង] :",
+    "km": "Gasoline - petrol",
+    "note": "",
     "e": "ចាក់សាំងឡា?",
     "f": "chak saomngla?",
     "g": "Gasoline?",
@@ -12375,11 +11385,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "496",
-    "en": "496",
-    "km": "Masout  [ម៉ាស៊ូត] :",
-    "ph": "",
-    "note": "Diesel - gazole",
+    "en": "Masout  [ម៉ាស៊ូត] :",
+    "km": "Diesel - gazole",
+    "note": "",
     "e": "ឡាននេះប្រើម៉ាស៊ូ?",
     "f": "lan nih braeuma sou?",
     "g": "Does this car use diesel?",
@@ -12400,11 +11408,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "497",
-    "en": "497",
-    "km": "Kŏn-lâeŋ chàk săng កន្លែងចាក់សាំង - Kà-ràs săng ការ៉ាសសាំង - Sthă-nìy prèang ĭn-thŏn-nĕa ស្ថានីយប្រេងឥន្ធនៈ",
-    "ph": "",
-    "note": "Petrol station",
+    "en": "Kŏn-lâeŋ chàk săng កន្លែងចាក់សាំង - Kà-ràs săng ការ៉ាសសាំង - Sthă-nìy prèang ĭn-thŏn-nĕa ស្ថានីយប្រេងឥន្ធនៈ",
+    "km": "Petrol station",
+    "note": "Sthă-nìy (station) + prèang (oil) + ĭn-thŏn-nĕa (fuel)",
     "e": "ស្ថានីយប្រេងឥន្ធនៈនេះមានសេវាកម្មល្អ?",
     "f": "stha neiy breng nthna nih meanse veakmm lo-or?",
     "g": "Does this gas station have good service?",
@@ -12425,11 +11431,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "498",
-    "en": "498",
-    "km": "sâmbot  [សំបុត្រ]",
-    "ph": "sômbôt",
-    "note": "Ticket - certificate",
+    "en": "sâmbot  [សំបុត្រ]",
+    "km": "Ticket - certificate",
+    "note": "",
     "e": "សំបុត្រចូលមើល",
     "f": "sombotr choul meul",
     "g": "Entrance ticket",
@@ -12450,11 +11454,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "499",
-    "en": "499",
-    "km": "arom sabbay chett  [អារម្មណ៍សប្បាយចិត្ត]",
-    "ph": "",
-    "note": "To feel happy - to be jooyful - to be in a good mood",
+    "en": "arom sabbay chett  [អារម្មណ៍សប្បាយចិត្ត]",
+    "km": "To feel happy - to be jooyful - to be in a good mood",
+    "note": "Arom [អារម្មណ៍]:  means feeling, emotion or mood \n\nSabbay [សប្បាយ]:  means happy, fun or enjoyable \n\nChett [ចិត្ត]: means heart or mind.\n\nIn Khmer emotions are often linked to the \"chett Arom-sabbay-chett\" literally means: A feeling of a happy heart-mind",
     "e": "ទេសភាពនេះធ្វើឱ្យខ្ញុំអារម្មណ៍សប្បាយចិត្ត។",
     "f": "tes phap nih thveuy khnhomarmmns bbay chett.",
     "g": "This view makes me feel happy.",
@@ -12475,11 +11477,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "500",
-    "en": "500",
-    "km": "krae  [គ្រែ]",
-    "ph": "",
-    "note": "Bed",
+    "en": "krae  [គ្រែ]",
+    "km": "Bed",
+    "note": "",
     "e": "គេងលើគ្រែ",
     "f": "keng laeu krae",
     "g": "Sleep on the bed",
@@ -12500,11 +11500,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "501",
-    "en": "501",
-    "km": "añjung haey  [អញ្ចឹងហើយ]",
-    "ph": "",
-    "note": "That s why",
+    "en": "añjung haey  [អញ្ចឹងហើយ]",
+    "km": "That s why",
+    "note": "",
     "e": "មេឃក្ដៅណាស់ អញ្ចឹងហើយខ្ញុំត្រូវការទឹក។?",
     "f": "mekh kdau nah nhchoeng haey khnhom trov ka toek?",
     "g": "It's very hot, so I need water?",
@@ -12525,11 +11523,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "502",
-    "en": "502",
-    "km": "añjung អញ្ចឹង - doch chné ដូច្នេះ",
-    "ph": "andjoun dô (k) tchné",
-    "note": "Therefore - so",
+    "en": "añjung អញ្ចឹង - doch chné ដូច្នេះ",
+    "km": "Therefore - so",
+    "note": "",
     "e": "គាត់មិនស្រួលខ្លួន ដូច្នេះគាត់សម្រាកនៅផ្ទះ។",
     "f": "koat min sruol khluon dou chneah koats mrak nov phtah.",
     "g": "He wasn't feeling well, so he was resting at home.",
@@ -12550,11 +11546,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "503",
-    "en": "503",
-    "km": "sab thgnay nih",
-    "ph": "",
-    "note": "These days - nowadays",
+    "en": "sab thgnay nih",
+    "km": "These days - nowadays",
+    "note": "",
     "e": "សព្វថ្ងៃនេះ ខ្ញុំរវល់ណាស?",
     "f": "spv thngai-nih khnhomrvl nas?",
     "g": "What am I busy with today?",
@@ -12575,11 +11569,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "504",
-    "en": "504",
-    "km": "pét thmen  [ពេទ្យធ្មេញ].",
-    "ph": "pé (t) thmèn",
-    "note": "Dentist",
+    "en": "pét thmen  [ពេទ្យធ្មេញ].",
+    "km": "Dentist",
+    "note": "pét = doctor \n\nThmen [ធ្មេញ]=Tooth",
     "e": "ខ្ញុំទៅជួបពេទ្យធ្មេញ។",
     "f": "khnhom tov chuobpety thmenh.",
     "g": "I'm going to see the dentist.",
@@ -12600,11 +11592,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "505",
-    "en": "505",
-    "km": "pen chett  [ពេញចិត្ត]",
-    "ph": "",
-    "note": "To be satisfied",
+    "en": "pen chett  [ពេញចិត្ត]",
+    "km": "To be satisfied",
+    "note": "Pen [ពេញ]: Full - Complete \n\nChett [ចិត្ត]: heart,  Mind. \n\nPen-chett means literally \"full heart\" (To be satisfied)\n\n nuvនូវ is a grammatical particle in Khmer. In English it doesn t have a single direct translation but it functions like a connector or a preposition. Example:  \"Khnum penh-chett nuv kar-tveu-ka (I am satisfied with my work)",
     "e": "ភ្ញៀវពេញចិត្តណាស់។?",
     "f": "phnhiev penh chett nah?",
     "g": "Are the guests very satisfied?",
@@ -12625,11 +11615,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "506",
-    "en": "506",
-    "km": "kar pen chett  [ការពេញចិត្ត]",
-    "ph": "",
-    "note": "Satisfaction",
+    "en": "kar pen chett  [ការពេញចិត្ត]",
+    "km": "Satisfaction",
+    "note": "",
     "e": "ការពេញចិត្តរបស់ភ្ញៀវ។",
     "f": "ka penh che ttrbs phnhiev.",
     "g": "Guest satisfaction.",
@@ -12650,11 +11638,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "507",
-    "en": "507",
-    "km": "sthi ti",
-    "ph": "",
-    "note": "Statistics - data",
+    "en": "sthi ti",
+    "km": "Statistics - data",
+    "note": "",
     "e": "ខ្ញុំធ្វើការលើស្ថិតិ។?",
     "f": "khnhom thveu ka laeu sthete?",
     "g": "I work on statistics.?",
@@ -12675,11 +11661,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "508",
-    "en": "508",
-    "km": "prak kae  [ប្រាក់ខែ]",
-    "ph": "prô (k) kéi",
-    "note": "Salary",
+    "en": "prak kae  [ប្រាក់ខែ]",
+    "km": "Salary",
+    "note": "Prak [ប្រាក់]:  means money or cash.  Historically it also refers to the silver metal. \n\nIn Khmer almost every word related to finance or payments starts with \"Prak\". \n\nExample: prak Kae [ខែ]  means salary (monthly salary)",
     "e": "ខ្ញុំចង់បានប្រាក់ខែការឡើង។",
     "f": "khnhom châng ban brak khae ka laeung.",
     "g": "I want a salary increase.",
@@ -12700,11 +11684,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "509",
-    "en": "509",
-    "km": "chenh chem  ចិញ្ចឹម.",
-    "ph": "tchègne tchèm",
-    "note": "To feed - raise - provide for (for example, raising children or supporting one's family).\nTo raise animals (livestock breeding) - to support",
+    "en": "chenh chem  ចិញ្ចឹម.",
+    "km": "To feed - raise - provide for (for example, raising children or supporting one's family).\nTo raise animals (livestock breeding) - to support",
+    "note": "kom-trooគាំទ្រ= to support a project, a person, a team, or an idea.",
     "e": "ខ្ញុំចិញ្ចឹមគ្រួសារ។?",
     "f": "khnhom che nhchoem kruo sar?",
     "g": "I support a family.?",
@@ -12725,11 +11707,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "510",
-    "en": "510",
-    "km": "loum hae  [លំហែ]",
-    "ph": "loum haï",
-    "note": "To relax",
+    "en": "loum hae  [លំហែ]",
+    "km": "To relax",
+    "note": "",
     "e": "ខ្ញុំទៅលំហែ។",
     "f": "khnhom tov lom hae.",
     "g": "I'm going for a walk.",
@@ -12750,11 +11730,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "511",
-    "en": "511",
-    "km": "ka bob  [កាបូប]",
-    "ph": "",
-    "note": "Handbag",
+    "en": "ka bob  [កាបូប]",
+    "km": "Handbag",
+    "note": "",
     "e": "កាបូបលុយ",
     "f": "ka boub loy",
     "g": "Wallet",
@@ -12775,11 +11753,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "512",
-    "en": "512",
-    "km": "anu savary  [អនុស្សាវរីយ៍]",
-    "ph": "ah-nouh sawary",
-    "note": "Souvenir - experience - memory",
+    "en": "anu savary  [អនុស្សាវរីយ៍]",
+    "km": "Souvenir - experience - memory",
+    "note": "",
     "e": "នេះជាអនុស្សាវរីយ៍ល្អ។?",
     "f": "nih cheano ssav reiy lo-or?",
     "g": "Is this a good memory?",
@@ -12800,11 +11776,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "513",
-    "en": "513",
-    "km": "kom san  [កម្សាន្ត]",
-    "ph": "",
-    "note": "To entertain - to enjoy",
+    "en": "kom san  [កម្សាន្ត]",
+    "km": "To entertain - to enjoy",
+    "note": "",
     "e": "ខ្ញុំទៅកម្សាន្ត។",
     "f": "khnhom tovk msant.",
     "g": "I'm going on a trip.",
@@ -12825,11 +11799,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "514",
-    "en": "514",
-    "km": "kar kŏm săan - ការកម្សាន្ត",
-    "ph": "",
-    "note": "Entertainment.",
+    "en": "kar kŏm săan - ការកម្សាន្ត",
+    "km": "Entertainment.",
+    "note": "kar-kŏm-săan = hobby  (very formal use). \n\nIn everyday life- to have fun = kŏm-săanកម្សាន្ត.\n\nExample: I like to have fun = khnhŏm chŏul-chĭt kŏm-săanខ្ញុំចូលចិត្តកម្សាន្ត\n\nan entertainment venue -a park- an arcade- etc.- = kŏn-laeng-kŏm-săanកន្លែងកម្សាន្ត",
     "e": "ទីក្រុងនេះមានការកម្សាន្តច្រើ?",
     "f": "tei krong nih mean kak msant chraeu?",
     "g": "Does this city have entertainment?",
@@ -12850,11 +11822,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "515",
-    "en": "515",
-    "km": "kam cruec",
-    "ph": "",
-    "note": "Firework",
+    "en": "kam cruec",
+    "km": "Firework",
+    "note": "",
     "e": "គេបាញ់កាំជ្រួចនៅមាត់ទន្ល?",
     "f": "kebanh kaom chruoch novmattnl?",
     "g": "They shoot fireworks at the riverbank?",
@@ -12875,11 +11845,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "516",
-    "en": "516",
-    "km": "Chaul Chnam Thmey  [ចូលឆ្នាំថ្មី]",
-    "ph": "",
-    "note": "Khmer new year",
+    "en": "Chaul Chnam Thmey  [ចូលឆ្នាំថ្មី]",
+    "km": "Khmer new year",
+    "note": "",
     "e": "សួស្តីឆ្នាំថ្មី!",
     "f": "suo stei chhnaom thmei!",
     "g": "Happy New Year!",
@@ -12900,11 +11868,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "517",
-    "en": "517",
-    "km": "Bon Chaul Chnam Thmey  [បុណ្យចូលឆ្នាំថ្មី]",
-    "ph": "",
-    "note": "Khmer new year - Khmer new year festival - Cambodian new year",
+    "en": "Bon Chaul Chnam Thmey  [បុណ្យចូលឆ្នាំថ្មី]",
+    "km": "Khmer new year - Khmer new year festival - Cambodian new year",
+    "note": "Bon [បុណ្យ] means two main meanings:\n- Merit: Spiritual or moral merit earned through good deeds, generosity, and offerings.\n\n- Festival, Ceremony: A celebration or ceremony",
     "e": "ជួបគ្នានៅបុណ្យចូលឆ្នាំថ្ម?",
     "f": "chuob kna novbony choul chhnaom thm?",
     "g": "See you on New Year's Eve?",
@@ -12925,11 +11891,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "518",
-    "en": "518",
-    "km": "san tha nea  [សន្ទនា]",
-    "ph": "san tha nia",
-    "note": "Conversation",
+    "en": "san tha nea  [សន្ទនា]",
+    "km": "Conversation",
+    "note": "",
     "e": "ការសន្ទនាល្អ។?",
     "f": "kasntna lo-or?",
     "g": "Good conversation?",
@@ -12950,11 +11914,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "519",
-    "en": "519",
-    "km": "raavoul",
-    "ph": "rôwoul",
-    "note": "To be busy",
+    "en": "raavoul",
+    "km": "To be busy",
+    "note": "",
     "e": "ថ្ងៃនេះខ្ញុំរវល់ណាស?",
     "f": "thngai-nih khnhomrvl nas?",
     "g": "What am I busy with today?",
@@ -12975,11 +11937,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "520",
-    "en": "520",
-    "km": "sbek choeung  [ស្បែកជើង]",
-    "ph": "",
-    "note": "Shoes - footwear",
+    "en": "sbek choeung  [ស្បែកជើង]",
+    "km": "Shoes - footwear",
+    "note": "S-bek [ស្បែក]: means leather or skin \n\nChoeung [ជើង]: means foot or leg \n\n\"S-bek-choeung\" literally translates to \" Foot-leather\" or \"Foot-skin\"",
     "e": "សូមដោះស្បែកជើង។",
     "f": "soum daoah sbaek chaeung.",
     "g": "Please take off your shoes.",
@@ -13000,11 +11960,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "521",
-    "en": "521",
-    "km": "Ya ou  [យ៉ាអួ]   - teuk dos ko chhou  [ទឹកដោះគោជូរ]",
-    "ph": "yaou - teuk da kô tchou",
-    "note": "Yoghurt",
+    "en": "Ya ou  [យ៉ាអួ]   - teuk dos ko chhou  [ទឹកដោះគោជូរ]",
+    "km": "Yoghurt",
+    "note": "Chhou [ជូរ] = Sour, acidic",
     "e": "យ៉ាអួធម្មជាត យ៉ាអួអត់ផ្អែម?",
     "f": "ya uothmm cheatyauot phaem?",
     "g": "Is it plain yogurt or unsweetened yogurt?",
@@ -13025,11 +11983,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "522",
-    "en": "522",
-    "km": "kroeung psom  [គ្រឿងផ្សំ] -   kroeung-tich  [គ្រឿងតិច]   [little or few ingredients]",
-    "ph": "",
-    "note": "Ingredients",
+    "en": "kroeung psom  [គ្រឿងផ្សំ] -   kroeung-tich  [គ្រឿងតិច]   [little or few ingredients]",
+    "km": "Ingredients",
+    "note": "Psom [ផ្សំ] means to mix, to combine or to blend",
     "e": "មានគ្រឿងផ្សំអីខ្លះ?",
     "f": "mean kreuang phsom e khlah?",
     "g": "What are the ingredients?",
@@ -13050,11 +12006,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "523",
-    "en": "523",
-    "km": "Sngao  [ស្ងោរ] = Clear- healthy Soup  - Som lor  [សម្ល] = Rich- Traditional Soup",
-    "ph": "",
-    "note": "Soup",
+    "en": "Sngao  [ស្ងោរ] = Clear- healthy Soup  - Som lor  [សម្ល] = Rich- Traditional Soup",
+    "km": "Soup",
+    "note": "",
     "e": "ខ្ញុំចង់បានស្ងោរម្រះ។",
     "f": "khnhom châng ban sngaor mrah.",
     "g": "I want to boil it.",
@@ -13075,11 +12029,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "524",
-    "en": "524",
-    "km": "neak luek",
-    "ph": "",
-    "note": "Seller",
+    "en": "neak luek",
+    "km": "Seller",
+    "note": "",
     "e": "គាត់គឺជាអ្នកលក?",
     "f": "koat keu chea neaklk?",
     "g": "Is he a salesman?",
@@ -13100,11 +12052,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "525",
-    "en": "525",
-    "km": "អំពី (coh … vinh ?)",
-    "ph": "",
-    "note": "What about you?",
+    "en": "អំពី (coh … vinh ?)",
+    "km": "What about you?",
+    "note": "",
     "e": "ចុះអ្នកវិញ?",
     "f": "choah neak venh?",
     "g": "What about you?",
@@ -13125,11 +12075,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "526",
-    "en": "526",
-    "km": "bom penh sangបំពេញសាំង -",
-    "ph": "",
-    "note": "To fill up - to fill the tank - to refuel to full tank",
+    "en": "bom penh sangបំពេញសាំង -",
+    "km": "To fill up - to fill the tank - to refuel to full tank",
+    "note": "",
     "e": "ខ្ញុំត្រូវបំពេញសាំងឡាន។?",
     "f": "khnhom trov bom penh saomng lan?",
     "g": "I need to fill up the car with gas.?",
@@ -13150,11 +12098,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "527",
-    "en": "527",
-    "km": "vitciealay  [វិទ្យាល័យ]",
-    "ph": "vi (k) tchi lay",
-    "note": "Highschool",
+    "en": "vitciealay  [វិទ្យាល័យ]",
+    "km": "Highschool",
+    "note": "",
     "e": "សិស្សវិទ្យាល័យ",
     "f": "sessve tyaly",
     "g": "High school student",
@@ -13175,11 +12121,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "528",
-    "en": "528",
-    "km": "vityea  [វិជ្ជា]",
-    "ph": "vi cia",
-    "note": "Subject <at school>",
+    "en": "vityea  [វិជ្ជា]",
+    "km": "Subject <at school>",
+    "note": "",
     "e": "វិទ្យាសាស្ត្រ",
     "f": "ve tyasa str",
     "g": "Science",
@@ -13200,11 +12144,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "529",
-    "en": "529",
-    "km": "Ganit",
-    "ph": "kô nit",
-    "note": "Mathematics",
+    "en": "Ganit",
+    "km": "Mathematics",
+    "note": "",
     "e": "ខ្ញុំរៀនគណិតវិទ្យ?",
     "f": "khnhom rienk netvety?",
     "g": "I study math?",
@@ -13225,11 +12167,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "530",
-    "en": "530",
-    "km": "rueb vik cie",
-    "ph": "",
-    "note": "Physics",
+    "en": "rueb vik cie",
+    "km": "Physics",
+    "note": "",
     "e": "វិទ្យាសាស្ត្ររូបវិទ្យ?",
     "f": "ve tyasa str roubvety?",
     "g": "Physical science?",
@@ -13250,11 +12190,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "531",
-    "en": "531",
-    "km": "Bon tor bon toap",
-    "ph": "bontô bon toap",
-    "note": "Continuously",
+    "en": "Bon tor bon toap",
+    "km": "Continuously",
+    "note": "",
     "e": "សូមនិយាយបន្ត។",
     "f": "soumne yaybnt.",
     "g": "Please continue speaking.",
@@ -13275,11 +12213,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "532",
-    "en": "532",
-    "km": "ពេលវេលា (dal maoung)",
-    "ph": "",
-    "note": "It s time to",
+    "en": "ពេលវេលា (dal maoung)",
+    "km": "It s time to",
+    "note": "",
     "e": "ដល់ម៉ោងឈប់សម្រាកហើយ។",
     "f": "dl maong chhbs mrak haey.",
     "g": "It's time for a break.",
@@ -13300,11 +12236,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "533",
-    "en": "533",
-    "km": "khan  ខាន",
-    "ph": "",
-    "note": "To miss something - to miss to do something - to fail to do something",
+    "en": "khan  ខាន",
+    "km": "To miss something - to miss to do something - to fail to do something",
+    "note": "",
     "e": "ខ្ញុំខានទិញគ្រឿងផ្សំ។",
     "f": "khnhom khan tinh kreuang phsom.",
     "g": "I'm going to buy the ingredients.",
@@ -13325,11 +12259,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "534",
-    "en": "534",
-    "km": "neuk … soss - neuk - nik",
-    "ph": "",
-    "note": "To miss <emotional-sentimental>",
+    "en": "neuk … soss - neuk - nik",
+    "km": "To miss <emotional-sentimental>",
+    "note": "Sossសោះ= really",
     "e": "ខ្ញុំនឹកម៉ាក់ណាស់។?",
     "f": "khnhom noekmak nah?",
     "g": "I miss my mom so much.",
@@ -13350,11 +12282,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "535",
-    "en": "535",
-    "km": "Soss សោះ  - pit-chea ពិតជា",
-    "ph": "",
-    "note": "Really",
+    "en": "Soss សោះ  - pit-chea ពិតជា",
+    "km": "Really",
+    "note": "",
     "e": "ខ្ញុំអត់ដឹងសោះ។",
     "f": "khnhomt doeng saoah.",
     "g": "I don't know.",
@@ -13375,11 +12305,9 @@ window.KHMER_DATA = [
     "v": "He is really very tall!"
   },
   {
-    "id": "536",
-    "en": "536",
-    "km": "សៀវភៅ (siephiw poum)",
-    "ph": "",
-    "note": "Text book",
+    "en": "សៀវភៅ (siephiw poum)",
+    "km": "Text book",
+    "note": "",
     "e": "ខ្ញុំអានសៀវភៅពុម្?",
     "f": "khnhoman siev phaupom?",
     "g": "I read a book.",
@@ -13400,11 +12328,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "537",
-    "en": "537",
-    "km": "khlac",
-    "ph": "kla (ch)",
-    "note": "To be afraid of - to fear",
+    "en": "khlac",
+    "km": "To be afraid of - to fear",
+    "note": "",
     "e": "កុំខ្លាចនិយាយភាសាបារាំង។",
     "f": "kom khlachne yay phasaba raomng.",
     "g": "Don't be afraid to speak French.",
@@ -13425,11 +12351,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "538",
-    "en": "538",
-    "km": "phiy ភ័យ",
-    "ph": "pheuy",
-    "note": "Nervous",
+    "en": "phiy ភ័យ",
+    "km": "Nervous",
+    "note": "",
     "e": "សិស្សភ័យខ្លាំង។",
     "f": "sess phy khlang.",
     "g": "The students were very nervous.",
@@ -13450,11 +12374,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "539",
-    "en": "539",
-    "km": "khaouc",
-    "ph": "",
-    "note": "Ghost",
+    "en": "khaouc",
+    "km": "Ghost",
+    "note": "",
     "e": "ខ្លាចខ្មោច គាត់ខ្លាចខ្មោ?",
     "f": "khlach khmaoch koat khlach khmao?",
     "g": "Afraid of ghosts, is he afraid of snakes?",
@@ -13475,11 +12397,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "540",
-    "en": "540",
-    "km": "pralorng  [ប្រឡង]",
-    "ph": "prolong",
-    "note": "Exam",
+    "en": "pralorng  [ប្រឡង]",
+    "km": "Exam",
+    "note": "",
     "e": "សិស្សធ្វើប្រឡងហើយ។",
     "f": "sess thveu brlng haey.",
     "g": "The students have taken the exam.",
@@ -13500,11 +12420,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "541",
-    "en": "541",
-    "km": "cab qarom",
-    "ph": "",
-    "note": "To be interested in",
+    "en": "cab qarom",
+    "km": "To be interested in",
+    "note": "",
     "e": "ខ្ញុំចាប់អារម្មណ៍រៀនខ្មែ?",
     "f": "khnhom chabarmmn rien khmae?",
     "g": "I am interested in learning Khmer?",
@@ -13525,11 +12443,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "542",
-    "en": "542",
-    "km": "tok slot",
-    "ph": "",
-    "note": "To be shocked",
+    "en": "tok slot",
+    "km": "To be shocked",
+    "note": "",
     "e": "ខ្ញុំតក់ស្លុតណាស?",
     "f": "khnhomtk slot nas?",
     "g": "Why am I shocked?",
@@ -13550,11 +12466,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "543",
-    "en": "543",
-    "km": "bal toet បាល់ទាត់ - băl bœ̆h បាល់បឺស",
-    "ph": "",
-    "note": "Football - soccer",
+    "en": "bal toet បាល់ទាត់ - băl bœ̆h បាល់បឺស",
+    "km": "Football - soccer",
+    "note": "",
     "e": "ខ្ញុំលេងបាល់ទាត?",
     "f": "khnhom lengbal tat?",
     "g": "I play football?",
@@ -13575,11 +12489,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "544",
-    "en": "544",
-    "km": "toet",
-    "ph": "",
-    "note": "To kick",
+    "en": "toet",
+    "km": "To kick",
+    "note": "",
     "e": "ទាត់បាល?",
     "f": "tat bal?",
     "g": "Kick the ball?",
@@ -13600,11 +12512,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "545",
-    "en": "545",
-    "km": "yit yit",
-    "ph": "yout yout",
-    "note": "Slowly",
+    "en": "yit yit",
+    "km": "Slowly",
+    "note": "",
     "e": "ដើរយឺត?",
     "f": "daeur yeut?",
     "g": "Walking slowly?",
@@ -13625,11 +12535,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "546",
-    "en": "546",
-    "km": "Poar  [ពណ៌]",
-    "ph": "pôa",
-    "note": "Color: Blue - Red - Black White",
+    "en": "Poar  [ពណ៌]",
+    "km": "Color: Blue - Red - Black White",
+    "note": "",
     "e": "ខ្ញុំស្រឡាញ់ពណ៌នេះ។",
     "f": "khnhomsrla nhpn nih.",
     "g": "I love this color.",
@@ -13650,11 +12558,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "547",
-    "en": "547",
-    "km": "Poar  [ពណ៌]",
-    "ph": "pôa",
-    "note": "Color: Yellow - Golden - Green - Orange",
+    "en": "Poar  [ពណ៌]",
+    "km": "Color: Yellow - Golden - Green - Orange",
+    "note": "",
     "e": "ពណ៌បៃត?",
     "f": "pn bait?",
     "g": "What color is it?",
@@ -13675,11 +12581,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "548",
-    "en": "548",
-    "km": "Poar  [ពណ៌]",
-    "ph": "pôa",
-    "note": "Color: Purple - Pink - Brown - Grey - Silver",
+    "en": "Poar  [ពណ៌]",
+    "km": "Color: Purple - Pink - Brown - Grey - Silver",
+    "note": "",
     "e": "ពណ៌ទឹកប្រាក?",
     "f": "pn toek brak?",
     "g": "Water color?",
@@ -13700,11 +12604,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "549",
-    "en": "549",
-    "km": "Konseng  [កន្សែង]",
-    "ph": "",
-    "note": "Towel",
+    "en": "Konseng  [កន្សែង]",
+    "km": "Towel",
+    "note": "",
     "e": "យកកន្សែងម?",
     "f": "ykk nsaengm?",
     "g": "Bring a towel?",
@@ -13725,11 +12627,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "550",
-    "en": "550",
-    "km": "Konseng chut khluon  កន្សែងជូតខ្លួន",
-    "ph": "",
-    "note": "Bath towel",
+    "en": "Konseng chut khluon  កន្សែងជូតខ្លួន",
+    "km": "Bath towel",
+    "note": "khluen = body \n\nChut [ជូត] = to wipe, to clean, to rub",
     "e": "ប្រើកន្សែងជូតខ្លួ?",
     "f": "braeuk nsaeng chout khluo?",
     "g": "Use a towel to wipe yourself?",
@@ -13750,11 +12650,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "551",
-    "en": "551",
-    "km": "Konseng chut mukh  ន្សែងជូតមុខ",
-    "ph": "",
-    "note": "Face towel",
+    "en": "Konseng chut mukh  ន្សែងជូតមុខ",
+    "km": "Face towel",
+    "note": "mukh [កន្សែងជូតមុខ] = face",
     "e": "នេះគឺជាកន្សែងជូតមុ?",
     "f": "nih keu cheak nsaeng choutmo?",
     "g": "Is this a face towel?",
@@ -13775,11 +12673,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "552",
-    "en": "552",
-    "km": "Konseng bong ko  កន្សែងបង់ក",
-    "ph": "",
-    "note": "Scarf",
+    "en": "Konseng bong ko  កន្សែងបង់ក",
+    "km": "Scarf",
+    "note": "bong-ko [កន្សែងបង់ក] means around the neck",
     "e": "រុំកន្សែងបង់?",
     "f": "roomk nsaengbng?",
     "g": "Wrapped in a scarf?",
@@ -13800,11 +12696,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "553",
-    "en": "553",
-    "km": "hib ហឹប",
-    "ph": "hip",
-    "note": "Trunk - Chest",
+    "en": "hib ហឹប",
+    "km": "Trunk - Chest",
+    "note": "",
     "e": "ដាក់ក្នុងហិ?",
     "f": "dak knonghe?",
     "g": "Put it in the fridge?",
@@ -13825,11 +12719,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "554",
-    "en": "554",
-    "km": "Ka pau កាបូប",
-    "ph": "ka pôw",
-    "note": "Bag <when it is a little bit big>",
+    "en": "Ka pau កាបូប",
+    "km": "Bag <when it is a little bit big>",
+    "note": "",
     "e": "ខ្ញុំមានកាបូ?",
     "f": "khnhom meanka bou?",
     "g": "Do I have a car?",
@@ -13850,11 +12742,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "555",
-    "en": "555",
-    "km": "hib qey van  [ហឹបអីវ៉ាន់]",
-    "ph": "",
-    "note": "Luggage - travel bag",
+    "en": "hib qey van  [ហឹបអីវ៉ាន់]",
+    "km": "Luggage - travel bag",
+    "note": "Qey van [អីវ៉ាន់]: This is the universal Khmer word for stuff goods belongings or merchandise",
     "e": "រៀបចំហិបអីវ៉ាន?",
     "f": "rieb chom heb e van?",
     "g": "Prepare the Ivan Ark?",
@@ -13875,11 +12765,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "556",
-    "en": "556",
-    "km": "Beab bot  [របៀបរបប]",
-    "ph": "Baeub Bot",
-    "note": "Procedure - protocol",
+    "en": "Beab bot  [របៀបរបប]",
+    "km": "Procedure - protocol",
+    "note": "",
     "e": "ក្រុមហ៊ុននេះមានបែបបទការងារច្បាស់លាស់ណាស់។?",
     "f": "krom hon nih mean baebbt ka ngar chbaslas nah?",
     "g": "Does this company have a very clear work procedure?",
@@ -13900,11 +12788,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "557",
-    "en": "557",
-    "km": "Thmor  [ថ្ម] - thmaa",
-    "ph": "thmô",
-    "note": "Rock - stone",
+    "en": "Thmor  [ថ្ម] - thmaa",
+    "km": "Rock - stone",
+    "note": "",
     "e": "ផ្ទះធ្វើពីថ្?",
     "f": "phtah thveu peith?",
     "g": "House made of wood?",
@@ -13925,11 +12811,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "558",
-    "en": "558",
-    "km": "Kadeer  [កាត់ដេរ]",
-    "ph": "kaadé",
-    "note": "To sew",
+    "en": "Kadeer  [កាត់ដេរ]",
+    "km": "To sew",
+    "note": "",
     "e": "ខ្ញុំចង់កាត់ដេរអា?",
     "f": "khnhom chângkat dera?",
     "g": "I want to sew?",
@@ -13950,11 +12834,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "559",
-    "en": "559",
-    "km": "kok mong",
-    "ph": "",
-    "note": "To order",
+    "en": "kok mong",
+    "km": "To order",
+    "note": "",
     "e": "ខ្ញុំចង់កក់ម៉ង់ម្ហូ?",
     "f": "khnhom chângkkmng mhou?",
     "g": "I want to order a meal?",
@@ -13975,11 +12857,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "560",
-    "en": "560",
-    "km": "Tam  [តាម]",
-    "ph": "",
-    "note": "From - according to - by",
+    "en": "Tam  [តាម]",
+    "km": "From - according to - by",
+    "note": "",
     "e": "ខ្ញុំស្ដាប់មានការតាម ខ្ញុំអត់ចូលចិត្តរៀនតាមអនឡា?",
     "f": "khnhom sdab mean ka tam khnhomt chol-chett rien tamnla?",
     "g": "I hear there are tutorials, but I don't like learning online?",
@@ -14000,11 +12880,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "561",
-    "en": "561",
-    "km": "Neak deuk chun choun  [អ្នកដឹកជញ្ជូន]",
-    "ph": "",
-    "note": "Delivery person",
+    "en": "Neak deuk chun choun  [អ្នកដឹកជញ្ជូន]",
+    "km": "Delivery person",
+    "note": "Neak [អ្នក]: Person (A respectful way)\n\nDeuk [ដឹក]: To lead,  transport or drive (usually a vehicle)\n\nChun-choun [ជញ្ជូន]: To move or carry items from one place to another",
     "e": "អ្នកដឹកជញ្ជូនមកដល់ហើ?",
     "f": "neak doekch nhchoun mok dol haeu?",
     "g": "Has the delivery guy arrived?",
@@ -14025,11 +12903,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "562",
-    "en": "562",
-    "km": "satch krôk",
-    "ph": "",
-    "note": "Sausage",
+    "en": "satch krôk",
+    "km": "Sausage",
+    "note": "",
     "e": "ខ្ញុំចូលចិត្តញ៉ាំសាច់ក្រ?",
     "f": "khnhom chol-chett nhaom sachkr?",
     "g": "Do I like to eat lean meat?",
@@ -14050,11 +12926,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "563",
-    "en": "563",
-    "km": "chut tom  [ឈុតធំ]",
-    "ph": "tchout tôm",
-    "note": "Big set <food etc>",
+    "en": "chut tom  [ឈុតធំ]",
+    "km": "Big set <food etc>",
+    "note": "",
     "e": "ខ្ញុំសុំកម្ម៉ង់ឈុតធំមួយ។",
     "f": "khnhom somkmmng chhot thom muoy.",
     "g": "I would like to order a large set.",
@@ -14075,11 +12949,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "564",
-    "en": "564",
-    "km": "luek dach លក់ដាច់",
-    "ph": "louək da (t)",
-    "note": "Out of stock - To sell out - To sell like hotcakes - to succeed in selling",
+    "en": "luek dach លក់ដាច់",
+    "km": "Out of stock - To sell out - To sell like hotcakes - to succeed in selling",
+    "note": "",
     "e": "ខ្ញុំសុំទោស ឥវ៉ាន់នេះលក់ដាច់អស់ហើយ?",
     "f": "khnhom som taosvan nihlkdachs haey?",
     "g": "I'm sorry, is this item sold out?",
@@ -14100,11 +12972,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "565",
-    "en": "565",
-    "km": "phnae  [ផ្ញើ] -  bach  [បាញ់]  [money via bank  etc]",
-    "ph": "phniaw",
-    "note": "To send",
+    "en": "phnae  [ផ្ញើ] -  bach  [បាញ់]  [money via bank  etc]",
+    "km": "To send",
+    "note": "",
     "e": "ខ្ញុំនឹងផ្ញើសារទៅអ្នក។",
     "f": "khnhom noeng phnhaeu sar tov neak.",
     "g": "I will send you a message.",
@@ -14125,11 +12995,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "566",
-    "en": "566",
-    "km": "ti tang  [ទីតាំង]",
-    "ph": "",
-    "note": "Location",
+    "en": "ti tang  [ទីតាំង]",
+    "km": "Location",
+    "note": "Tèuតើ: marking that a question is starting it s like a bracket with the tee at the end of the question",
     "e": "ខ្ញុំនឹងផ្ញើទីតាំងឲ្យអ្នក។",
     "f": "khnhom noeng phnhaeu tei taomng oy neak.",
     "g": "I will send you the location.",
@@ -14150,11 +13018,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "567",
-    "en": "567",
-    "km": "té tu rĕa săp  [តេឡេហ្វូន] -  té",
-    "ph": "tee tourasab  - té",
-    "note": "To phone call",
+    "en": "té tu rĕa săp  [តេឡេហ្វូន] -  té",
+    "km": "To phone call",
+    "note": "",
     "e": "ខ្ញុំកំពុងតេទូរស័ព្ទទៅគាត់។",
     "f": "khnhom kom pongte tou-ro-sap tov koat.",
     "g": "I am calling him.",
@@ -14175,11 +13041,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "568",
-    "en": "568",
-    "km": "bót  [បត់]",
-    "ph": "bôt",
-    "note": "To turn",
+    "en": "bót  [បត់]",
+    "km": "To turn",
+    "note": "Tèuតើ: marking that a question is starting it s like a bracket with the tee at the end of the question",
     "e": "សូមបត់ស្តាំនៅមុខ។",
     "f": "soumbt staom nov mokh.",
     "g": "Please turn right ahead.",
@@ -14200,11 +13064,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "569",
-    "en": "569",
-    "km": "plov kaeng  [ផ្លូវកែង]",
-    "ph": "plôw kang",
-    "note": "Road corner",
+    "en": "plov kaeng  [ផ្លូវកែង]",
+    "km": "Road corner",
+    "note": "Plov [ផ្លូវ] = Road, street\n\nKaeng [កែង] = Corner, elbow",
     "e": "សូមឈប់នៅផ្លូវកែងខាងមុខ។",
     "f": "soum chhb nov phlouv kaeng khang mokh.",
     "g": "Please stop at the corner ahead.",
@@ -14225,11 +13087,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "570",
-    "en": "570",
-    "km": "ket teang  [គិតទាំង] - taeng.",
-    "ph": "Ket Teang",
-    "note": "Including",
+    "en": "ket teang  [គិតទាំង] - taeng.",
+    "km": "Including",
+    "note": "Ket [គិត] = To think, to calculate, to count\n\nTeang [ទាំង] = Both,  all, Including\n\n\nTèuតើ: marking that a question is starting it's like a bracket with the \"tee\" at the end of the question",
     "e": "តើថ្លៃនេះគិតទាំងសេវាផ្ញើទេ តើ?",
     "f": "tae thlai nih ket taomngse vea phnhaeu te tae?",
     "g": "Does this price include shipping?",
@@ -14250,11 +13110,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "571",
-    "en": "571",
-    "km": "se va duk  [សេវាដឹក] - se va kam duk choun  [សេវាកម្មដឹកជញ្ជូន]",
-    "ph": "sé wa deuk",
-    "note": "Transportation - delivery",
+    "en": "se va duk  [សេវាដឹក] - se va kam duk choun  [សេវាកម្មដឹកជញ្ជូន]",
+    "km": "Transportation - delivery",
+    "note": "",
     "e": "តើមានសេវាដឹកទេ តើ?",
     "f": "tae meanse vea doek te tae?",
     "g": "Is there a delivery service?",
@@ -14275,11 +13133,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "572",
-    "en": "572",
-    "km": "bănh luy  [បាញ់លុយ]  - bong luy  [បង់លុយ]  [by cash]  - oy luy  [ឲ្យលុយ]  [by cash] - kĭt luy គិតលុយ",
-    "ph": "ban luy",
-    "note": "To pay",
+    "en": "bănh luy  [បាញ់លុយ]  - bong luy  [បង់លុយ]  [by cash]  - oy luy  [ឲ្យលុយ]  [by cash] - kĭt luy គិតលុយ",
+    "km": "To pay",
+    "note": "",
     "e": "តើខ្ញុំអាចបាញ់លុយបានទេ?",
     "f": "tae khnhom achbanh loy ban te?",
     "g": "Can I shoot money?",
@@ -14300,11 +13156,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "573",
-    "en": "573",
-    "km": "Ach  [អាច]:",
-    "ph": "aaa (ch)",
-    "note": "To be able to - to be possible",
+    "en": "Ach  [អាច]:",
+    "km": "To be able to - to be possible",
+    "note": "",
     "e": "តើអ្នកអាចជួយខ្ញុំបានទេ?",
     "f": "tae neak ach chuoy khnhom ban te?",
     "g": "Can you help me?",
@@ -14325,11 +13179,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "574",
-    "en": "574",
-    "km": "tŏ tŭŏl  [ទទួល]",
-    "ph": "",
-    "note": "To receive",
+    "en": "tŏ tŭŏl  [ទទួល]",
+    "km": "To receive",
+    "note": "",
     "e": "តើអ្នកបានទទួលអីវ៉ាន់ហើយឬនៅ?",
     "f": "tae neak bant tuol ey-van haey reu nov?",
     "g": "Have you received the goods?",
@@ -14350,11 +13202,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "575",
-    "en": "575",
-    "km": "sva kom  [ស្វាគមន៍]",
-    "ph": "sva koum",
-    "note": "To welcome - welcome",
+    "en": "sva kom  [ស្វាគមន៍]",
+    "km": "To welcome - welcome",
+    "note": "",
     "e": "ស្វាគមន៍មកកាន់កម្ពុជា!",
     "f": "sva koum mok kank mpo chea!",
     "g": "Welcome to Cambodia!",
@@ -14375,11 +13225,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "576",
-    "en": "576",
-    "km": "ទៅ (col keegn)",
-    "ph": "",
-    "note": "To go to sleep",
+    "en": "ទៅ (col keegn)",
+    "km": "To go to sleep",
+    "note": "",
     "e": "ដល់ពេលចូលគេងហើ?",
     "f": "dl pel choul keng haeu?",
     "g": "Is it time to go to bed?",
@@ -14400,11 +13248,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "577",
-    "en": "577",
-    "km": "rŏ hôt … dól  [រហូតដល់]",
-    "ph": "",
-    "note": "From … to … - from … until",
+    "en": "rŏ hôt … dól  [រហូតដល់]",
+    "km": "From … to … - from … until",
+    "note": "Rŏ-hôt [រហូត] = \"Continually\" or \"All the way\" or \"Forever\" \n\nDól [ដល់] = To reach,  to arrive, until",
     "e": "សូមបើកត្រង់រហូតដល់ផ្លូវកែង។",
     "f": "soum baeuktr ngr houtdl phlouv kaeng.",
     "g": "Please drive straight until you reach the corner.",
@@ -14425,11 +13271,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "578",
-    "en": "578",
-    "km": "bŏng kŭon  [បង្គន់]",
-    "ph": "bong kuon",
-    "note": "Toilet",
+    "en": "bŏng kŭon  [បង្គន់]",
+    "km": "Toilet",
+    "note": "",
     "e": "តើបង្គន់នៅឯណា?",
     "f": "taeb ngkn nov-ae na?",
     "g": "Where is the toilet?",
@@ -14450,11 +13294,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "579",
-    "en": "579",
-    "km": "laaȠ taxi",
-    "ph": "",
-    "note": "Taxi",
+    "en": "laaȠ taxi",
+    "km": "Taxi",
+    "note": "",
     "e": "ខ្ញុំជិះឡានតាក់ស៊?",
     "f": "khnhom cheah lantaks?",
     "g": "I take a taxi?",
@@ -14475,11 +13317,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "580",
-    "en": "580",
-    "km": "saamsɘp",
-    "ph": "",
-    "note": "30",
+    "en": "saamsɘp",
+    "km": "30",
+    "note": "",
     "e": "ខ្ញុំមានសាមសិបរៀ?",
     "f": "khnhom mean sam seb rie?",
     "g": "I am thirty-three?",
@@ -14500,11 +13340,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "581",
-    "en": "581",
-    "km": "saɘsɘp",
-    "ph": "",
-    "note": "40",
+    "en": "saɘsɘp",
+    "km": "40",
+    "note": "",
     "e": "សៀវភៅនេះមានសែសិបទំព័?",
     "f": "siev phau nih mean sae seb tomp?",
     "g": "Does this book have forty pages?",
@@ -14525,11 +13363,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "582",
-    "en": "582",
-    "km": "haasɘp",
-    "ph": "",
-    "note": "50",
+    "en": "haasɘp",
+    "km": "50",
+    "note": "",
     "e": "វាមានតម្លៃហាសិបដុល្លា?",
     "f": "vea mean domlayha sebdo lla?",
     "g": "Does it cost fifty dollars?",
@@ -14550,11 +13386,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "583",
-    "en": "583",
-    "km": "hoksɘp",
-    "ph": "",
-    "note": "60",
+    "en": "hoksɘp",
+    "km": "60",
+    "note": "",
     "e": "គាត់មានអាយុហុកសិបឆ្នា?",
     "f": "koat meanayo hok seb chhna?",
     "g": "Is he sixty years old?",
@@ -14575,11 +13409,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "584",
-    "en": "584",
-    "km": "cɘtsɘp",
-    "ph": "",
-    "note": "70",
+    "en": "cɘtsɘp",
+    "km": "70",
+    "note": "",
     "e": "ផ្ទះនេះមានលេខចិតសិ?",
     "f": "phtah nih mean lekh chetse?",
     "g": "Does this house have a license plate number?",
@@ -14600,11 +13432,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "585",
-    "en": "585",
-    "km": "paetsɘp",
-    "ph": "",
-    "note": "80",
+    "en": "paetsɘp",
+    "km": "80",
+    "note": "",
     "e": "ឡានបើកល្បឿនប៉ែតសិ?",
     "f": "lan baeuk lbeuan baetse?",
     "g": "Is the car speeding?",
@@ -14625,11 +13455,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "586",
-    "en": "586",
-    "km": "kawsɘp",
-    "ph": "",
-    "note": "90",
+    "en": "kawsɘp",
+    "km": "90",
+    "note": "",
     "e": "គាត់ប្រលងបានកៅសិបពិន្ទ?",
     "f": "koat brlng ban kau sebpent?",
     "g": "He passed the exam with ninety points?",
@@ -14650,11 +13478,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "587",
-    "en": "587",
-    "km": "muɘy rↄↄy",
-    "ph": "",
-    "note": "100",
+    "en": "muɘy rↄↄy",
+    "km": "100",
+    "note": "",
     "e": "ខ្ញុំទិញរបស់នេះតម្លៃមួយរ?",
     "f": "khnhom tinh ro-boh nih domlay muoyr?",
     "g": "I bought this for two?",
@@ -14675,11 +13501,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "588",
-    "en": "588",
-    "km": "muɘy sɘn",
-    "ph": "",
-    "note": "100.000",
+    "en": "muɘy sɘn",
+    "km": "100.000",
+    "note": "",
     "e": "ខ្ញុំមានមួយសែនរៀ?",
     "f": "khnhom mean muoy saen rie?",
     "g": "I have a hundred thousand?",
@@ -14700,11 +13524,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "589",
-    "en": "589",
-    "km": "muɘy liɘn",
-    "ph": "",
-    "note": "1.000.000",
+    "en": "muɘy liɘn",
+    "km": "1.000.000",
+    "note": "",
     "e": "ប្រជាជនមួយលាននាក?",
     "f": "br chea chn muoy lan nak?",
     "g": "A million people?",
@@ -14725,11 +13547,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "590",
-    "en": "590",
-    "km": "mƐƐn haey",
-    "ph": "",
-    "note": "I agree - that is it",
+    "en": "mƐƐn haey",
+    "km": "I agree - that is it",
+    "note": "",
     "e": "មែនហើយ ខ្ញុំយល់ស្រ?",
     "f": "maen haey khnhomylsr?",
     "g": "Yes, I understand.",
@@ -14750,11 +13570,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "591",
-    "en": "591",
-    "km": "sahaq roɘt  [សហរដ្ឋ]",
-    "ph": "",
-    "note": "The United States - The USA",
+    "en": "sahaq roɘt  [សហរដ្ឋ]",
+    "km": "The United States - The USA",
+    "note": "",
     "e": "គាត់មានគ្រួសារនៅសហរដ្ឋ?",
     "f": "koat mean kruo sar novshr dth?",
     "g": "Does he have family in the United States?",
@@ -14775,11 +13593,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "592",
-    "en": "592",
-    "km": "caȠ",
-    "ph": "",
-    "note": "To wish",
+    "en": "caȠ",
+    "km": "To wish",
+    "note": "",
     "e": "ខ្ញុំចង់រៀនភាសាខ្មែរឱ្យបានជ្រៅជ្រ",
     "f": "khnhom châng rien phasa khmaery ban chrau chr",
     "g": "I want to learn Khmer in depth.",
@@ -14800,11 +13616,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "593",
-    "en": "593",
-    "km": "anak អ្នក",
-    "ph": "ahnouhk  or  anak",
-    "note": "You <polite> - person - people",
+    "en": "anak អ្នក",
+    "km": "You <polite> - person - people",
+    "note": "",
     "e": "តើអ្នកសុខសប្បាយទេ?",
     "f": "tae neak sokhs bbay te?",
     "g": "How are you?",
@@ -14825,11 +13639,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "594",
-    "en": "594",
-    "km": "fĕt kda khien  [ហ្វឺតក្តារខៀន]",
-    "ph": "feut kha khiene",
-    "note": "Marker - whiteboard marker",
+    "en": "fĕt kda khien  [ហ្វឺតក្តារខៀន]",
+    "km": "Marker - whiteboard marker",
+    "note": "",
     "e": "ហ្វឺតក្ដារខៀននេះអស់ទឹកខ្មៅហើ?",
     "f": "hveut kdar khien nihs toek khmau haeu?",
     "g": "Is this blackboard out of ink?",
@@ -14850,11 +13662,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "595",
-    "en": "595",
-    "km": "puen yuel  ពន្យល់",
-    "ph": "Pun-yol  -  P ôun youl",
-    "note": "To explain",
+    "en": "puen yuel  ពន្យល់",
+    "km": "To explain",
+    "note": "",
     "e": "ខ្ញុំចង់ពន្យល់ភាសាបារាំ សូមពន្យល់នេះឱ្យខ្ញុំបានអត់?",
     "f": "khnhom chângpnyl phasaba raom soumpnyl nihy khnhom bant?",
     "g": "I want to explain French. Could you please explain this to me?",
@@ -14875,11 +13685,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "596",
-    "en": "596",
-    "km": "អាហារ (chqae)",
-    "ph": "",
-    "note": "Smoked - roasted <food>",
+    "en": "អាហារ (chqae)",
+    "km": "Smoked - roasted <food>",
+    "note": "",
     "e": "ខ្ញុំចូលចិត្តត្រីឆ្អើ?",
     "f": "khnhom chol-chett trei chhaeu?",
     "g": "I like fish, right?",
@@ -14900,11 +13708,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "597",
-    "en": "597",
-    "km": "trasaqk",
-    "ph": "trôssok",
-    "note": "Cucumber",
+    "en": "trasaqk",
+    "km": "Cucumber",
+    "note": "",
     "e": "ញ៉ាំបាយជាមួយត្រសក?",
     "f": "nhaom bay chea muoy trsk?",
     "g": "Eat rice with shrimp?",
@@ -14925,11 +13731,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "598",
-    "en": "598",
-    "km": "caat ចត",
-    "ph": "tchôt",
-    "note": "To park <a car>",
+    "en": "caat ចត",
+    "km": "To park <a car>",
+    "note": "",
     "e": "សូមចតនៅនេះ។",
     "f": "soum cht nov nih.",
     "g": "Please park here.",
@@ -14950,11 +13754,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "599",
-    "en": "599",
-    "km": "hăm  [ហាម]",
-    "ph": "ham",
-    "note": "To forbid - to prohibit - to ban",
+    "en": "hăm  [ហាម]",
+    "km": "To forbid - to prohibit - to ban",
+    "note": "",
     "e": "ហាមជក់បារី",
     "f": "hamchkba rei",
     "g": "No smoking.",
@@ -14975,11 +13777,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "600",
-    "en": "600",
-    "km": "mlup",
-    "ph": "",
-    "note": "Shade - shadow",
+    "en": "mlup",
+    "km": "Shade - shadow",
+    "note": "",
     "e": "ខ្ញុំអង្គុយក្នុងម្លប?",
     "f": "khnhom ngkoy knong mlb?",
     "g": "I'm sitting in the closet?",
@@ -15000,11 +13800,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "601",
-    "en": "601",
-    "km": "hō  [ហូរ]",
-    "ph": "",
-    "note": "To flow <water>",
+    "en": "hō  [ហូរ]",
+    "km": "To flow <water>",
+    "note": "",
     "e": "ឈប់ឱ្យទឹកហូ?",
     "f": "chhby toek hou?",
     "g": "Stop giving water?",
@@ -15025,11 +13823,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "602",
-    "en": "602",
-    "km": "sou - so សូរ",
-    "ph": "sô (h)",
-    "note": "To make a noise - to sound",
+    "en": "sou - so សូរ",
+    "km": "To make a noise - to sound",
+    "note": "",
     "e": "ខ្ញុំឮសូរខ្លាំងណាស់?",
     "f": "khnhom sour khlang nah?",
     "g": "I hear a lot of noise?",
@@ -15050,11 +13846,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "603",
-    "en": "603",
-    "km": "chriov  [ជ្រៅ] - crɨw",
-    "ph": "tchrôw",
-    "note": "Deep <water>",
+    "en": "chriov  [ជ្រៅ] - crɨw",
+    "km": "Deep <water>",
+    "note": "",
     "e": "ទឹកនៅនេះជ្រៅណាស់?",
     "f": "toek nov nih chrau nah?",
     "g": "Is the water very deep here?",
@@ -15075,11 +13869,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "604",
-    "en": "604",
-    "km": "reɘk",
-    "ph": "",
-    "note": "To be shallow",
+    "en": "reɘk",
+    "km": "To be shallow",
+    "note": "",
     "e": "ទឹកនៅនេះរាក់",
     "f": "toek nov nihrak",
     "g": "The water here is shallow.",
@@ -15100,11 +13892,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "605",
-    "en": "605",
-    "km": "luɘȠ teuk - leung teuk - loeng teuk  លង់ទឹក",
-    "ph": "lougn teuk",
-    "note": "To sink - to drown <for a person> - Figurative Meaning <Falling in Love>",
+    "en": "luɘȠ teuk - leung teuk - loeng teuk  លង់ទឹក",
+    "km": "To sink - to drown <for a person> - Figurative Meaning <Falling in Love>",
+    "note": "phong is a politeness particle \n\nJouy! = help! \n\n\"Jouy phong!\" = help me please!, Please assist!, Urgent Please!",
     "e": "ក្មេងៗលង់ទឹកនៅទន្លេ!",
     "f": "kmenglng toek novt nle!",
     "g": "Children drown in the river!",
@@ -15125,11 +13915,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "606",
-    "en": "606",
-    "km": "sraɘk - sraik  [ស្រែក]",
-    "ph": "",
-    "note": "To shout - to scream",
+    "en": "sraɘk - sraik  [ស្រែក]",
+    "km": "To shout - to scream",
+    "note": "",
     "e": "សូមកុំស្រែកនៅក្នុងថ្នាក់",
     "f": "soum kom sraek nov knong thnak",
     "g": "Please don't shout in class.",
@@ -15150,11 +13938,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "607",
-    "en": "607",
-    "km": "noɘm kniɘ -   noam knia  [នាំគ្នា]",
-    "ph": "",
-    "note": "To do altogether - to cooperate",
+    "en": "noɘm kniɘ -   noam knia  [នាំគ្នា]",
+    "km": "To do altogether - to cooperate",
+    "note": "",
     "e": "នាំគ្នាទៅជាមួយខ្ញុំ តោះនាំគ្នាមកនេះ នាំគ្នាមើលរូបភាពនេះ?",
     "f": "naom kna tov chea muoy khnhom taoah naom knamk nih naom kna meul roub phap nih?",
     "g": "Come with me, let's come here and look at this picture together?",
@@ -15175,11 +13961,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "608",
-    "en": "608",
-    "km": "គ្មាន (noɘm)",
-    "ph": "",
-    "note": "To guide - to lead",
+    "en": "គ្មាន (noɘm)",
+    "km": "To guide - to lead",
+    "note": "",
     "e": "ខ្ញុំនឹងនាំអ្នកទៅទីនោ?",
     "f": "khnhom noeng naom neak tov tei nao?",
     "g": "Where will I take you?",
@@ -15200,11 +13984,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "609",
-    "en": "609",
-    "km": "pranaȠ - pɘnaȠ  ប្រណាំង",
-    "ph": "",
-    "note": "To compete - to race",
+    "en": "pranaȠ - pɘnaȠ  ប្រណាំង",
+    "km": "To compete - to race",
+    "note": "",
     "e": "ពួកយើងចូលចិត្តរត់ប្រណាំងនៅសួនច្បារ។ រត់ ប្រណាំង បើក ហែល?",
     "f": "puok yeung chol-chettrtbr naomng nov suon chbarrtbr naomng baeuk hael?",
     "g": "We like to run in the park. Run, race, drive, swim?",
@@ -15225,11 +14007,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "610",
-    "en": "610",
-    "km": "កង់  [kâng]",
-    "ph": "",
-    "note": "Bicycle",
+    "en": "កង់  [kâng]",
+    "km": "Bicycle",
+    "note": "",
     "e": "តើនេះជាកង់របស់អ្នកមែនទេ?",
     "f": "tae nih cheak ngrbs neak men te?",
     "g": "Is this your bike?",
@@ -15250,11 +14030,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "611",
-    "en": "611",
-    "km": "ស្ងួត snguot -   sȠuɘt",
-    "ph": "sgnuo (t)",
-    "note": "To be dry",
+    "en": "ស្ងួត snguot -   sȠuɘt",
+    "km": "To be dry",
+    "note": "",
     "e": "ខោអាវនេះស្ងួតហើយ។",
     "f": "khao-av nih snguot haey.",
     "g": "These clothes are dry.",
@@ -15275,11 +14053,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "612",
-    "en": "612",
-    "km": "កម្លាំង kâmlăng - kamlaȠ   [think at qah-kâmlăng meaning  tired  = without strength]",
-    "ph": "kômlagn",
-    "note": "Strong - to strengthen - power - powerful",
+    "en": "កម្លាំង kâmlăng - kamlaȠ   [think at qah-kâmlăng meaning  tired  = without strength]",
+    "km": "Strong - to strengthen - power - powerful",
+    "note": "",
     "e": "គាត់មានកម្លាំងខ្លាំងណាស់។?",
     "f": "koat meank mlaomng khlang nah?",
     "g": "He is very strong.?",
@@ -15300,11 +14076,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "613",
-    "en": "613",
-    "km": "ហឹរ hĕr - hɘl",
-    "ph": "haïl",
-    "note": "Spicy",
+    "en": "ហឹរ hĕr - hɘl",
+    "km": "Spicy",
+    "note": "",
     "e": "ម្ហូបនេះហឹរណាស់។?",
     "f": "mhoub nih hoer nah?",
     "g": "Is this food very spicy?",
@@ -15325,11 +14099,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "614",
-    "en": "614",
-    "km": "Phat Rueb[ផាត់ រៀប  - ហឺរ heu [slang]",
-    "ph": "heu",
-    "note": "Elegant stylish",
+    "en": "Phat Rueb[ផាត់ រៀប  - ហឺរ heu [slang]",
+    "km": "Elegant stylish",
+    "note": "",
     "e": "គាត់ស្លៀកពាក់ហឺណាស?",
     "f": "koat sliek peak heu nas?",
     "g": "Is he wearing a henna?",
@@ -15350,11 +14122,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "615",
-    "en": "615",
-    "km": "ម្ទេស mtés",
-    "ph": "mté (s)",
-    "note": "Chili",
+    "en": "ម្ទេស mtés",
+    "km": "Chili",
+    "note": "",
     "e": "ខ្ញុំមិនញ៉ាំម្ទេសទេ។?",
     "f": "khnhom min nhaom mtes te?",
     "g": "I don't eat chili.",
@@ -15375,11 +14145,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "616",
-    "en": "616",
-    "km": "wɘɘy",
-    "ph": "weuy",
-    "note": "Interjection for exclamation <at the end of the sentence>",
+    "en": "wɘɘy",
+    "km": "Interjection for exclamation <at the end of the sentence>",
+    "note": "",
     "e": "ទៅហើយវើយ?",
     "f": "tov haey vaeuy?",
     "g": "Are you there?",
@@ -15400,11 +14168,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "617",
-    "en": "617",
-    "km": "រងា rôgnéa",
-    "ph": "rôgnia",
-    "note": "Cold",
+    "en": "រងា rôgnéa",
+    "km": "Cold",
+    "note": "",
     "e": "កុំនៅខាងក្រៅ ខ្លាចរងា។",
     "f": "kom nov khang krau khlachr nga.",
     "g": "Don't go outside, afraid of the cold.",
@@ -15425,11 +14191,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "618",
-    "en": "618",
-    "km": "អង្គុយ ângkuy",
-    "ph": "angkouy",
-    "note": "To sit",
+    "en": "អង្គុយ ângkuy",
+    "km": "To sit",
+    "note": "",
     "e": "សូមអង្គុយ!",
     "f": "soum ngkoy!",
     "g": "Please sit down!",
@@ -15450,11 +14214,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "619",
-    "en": "619",
-    "km": "ឈរ chor - tchôw",
-    "ph": "tchôw",
-    "note": "To stand",
+    "en": "ឈរ chor - tchôw",
+    "km": "To stand",
+    "note": "",
     "e": "ខ្ញុំឈរនៅមុខផ្ទះ។",
     "f": "khnhom chhr nov mokh phtah.",
     "g": "I am standing in front of the house.",
@@ -15475,11 +14237,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "620",
-    "en": "620",
-    "km": "tuɘh yaaȠ naa ka daoy ទោះយ៉ាងណាក៏ដោយ",
-    "ph": "tou yeu na ka daouy",
-    "note": "Nevertheless",
+    "en": "tuɘh yaaȠ naa ka daoy ទោះយ៉ាងណាក៏ដោយ",
+    "km": "Nevertheless",
+    "note": "even though = Tuoh-bei-chea... kor-doy -ទោះបីជា...ក៏ដោយ",
     "e": "មេឃភ្លៀង ជះយ៉ាងណាក៏ដោយ ខ្ញុំនៅតែទៅសាលា។?",
     "f": "mekh phlieng chah yangna ko daoy khnhom nov tae tovsala?",
     "g": "No matter how rainy or rainy I still go to school.",
@@ -15500,11 +14260,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "621",
-    "en": "621",
-    "km": "ជាង chéang",
-    "ph": "",
-    "note": "To prefer",
+    "en": "ជាង chéang",
+    "km": "To prefer",
+    "note": "chéang (ជាង)  functions as a comparative, meaning \"more than\".  \n\nTo say I prefer we use the structure: A+choul-chett+chéang+B (I prefer A to B)\n\nA+ ចូលចិត្ត(choul-chett + ជាង(chéang) + B",
     "e": "ខ្ញុំចូលចិត្តអង្គុយជាងឈរ។",
     "f": "khnhom chol-chett ngkoy cheang chhr.",
     "g": "I prefer sitting to standing.",
@@ -15525,11 +14283,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "622",
-    "en": "622",
-    "km": "វត្តព្រះកែវមរកត Wat Preah Kaev Morokot -    Wat Preah Kaev",
-    "ph": "",
-    "note": "Silver pagoda",
+    "en": "វត្តព្រះកែវមរកត Wat Preah Kaev Morokot -    Wat Preah Kaev",
+    "km": "Silver pagoda",
+    "note": "",
     "e": "វត្តព្រះកែវមរកតនៅជិតព្រះបរមរាជវាំង។",
     "f": "vtt prah kaevmrkt nov chet prahbrm rach veaomng.",
     "g": "Wat Preah Keo Marakat is near the Royal Palace.",
@@ -15550,11 +14306,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "623",
-    "en": "623",
-    "km": "ប្រាក់ prak",
-    "ph": "prôk",
-    "note": "Silver <the metal>",
+    "en": "ប្រាក់ prak",
+    "km": "Silver <the metal>",
+    "note": "",
     "e": "កម្រាលឥដ្ឋនេះធ្វើពីប្រាក់។",
     "f": "k mral dth nih thveu pei brak.",
     "g": "This floor is made of silver.",
@@ -15575,11 +14329,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "624",
-    "en": "624",
-    "km": "កែវ kaev",
-    "ph": "",
-    "note": "Glass - crystal - precious stones",
+    "en": "កែវ kaev",
+    "km": "Glass - crystal - precious stones",
+    "note": "",
     "e": "ខ្ញុំចូលចិត្តដើរទៅសាល?",
     "f": "khnhom chol-chett daeur tov sal?",
     "g": "Do I like walking to the hall?",
@@ -15600,11 +14352,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "625",
-    "en": "625",
-    "km": "ប្រគេន prâkéan",
-    "ph": "prôkeign",
-    "note": "To offer to monks - to give to monks",
+    "en": "ប្រគេន prâkéan",
+    "km": "To offer to monks - to give to monks",
+    "note": "",
     "e": "ខ្ញុំប្រគេនចង្ហាន់ដល់ព្រះសង្ឃ។",
     "f": "khnhombr kench nghandl prahs ngkh.",
     "g": "I gave alms to the monks.",
@@ -15625,11 +14375,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "626",
-    "en": "626",
-    "km": "ថ្វាយ thvay -   twaay",
-    "ph": "twaay",
-    "note": "To give or to offer presents to the king <or to an important persons>",
+    "en": "ថ្វាយ thvay -   twaay",
+    "km": "To give or to offer presents to the king <or to an important persons>",
+    "note": "",
     "e": "ខ្ញុំថ្វាយផ្កាដល់ព្រះមហាក្សត្រ។",
     "f": "khnhom thvay phkadl prahmhakstr.",
     "g": "I offer flowers to the King.",
@@ -15650,11 +14398,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "627",
-    "en": "627",
-    "km": "ផ្តល់ (qaoy)",
-    "ph": "",
-    "note": "To give or to offer to normal persons",
+    "en": "ផ្តល់ (qaoy)",
+    "km": "To give or to offer to normal persons",
+    "note": "",
     "e": "ខ្ញុំឱ្យសៀវភៅទៅគាត?",
     "f": "khnhomy siev phau tov kat?",
     "g": "Should I give you the book?",
@@ -15675,11 +14421,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "628",
-    "en": "628",
-    "km": "បង្គំ bâng kum",
-    "ph": "",
-    "note": "To venerate - to greet with respect - to worship",
+    "en": "បង្គំ bâng kum",
+    "km": "To venerate - to greet with respect - to worship",
+    "note": "",
     "e": "ខ្ញុំថ្វាយបង្គំព្រះសង្ឃ។",
     "f": "khnhom thvayb ngkom prahs ngkh.",
     "g": "I worship the monks.",
@@ -15700,11 +14444,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "629",
-    "en": "629",
-    "km": "ថ្វាយបង្គំ thvay bâng kum",
-    "ph": "",
-    "note": "Respects to the Buddha - to pay respect to the buddha",
+    "en": "ថ្វាយបង្គំ thvay bâng kum",
+    "km": "Respects to the Buddha - to pay respect to the buddha",
+    "note": "",
     "e": "តើអ្នកចង់ថ្វាយបង្គំព្រះទេ?",
     "f": "tae neak châng thvayb ngkom prah te?",
     "g": "Do you want to worship God?",
@@ -15725,11 +14467,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "630",
-    "en": "630",
-    "km": "tii konlenȠ",
-    "ph": "",
-    "note": "Building - establishment",
+    "en": "tii konlenȠ",
+    "km": "Building - establishment",
+    "note": "",
     "e": "តើទីកន្លែងនេះឈ្មោះអ្វី?",
     "f": "tae teik nlaeng nih chhmaoah vei?",
     "g": "What is the name of this place?",
@@ -15750,11 +14490,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "631",
-    "en": "631",
-    "km": "preah baromriecceweaȠ  - weaȠ  [informal]",
-    "ph": "",
-    "note": "Royal palace",
+    "en": "preah baromriecceweaȠ  - weaȠ  [informal]",
+    "km": "Royal palace",
+    "note": "",
     "e": "ខ្ញុំទៅលេងព្រះបរមរាជវាំ?",
     "f": "khnhom tov leng prahbrm rach veaom?",
     "g": "I'm going to visit the palace?",
@@ -15775,11 +14513,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "632",
-    "en": "632",
-    "km": "stech ស្តេច.",
-    "ph": "sté(k )",
-    "note": "King",
+    "en": "stech ស្តេច.",
+    "km": "King",
+    "note": "Pronunciation: sté[k]",
     "e": "ស្តេចគង់នៅក្នុងវាំ?",
     "f": "stechkng nov knong veaom?",
     "g": "Is the king in the palace?",
@@ -15800,11 +14536,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "633",
-    "en": "633",
-    "km": "គង់ kóng - kuɘȠ",
-    "ph": "",
-    "note": "To sit - to stay - to reside <for royal family and clergy>",
+    "en": "គង់ kóng - kuɘȠ",
+    "km": "To sit - to stay - to reside <for royal family and clergy>",
+    "note": "",
     "e": "តើព្រះសង្ឃគង់នៅវត្តណា?",
     "f": "tae prahs ngkhkng novvttna?",
     "g": "Where does the monk live?",
@@ -15825,11 +14559,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "634",
-    "en": "634",
-    "km": "dɘmnak  - tɘmnak  ដំណាក់  [dâm-nak]",
-    "ph": "damnak",
-    "note": "Royal residence",
+    "en": "dɘmnak  - tɘmnak  ដំណាក់  [dâm-nak]",
+    "km": "Royal residence",
+    "note": "",
     "e": "នេះគឺជាដំណាក់របស់ព្រះអង្?",
     "f": "nih keu chea domnakrbs prahng?",
     "g": "Is this the house of the gods?",
@@ -15850,11 +14582,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "635",
-    "en": "635",
-    "km": "kot",
-    "ph": "",
-    "note": "Monastery - quarter of monks",
+    "en": "kot",
+    "km": "Monastery - quarter of monks",
+    "note": "",
     "e": "លោកសង្ឃគង់នៅក្នុងកុដ?",
     "f": "laoks ngkhkng nov knong kod?",
     "g": "Is the monk in a casket?",
@@ -15875,11 +14605,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "636",
-    "en": "636",
-    "km": "look saȠ",
-    "ph": "",
-    "note": "Monk - priest",
+    "en": "look saȠ",
+    "km": "Monk - priest",
+    "note": "",
     "e": "ខ្ញុំប្រគេនចង្ហាន់ដល់លោកសង្?",
     "f": "khnhombr kench nghandl laoksng?",
     "g": "I gave a gift to Mr. Sang?",
@@ -15900,11 +14628,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "637",
-    "en": "637",
-    "km": "caetdey",
-    "ph": "tcheud-day",
-    "note": "Stupa",
+    "en": "caetdey",
+    "km": "Stupa",
+    "note": "",
     "e": "ចេតិយនេះខ្ពស់ណាស?",
     "f": "che tey nih khpuos nas?",
     "g": "How tall is this pagoda?",
@@ -15925,11 +14651,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "638",
-    "en": "638",
-    "km": "pachaa",
-    "ph": "pôtchaa",
-    "note": "Crematorium",
+    "en": "pachaa",
+    "km": "Crematorium",
+    "note": "",
     "e": "ពិធីបុណ្យនៅប៉ាឆ?",
     "f": "pe theibony nov bachh?",
     "g": "Festival in Pacha?",
@@ -15950,11 +14674,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "639",
-    "en": "639",
-    "km": "bamphot បំផុត -bâm phot",
-    "ph": "",
-    "note": "The most",
+    "en": "bamphot បំផុត -bâm phot",
+    "km": "The most",
+    "note": "",
     "e": "វត្តព្រះកែវមរកតស្អាតបំផុត។",
     "f": "vtt prah kaevmrkt sat bom phot.",
     "g": "The most beautiful Wat Phra Kaew Marakat.",
@@ -15975,11 +14697,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "640",
-    "en": "640",
-    "km": "raccanaa",
-    "ph": "",
-    "note": "Fine arts handicraft - to decorate",
+    "en": "raccanaa",
+    "km": "Fine arts handicraft - to decorate",
+    "note": "",
     "e": "គាត់ចូលចិត្តផ្នែករចន?",
     "f": "koat chol-chett phnaek rchn?",
     "g": "Does he like the musical part?",
@@ -16000,11 +14720,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "641",
-    "en": "641",
-    "km": "salaa raccanaa",
-    "ph": "",
-    "note": "Royal university of fine arts <also the national museum>",
+    "en": "salaa raccanaa",
+    "km": "Royal university of fine arts <also the national museum>",
+    "note": "",
     "e": "ខ្ញុំទៅសាលារចន?",
     "f": "khnhom tovsa lar chn?",
     "g": "I go to school, John?",
@@ -16025,11 +14743,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "642",
-    "en": "642",
-    "km": "taȠ",
-    "ph": "",
-    "note": "To set up - to display",
+    "en": "taȠ",
+    "km": "To set up - to display",
+    "note": "",
     "e": "គេតាំងពិព័រណ៍រូបភា?",
     "f": "ke taomngpeprn roub pha?",
     "g": "They are exhibiting paintings?",
@@ -16050,11 +14766,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "643",
-    "en": "643",
-    "km": "woetthok",
-    "ph": "",
-    "note": "Artifacts - articles",
+    "en": "woetthok",
+    "km": "Artifacts - articles",
+    "note": "",
     "e": "មើលវត្ថុបុរា?",
     "f": "meulv tthobora?",
     "g": "Looking at antiques?",
@@ -16075,11 +14789,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "644",
-    "en": "644",
-    "km": "bouraan - boraan",
-    "ph": "",
-    "note": "Ancient - former",
+    "en": "bouraan - boraan",
+    "km": "Ancient - former",
+    "note": "",
     "e": "ប្រាសាទបុរា?",
     "f": "bra satbora?",
     "g": "Ancient temple?",
@@ -16100,11 +14812,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "645",
-    "en": "645",
-    "km": "ចាស់ (woetthok bouraan)",
-    "ph": "",
-    "note": "Ancient artifacts - old artifacts",
+    "en": "ចាស់ (woetthok bouraan)",
+    "km": "Ancient artifacts - old artifacts",
+    "note": "",
     "e": "មើលវត្ថុបុរា?",
     "f": "meulv tthobora?",
     "g": "Looking at antiques?",
@@ -16125,11 +14835,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "646",
-    "en": "646",
-    "km": "kbac (ក្បាច់)",
-    "ph": "",
-    "note": "Ornament - motif - traditional artistic style",
+    "en": "kbac (ក្បាច់)",
+    "km": "Ornament - motif - traditional artistic style",
+    "note": "",
     "e": "អាវនេះមានក្បាច់ស្អា?",
     "f": "av nih mean kbachsa?",
     "g": "Does this shirt have a pattern?",
@@ -16150,11 +14858,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "647",
-    "en": "647",
-    "km": "kbac camlak",
-    "ph": "kba (k) tchômla (k)",
-    "note": "Carving - sculpture",
+    "en": "kbac camlak",
+    "km": "Carving - sculpture",
+    "note": "",
     "e": "ក្បាច់ចម្លាក់លើថ្?",
     "f": "kba chch mlak laeuth?",
     "g": "Sculpture on the wall?",
@@ -16175,11 +14881,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "648",
-    "en": "648",
-    "km": "miɘh",
-    "ph": "",
-    "note": "Gold",
+    "en": "miɘh",
+    "km": "Gold",
+    "note": "",
     "e": "ខ្ញុំទិញមា?",
     "f": "khnhom tinhma?",
     "g": "I bought it?",
@@ -16200,11 +14904,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "649",
-    "en": "649",
-    "km": "pik",
-    "ph": "pék",
-    "note": "Diamond",
+    "en": "pik",
+    "km": "Diamond",
+    "note": "",
     "e": "គាត់មានចិញ្ចៀនពេជ្?",
     "f": "koat mean che nhchienpech?",
     "g": "Does he have a ring?",
@@ -16225,11 +14927,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "650",
-    "en": "650",
-    "km": "kriɘȠ miɘh pic",
-    "ph": "kroun mia pék",
-    "note": "Precious stone",
+    "en": "kriɘȠ miɘh pic",
+    "km": "Precious stone",
+    "note": "",
     "e": "លក់គ្រឿងមាសពេជ្?",
     "f": "lk kreuang maspech?",
     "g": "Selling gold jewelry?",
@@ -16250,11 +14950,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "651",
-    "en": "651",
-    "km": "kriɘȠ preah riɘccɘtroɘp",
-    "ph": "kroun préa (h) ritchatroup",
-    "note": "Jewelry",
+    "en": "kriɘȠ preah riɘccɘtroɘp",
+    "km": "Jewelry",
+    "note": "",
     "e": "ទិញគ្រឿងព្រះរាជទ្រព្?",
     "f": "tinh kreuang prah rachtrp?",
     "g": "Buy royal jewelry?",
@@ -16275,11 +14973,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "652",
-    "en": "652",
-    "km": "ciɘ daɘm",
-    "ph": "",
-    "note": "As example - and so forth - et cetera - etc",
+    "en": "ciɘ daɘm",
+    "km": "As example - and so forth - et cetera - etc",
+    "note": "",
     "e": "ផ្លែឈើដូចជា ស្វាយ ចេក ជាដើ?",
     "f": "phlae-chheu douch chea svay chek chea daeu?",
     "g": "Fruits like mangoes, bananas, etc.?",
@@ -16300,11 +14996,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "653",
-    "en": "653",
-    "km": "robueh - qeywan",
-    "ph": "",
-    "note": "Thing",
+    "en": "robueh - qeywan",
+    "km": "Thing",
+    "note": "",
     "e": "ទិញអីវ៉ាន់នៅផ្សា?",
     "f": "tinh ey-van nov phsa?",
     "g": "Shopping at the market?",
@@ -16325,11 +15019,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "654",
-    "en": "654",
-    "km": "ច្រើន (craen yaaȠ - craen braaphiɘt)",
-    "ph": "tchran yaagn - tchran prôp-hét",
-    "note": "Many kinds <of things>",
+    "en": "ច្រើន (craen yaaȠ - craen braaphiɘt)",
+    "km": "Many kinds <of things>",
+    "note": "",
     "e": "មានផ្លែឈើច្រើនយ៉ា?",
     "f": "mean phlae-chheu chreunya?",
     "g": "Is there a lot of fruit?",
@@ -16350,11 +15042,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "655",
-    "en": "655",
-    "km": "ផ្លែឈើ (lmut ciɘ)",
-    "ph": "lmout tchia",
-    "note": "Sapodilla <a fruit>",
+    "en": "ផ្លែឈើ (lmut ciɘ)",
+    "km": "Sapodilla <a fruit>",
+    "note": "",
     "e": "ខ្ញុំចូលចិត្តល្មុ?",
     "f": "khnhom chol-chett lmo?",
     "g": "I like to play?",
@@ -16375,11 +15065,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "656",
-    "en": "656",
-    "km": "ផ្លែឈើ (muk)",
-    "ph": "",
-    "note": "Kind - type of fruit or food",
+    "en": "ផ្លែឈើ (muk)",
+    "km": "Kind - type of fruit or food",
+    "note": "",
     "e": "ម្ហូបច្រើនមុ?",
     "f": "mhoub chreunmo?",
     "g": "How much food?",
@@ -16400,11 +15088,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "657",
-    "en": "657",
-    "km": "កូន (khmeiȠ)",
-    "ph": "",
-    "note": "Kid - child",
+    "en": "កូន (khmeiȠ)",
+    "km": "Kid - child",
+    "note": "",
     "e": "ក្មេងលេងល្បែ?",
     "f": "kmeng leng lbae?",
     "g": "Are you a child playing?",
@@ -16425,11 +15111,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "658",
-    "en": "658",
-    "km": "ខោអាវ (qaaw cah)",
-    "ph": "",
-    "note": "Clothes for adult",
+    "en": "ខោអាវ (qaaw cah)",
+    "km": "Clothes for adult",
+    "note": "",
     "e": "ទិញអាវចាស?",
     "f": "tinhav chas?",
     "g": "Buy a shirt?",
@@ -16450,11 +15134,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "659",
-    "en": "659",
-    "km": "krup kɘnlaɘȠ គ្រប់កន្លែង",
-    "ph": "",
-    "note": "Everywhere",
+    "en": "krup kɘnlaɘȠ គ្រប់កន្លែង",
+    "km": "Everywhere",
+    "note": "",
     "e": "ស្វែងរកគ្រប់កន្លែ?",
     "f": "svaeng rokkrbk nlae?",
     "g": "Looking for all the fruits?",
@@ -16475,11 +15157,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "660",
-    "en": "660",
-    "km": "ថ (daɘl)",
-    "ph": "",
-    "note": "That",
+    "en": "ថ (daɘl)",
+    "km": "That",
+    "note": "",
     "e": "មនុស្សដែលខ្ញុំស្គាល?",
     "f": "mnoss dael khnhom skal?",
     "g": "People I know?",
@@ -16500,11 +15180,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "661",
-    "en": "661",
-    "km": "piphup look",
-    "ph": "",
-    "note": "The world",
+    "en": "piphup look",
+    "km": "The world",
+    "note": "",
     "e": "ដើរលេងជុំវិញពិភពលោ?",
     "f": "daeur leng choom venh pephp lao?",
     "g": "Wandering around the world?",
@@ -16525,11 +15203,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "662",
-    "en": "662",
-    "km": "krɔ súəng",
-    "ph": "krôsougn",
-    "note": "Ministry",
+    "en": "krɔ súəng",
+    "km": "Ministry",
+    "note": "",
     "e": "ក្រសួងបរិស្ថាន",
     "f": "kr suongbre sthan",
     "g": "Ministry of Environment",
@@ -16550,11 +15226,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "663",
-    "en": "663",
-    "km": "cuən kaal",
-    "ph": "",
-    "note": "Sometimes",
+    "en": "cuən kaal",
+    "km": "Sometimes",
+    "note": "",
     "e": "ជួនកាលខ្ញុំទៅដើរលេ?",
     "f": "chuon kal khnhom tov daeurle?",
     "g": "Sometimes I go for a walk.",
@@ -16575,11 +15249,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "664",
-    "en": "664",
-    "km": "ច្រើន (craən dong)",
-    "ph": "",
-    "note": "Many times",
+    "en": "ច្រើន (craən dong)",
+    "km": "Many times",
+    "note": "",
     "e": "ខ្ញុំទៅសៀមរាបច្រើនដ?",
     "f": "khnhom tov siem rab chreund?",
     "g": "Do I go to Siem Reap often?",
@@ -16600,11 +15272,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "665",
-    "en": "665",
-    "km": "ព (pii thii reab kaa)",
-    "ph": "",
-    "note": "Wedding",
+    "en": "ព (pii thii reab kaa)",
+    "km": "Wedding",
+    "note": "",
     "e": "ខ្ញុំទៅពិធីរៀបកា?",
     "f": "khnhom tovpe thei riebka?",
     "g": "Am I going to a wedding?",
@@ -16625,11 +15295,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "666",
-    "en": "666",
-    "km": "bong qaem",
-    "ph": "",
-    "note": "Dessert",
+    "en": "bong qaem",
+    "km": "Dessert",
+    "note": "",
     "e": "ខ្ញុំចូលចិត្តញ៉ាំបង្អែ?",
     "f": "khnhom chol-chett nhaomb ngae?",
     "g": "I like to eat shrimp?",
@@ -16650,11 +15318,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "667",
-    "en": "667",
-    "km": "ចម្រៀង (comreang)",
-    "ph": "",
-    "note": "Song",
+    "en": "ចម្រៀង (comreang)",
+    "km": "Song",
+    "note": "",
     "e": "ស្ដាប់ចម្រៀ?",
     "f": "sda bch mrie?",
     "g": "Listen, okay?",
@@ -16675,11 +15341,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "668",
-    "en": "668",
-    "km": "coul ream",
-    "ph": "",
-    "note": "To join",
+    "en": "coul ream",
+    "km": "To join",
+    "note": "",
     "e": "ចូលរួមពិធីរៀបកា?",
     "f": "choul ruompe thei riebka?",
     "g": "Attending a wedding?",
@@ -16700,11 +15364,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "669",
-    "en": "669",
-    "km": "មាន់ (moen qang)",
-    "ph": "",
-    "note": "Grilled chicken",
+    "en": "មាន់ (moen qang)",
+    "km": "Grilled chicken",
+    "note": "",
     "e": "ញ៉ាំមាន់អាំ?",
     "f": "nhaom mean aom?",
     "g": "Do you eat chicken?",
@@ -16725,11 +15387,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "670",
-    "en": "670",
-    "km": "neak comreang",
-    "ph": "",
-    "note": "Singer",
+    "en": "neak comreang",
+    "km": "Singer",
+    "note": "",
     "e": "គាត់គឺជាអ្នកចម្រៀ?",
     "f": "koat keu chea neakch mrie?",
     "g": "Is he a thief?",
@@ -16750,11 +15410,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "671",
-    "en": "671",
-    "km": "creaȠ",
-    "ph": "tchrinng",
-    "note": "To sing",
+    "en": "creaȠ",
+    "km": "To sing",
+    "note": "",
     "e": "គាត់ច្រៀងពិរោះណាស?",
     "f": "koat chriengpe raoah nas?",
     "g": "How well does he sing?",
@@ -16775,11 +15433,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "672",
-    "en": "672",
-    "km": "ច្រើន (ot sɨw crean tee)",
-    "ph": "",
-    "note": "Not so many",
+    "en": "ច្រើន (ot sɨw crean tee)",
+    "km": "Not so many",
+    "note": "",
     "e": "មានមនុស្សអត់សូវច្រើនទ?",
     "f": "meanmnosst souv chreunt?",
     "g": "Are there not many people?",
@@ -16800,11 +15456,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "673",
-    "en": "673",
-    "km": "នាឡិកា (nie lik kaa)",
-    "ph": "ni léi (k) kaa",
-    "note": "A watch",
+    "en": "នាឡិកា (nie lik kaa)",
+    "km": "A watch",
+    "note": "",
     "e": "នេះគឺជានាឡិក?",
     "f": "nih keu cheana lek?",
     "g": "Is this a watch?",
@@ -16825,11 +15479,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "674",
-    "en": "674",
-    "km": "pit rii - pit cie ពិតជា",
-    "ph": "peut rou",
-    "note": "Really? - really - very",
+    "en": "pit rii - pit cie ពិតជា",
+    "km": "Really? - really - very",
+    "note": "",
     "e": "តើពិតឬ?",
     "f": "tae pet reu?",
     "g": "Is it true?",
@@ -16850,11 +15502,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "675",
-    "en": "675",
-    "km": "qob qaa saa taa",
-    "ph": "ôp ôô saat tôô",
-    "note": "Congratulations",
+    "en": "qob qaa saa taa",
+    "km": "Congratulations",
+    "note": "",
     "e": "អបអរសាទរប្អូនប្រុស?",
     "f": "br satr boun bros?",
     "g": "Congratulations, brother?",
@@ -16875,11 +15525,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "676",
-    "en": "676",
-    "km": "qaen caen",
-    "ph": "",
-    "note": "To invite",
+    "en": "qaen caen",
+    "km": "To invite",
+    "note": "",
     "e": "អញ្ជើញភ្ញៀ?",
     "f": "nhchaeunh phnhie?",
     "g": "Invite a friend?",
@@ -16900,11 +15548,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "677",
-    "en": "677",
-    "km": "ផ (phka sla)",
-    "ph": "ph ka slaa",
-    "note": "Flowers for wedding",
+    "en": "ផ (phka sla)",
+    "km": "Flowers for wedding",
+    "note": "",
     "e": "គាត់ទិញផ្កាស្ល?",
     "f": "koat tinh phkasl?",
     "g": "Did he buy flowers?",
@@ -16925,11 +15571,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "678",
-    "en": "678",
-    "km": "pik thii reab kaa  ពិធីរៀបការ",
-    "ph": "",
-    "note": "Wedding",
+    "en": "pik thii reab kaa  ពិធីរៀបការ",
+    "km": "Wedding",
+    "note": "",
     "e": "ខ្ញុំត្រូវបានអញ្ជើញឱ្យចូលរួមពិធីរៀបការ។?",
     "f": "khnhom trov ban nhchaeunhy choul ruompe thei rieb ka?",
     "g": "I was invited to a wedding.?",
@@ -16950,11 +15594,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "679",
-    "en": "679",
-    "km": "Kone krah mom  កូនក្រមុំ",
-    "ph": "koun krah mom",
-    "note": "Bride",
+    "en": "Kone krah mom  កូនក្រមុំ",
+    "km": "Bride",
+    "note": "",
     "e": "កូនក្រមុំស្លៀកពាក់ស្អាតណាស?",
     "f": "kounkr moom sliek peak sat nas?",
     "g": "How is the bride dressed?",
@@ -16975,11 +15617,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "680",
-    "en": "680",
-    "km": "Kon kom loh  កូនកំលោះ",
-    "ph": "koun kom lôh",
-    "note": "Groom",
+    "en": "Kon kom loh  កូនកំលោះ",
+    "km": "Groom",
+    "note": "",
     "e": "កូនកំលោះខ្ពស់ណាស?",
     "f": "koun kom laoah khpuos nas?",
     "g": "How tall is the groom?",
@@ -17000,11 +15640,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "681",
-    "en": "681",
-    "km": "phka sla  ផ្កាស្លា",
-    "ph": "",
-    "note": "Flowers for wedding",
+    "en": "phka sla  ផ្កាស្លា",
+    "km": "Flowers for wedding",
+    "note": "",
     "e": "កូនកំលោះកាន់ផ្កាស្លាចូលក្នុងពិធី។",
     "f": "koun kom laoahkan phka sla choul knongpe thei.",
     "g": "The groom enters the ceremony carrying a bouquet of flowers.",
@@ -17025,11 +15663,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "682",
-    "en": "682",
-    "km": "neak roam",
-    "ph": "",
-    "note": "Dancer",
+    "en": "neak roam",
+    "km": "Dancer",
+    "note": "",
     "e": "អ្នករាំរាំស្អាតណាស?",
     "f": "neak raom raom sat nas?",
     "g": "How beautiful are you as a dancer?",
@@ -17050,11 +15686,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "683",
-    "en": "683",
-    "km": "តន្ត្រី (don trey)",
-    "ph": "",
-    "note": "Music",
+    "en": "តន្ត្រី (don trey)",
+    "km": "Music",
+    "note": "",
     "e": "ខ្ញុំចូលចិត្តតន្ត្រីខ្មែ?",
     "f": "khnhom chol-chettt ntrei khmae?",
     "g": "Do I like Khmer music?",
@@ -17075,11 +15709,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "684",
-    "en": "684",
-    "km": "kom daa",
-    "ph": "kom dôô",
-    "note": "To accompany",
+    "en": "kom daa",
+    "km": "To accompany",
+    "note": "",
     "e": "ខ្ញុំកំដរអ្នកទៅផ្សា?",
     "f": "khnhom komdr neak tov phsa?",
     "g": "Shall I accompany you to the market?",
@@ -17100,11 +15732,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "685",
-    "en": "685",
-    "km": "ម្ភៃ mphěi",
-    "ph": "",
-    "note": "Twenty - 20",
+    "en": "ម្ភៃ mphěi",
+    "km": "Twenty - 20",
+    "note": "",
     "e": "ខ្ញុំអាយុម្ភៃឆ្នា?",
     "f": "khnhomayo mphai chhna?",
     "g": "I'm twenty years old?",
@@ -17125,11 +15755,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "686",
-    "en": "686",
-    "km": "សាមសិប sām sĕp",
-    "ph": "",
-    "note": "Thirty - 30",
+    "en": "សាមសិប sām sĕp",
+    "km": "Thirty - 30",
+    "note": "",
     "e": "លេខសាមសិ?",
     "f": "lekh samse?",
     "g": "What is the number?",
@@ -17150,11 +15778,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "687",
-    "en": "687",
-    "km": "សែសិប sāe sĕp",
-    "ph": "",
-    "note": "Fourty - 40",
+    "en": "សែសិប sāe sĕp",
+    "km": "Fourty - 40",
+    "note": "",
     "e": "ថ្លៃសែសិបដុល្លា?",
     "f": "thlai sae sebdo lla?",
     "g": "Forty dollars?",
@@ -17175,11 +15801,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "688",
-    "en": "688",
-    "km": "ហាសិប hā sĕp",
-    "ph": "",
-    "note": "Fifty - 50",
+    "en": "ហាសិប hā sĕp",
+    "km": "Fifty - 50",
+    "note": "",
     "e": "ខ្ញុំមានហាសិបដុល្លា?",
     "f": "khnhom meanha sebdo lla?",
     "g": "I have fifty dollars?",
@@ -17200,11 +15824,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "689",
-    "en": "689",
-    "km": "ហុកសិប hŏk sĕp",
-    "ph": "",
-    "note": "Sixty - 60",
+    "en": "ហុកសិប hŏk sĕp",
+    "km": "Sixty - 60",
+    "note": "",
     "e": "អាយុហុកសិបឆ្នា?",
     "f": "ayo hok seb chhna?",
     "g": "Sixty years old?",
@@ -17225,11 +15847,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "690",
-    "en": "690",
-    "km": "ចិតសិប chĕt sĕp",
-    "ph": "",
-    "note": "Seventy - 70",
+    "en": "ចិតសិប chĕt sĕp",
+    "km": "Seventy - 70",
+    "note": "",
     "e": "លេខចិតសិ?",
     "f": "lekh chetse?",
     "g": "What is the number?",
@@ -17250,11 +15870,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "691",
-    "en": "691",
-    "km": "ប៉ែតសិប pāet sĕp",
-    "ph": "",
-    "note": "Eighty - 80",
+    "en": "ប៉ែតសិប pāet sĕp",
+    "km": "Eighty - 80",
+    "note": "",
     "e": "ផ្ទះលេខប៉ែតសិ?",
     "f": "phtah lekh baetse?",
     "g": "What is the house number?",
@@ -17275,11 +15893,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "692",
-    "en": "692",
-    "km": "កៅសិប kǎo sĕp",
-    "ph": "",
-    "note": "Ninety - 90",
+    "en": "កៅសិប kǎo sĕp",
+    "km": "Ninety - 90",
+    "note": "",
     "e": "កៅសិបភាគរ?",
     "f": "kau seb phakr?",
     "g": "Ninety percent?",
@@ -17300,11 +15916,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "693",
-    "en": "693",
-    "km": "ថ្ងៃច័ន្ទ Thngǎi Chǎn",
-    "ph": "",
-    "note": "Monday",
+    "en": "ថ្ងៃច័ន្ទ Thngǎi Chǎn",
+    "km": "Monday",
+    "note": "",
     "e": "ថ្ងៃច័ន្ទខ្ញុំទៅរៀ?",
     "f": "thngaichnt khnhom tov rie?",
     "g": "Where am I going on Monday?",
@@ -17325,11 +15939,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "694",
-    "en": "694",
-    "km": "ថ្ងៃអង្គារ Thngǎi Ăngkīə",
-    "ph": "",
-    "note": "Tuesday",
+    "en": "ថ្ងៃអង្គារ Thngǎi Ăngkīə",
+    "km": "Tuesday",
+    "note": "",
     "e": "ខ្ញុំទៅហាត់ប្រាណនៅថ្ងៃអង្គា?",
     "f": "khnhom tovhat bran nov thngai ngka?",
     "g": "Should I go to the gym on Tuesday?",
@@ -17350,11 +15962,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "695",
-    "en": "695",
-    "km": "ថ្ងៃពុធ Thngǎi Pŭth",
-    "ph": "",
-    "note": "Wednesday",
+    "en": "ថ្ងៃពុធ Thngǎi Pŭth",
+    "km": "Wednesday",
+    "note": "",
     "e": "ថ្ងៃពុធទិញកាសែ?",
     "f": "thngai poth tinhka sae?",
     "g": "Wednesday buy a cassette?",
@@ -17375,11 +15985,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "696",
-    "en": "696",
-    "km": "ថ្ងៃព្រហស្បតិ៍ Thngǎi Prô hǒas păt",
-    "ph": "",
-    "note": "Thursday",
+    "en": "ថ្ងៃព្រហស្បតិ៍ Thngǎi Prô hǒas păt",
+    "km": "Thursday",
+    "note": "",
     "e": "ថ្ងៃព្រហស្បតិ៍រៀនភាសាខ្មែ?",
     "f": "thngai prhsbte rien phasa khmae?",
     "g": "Learning Khmer on Thursday?",
@@ -17400,11 +16008,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "697",
-    "en": "697",
-    "km": "ថ្ងៃសុក្រ Thngǎi Sŏk",
-    "ph": "",
-    "note": "Friday",
+    "en": "ថ្ងៃសុក្រ Thngǎi Sŏk",
+    "km": "Friday",
+    "note": "",
     "e": "ទៅផ្សាររាត្រីនៅថ្ងៃសុក្?",
     "f": "tov phsara trei nov thngaisok?",
     "g": "Going to the night market on Friday?",
@@ -17425,11 +16031,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "698",
-    "en": "698",
-    "km": "ថ្ងៃសៅរ៍ Thngǎi Sǎu",
-    "ph": "",
-    "note": "Saturday",
+    "en": "ថ្ងៃសៅរ៍ Thngǎi Sǎu",
+    "km": "Saturday",
+    "note": "",
     "e": "ថ្ងៃសៅរ៍ទៅដើ លេ?",
     "f": "thngai saur tov daeule?",
     "g": "Where are you going on Saturday?",
@@ -17450,11 +16054,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "699",
-    "en": "699",
-    "km": "ថ្ងៃអាទិត្យ Thngǎi Ātĭt",
-    "ph": "",
-    "note": "Sunday",
+    "en": "ថ្ងៃអាទិត្យ Thngǎi Ātĭt",
+    "km": "Sunday",
+    "note": "",
     "e": "ថ្ងៃអាទិត្យទៅដើរលេ?",
     "f": "thngaiatety tov daeurle?",
     "g": "Going for a walk on Sunday?",
@@ -17475,11 +16077,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "700",
-    "en": "700",
-    "km": "ខែមករា Khāe Măkărā",
-    "ph": "",
-    "note": "January",
+    "en": "ខែមករា Khāe Măkărā",
+    "km": "January",
+    "note": "",
     "e": "ខែមករាត្រជាក់ណាស?",
     "f": "khaemkratr cheak nas?",
     "g": "How cold is January?",
@@ -17500,11 +16100,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "701",
-    "en": "701",
-    "km": "ខែកុម្ភៈ Khāe Kŏm pheă",
-    "ph": "",
-    "note": "February",
+    "en": "ខែកុម្ភៈ Khāe Kŏm pheă",
+    "km": "February",
+    "note": "",
     "e": "ខែកុម្ភៈមានពិធីរៀបកា?",
     "f": "khaeko mpha meanpe thei riebka?",
     "g": "Is there a wedding in February?",
@@ -17525,11 +16123,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "702",
-    "en": "702",
-    "km": "ខែមីនា Khāe Mī nā",
-    "ph": "",
-    "note": "March",
+    "en": "ខែមីនា Khāe Mī nā",
+    "km": "March",
+    "note": "",
     "e": "ខ្ញុំទៅសាលានៅខែមីន?",
     "f": "khnhom tovsala nov khae mein?",
     "g": "I go to school in May?",
@@ -17550,11 +16146,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "703",
-    "en": "703",
-    "km": "ខែមេសា Khāe Mē sā",
-    "ph": "",
-    "note": "April",
+    "en": "ខែមេសា Khāe Mē sā",
+    "km": "April",
+    "note": "",
     "e": "ខែមេសាមានបុណ្យចូលឆ្នា?",
     "f": "khaemesa meanbony choul chhna?",
     "g": "Is there a New Year's holiday in April?",
@@ -17575,11 +16169,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "704",
-    "en": "704",
-    "km": "ខែឧសភា Khāe Ŏk să phīə",
-    "ph": "",
-    "note": "May",
+    "en": "ខែឧសភា Khāe Ŏk să phīə",
+    "km": "May",
+    "note": "",
     "e": "ខែឧសភាមានភ្លៀងច្រើ?",
     "f": "khaes pha mean phlieng chraeu?",
     "g": "Is it rainy in May?",
@@ -17600,11 +16192,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "705",
-    "en": "705",
-    "km": "ខែមិថុនា Khāe Mĭ thŏ nā",
-    "ph": "",
-    "note": "June",
+    "en": "ខែមិថុនា Khāe Mĭ thŏ nā",
+    "km": "June",
+    "note": "",
     "e": "ជួបគ្នានៅខែមិថុន?",
     "f": "chuob kna nov khaeme thon?",
     "g": "See you in June?",
@@ -17625,11 +16215,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "706",
-    "en": "706",
-    "km": "ខែកក្កដា Khāe Kă kă dā",
-    "ph": "",
-    "note": "July",
+    "en": "ខែកក្កដា Khāe Kă kă dā",
+    "km": "July",
+    "note": "",
     "e": "ខែកក្កដាក្ដៅណាស?",
     "f": "khaekkkda kdau nas?",
     "g": "How hot is July?",
@@ -17650,11 +16238,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "707",
-    "en": "707",
-    "km": "ខែសីហា Khāe Sĕi hā",
-    "ph": "",
-    "note": "August",
+    "en": "ខែសីហា Khāe Sĕi hā",
+    "km": "August",
+    "note": "",
     "e": "ខែសីហាមានភ្លៀ?",
     "f": "khae seiha mean phlie?",
     "g": "Is August coming?",
@@ -17675,11 +16261,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "708",
-    "en": "708",
-    "km": "ខែកញ្ញា Khāe Kǎ nyā",
-    "ph": "",
-    "note": "September",
+    "en": "ខែកញ្ញា Khāe Kǎ nyā",
+    "km": "September",
+    "note": "",
     "e": "ខែកញ្ញាស្អាតណាស?",
     "f": "khaek nhnha sat nas?",
     "g": "How beautiful is September?",
@@ -17700,11 +16284,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "709",
-    "en": "709",
-    "km": "ខែតុលា Khāe Tŏ lā",
-    "ph": "",
-    "note": "October",
+    "en": "ខែតុលា Khāe Tŏ lā",
+    "km": "October",
+    "note": "",
     "e": "គាត់មកដល់នៅខែតុល?",
     "f": "koat mok dol nov khae tol?",
     "g": "He arrived in October?",
@@ -17725,11 +16307,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "710",
-    "en": "710",
-    "km": "ខែវិច្ឆិកា Khāe Vĭchhĕ kā",
-    "ph": "",
-    "note": "November",
+    "en": "ខែវិច្ឆិកា Khāe Vĭchhĕ kā",
+    "km": "November",
+    "note": "",
     "e": "ខែវិច្ឆិកាមានបុណ្យអុំទូ?",
     "f": "khaeve chchheka meanbony oom tou?",
     "g": "Is there a holiday in November?",
@@ -17750,11 +16330,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "711",
-    "en": "711",
-    "km": "khgney ខ្ញី",
-    "ph": "",
-    "note": "Ginger",
+    "en": "khgney ខ្ញី",
+    "km": "Ginger",
+    "note": "",
     "e": "ខ្ញុំទិញខ្ញីនៅផ្សារ។",
     "f": "khnhom tinh khnhei nov phsa.",
     "g": "I bought ginger at the market.",
@@ -17775,11 +16353,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "712",
-    "en": "712",
-    "km": "phlaɘȠ caracaa ភ្លើងចរាចរណ៍",
-    "ph": "pleung tchôratchô",
-    "note": "Traffic light",
+    "en": "phlaɘȠ caracaa ភ្លើងចរាចរណ៍",
+    "km": "Traffic light",
+    "note": "",
     "e": "ភ្លើងចរាចរណ៍ប្តូរទៅពណ៌ក្រហម?",
     "f": "phlaeungch rachrn btour tovpn krhm?",
     "g": "The traffic light turns red?",
@@ -17800,11 +16376,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "713",
-    "en": "713",
-    "km": "mean qey mean tee មានអីមែនទេ? -  mean kaa qey mean tee ? មានការអីមីនទី？",
-    "ph": "",
-    "note": "Is there a problem? - what s the problem? - do you have worries?",
+    "en": "mean qey mean tee មានអីមែនទេ? -  mean kaa qey mean tee ? មានការអីមីនទី？",
+    "km": "Is there a problem? - what s the problem? - do you have worries?",
+    "note": "",
     "e": "តើអ្នកមើលទៅដូចជាមិនសប្បាយចិត្តសោះ មានអីមែនទេ?",
     "f": "tae neak meul tov douch chea mins bbay chett saoah mean e men te?",
     "g": "You look unhappy, what's wrong?",
@@ -17825,11 +16399,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "714",
-    "en": "714",
-    "km": "mean rɨɨ ? មែនឬ?",
-    "ph": "",
-    "note": "Really?",
+    "en": "mean rɨɨ ? មែនឬ?",
+    "km": "Really?",
+    "note": "",
     "e": "អ្នកពិតជានិយាយភាសាខ្មែរបានល្អណាស់ មែនឬ?",
     "f": "neak pet cheane yay phasa khmaer ban lo-or nah maen reu?",
     "g": "Do you really speak Khmer very well?",
@@ -17850,11 +16422,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "715",
-    "en": "715",
-    "km": "roum maa ney yaa than រមណីយដ្ឋាន",
-    "ph": "",
-    "note": "Resort",
+    "en": "roum maa ney yaa than រមណីយដ្ឋាន",
+    "km": "Resort",
+    "note": "",
     "e": "ពួកយើងនឹងទៅសម្រាកនៅរមណីយដ្ឋានមាត់សមុទ្រ។",
     "f": "puok yeung noeng tovs mrak novrm neiy dthanmatsmotr.",
     "g": "We are going to relax at a seaside resort.",
@@ -17875,11 +16445,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "716",
-    "en": "716",
-    "km": "voap pa thor - voap pa tↄↄ វប្បធម៌",
-    "ph": "",
-    "note": "Culture",
+    "en": "voap pa thor - voap pa tↄↄ វប្បធម៌",
+    "km": "Culture",
+    "note": "",
     "e": "ខ្ញុំចង់រៀនអំពីវប្បធម៌ខ្មែរ។",
     "f": "khnhom châng rienom peiv bbthm khmaer.",
     "g": "I want to learn about Khmer culture.",
@@ -17900,11 +16468,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "717",
-    "en": "717",
-    "km": "krasuong voap pathor niȠ vicheat selpak ក្រសួងវប្បធម៌ និងវិចិត្រសិល្ប",
-    "ph": "",
-    "note": "Ministry of Culture and fine arts",
+    "en": "krasuong voap pathor niȠ vicheat selpak ក្រសួងវប្បធម៌ និងវិចិត្រសិល្ប",
+    "km": "Ministry of Culture and fine arts",
+    "note": "",
     "e": "គាត់ធ្វើការនៅក្រសួងវប្បធម៌ និងវិចិត្រសិល្បៈ។",
     "f": "koat thveu ka novkr suongv bbthm ningve chetrse lba.",
     "g": "He works at the Ministry of Culture and Fine Arts.",
@@ -17925,11 +16491,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "718",
-    "en": "718",
-    "km": "braroub ប្រារព្ធ",
-    "ph": "prarôb",
-    "note": "To celebrate",
+    "en": "braroub ប្រារព្ធ",
+    "km": "To celebrate",
+    "note": "",
     "e": "យើងនឹងប្រារព្ធពិធីបុណ្យខួបកំណើតនៅយប់នេះ។",
     "f": "yeung noeng brar pthpe theibony khuob kom naeut novyb nih.",
     "g": "We will celebrate a birthday party tonight.",
@@ -17950,11 +16514,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "719",
-    "en": "719",
-    "km": "tevada ទេវតា",
-    "ph": "",
-    "note": "Hinduist and buddhist angel - divinity",
+    "en": "tevada ទេវតា",
+    "km": "Hinduist and buddhist angel - divinity",
+    "note": "",
     "e": "មនុស្សជាច្រើនជឿថាទេវតាតែងតែតាមថែរក្សាពួកគេ។",
     "f": "mnoss chea chreun cheua tha tevta taeng tae tam thaer ksa puokke.",
     "g": "Many people believe that angels are always watching over them.",
@@ -17975,11 +16537,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "720",
-    "en": "720",
-    "km": "caȠ haan ចង្ហាន់",
-    "ph": "chang han",
-    "note": "Food <for monks>",
+    "en": "caȠ haan ចង្ហាន់",
+    "km": "Food <for monks>",
+    "note": "",
     "e": "ពុទ្ធបរិស័ទនាំគ្នាប្រគេនចង្ហាន់ដល់ព្រះសង្ឃនៅវត្ត។",
     "f": "po tthbrest naom knabr kench nghandl prahs ngkh novvtt.",
     "g": "Buddhist devotees offer offerings to monks at the temple.",
@@ -18000,11 +16560,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "721",
-    "en": "721",
-    "km": "bonlae chay thav បន្លែឆៃថាវ",
-    "ph": "",
-    "note": "Raddish",
+    "en": "bonlae chay thav បន្លែឆៃថាវ",
+    "km": "Raddish",
+    "note": "",
     "e": "ខ្ញុំទិញបន្លែឆៃថាវយកមកធ្វើស៊ុប។",
     "f": "khnhom tinhb nlae chhai thavyk mok thveu sob.",
     "g": "I bought some vegetables to make soup.",
@@ -18025,11 +16583,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "722",
-    "en": "722",
-    "km": "kam vik thii កម្មវិធី",
-    "ph": "",
-    "note": "Event",
+    "en": "kam vik thii កម្មវិធី",
+    "km": "Event",
+    "note": "",
     "e": "តើកម្មវិធីនឹងចាប់ផ្តើមនៅម៉ោងប៉ុន្មាន?",
     "f": "taekmmve thei noeng chab phtaeum nov maong pon-mīan?",
     "g": "What time does the program start?",
@@ -18050,11 +16606,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "723",
-    "en": "723",
-    "km": "toen pel ទាន់ពេល",
-    "ph": "",
-    "note": "On time <not late>",
+    "en": "toen pel ទាន់ពេល",
+    "km": "On time <not late>",
+    "note": "",
     "e": "ខ្ញុំត្រូវទៅដល់ការិយាល័យឱ្យបានទាន់ពេល។",
     "f": "khnhom trov tovdl kaeyalyy bantan pel.",
     "g": "I have to get to the office on time.",
@@ -18075,11 +16629,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "724",
-    "en": "724",
-    "km": "bon បុណ្យ",
-    "ph": "",
-    "note": "Ceremony",
+    "en": "bon បុណ្យ",
+    "km": "Ceremony",
+    "note": "",
     "e": "គ្រួសារយើងនឹងរៀបចំបុណ្យបច្ច័យបួននៅខែក្រោយ។",
     "f": "kruo sar yeung noeng rieb chombo nyb chchy buon nov khae kraoy.",
     "g": "Our family will be celebrating the Fourth of July next month.",
@@ -18100,11 +16652,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "725",
-    "en": "725",
-    "km": "suɘn cbaa សួនច្បារ",
-    "ph": "",
-    "note": "Park",
+    "en": "suɘn cbaa សួនច្បារ",
+    "km": "Park",
+    "note": "",
     "e": "ខ្ញុំចូលចិត្តទៅហាត់ប្រាណនៅសួនច្បាររៀងរាល់ព្រឹក។",
     "f": "khnhom chol-chett tovhat bran nov suon chbar riengral proek.",
     "g": "I like to exercise in the park every morning.",
@@ -18125,11 +16675,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "726",
-    "en": "726",
-    "km": "douc chnech ដូច្នេះ",
-    "ph": "",
-    "note": "So - therefore",
+    "en": "douc chnech ដូច្នេះ",
+    "km": "So - therefore",
+    "note": "",
     "e": "មេឃកំពុងភ្លៀង ដូច្នេះខ្ញុំមិនអាចទៅក្រៅបានទេ។",
     "f": "mekh kom pong phlieng dou chneah khnhom min ach tov krau ban te.",
     "g": "It's raining, so I can't go outside.",
@@ -18150,11 +16698,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "727",
-    "en": "727",
-    "km": "song khim - song kheum សង្ឃឹម",
-    "ph": "song kheum",
-    "note": "To hope",
+    "en": "song khim - song kheum សង្ឃឹម",
+    "km": "To hope",
+    "note": "",
     "e": "ខ្ញុំសង្ឃឹមថាអ្នកសុខសប្បាយ។",
     "f": "khnhoms ngkhoem tha neak sokhs bbay.",
     "g": "I hope you are well.",
@@ -18175,11 +16721,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "728",
-    "en": "728",
-    "km": "roum pheab  [cit] រំភើប",
-    "ph": "roum mapip",
-    "note": "Excited - emotionally moved",
+    "en": "roum pheab  [cit] រំភើប",
+    "km": "Excited - emotionally moved",
+    "note": "",
     "e": "ខ្ញុំមានអារម្មណ៍រំភើបណាស់ដែលបានជួបអ្នក។?",
     "f": "khnhom meanarmmn rom phaeub nah dael ban chuob neak?",
     "g": "I feel so excited to meet you.",
@@ -18200,11 +16744,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "729",
-    "en": "729",
-    "km": "laek លើក",
-    "ph": "louk",
-    "note": "To mention",
+    "en": "laek លើក",
+    "km": "To mention",
+    "note": "",
     "e": "គាត់បានលើកយកបញ្ហានេះមកពិភាក្សាក្នុងអង្គប្រជុំ។",
     "f": "koat ban laeukykb nhha nih mokpe pha ksa knong ngkbr choom.",
     "g": "He raised this issue for discussion in the meeting.",
@@ -18225,11 +16767,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "730",
-    "en": "730",
-    "km": "raa bieb របៀប",
-    "ph": "rô pip",
-    "note": "We'll organized - clean",
+    "en": "raa bieb របៀប",
+    "km": "We'll organized - clean",
+    "note": "",
     "e": "ផ្ទះរបស់នាងមើលទៅមានរបៀបរៀបរយណាស់។?",
     "f": "phtahrbs nang meul tov meanr bieb riebry nah?",
     "g": "Her house looks very tidy.",
@@ -18250,11 +16790,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "731",
-    "en": "731",
-    "km": "raa nie raa niy រញ៉េរញ៉ៃ",
-    "ph": "rô nié rô niay",
-    "note": "Messy",
+    "en": "raa nie raa niy រញ៉េរញ៉ៃ",
+    "km": "Messy",
+    "note": "",
     "e": "បន្ទប់របស់គាត់មើលទៅរញ៉េរញ៉ៃខ្លាំងណាស់។?",
     "f": "bntbrbs koat meul tovr nher nhai khlang nah?",
     "g": "His room looks very messy.?",
@@ -18275,11 +16813,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "732",
-    "en": "732",
-    "km": "quh raa yeak pel រយៈពេល",
-    "ph": "ôh rô ya (k) pel",
-    "note": "A period of time",
+    "en": "quh raa yeak pel រយៈពេល",
+    "km": "A period of time",
+    "note": "",
     "e": "ខ្ញុំបានរស់នៅទីនេះក្នុងរយៈពេលប្រាំឆ្នាំហើយ។",
     "f": "khnhom banrs nov ti-nih knongrya pel pram chhnaom haey.",
     "g": "I have lived here for five years.",
@@ -18300,11 +16836,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "733",
-    "en": "733",
-    "km": "qac អាច - ban",
-    "ph": "",
-    "note": "Can",
+    "en": "qac អាច - ban",
+    "km": "Can",
+    "note": "",
     "e": "តើអ្នកអាចនិយាយភាសាខ្មែរបានទេ?",
     "f": "tae neak achne yay phasa khmaer ban te?",
     "g": "Can you speak Khmer?",
@@ -18325,11 +16859,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "734",
-    "en": "734",
-    "km": "qom long pel អំឡុងពេល",
-    "ph": "",
-    "note": "During",
+    "en": "qom long pel អំឡុងពេល",
+    "km": "During",
+    "note": "",
     "e": "ខ្ញុំបានទៅលេងសៀមរាបក្នុងអំឡុងពេលបុណ្យចូលឆ្នាំ។",
     "f": "khnhom ban tov leng siem rab knongom long pelbony choul chhnaom.",
     "g": "I visited Siem Reap during the New Year holidays.",
@@ -18350,11 +16882,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "735",
-    "en": "735",
-    "km": "sgnat ស្ងាត់",
-    "ph": "",
-    "note": "Silent - quiet",
+    "en": "sgnat ស្ងាត់",
+    "km": "Silent - quiet",
+    "note": "",
     "e": "បណ្ណាល័យគឺជាកន្លែងដែលស្ងាត់ល្អណាស់។?",
     "f": "b nnaly keu cheak nlaeng dael sngat lo-or nah?",
     "g": "The library is a very quiet place.?",
@@ -18375,11 +16905,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "736",
-    "en": "736",
-    "km": "khmun ឃ្មុំ",
-    "ph": "",
-    "note": "Bee",
+    "en": "khmun ឃ្មុំ",
+    "km": "Bee",
+    "note": "",
     "e": "ឃ្មុំកំពុងក្រេបលំអងផ្កានៅក្នុងសួន។",
     "f": "khmoom kom pong kreb lomng phka nov knong suon.",
     "g": "Bees are pollinating flowers in the garden.",
@@ -18400,11 +16928,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "737",
-    "en": "737",
-    "km": "tɨk khmun ទឹកឃ្មុំ",
-    "ph": "",
-    "note": "Honey",
+    "en": "tɨk khmun ទឹកឃ្មុំ",
+    "km": "Honey",
+    "note": "",
     "e": "ទឹកឃ្មុំនេះផ្អែម និងមានគុណភាពល្អណាស់។?",
     "f": "toek khmoom nih phaem ning mean koun-na-pheap lo-or nah?",
     "g": "This honey is sweet and of good quality.",
@@ -18425,11 +16951,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "738",
-    "en": "738",
-    "km": "vik swak kaa វិស្វករ",
-    "ph": "wi (k) swa (k kô",
-    "note": "Engineer",
+    "en": "vik swak kaa វិស្វករ",
+    "km": "Engineer",
+    "note": "",
     "e": "បងប្រុសរបស់ខ្ញុំគឺជាវិស្វករសំណង់ស៊ីវិល។",
     "f": "bng bros ro-boh khnhom keu cheave svkr somnng sei vel.",
     "g": "My brother is a civil engineer.",
@@ -18450,11 +16974,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "739",
-    "en": "739",
-    "km": "khmiɘn គ្មាន - ot mɘan អត់មាន",
-    "ph": "",
-    "note": "Not to have",
+    "en": "khmiɘn គ្មាន - ot mɘan អត់មាន",
+    "km": "Not to have",
+    "note": "",
     "e": "ខ្ញុំអត់មានលុយជាប់ខ្លួនទេថ្ងៃនេះ។",
     "f": "khnhomt mean loy cheab khluon te thngai-nih.",
     "g": "I don't have any money on me today.",
@@ -18475,11 +16997,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "740",
-    "en": "740",
-    "km": "sva koum mok kan ស្វាគមន៍មកកាន់",
-    "ph": "",
-    "note": "Welcome in - welcome to",
+    "en": "sva koum mok kan ស្វាគមន៍មកកាន់",
+    "km": "Welcome in - welcome to",
+    "note": "",
     "e": "ស្វាគមន៍មកកាន់ស្រុកខ្មែរ?",
     "f": "sva koum mok kan srok khmaer?",
     "g": "Welcome to Cambodia?",
@@ -18500,11 +17020,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "741",
-    "en": "741",
-    "km": "sva koum ស្វាគមន៍",
-    "ph": "",
-    "note": "Welcome",
+    "en": "sva koum ស្វាគមន៍",
+    "km": "Welcome",
+    "note": "",
     "e": "សូមស្វាគមន៍ រីករាយដែលបានជួបអ្នក។!",
     "f": "soum svakmn reik ray dael ban chuob neak!",
     "g": "Welcome, nice to meet you!",
@@ -18525,11 +17043,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "742",
-    "en": "742",
-    "km": "phaek saa ceak ភេសជ្ជៈ",
-    "ph": "",
-    "note": "Drink - beverage",
+    "en": "phaek saa ceak ភេសជ្ជៈ",
+    "km": "Drink - beverage",
+    "note": "",
     "e": "តើអ្នកចង់ញ៉ាំភេសជ្ជៈអ្វីដែរ?",
     "f": "tae neak châng nhaom phes chcha vei dae?",
     "g": "What would you like to drink?",
@@ -18550,11 +17066,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "743",
-    "en": "743",
-    "km": "comnoul cɨt ចំនូលចិត្ត",
-    "ph": "",
-    "note": "Favourite",
+    "en": "comnoul cɨt ចំនូលចិត្ត",
+    "km": "Favourite",
+    "note": "",
     "e": "តើអ្វីជាចំនូលចិត្តរបស់អ្នក?",
     "f": "tae vei chea chom noul che ttrbs neak?",
     "g": "What are your favorites?",
@@ -18575,11 +17089,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "744",
-    "en": "744",
-    "km": "domruev kaa តម្រូវការ",
-    "ph": "domrôw kaa",
-    "note": "Requirement - to require",
+    "en": "domruev kaa តម្រូវការ",
+    "km": "Requirement - to require",
+    "note": "",
     "e": "ការយល់ដឹងពីភាសាខ្មែរគឺជាតម្រូវការចាំបាច់។",
     "f": "kayl doeng pei phasa khmaer keu cheat mrouv ka chaombach.",
     "g": "Understanding of Khmer is a prerequisite.",
@@ -18600,11 +17112,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "745",
-    "en": "745",
-    "km": "taɘ kruch chmaa ដើមក្រូចឆ្មា",
-    "ph": "",
-    "note": "Lemon tree",
+    "en": "taɘ kruch chmaa ដើមក្រូចឆ្មា",
+    "km": "Lemon tree",
+    "note": "",
     "e": "ខ្ញុំបានដាំដើមក្រូចឆ្មាមួយនៅក្រោយផ្ទះ។",
     "f": "khnhom ban daom daeum krouch chhma muoy nov kraoy phtah.",
     "g": "I planted a lemon tree in my backyard.",
@@ -18625,11 +17135,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "746",
-    "en": "746",
-    "km": "pak rik yaa kah បរិយាកាស",
-    "ph": "",
-    "note": "Ambiance - atmosphere",
+    "en": "pak rik yaa kah បរិយាកាស",
+    "km": "Ambiance - atmosphere",
+    "note": "",
     "e": "ភោជនីយដ្ឋាននេះមានបរិយាកាសល្អណាស់។?",
     "f": "phaoch neiy dthan nih meanbreya kas lo-or nah?",
     "g": "This restaurant has a very good atmosphere.?",
@@ -18650,11 +17158,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "747",
-    "en": "747",
-    "km": "khcal ខ្យល់",
-    "ph": "khtchal",
-    "note": "Air - wind",
+    "en": "khcal ខ្យល់",
+    "km": "Air - wind",
+    "note": "",
     "e": "ថ្ងៃនេះមានខ្យល់បក់មកត្រជាក់ស្រួលណាស់។?",
     "f": "thngai-nih mean khylbkmktr cheak sruol nah?",
     "g": "There is a very cool breeze today.",
@@ -18675,11 +17181,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "748",
-    "en": "748",
-    "km": "phka sroh ផ្កាស្រស់",
-    "ph": "",
-    "note": "Fresh flowers",
+    "en": "phka sroh ផ្កាស្រស់",
+    "km": "Fresh flowers",
+    "note": "",
     "e": "ខ្ញុំទិញផ្កាស្រស់យកមកដាក់ក្នុងថូ។",
     "f": "khnhom tinh phkasrsykmkdak knong thou.",
     "g": "I bought fresh flowers to put in a vase.",
@@ -18700,11 +17204,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "749",
-    "en": "749",
-    "km": "kok កក់",
-    "ph": "",
-    "note": "To book",
+    "en": "kok កក់",
+    "km": "To book",
+    "note": "",
     "e": "ខ្ញុំចង់កក់បន្ទប់សណ្ឋាគារសម្រាប់យប់នេះ។",
     "f": "khnhom chângkkbntbs ntha kars mrabyb nih.",
     "g": "I would like to book a hotel room for tonight.",
@@ -18725,11 +17227,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "750",
-    "en": "750",
-    "km": "sie vaa kam សេវាកម្ម",
-    "ph": "siwva kam",
-    "note": "Service",
+    "en": "sie vaa kam សេវាកម្ម",
+    "km": "Service",
+    "note": "",
     "e": "ភោជនីយដ្ឋាននេះមានសេវាកម្មល្អណាស់។?",
     "f": "phaoch neiy dthan nih meanse veakmm lo-or nah?",
     "g": "This restaurant has very good service.?",
@@ -18750,11 +17250,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "751",
-    "en": "751",
-    "km": "mɨn … sah មិន...សោះ",
-    "ph": "meun ... sôh",
-    "note": "Not at all",
+    "en": "mɨn … sah មិន...សោះ",
+    "km": "Not at all",
+    "note": "",
     "e": "ម្ហូបនេះមិនហឹរសោះ។",
     "f": "mhoub nih min hoer saoah.",
     "g": "This dish is not spicy at all.",
@@ -18775,11 +17273,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "752",
-    "en": "752",
-    "km": "sabou សាប៊ូ",
-    "ph": "",
-    "note": "Soap",
+    "en": "sabou សាប៊ូ",
+    "km": "Soap",
+    "note": "",
     "e": "ខ្ញុំត្រូវទៅទិញសាប៊ូនៅផ្សារ។",
     "f": "khnhom trov tov tinhsa bou nov phsa.",
     "g": "I have to go buy soap at the market.",
@@ -18800,11 +17296,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "753",
-    "en": "753",
-    "km": "kou គូរ.",
-    "ph": "kou",
-    "note": "To draw - to make a painting - to paint",
+    "en": "kou គូរ.",
+    "km": "To draw - to make a painting - to paint",
+    "note": "",
     "e": "ខ្ញុំចូលចិត្តគូររូបភាពនៅពេលទំនេរ។",
     "f": "khnhom chol-chett kour roub phap nov pel tom ner.",
     "g": "I like to draw pictures in my free time.",
@@ -18825,11 +17319,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "754",
-    "en": "754",
-    "km": "roup - ruek រូប - ruɘb pheap.",
-    "ph": "",
-    "note": "Picture",
+    "en": "roup - ruek រូប - ruɘb pheap.",
+    "km": "Picture",
+    "note": "Photo = ruɘb thoat",
     "e": "រូបថតនេះស្អាតណាស់។?",
     "f": "roub tht nih sat nah?",
     "g": "This photo is very beautiful.",
@@ -18850,11 +17342,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "755",
-    "en": "755",
-    "km": "pañ qahaa បញ្ហា",
-    "ph": "pagn ahaa",
-    "note": "Troubles - problems - difficulties",
+    "en": "pañ qahaa បញ្ហា",
+    "km": "Troubles - problems - difficulties",
+    "note": "",
     "e": "ខ្ញុំមានបញ្ហាមួយចង់សួរអ្នក។",
     "f": "khnhom meanb nhha muoy châng suor neak.",
     "g": "I have a question to ask you.",
@@ -18875,11 +17365,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "756",
-    "en": "756",
-    "km": "coul ruem ចូលរួម",
-    "ph": "",
-    "note": "To attend",
+    "en": "coul ruem ចូលរួម",
+    "km": "To attend",
+    "note": "",
     "e": "ខ្ញុំចង់ចូលរួមក្នុងពិធីមង្គលការរបស់អ្នក។",
     "f": "khnhom châng choul ruom knongpe theim ngkl ka ro-boh neak.",
     "g": "I want to attend your wedding.",
@@ -18900,11 +17388,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "757",
-    "en": "757",
-    "km": "neak twɘɘ kaa អ្នកធ្វើការ",
-    "ph": "",
-    "note": "Worker - labour",
+    "en": "neak twɘɘ kaa អ្នកធ្វើការ",
+    "km": "Worker - labour",
+    "note": "",
     "e": "គាត់គឺជាអ្នកធ្វើការម្នាក់ដែលឧស្សាហ៍ព្យាយាម។",
     "f": "koat keu chea neak thveu ka mnak dael ssah pya yam.",
     "g": "He is a hard worker.",
@@ -18925,11 +17411,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "758",
-    "en": "758",
-    "km": "qaa phien - kar phnoal ការភ្នាល់",
-    "ph": "",
-    "note": "To bet - a bet",
+    "en": "qaa phien - kar phnoal ការភ្នាល់",
+    "km": "To bet - a bet",
+    "note": "",
     "e": "ការភ្នាល់បាល់ទាត់ជារឿងខុសច្បាប់។?",
     "f": "ka phnalbaltat chea reuang khos chbab?",
     "g": "Is football betting illegal?",
@@ -18950,11 +17434,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "759",
-    "en": "759",
-    "km": "braa voet ta rueb ប្រវត្តិរូប - bòt pì sŏ dâo បទពិសោធន៍ - bôt pik saout",
-    "ph": "prô wouat ta roup",
-    "note": "Background - Curriculum - CV - experience - life experience - professional experience",
+    "en": "braa voet ta rueb ប្រវត្តិរូប - bòt pì sŏ dâo បទពិសោធន៍ - bôt pik saout",
+    "km": "Background - Curriculum - CV - experience - life experience - professional experience",
+    "note": "",
     "e": "ខ្ញុំកំពុងសរសេរប្រវត្តិរូបសង្ខេបរបស់ខ្ញុំ។",
     "f": "khnhom kom pongsr ser brv tte roubs ngkheb ro-boh khnhom.",
     "g": "I am writing my resume.",
@@ -18975,11 +17457,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "760",
-    "en": "760",
-    "km": "chon boroteh ជនបរទេស",
-    "ph": "",
-    "note": "Foreigner",
+    "en": "chon boroteh ជនបរទេស",
+    "km": "Foreigner",
+    "note": "",
     "e": "មានជនបរទេសច្រើនដើរលេងនៅមាត់ទន្លេ។",
     "f": "mean chnbr tes chreun daeur leng novmatt nle.",
     "g": "There are many foreigners hanging out by the river.",
@@ -19000,11 +17480,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "761",
-    "en": "761",
-    "km": "pheap ksaouy ភាពខ្សោយ",
-    "ph": "",
-    "note": "Weak - weakness",
+    "en": "pheap ksaouy ភាពខ្សោយ",
+    "km": "Weak - weakness",
+    "note": "",
     "e": "គាត់មានភាពខ្សោយខាងភាសាអង់គ្លេស។",
     "f": "koat mean phap khsaoy khang phasang kles.",
     "g": "He is weak in English.",
@@ -19025,11 +17503,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "762",
-    "en": "762",
-    "km": "pheap khlang ភាពខ្លាំង",
-    "ph": "",
-    "note": "Strength - strong",
+    "en": "pheap khlang ភាពខ្លាំង",
+    "km": "Strength - strong",
+    "note": "",
     "e": "ភាពខ្លាំងរបស់គាត់គឺការអត់ធ្មត់។",
     "f": "phap khlang ro-boh koat keu kat thmt.",
     "g": "His strength is patience.",
@@ -19050,11 +17526,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "763",
-    "en": "763",
-    "km": "ot thmut អត់ធ្មត់",
-    "ph": "",
-    "note": "To be patient",
+    "en": "ot thmut អត់ធ្មត់",
+    "km": "To be patient",
+    "note": "",
     "e": "អ្នកត្រូវតែអត់ធ្មត់រង់ចាំឡានក្រុង។",
     "f": "neak trov taet thmtrng chaom lan krong.",
     "g": "You must be patient and wait for the bus.",
@@ -19075,11 +17549,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "764",
-    "en": "764",
-    "km": "kroub kroȠ គ្រប់គ្រង",
-    "ph": "kroup krong",
-    "note": "To manage - to control",
+    "en": "kroub kroȠ គ្រប់គ្រង",
+    "km": "To manage - to control",
+    "note": "",
     "e": "គាត់ចេះគ្រប់គ្រងបុគ្គលិកបានល្អ។?",
     "f": "koat cheahkrb krngbokk lek ban lo-or?",
     "g": "He knows how to manage employees well.?",
@@ -19100,11 +17572,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "765",
-    "en": "765",
-    "km": "pel vie lie ពេលវេលា",
-    "ph": "",
-    "note": "Time",
+    "en": "pel vie lie ពេលវេលា",
+    "km": "Time",
+    "note": "",
     "e": "ពេលវេលាគឺជាមាសប្រាក់។",
     "f": "pelvela keu chea mas brak.",
     "g": "Time is gold and silver.",
@@ -19125,11 +17595,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "766",
-    "en": "766",
-    "km": "kroub kroȠ pel vie lie  គ្រប់គ្រងពេលវេលា",
-    "ph": "",
-    "note": "To manage time",
+    "en": "kroub kroȠ pel vie lie  គ្រប់គ្រងពេលវេលា",
+    "km": "To manage time",
+    "note": "",
     "e": "ការគ្រប់គ្រងពេលវេលាល្អជួយកាត់បន្ថយភាពតានតឹង។",
     "f": "kakrb krng pelvela lo-or chuoykatb nthy phap tan toeng.",
     "g": "Good time management helps reduce stress.",
@@ -19150,11 +17618,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "767",
-    "en": "767",
-    "km": "toum neak toum noung ទំនាក់ទំនង",
-    "ph": "",
-    "note": "To communicate",
+    "en": "toum neak toum noung ទំនាក់ទំនង",
+    "km": "To communicate",
+    "note": "",
     "e": "យើងមានទំនាក់ទំនងល្អជាមួយគ្នា។",
     "f": "yeung mean tomnak tomnng lo-or chea muoy kna.",
     "g": "We have a good relationship with each other.",
@@ -19175,11 +17641,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "768",
-    "en": "768",
-    "km": "comnuɘn ចំនួន",
-    "ph": "",
-    "note": "Number - amount - quantity",
+    "en": "comnuɘn ចំនួន",
+    "km": "Number - amount - quantity",
+    "note": "",
     "e": "ចំនួនមនុស្សនៅទីនេះមានច្រើនណាស់។?",
     "f": "chom nuonmnoss nov ti-nih mean chreun nah?",
     "g": "The number of people here is very large.",
@@ -19200,11 +17664,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "769",
-    "en": "769",
-    "km": "tuɘniɘtii តួនាទី",
-    "ph": "",
-    "note": "Position - role <in a company>",
+    "en": "tuɘniɘtii តួនាទី",
+    "km": "Position - role <in a company>",
+    "note": "",
     "e": "តើគាត់មានតួនាទីអ្វីនៅក្នុងក្រុមហ៊ុន?",
     "f": "tae koat mean tuona tei vei nov knong krom hon?",
     "g": "What role does he play in the company?",
@@ -19225,11 +17687,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "770",
-    "en": "770",
-    "km": "paa cey ពរជ័យ",
-    "ph": "pô tchéy",
-    "note": "Blessing",
+    "en": "paa cey ពរជ័យ",
+    "km": "Blessing",
+    "note": "",
     "e": "ខ្ញុំសូមជូនពរជ័យដល់អ្នកនិងគ្រួសារ។",
     "f": "khnhom soum chounpr chydl neak ning kruo sar.",
     "g": "I wish you and your family success.",
@@ -19250,11 +17710,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "771",
-    "en": "771",
-    "km": "cueb coum ជួបជុំ",
-    "ph": "",
-    "note": "To meet (refers to a gathering of people getting together, such as a family reunion, a get-together among friends, or the fact of being together for a happy event.)",
+    "en": "cueb coum ជួបជុំ",
+    "km": "To meet (refers to a gathering of people getting together, such as a family reunion, a get-together among friends, or the fact of being together for a happy event.)",
+    "note": "a business meeting = pro-chumប្រជុំ",
     "e": "គ្រួសារយើងនឹងមានការជួបជុំគ្នានៅចុងសប្តាហ៍។",
     "f": "kruo sar yeung noeng mean ka chuob choom kna nov chongs btah.",
     "g": "Our family will have a get-together this weekend.",
@@ -19275,11 +17733,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "772",
-    "en": "772",
-    "km": "saac niet សាច់ញាតិ",
-    "ph": "",
-    "note": "Relatives <family>",
+    "en": "saac niet សាច់ញាតិ",
+    "km": "Relatives <family>",
+    "note": "",
     "e": "ខ្ញុំមានសាច់ញាតិច្រើនរស់នៅខេត្ត។",
     "f": "khnhom mean sach nhate chreunrs nov khett.",
     "g": "I have many relatives living in the province.",
@@ -19300,11 +17756,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "773",
-    "en": "773",
-    "km": "srok kom naet ស្រុកកំណើត",
-    "ph": "srô (k) kôm naaou",
-    "note": "Homeland",
+    "en": "srok kom naet ស្រុកកំណើត",
+    "km": "Homeland",
+    "note": "",
     "e": "ខ្ញុំនឹកស្រុកកំណើតរបស់ខ្ញុំណាស់។?",
     "f": "khnhom noek srok kom naeut ro-boh khnhom nah?",
     "g": "I miss my hometown very much.",
@@ -19325,11 +17779,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "774",
-    "en": "774",
-    "km": "pik pheak saa  ពិភាក្សា - kaa pik pheak saa การពិភាក្សា",
-    "ph": "",
-    "note": "Discussion - to discuss",
+    "en": "pik pheak saa  ពិភាក្សា - kaa pik pheak saa การពិភាក្សា",
+    "km": "Discussion - to discuss",
+    "note": "",
     "e": "យើងត្រូវពិភាក្សាគ្នាអំពីគម្រោងថ្មីនេះ។",
     "f": "yeung trovpe pha ksa knaom peik mraong thmei nih.",
     "g": "We need to discuss this new project.",
@@ -19350,11 +17802,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "775",
-    "en": "775",
-    "km": "break com noul ប្រាក់ចំណូល",
-    "ph": "",
-    "note": "Income - revenue",
+    "en": "break com noul ប្រាក់ចំណូល",
+    "km": "Income - revenue",
+    "note": "",
     "e": "គាត់មានប្រាក់ចំណូលខ្ពស់ពីការងារ។",
     "f": "koat mean brak chom noul khpuos pei ka ngar.",
     "g": "He has a high income from work.",
@@ -19375,11 +17825,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "776",
-    "en": "776",
-    "km": "coum nuey kaa  ជំនួយការ",
-    "ph": "",
-    "note": "Assistant",
+    "en": "coum nuey kaa  ជំនួយការ",
+    "km": "Assistant",
+    "note": "",
     "e": "គាត់ធ្វើការជាជំនួយការផ្ទាល់របស់នាយក។",
     "f": "koat thveu ka chea chom nuoy ka phtalrbs nayk.",
     "g": "He works as the director's personal assistant.",
@@ -19400,11 +17848,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "777",
-    "en": "777",
-    "km": "pik nit  ពិនិត្យ",
-    "ph": "",
-    "note": "To check",
+    "en": "pik nit  ពិនិត្យ",
+    "km": "To check",
+    "note": "",
     "e": "ខ្ញុំត្រូវពិនិត្យមើលឯកសារនេះម្តងទៀត។",
     "f": "khnhom trovpenety meulk sar nih mtng tiet.",
     "g": "I need to check this document again.",
@@ -19425,11 +17871,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "778",
-    "en": "778",
-    "km": "qaek cuen ឯកជន",
-    "ph": "",
-    "note": "Private",
+    "en": "qaek cuen ឯកជន",
+    "km": "Private",
+    "note": "",
     "e": "គាត់ធ្វើការនៅក្នុងក្រុមហ៊ុនឯកជនមួយ។",
     "f": "koat thveu ka nov knong krom hon kchn muoy.",
     "g": "He works in a private company.",
@@ -19450,11 +17894,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "779",
-    "en": "779",
-    "km": "khaou khaa bouy  ខោខូវប៊យ",
-    "ph": "",
-    "note": "Jeans",
+    "en": "khaou khaa bouy  ខោខូវប៊យ",
+    "km": "Jeans",
+    "note": "",
     "e": "ខ្ញុំចូលចិត្តស្លៀកខោខូវប៊យជាមួយអាវយឺត។",
     "f": "khnhom chol-chett sliek khao khouvby chea muoy aw yout.",
     "g": "I like to wear jeans with a t-shirt.",
@@ -19475,11 +17917,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "780",
-    "en": "780",
-    "km": "khaou vaeȠ  ខោវែង",
-    "ph": "",
-    "note": "Trousers",
+    "en": "khaou vaeȠ  ខោវែង",
+    "km": "Trousers",
+    "note": "",
     "e": "បុគ្គលិកប្រុសត្រូវស្លៀកខោវែងពណ៌ខ្មៅ។",
     "f": "bokk lek bros trov sliek khao vaengpn khmau.",
     "g": "Male employees must wear long black pants.",
@@ -19500,11 +17940,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "781",
-    "en": "781",
-    "km": "tɨc ciəŋ kèe តិចជាងគេ",
-    "ph": "",
-    "note": "The least",
+    "en": "tɨc ciəŋ kèe តិចជាងគេ",
+    "km": "The least",
+    "note": "",
     "e": "ខ្ញុំចូលចិត្តញ៉ាំសាច់គោតិចជាងគេ។",
     "f": "khnhom chol-chett nhaom sach kao tech cheangke.",
     "g": "I like to eat less beef.",
@@ -19525,11 +17963,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "782",
-    "en": "782",
-    "km": "kheugn  ខឹង",
-    "ph": "kögn",
-    "note": "To be angry",
+    "en": "kheugn  ខឹង",
+    "km": "To be angry",
+    "note": "",
     "e": "ខ្ញុំ ខឹង នឹង គាត?",
     "f": "khnhom khoeng noeng kat?",
     "g": "I'm angry with you?",
@@ -19550,11 +17986,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "783",
-    "en": "783",
-    "km": "tang",
-    "ph": "tang",
-    "note": "To show - to display",
+    "en": "tang",
+    "km": "To show - to display",
+    "note": "",
     "e": "គាត់តាំងរូបភាពនៅលើជញ្ជាំង",
     "f": "koat taomng roub phap nov laeuch nhchaomng",
     "g": "He put the picture on the wall.",
@@ -19575,11 +18009,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "784",
-    "en": "784",
-    "km": "kraouȠ raɘc",
-    "ph": "krong rie-k- kroung rie-k-",
-    "note": "To reign",
+    "en": "kraouȠ raɘc",
+    "km": "To reign",
+    "note": "",
     "e": "ព្រះមហាក្សត្រគ្រងរាជ្យបានយូរ",
     "f": "prahmhakstr krngra chy ban your",
     "g": "The king reigned for a long time.",
@@ -19600,11 +18032,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "785",
-    "en": "785",
-    "km": "qakarak",
-    "ph": "akara-k-",
-    "note": "Symptom",
+    "en": "qakarak",
+    "km": "Symptom",
+    "note": "",
     "e": "រោគសញ្ញានេះគឺធ្ងន់ធ្ងរណាស់?",
     "f": "raoks nhnha nih keu thngn thngr nah?",
     "g": "Is this symptom very serious?",
@@ -19625,11 +18055,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "786",
-    "en": "786",
-    "km": "vil mok",
-    "ph": "",
-    "note": "Dizzy",
+    "en": "vil mok",
+    "km": "Dizzy",
+    "note": "",
     "e": "ខ្ញុំវិលមុខណាស់?",
     "f": "khnhom vel mokh nah?",
     "g": "I'm so dizzy?",
@@ -19650,11 +18078,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "787",
-    "en": "787",
-    "km": "kdaw kluen",
-    "ph": "",
-    "note": "Fever - flu",
+    "en": "kdaw kluen",
+    "km": "Fever - flu",
+    "note": "",
     "e": "ខ្ញុំក្តៅខ្លួនណាស់?",
     "f": "khnhom ktau khluon nah?",
     "g": "I have a fever?",
@@ -19675,11 +18101,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "788",
-    "en": "788",
-    "km": "ប្រេង (braeȠ)",
-    "ph": "préign",
-    "note": "Cooking oil",
+    "en": "ប្រេង (braeȠ)",
+    "km": "Cooking oil",
+    "note": "",
     "e": "ខ្ញុំធ្វើបាយដោយប្រេង",
     "f": "khnhom thveu bay daoy breng",
     "g": "I cook rice with oil.",
@@ -19700,11 +18124,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "789",
-    "en": "789",
-    "km": "ប្រេង (braeȠ chaa)",
-    "ph": "",
-    "note": "Frying oil",
+    "en": "ប្រេង (braeȠ chaa)",
+    "km": "Frying oil",
+    "note": "",
     "e": "ខ្ញុំធ្វើបាយដោយប្រេងឆា",
     "f": "khnhom thveu bay daoy breng chha",
     "g": "I cook rice with cooking oil.",
@@ -19725,11 +18147,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "790",
-    "en": "790",
-    "km": "tiɘȠ toɘt",
-    "ph": "",
-    "note": "Regular - regularly",
+    "en": "tiɘȠ toɘt",
+    "km": "Regular - regularly",
+    "note": "",
     "e": "ខ្ញុំនិយាយទៀងទាត់",
     "f": "khnhomne yay tiengtat",
     "g": "I speak regularly.",
@@ -19750,11 +18170,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "791",
-    "en": "791",
-    "km": "laeb.",
-    "ph": "lép",
-    "note": "To swallow",
+    "en": "laeb.",
+    "km": "To swallow",
+    "note": "to take medicine = Laeb thnam",
     "e": "ខ្ញុំលេបថ្នាំ",
     "f": "khnhom leb thnaom",
     "g": "I take medicine.",
@@ -19775,11 +18193,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "792",
-    "en": "792",
-    "km": "neak raɘk kaa",
-    "ph": "",
-    "note": "Government servant",
+    "en": "neak raɘk kaa",
+    "km": "Government servant",
+    "note": "",
     "e": "ខ្ញុំជាអ្នករាជការ",
     "f": "khnhom chea neak rach ka",
     "g": "I am a civil servant.",
@@ -19800,11 +18216,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "793",
-    "en": "793",
-    "km": "rotha piibal",
-    "ph": "",
-    "note": "Government",
+    "en": "rotha piibal",
+    "km": "Government",
+    "note": "",
     "e": "រដ្ឋាភិបាលធ្វើការនៅការិយាល័យ",
     "f": "r dtha phe bal thveu ka nov kaeyaly",
     "g": "Government works in the office",
@@ -19825,11 +18239,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "794",
-    "en": "794",
-    "km": "chɨɨ",
-    "ph": "tchou",
-    "note": "Sick - to be sick",
+    "en": "chɨɨ",
+    "km": "Sick - to be sick",
+    "note": "",
     "e": "ខ្ញុំឈឺណាស់?",
     "f": "khnhom chheu nah?",
     "g": "I'm very sick?",
@@ -19850,11 +18262,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "795",
-    "en": "795",
-    "km": "koum raoung គម្រោង.",
-    "ph": "",
-    "note": "Plan",
+    "en": "koum raoung គម្រោង.",
+    "km": "Plan",
+    "note": "phaen-kaaផែនការ = plan, proposition",
     "e": "ខ្ញុំមានគម្រោងថ្មី",
     "f": "khnhom meank mraong thmei",
     "g": "I have a new project.",
@@ -19875,11 +18285,9 @@ window.KHMER_DATA = [
     "v": "I have a new work plan."
   },
   {
-    "id": "796",
-    "en": "796",
-    "km": "kroub braa phɨɘt",
-    "ph": "krou-p- prô pét",
-    "note": "Kind - type - variety",
+    "en": "kroub braa phɨɘt",
+    "km": "Kind - type - variety",
+    "note": "",
     "e": "ខ្ញុំមានថ្នាំគ្រប់ប្រភេទ",
     "f": "khnhom mean thnaomkrbbr phet",
     "g": "I have all kinds of medicine.",
@@ -19900,11 +18308,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "797",
-    "en": "797",
-    "km": "laek tik cet",
-    "ph": "",
-    "note": "Motivation",
+    "en": "laek tik cet",
+    "km": "Motivation",
+    "note": "",
     "e": "ខ្ញុំធ្វើការដោយលើកទឹកចិត្ត",
     "f": "khnhom thveu ka daoy laeuk toek chett",
     "g": "I work with enthusiasm.",
@@ -19925,11 +18331,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "798",
-    "en": "798",
-    "km": "qaoub roum អប់រំ.",
-    "ph": "",
-    "note": "To educate",
+    "en": "qaoub roum អប់រំ.",
+    "km": "To educate",
+    "note": "education = kaa qaoub roum การអប់រំ",
     "e": "ខ្ញុំធ្វើការនៅគរុកោសល្យ",
     "f": "khnhom thveu ka novkro kaosly",
     "g": "I work in the teaching profession.",
@@ -19950,11 +18354,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "799",
-    "en": "799",
-    "km": "komnab",
-    "ph": "",
-    "note": "Poem -poetry",
+    "en": "komnab",
+    "km": "Poem -poetry",
+    "note": "",
     "e": "ខ្ញុំធ្វើកំណាព្យថ្មី?",
     "f": "khnhom thveu komnapy thmei?",
     "g": "I write a new poem?",
@@ -19975,11 +18377,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "800",
-    "en": "800",
-    "km": "tuech saa nak vik cie",
-    "ph": "",
-    "note": "Philosophy",
+    "en": "tuech saa nak vik cie",
+    "km": "Philosophy",
+    "note": "",
     "e": "ខ្ញុំរៀនទស្សនវិជ្ជា",
     "f": "khnhom rient ssnve chcha",
     "g": "I study philosophy.",
@@ -20000,11 +18400,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "801",
-    "en": "801",
-    "km": "reang",
-    "ph": "roung",
-    "note": "Story",
+    "en": "reang",
+    "km": "Story",
+    "note": "",
     "e": "ខ្ញុំធ្វើរឿងថ្មី",
     "f": "khnhom thveu reuang thmei",
     "g": "I am doing something new.",
@@ -20025,11 +18423,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "802",
-    "en": "802",
-    "km": "ruɘb thoat",
-    "ph": "",
-    "note": "Photo",
+    "en": "ruɘb thoat",
+    "km": "Photo",
+    "note": "",
     "e": "ខ្ញុំថតរូបថតថ្មី",
     "f": "khnhom tht roub tht thmei",
     "g": "I took a new photo.",
@@ -20050,11 +18446,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "803",
-    "en": "803",
-    "km": "qak saa អក្សរ.",
-    "ph": "ah sô",
-    "note": "Character - a letter refers to a symbol or character of an alphabet used to write a language.",
+    "en": "qak saa អក្សរ.",
+    "km": "Character - a letter refers to a symbol or character of an alphabet used to write a language.",
+    "note": "a letter, a written or printed message addressed to a person or organization and usually sent by mail = Sŏm-bŏt សំបុត្រ",
     "e": "គាត់ចេះសរសេរ អក្សរ ស្អាត។",
     "f": "koat cheahsr ser ksr sat.",
     "g": "He knows how to write beautifully.",
@@ -20075,11 +18469,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "804",
-    "en": "804",
-    "km": "raeng រាំង",
-    "ph": "Rèng",
-    "note": "To block - to obstruct - or to hinder. - to stop",
+    "en": "raeng រាំង",
+    "km": "To block - to obstruct - or to hinder. - to stop",
+    "note": "Raeng = to block, to obstruct or to hinder\n\nUse ch-hŏp ឈប់ if you want to tell a person or a car to stop moving. \n\nUse răng រាំង if you are talking about an object that is obstructing or blocking something else.",
     "e": "ដើមឈើនោះរាំងពន្លឺថ្ងៃ?",
     "f": "daeum chhaeu naoah raomngp nleu thngai?",
     "g": "Does that tree block the sunlight?",
@@ -20100,11 +18492,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "805",
-    "en": "805",
-    "km": "taɘk taȠ",
-    "ph": "tè-k- togn",
-    "note": "To contact",
+    "en": "taɘk taȠ",
+    "km": "To contact",
+    "note": "",
     "e": "អ្នកគ្រូតឹងតែងណាស់?",
     "f": "neak krou toeng taeng nah?",
     "g": "Are you very strict?",
@@ -20125,11 +18515,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "806",
-    "en": "806",
-    "km": "taɘb taɘ",
-    "ph": "teu-b- tai",
-    "note": "Just - only - merely",
+    "en": "taɘb taɘ",
+    "km": "Just - only - merely",
+    "note": "",
     "e": "ខ្ញុំទើបតែធ្វើការសាច់",
     "f": "khnhom taeub tae thveu ka sach",
     "g": "I just worked on the meat.",
@@ -20150,11 +18538,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "807",
-    "en": "807",
-    "km": "ចាន (caan)",
-    "ph": "tchan",
-    "note": "Plate",
+    "en": "ចាន (caan)",
+    "km": "Plate",
+    "note": "",
     "e": "ចាននេះប្រៃណាស់?",
     "f": "chan nih brai nah?",
     "g": "Is this dish very salty?",
@@ -20175,11 +18561,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "808",
-    "en": "808",
-    "km": "អំពី (qom pii)",
-    "ph": "",
-    "note": "About",
+    "en": "អំពី (qom pii)",
+    "km": "About",
+    "note": "",
     "e": "ខ្ញុំនិយាយអំពីគម្រោង",
     "f": "khnhomne yayom peik mraong",
     "g": "I'm talking about the project.",
@@ -20200,11 +18584,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "809",
-    "en": "809",
-    "km": "lie ឡេ",
-    "ph": "léy",
-    "note": "Lotion",
+    "en": "lie ឡេ",
+    "km": "Lotion",
+    "note": "",
     "e": "ខ្ញុំផ្តល់ឡេឱ្យខ្ញុំ",
     "f": "khnhom phtlley khnhom",
     "g": "I give you lotion.",
@@ -20225,11 +18607,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "810",
-    "en": "810",
-    "km": "thnam doc thmen ថ្នាំដុសធ្មេញ",
-    "ph": "",
-    "note": "Tooth paste",
+    "en": "thnam doc thmen ថ្នាំដុសធ្មេញ",
+    "km": "Tooth paste",
+    "note": "",
     "e": "ខ្ញុំធ្វើការតាមថ្នាំដុសធ្មេញ",
     "f": "khnhom thveu ka tam thnaom dos thmenh",
     "g": "I work on toothpaste.",
@@ -20250,11 +18630,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "811",
-    "en": "811",
-    "km": "crah doh thmen  ច្រាសដុសធ្មេញ",
-    "ph": "",
-    "note": "Toothbrush",
+    "en": "crah doh thmen  ច្រាសដុសធ្មេញ",
+    "km": "Toothbrush",
+    "note": "",
     "e": "ខ្ញុំមានច្រាសដុសធ្មេញថ្មី",
     "f": "khnhom mean chras dos thmenh thmei",
     "g": "I have a new toothbrush.",
@@ -20275,11 +18653,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "812",
-    "en": "812",
-    "km": "kaa koh",
-    "ph": "",
-    "note": "Reservation - booking",
+    "en": "kaa koh",
+    "km": "Reservation - booking",
+    "note": "",
     "e": "ខ្ញុំធ្វើដំណើរនៅកោះ",
     "f": "khnhom thveu dom naeur nov kaoah",
     "g": "I am traveling on the island.",
@@ -20300,11 +18676,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "813",
-    "en": "813",
-    "km": "tou laey",
-    "ph": "tou liéy",
-    "note": "Spacious",
+    "en": "tou laey",
+    "km": "Spacious",
+    "note": "",
     "e": "សាលារដ្ឋនេះទូលាយណាស់?",
     "f": "sa lar dth nih tou lay nah?",
     "g": "Is this public school very spacious?",
@@ -20325,11 +18699,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "814",
-    "en": "814",
-    "km": "braa lim",
-    "ph": "prô leum",
-    "note": "Early",
+    "en": "braa lim",
+    "km": "Early",
+    "note": "",
     "e": "ខ្ញុំ មក ដល់ ព្រលឹម ឆ្នា?",
     "f": "khnhom mokdlpr loem chhna?",
     "g": "I arrived early in the morning.",
@@ -20350,11 +18722,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "815",
-    "en": "815",
-    "km": "bay thgnay trong",
-    "ph": "",
-    "note": "Lunch",
+    "en": "bay thgnay trong",
+    "km": "Lunch",
+    "note": "",
     "e": "ខ្ញុំញាំបាយថ្ងៃត្រង់នៅសាលារដ្ឋ",
     "f": "khnhom nhaom bay thngaitrng novsa lar dth",
     "g": "I eat lunch at the public school.",
@@ -20375,11 +18745,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "816",
-    "en": "816",
-    "km": "qahaa pel prik",
-    "ph": "",
-    "note": "Breakfast",
+    "en": "qahaa pel prik",
+    "km": "Breakfast",
+    "note": "",
     "e": "ខ្ញុំញាំអាហារពេលព្រឹកនៅភ្នំពេញ",
     "f": "khnhom nhaoma har pel proek nov phnom penh",
     "g": "I eat breakfast in Phnom Penh.",
@@ -20400,11 +18768,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "817",
-    "en": "817",
-    "km": "ប (cen thlay)",
-    "ph": "tchèn thlay",
-    "note": "To pay",
+    "en": "ប (cen thlay)",
+    "km": "To pay",
+    "note": "",
     "e": "ទីតាំងរដ្ឋនេះសេនថ្លៃណាស់?",
     "f": "tei taomngr dth nih sen thlai nah?",
     "g": "Is this state location very expensive?",
@@ -20425,11 +18791,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "818",
-    "en": "818",
-    "km": "bom raɘ sie vaa kam phniev.",
-    "ph": "",
-    "note": "Customer service",
+    "en": "bom raɘ sie vaa kam phniev.",
+    "km": "Customer service",
+    "note": "bom-rae = to serve. \n\nsé vaa kam = service",
     "e": "ខ្ញុំធ្វើការនៅបណ្ណសារកម្មភ្ញៀវ",
     "f": "khnhom thveu ka novbnn sarkmm phnhiev",
     "g": "I work in the guest archives.",
@@ -20450,11 +18814,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "819",
-    "en": "819",
-    "km": "សាច់ (prohot cien)",
-    "ph": "",
-    "note": "Meat ball",
+    "en": "សាច់ (prohot cien)",
+    "km": "Meat ball",
+    "note": "",
     "e": "ខ្ញុំញាំប្រហុកចៀននៅបាយថ្ងៃត្រង់",
     "f": "khnhom nhaombr hok chien nov bay thngaitrng",
     "g": "I eat fried rice for lunch.",
@@ -20475,11 +18837,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "820",
-    "en": "820",
-    "km": "noam banh cok",
-    "ph": "Num ban cho-k-",
-    "note": "Khmer noodle",
+    "en": "noam banh cok",
+    "km": "Khmer noodle",
+    "note": "",
     "e": "ខ្ញុំញាំនំបញ្ចុកអាហារពេលព្រឹក",
     "f": "khnhom nhaom nomb nhchoka har pel proek",
     "g": "I eat noodles for breakfast.",
@@ -20500,11 +18860,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "821",
-    "en": "821",
-    "km": "ល្ហុង (bok lahong)",
-    "ph": "",
-    "note": "Papaya salad",
+    "en": "ល្ហុង (bok lahong)",
+    "km": "Papaya salad",
+    "note": "",
     "e": "ខ្ញុំញាំបុកល្ហុងនៅកោះ",
     "f": "khnhom nhaom bok lhong nov kaoah",
     "g": "I ate papaya on the island.",
@@ -20525,11 +18883,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "822",
-    "en": "822",
-    "km": "sal",
-    "ph": "sô (l)",
-    "note": "Remaining - the rest - leftover - to remain",
+    "en": "sal",
+    "km": "Remaining - the rest - leftover - to remain",
+    "note": "",
     "e": "ខ្ញុំមានបាយថ្ងៃត្រង់សល់នៅសាល",
     "f": "khnhom mean bay thngaitr ngsl nov sal",
     "g": "I have leftover lunch at school.",
@@ -20550,11 +18906,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "823",
-    "en": "823",
-    "km": "roum khan",
-    "ph": "roum khan",
-    "note": "To disturb - to interact",
+    "en": "roum khan",
+    "km": "To disturb - to interact",
+    "note": "",
     "e": "ខ្ញុំមិនស្រឡាញ់អ្នកធ្វើឱ្យខ្ញុំរំខាន",
     "f": "khnhom minsrlanh neak thveuy khnhom rom khan",
     "g": "I don't love you, you annoy me.",
@@ -20575,11 +18929,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "824",
-    "en": "824",
-    "km": "niw taɘ",
-    "ph": "",
-    "note": "Still - to remain",
+    "en": "niw taɘ",
+    "km": "Still - to remain",
+    "note": "",
     "e": "ខ្ញុំនៅតែសំអាតផ្ទះ",
     "f": "khnhom nov tae somat phtah",
     "g": "I am still cleaning the house.",
@@ -20600,11 +18952,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "825",
-    "en": "825",
-    "km": "គំនិត (koum nit)",
-    "ph": "koum neut",
-    "note": "Idea - opinion",
+    "en": "គំនិត (koum nit)",
+    "km": "Idea - opinion",
+    "note": "",
     "e": "ខ្ញុំមានគំនិតថ្មី",
     "f": "khnhom mean kom net thmei",
     "g": "I have a new idea.",
@@ -20625,11 +18975,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "826",
-    "en": "826",
-    "km": "ការងារ (dak peak)",
-    "ph": "da-k- pia-k-",
-    "note": "To apply (for a job)",
+    "en": "ការងារ (dak peak)",
+    "km": "To apply (for a job)",
+    "note": "",
     "e": "ខ្ញុំដាក់ពាក្យធ្វើការ",
     "f": "khnhomdakpaky thveu ka",
     "g": "I am applying for a job.",
@@ -20650,11 +18998,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "827",
-    "en": "827",
-    "km": "tael",
-    "ph": "",
-    "note": "Formal particle for interrogative form at the beginning of a sentence",
+    "en": "tael",
+    "km": "Formal particle for interrogative form at the beginning of a sentence",
+    "note": "",
     "e": "តើអ្នកធ្វើការទៀងទាត់?",
     "f": "tae neak thveu ka tiengtat?",
     "g": "Do you work regularly?",
@@ -20675,11 +19021,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "828",
-    "en": "828",
-    "km": "សាលារៀន (sala roat)",
-    "ph": "",
-    "note": "Public school",
+    "en": "សាលារៀន (sala roat)",
+    "km": "Public school",
+    "note": "",
     "e": "ខ្ញុំរៀននៅសាលារដ្ឋ",
     "f": "khnhom rien novsa lar dth",
     "g": "I study at a public school.",
@@ -20700,11 +19044,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "829",
-    "en": "829",
-    "km": "ឯ (qaak kaajun)",
-    "ph": "aï katchoun",
-    "note": "Private",
+    "en": "ឯ (qaak kaajun)",
+    "km": "Private",
+    "note": "",
     "e": "ខ្ញុំធ្វើការនៅឯកជន",
     "f": "khnhom thveu ka nov kchn",
     "g": "I work in the private sector.",
@@ -20725,11 +19067,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "830",
-    "en": "830",
-    "km": "roat",
-    "ph": "",
-    "note": "Public <adjective>",
+    "en": "roat",
+    "km": "Public <adjective>",
+    "note": "",
     "e": "ខ្ញុំធ្វើការនៅទីតាំងរដ្ឋ",
     "f": "khnhom thveu ka nov tei taomngr dth",
     "g": "I work at a state location.",
@@ -20750,11 +19090,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "831",
-    "en": "831",
-    "km": "muh",
-    "ph": "mou-h-",
-    "note": "Mosquito",
+    "en": "muh",
+    "km": "Mosquito",
+    "note": "",
     "e": "ខ្ញុំឃើញមូសនៅទីតាំងរដ្ឋ",
     "f": "khnhom khaeunh mous nov tei taomngr dth",
     "g": "I see mosquitoes at the state location.",
@@ -20775,11 +19113,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "832",
-    "en": "832",
-    "km": "praɘ",
-    "ph": "",
-    "note": "Salty",
+    "en": "praɘ",
+    "km": "Salty",
+    "note": "",
     "e": "ទឹកនេះប្រៃណាស់?",
     "f": "toek nih brai nah?",
     "g": "Is this water very salty?",
@@ -20800,11 +19136,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "833",
-    "en": "833",
-    "km": "sab",
-    "ph": "",
-    "note": "Bland - tasteless - flavorless",
+    "en": "sab",
+    "km": "Bland - tasteless - flavorless",
+    "note": "",
     "e": "ខ្ញុំអត់ស្រឡាញ់ញាំម្ហូបសាប",
     "f": "khnhomtsrlanh nhaom mhoub sab",
     "g": "I don't like eating spicy food.",
@@ -20825,11 +19159,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "834",
-    "en": "834",
-    "km": "marek",
-    "ph": "",
-    "note": "Pepper",
+    "en": "marek",
+    "km": "Pepper",
+    "note": "",
     "e": "ខ្ញុំធ្វើការនៅទីតាំងរដ្ឋដោយមានម្រេច",
     "f": "khnhom thveu ka nov tei taomngr dth daoy mean mrech",
     "g": "I work at a state location with pepper.",
@@ -20850,11 +19182,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "835",
-    "en": "835",
-    "km": "ថ្ងៃ (masel maniy)",
-    "ph": "maseul magnay",
-    "note": "Two days ago - the day before yesterday",
+    "en": "ថ្ងៃ (masel maniy)",
+    "km": "Two days ago - the day before yesterday",
+    "note": "",
     "e": "ខ្ញុំធ្វើការនៅសាលារដ្ឋម្សិលមិញ",
     "f": "khnhom thveu ka novsa lar dth msel menh",
     "g": "I worked at the public school yesterday.",
@@ -20875,11 +19205,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "836",
-    "en": "836",
-    "km": "braa coum. ប្រជុំ .",
-    "ph": "brô tchoum",
-    "note": "Professional meeting - business meeting",
+    "en": "braa coum. ប្រជុំ .",
+    "km": "Professional meeting - business meeting",
+    "note": "a persons gathering, a crowd = cueb coumជួបជុំ",
     "e": "ខ្ញុំធ្វើប្រជុំនៅសាលម្សិលមិញ",
     "f": "khnhom thveubr choom nov sal msel menh",
     "g": "I held a meeting in the hall yesterday.",
@@ -20900,11 +19228,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "837",
-    "en": "837",
-    "km": "cong qiet",
-    "ph": "jong -q-iet",
-    "note": "Narrow",
+    "en": "cong qiet",
+    "km": "Narrow",
+    "note": "",
     "e": "សាលារដ្ឋនេះចង្អៀតណាស់?",
     "f": "sa lar dth nihch ngiet nah?",
     "g": "Is this public school too crowded?",
@@ -20925,11 +19251,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "838",
-    "en": "838",
-    "km": "naɘ noem",
-    "ph": "",
-    "note": "To recommand",
+    "en": "naɘ noem",
+    "km": "To recommand",
+    "note": "",
     "e": "អ្នកគ្រូណែនាំឱ្យខ្ញុំធ្វើការល្អ",
     "f": "neak krou nae naomy khnhom thveu ka lo-or",
     "g": "The teacher instructed me to do well.",
@@ -20950,11 +19274,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "839",
-    "en": "839",
-    "km": "vik kaa yaa bat",
-    "ph": "",
-    "note": "Invoice - receipt",
+    "en": "vik kaa yaa bat",
+    "km": "Invoice - receipt",
+    "note": "",
     "e": "ខ្ញុំធ្វើវិក្កយបត្រថ្មី",
     "f": "khnhom thveuve kkybtr thmei",
     "g": "I am making a new invoice.",
@@ -20975,11 +19297,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "840",
-    "en": "840",
-    "km": "ហាង (som phaout)",
-    "ph": "",
-    "note": "Grand opening <of a shop for example>",
+    "en": "ហាង (som phaout)",
+    "km": "Grand opening <of a shop for example>",
+    "note": "",
     "e": "គាត់ធ្វើគម្រោងសម្ពោធថ្មី",
     "f": "koat thveuk mraongs mpaoth thmei",
     "g": "He is planning a new inauguration.",
@@ -21000,11 +19320,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "841",
-    "en": "841",
-    "km": "somdaeng",
-    "ph": "somdaing",
-    "note": "To perform",
+    "en": "somdaeng",
+    "km": "To perform",
+    "note": "",
     "e": "ពួកគេនឹងសម្តែងរឿងល្ខោននៅថ្ងៃស្អែក។?",
     "f": "puokke noengs mtaeng reuang lkhaon nov thngai saek?",
     "g": "Will they perform a play tomorrow?",
@@ -21025,11 +19343,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "842",
-    "en": "842",
-    "km": "kaa somdaeng",
-    "ph": "kaa somdaing",
-    "note": "Performance",
+    "en": "kaa somdaeng",
+    "km": "Performance",
+    "note": "",
     "e": "ខ្ញុំសម្តែងរបាំ",
     "f": "khnhoms mtaengr baom",
     "g": "I am performing a dance.",
@@ -21050,11 +19366,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "843",
-    "en": "843",
-    "km": "khluon-aeng ខ្លួនឯង",
-    "ph": "",
-    "note": "Myself - Yourself - Himself - Herself - Themselves <Reflexive pronoun>",
+    "en": "khluon-aeng ខ្លួនឯង",
+    "km": "Myself - Yourself - Himself - Herself - Themselves <Reflexive pronoun>",
+    "note": "\"khluôn-aéng\" is used to emphasize that an action is done by the person themselves or to indicate \"own\"",
     "e": "គិតខ្លួនឯង",
     "f": "ket khluonng",
     "g": "Think for yourself.",
@@ -21075,11 +19389,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "844",
-    "en": "844",
-    "km": "tii psar",
-    "ph": "",
-    "note": "Marketing",
+    "en": "tii psar",
+    "km": "Marketing",
+    "note": "",
     "e": "ខ្ញុំរៀនទីផ្សារ",
     "f": "khnhom rien tei phsa",
     "g": "I study marketing.",
@@ -21100,11 +19412,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "845",
-    "en": "845",
-    "km": "cit vie cie",
-    "ph": "",
-    "note": "Psychology",
+    "en": "cit vie cie",
+    "km": "Psychology",
+    "note": "",
     "e": "ខ្ញុំរៀនចិត្តវិទ្យា",
     "f": "khnhom rien chettve tya",
     "g": "I study psychology.",
@@ -21125,11 +19435,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "846",
-    "en": "846",
-    "km": "thaem",
-    "ph": "",
-    "note": "To add - additional",
+    "en": "thaem",
+    "km": "To add - additional",
+    "note": "",
     "e": "ខ្ញុំសុំថែម",
     "f": "khnhom som thaem",
     "g": "I would like to add",
@@ -21150,11 +19458,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "847",
-    "en": "847",
-    "km": "vie yaa kaa",
-    "ph": "",
-    "note": "Grammar",
+    "en": "vie yaa kaa",
+    "km": "Grammar",
+    "note": "",
     "e": "ខ្ញុំរៀនវេយ្យាករណ៍",
     "f": "khnhom rienve yyakrn",
     "g": "I am studying grammar.",
@@ -21175,11 +19481,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "848",
-    "en": "848",
-    "km": "muoy meun មួយម៉ឺន",
-    "ph": "",
-    "note": "10.000 - ten thousands",
+    "en": "muoy meun មួយម៉ឺន",
+    "km": "10.000 - ten thousands",
+    "note": "",
     "e": "ខ្ញុំមានលុយមួយម៉ឺនរៀល។",
     "f": "khnhom mean loy muoy meun riel.",
     "g": "I have ten thousand riels.",
@@ -21200,11 +19504,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "849",
-    "en": "849",
-    "km": "muoy poan មួយពាន់",
-    "ph": "",
-    "note": "1.000 - one thousand",
+    "en": "muoy poan មួយពាន់",
+    "km": "1.000 - one thousand",
+    "note": "",
     "e": "ខ្ញុំមានលុយប្រាំពីរពាន់ប្រាំរយរៀលនៅក្នុងកាបូប។",
     "f": "khnhom mean loy pram pipan pramry riel nov knongka boub.",
     "g": "I have seven thousand five hundred riels in my wallet.",
@@ -21225,11 +19527,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "850",
-    "en": "850",
-    "km": "Muoy roay lean មួយរយលាន",
-    "ph": "",
-    "note": "100.000.000 - One hundred millions",
+    "en": "Muoy roay lean មួយរយលាន",
+    "km": "100.000.000 - One hundred millions",
+    "note": "",
     "e": "មួយរយលាន?",
     "f": "muoyry lan?",
     "g": "One hundred million?",
@@ -21250,11 +19550,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "851",
-    "en": "851",
-    "km": "Muoy poan lean- មួយពាន់លាន",
-    "ph": "",
-    "note": "1.000.000.000 - One billion",
+    "en": "Muoy poan lean- មួយពាន់លាន",
+    "km": "1.000.000.000 - One billion",
+    "note": "",
     "e": "មួយពាន់លាន?",
     "f": "muoypan lan?",
     "g": "A billion?",
@@ -21275,11 +19573,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "852",
-    "en": "852",
-    "km": "Muoy meun lean-មួយម៉ឺនលាន",
-    "ph": "",
-    "note": "10.000.000.000 - Ten billions",
+    "en": "Muoy meun lean-មួយម៉ឺនលាន",
+    "km": "10.000.000.000 - Ten billions",
+    "note": "",
     "e": "មួយម៉ឺនលាន?",
     "f": "muoy meun lan?",
     "g": "Ten thousand million?",
@@ -21300,11 +19596,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "853",
-    "en": "853",
-    "km": "āng-kór អង្ករ",
-    "ph": "ang kôô",
-    "note": "Rice <for sale in markets>",
+    "en": "āng-kór អង្ករ",
+    "km": "Rice <for sale in markets>",
+    "note": "",
     "e": "ខ្ញុំទៅផ្សារដើម្បីទិញអង្ករ។",
     "f": "khnhom tov phsa daeu mbei tinh ngkr.",
     "g": "I went to the market to buy rice.",
@@ -21325,11 +19619,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "854",
-    "en": "854",
-    "km": "srāa-mǎuc ស្រមោច",
-    "ph": "",
-    "note": "Ant",
+    "en": "srāa-mǎuc ស្រមោច",
+    "km": "Ant",
+    "note": "",
     "e": "ខ្ញុំឃើញស្រមោចនៅលើដី។",
     "f": "khnhom khaeunhsr maoch nov laeu dei.",
     "g": "I see ants on the ground.",
@@ -21350,11 +19642,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "855",
-    "en": "855",
-    "km": "phǎat rūup ផាត់រូប",
-    "ph": "",
-    "note": "Painting - to paint",
+    "en": "phǎat rūup ផាត់រូប",
+    "km": "Painting - to paint",
+    "note": "",
     "e": "ខ្ញុំកំពុងផាត់រូបនៅក្នុងសៀវភៅ។",
     "f": "khnhom kom pong phat roub nov knong siev phau.",
     "g": "I am drawing pictures in a book.",
@@ -21375,11 +19665,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "856",
-    "en": "856",
-    "km": "dēe ដេរ.",
-    "ph": "",
-    "note": "To sew",
+    "en": "dēe ដេរ.",
+    "km": "To sew",
+    "note": "sewing =ការដេរKāa dēe",
     "e": "ខ្ញុំកំពុងដេរខោអាវ។",
     "f": "khnhom kom pong der khao-av.",
     "g": "I am sewing clothes.",
@@ -21400,11 +19688,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "857",
-    "en": "857",
-    "km": "stūuc trēi ស្ទូចត្រី",
-    "ph": "",
-    "note": "To fish - fishing",
+    "en": "stūuc trēi ស្ទូចត្រី",
+    "km": "To fish - fishing",
+    "note": "",
     "e": "ខ្ញុំចូលចិត្តទៅស្ទូចត្រីនៅថ្ងៃអាទិត្យ។",
     "f": "khnhom chol-chett tov stouch trei nov thngaiatety.",
     "g": "I like to go fishing on Sundays.",
@@ -21425,11 +19711,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "858",
-    "en": "858",
-    "km": "pii mun ពីមុន.",
-    "ph": "",
-    "note": "Before <doing something>",
+    "en": "pii mun ពីមុន.",
+    "km": "Before <doing something>",
+    "note": "Before doing something = mun pelមុនពេល",
     "e": "មុនពេលញ៉ាំបាយ ខ្ញុំលាងដៃ។",
     "f": "moun pel nhaom bay khnhom lang dai.",
     "g": "Before eating, I wash my hands.",
@@ -21450,11 +19734,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "859",
-    "en": "859",
-    "km": "phǎ lǐt phǒl ផលិតផល",
-    "ph": "",
-    "note": "Product",
+    "en": "phǎ lǐt phǒl ផលិតផល",
+    "km": "Product",
+    "note": "",
     "e": "ផលិតផលនេះមានគុណភាពខ្ពស់។",
     "f": "ph let phl nih mean koun-na-pheap khpuos.",
     "g": "This product is of high quality.",
@@ -21475,11 +19757,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "860",
-    "en": "860",
-    "km": "ă fù sù អផ្សុក - thun throɘn - thun (informal)",
-    "ph": "thuïn",
-    "note": "To be bored",
+    "en": "ă fù sù អផ្សុក - thun throɘn - thun (informal)",
+    "km": "To be bored",
+    "note": "",
     "e": "តើអ្នកអផ្សុកមែនទេ?",
     "f": "tae neak phsok men te?",
     "g": "Are you bored?",
@@ -21500,11 +19780,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "861",
-    "en": "861",
-    "km": "tu tŭk kŏr ទូទឹកកក.",
-    "ph": "",
-    "note": "Fridge - refrigerator",
+    "en": "tu tŭk kŏr ទូទឹកកក.",
+    "km": "Fridge - refrigerator",
+    "note": "The word \"tu ទូ\" means cabinet or wardrobe or cupboard.",
     "e": "ទឹកត្រជាក់គឺ ទឹកត្រជាក់យើងឌីម៉ាសទូបសេនឃ្យាល",
     "f": "toektr cheak keu toektr cheak yeung dei mas toub sen khyal",
     "g": "Cold water is cold water, we are Dimastub Senkhyal.",
@@ -21525,11 +19803,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "862",
-    "en": "862",
-    "km": "pheak craɘn ភាគច្រើន - phĭak crăĕn",
-    "ph": "phĭak crăĕn",
-    "note": "Mostly",
+    "en": "pheak craɘn ភាគច្រើន - phĭak crăĕn",
+    "km": "Mostly",
+    "note": "",
     "e": "ខ្ញុំភាគច្រើនធ្វើការនៅពេលថ្ងៃ",
     "f": "khnhom phak chreun thveu ka nov pel thngai",
     "g": "I work mostly during the day.",
@@ -21550,11 +19826,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "863",
-    "en": "863",
-    "km": "cong rit ចង្រិត",
-    "ph": "jong reut",
-    "note": "Cricket",
+    "en": "cong rit ចង្រិត",
+    "km": "Cricket",
+    "note": "",
     "e": "ខ្ញុំចិញ្ចឹមចង្រិតនៅក្នុងកន្ត្រក",
     "f": "khnhom che nhchoemch ngret nov knongk ntrk",
     "g": "I raise crickets in a basket.",
@@ -21575,11 +19849,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "864",
-    "en": "864",
-    "km": "khlac ខ្លាច",
-    "ph": "",
-    "note": "To be scared",
+    "en": "khlac ខ្លាច",
+    "km": "To be scared",
+    "note": "",
     "e": "ខ្ញុំខ្លាចសត្វចិញ្ចឹម",
     "f": "khnhom khlachstv che nhchoem",
     "g": "I am afraid of pets.",
@@ -21600,11 +19872,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "865",
-    "en": "865",
-    "km": "sroc crâu ស្រុកក្រៅ - srok kraw",
-    "ph": "",
-    "note": "Abroad",
+    "en": "sroc crâu ស្រុកក្រៅ - srok kraw",
+    "km": "Abroad",
+    "note": "",
     "e": "ខ្ញុំមានបំណងទៅស្រុកក្រៅ",
     "f": "khnhom mean bomnng tov srok krau",
     "g": "I want to go abroad.",
@@ -21625,11 +19895,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "866",
-    "en": "866",
-    "km": "ŏa naa măy អនាម័យ",
-    "ph": "",
-    "note": "Hygienic - cleanliness - clean - hygiene",
+    "en": "ŏa naa măy អនាម័យ",
+    "km": "Hygienic - cleanliness - clean - hygiene",
+    "note": "",
     "e": "ខ្ញុំទៅសាលាបាយឌីមានអាហារស្អាតអនាម័យ",
     "f": "khnhom tovsala bay dei meana har satnamy",
     "g": "I go to a clean, hygienic school with clean food.",
@@ -21650,11 +19918,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "867",
-    "en": "867",
-    "km": "rŭech răey រាក់ទាក់",
-    "ph": "",
-    "note": "Friendly",
+    "en": "rŭech răey រាក់ទាក់",
+    "km": "Friendly",
+    "note": "",
     "e": "ខ្ញុំមានមិត្តជាមួយអ្នកស្រុកស្រីរាក់ទាក់",
     "f": "khnhom meanmett chea muoy neak srok sreiraktak",
     "g": "I have friends with friendly local women.",
@@ -21675,11 +19941,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "868",
-    "en": "868",
-    "km": "cab qarom ចាប់អារម្មណ៍",
-    "ph": "",
-    "note": "Interesting",
+    "en": "cab qarom ចាប់អារម្មណ៍",
+    "km": "Interesting",
+    "note": "",
     "e": "ខ្ញុំមានជិនតនាជាមួយអ្នកនេះចាប់អារម្មណ៍",
     "f": "khnhom mean chentna chea muoy neak nih chabarmmn",
     "g": "I have a discussion with this person.",
@@ -21700,11 +19964,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "869",
-    "en": "869",
-    "km": "cŏum năen ជំនាញ",
-    "ph": "",
-    "note": "Major at the university - skill",
+    "en": "cŏum năen ជំនាញ",
+    "km": "Major at the university - skill",
+    "note": "",
     "e": "ខ្ញុំចូលចិត្តមុខវិជ្ជាជំនាញនៅមហាវិទ្យាល័យភ្នំពេញ",
     "f": "khnhom chol-chett mokhve chcha chom nanh novmhave tyaly phnom penh",
     "g": "I like the professional subjects at Phnom Penh University.",
@@ -21725,11 +19987,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "870",
-    "en": "870",
-    "km": "cŏm nŏch ding ចំណេះដឹង - comneh ding",
-    "ph": "tchoumnéh deng",
-    "note": "Knowledge",
+    "en": "cŏm nŏch ding ចំណេះដឹង - comneh ding",
+    "km": "Knowledge",
+    "note": "",
     "e": "ខ្ញុំសម្រេចចំណេះដឹងជាមួយគ្រូនៅមហាវិទ្យាល័យ",
     "f": "khnhoms mrech chom neah doeng chea muoy krou novmhave tyaly",
     "g": "I achieved knowledge with my college teacher.",
@@ -21750,11 +20010,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "871",
-    "en": "871",
-    "km": "cun poo ជូនពរ",
-    "ph": "",
-    "note": "To wish something to someone",
+    "en": "cun poo ជូនពរ",
+    "km": "To wish something to someone",
+    "note": "",
     "e": "ខ្ញុំជូនពរអតិថិជនឌីស្ម័គ្រមានសុមង្គលនៅថ្ងៃកំណើត",
     "f": "khnhom chounprte thechn deismkr mean som ngkl nov thngai kom naeut",
     "g": "I wish my dear customer a happy birthday.",
@@ -21775,11 +20033,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "872",
-    "en": "872",
-    "km": "sŏ văt taa phéap សុវត្ថិភាព",
-    "ph": "",
-    "note": "Safe - safety",
+    "en": "sŏ văt taa phéap សុវត្ថិភាព",
+    "km": "Safe - safety",
+    "note": "",
     "e": "ខ្ញុំមានសុវត្ថិភាពក្នុងថ្ងៃកំណើតជាមួយអ្នកដំណាំអាហារ?",
     "f": "khnhom mean sov tthe phap knong thngai kom naeut chea muoy neak dom naoma har?",
     "g": "Am I safe on my birthday with a food grower?",
@@ -21800,11 +20056,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "873",
-    "en": "873",
-    "km": "smôh trong  ស្មោះត្រង់",
-    "ph": "",
-    "note": "Honest - to be honest",
+    "en": "smôh trong  ស្មោះត្រង់",
+    "km": "Honest - to be honest",
+    "note": "",
     "e": "ខ្ញុំចូលចិត្តចរិតអ្នកនេះស្មោះត្រង់",
     "f": "khnhom chol-chettch ret neak nih smaoahtrng",
     "g": "I like your honest character.",
@@ -21825,11 +20079,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "874",
-    "en": "874",
-    "km": "samphot សំពត់.",
-    "ph": "",
-    "note": "Skirt",
+    "en": "samphot សំពត់.",
+    "km": "Skirt",
+    "note": "wearing a skirt = sliek samphot",
     "e": "ខ្ញុំចូលចិត្តសំពត់ឌីមានបន្ទុកព័ណ៌ព៌",
     "f": "khnhom chol-chett sompt dei meanb ntokpnp",
     "g": "I like colorful denim skirts.",
@@ -21850,11 +20102,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "875",
-    "en": "875",
-    "km": "wenta វ៉ែនតា",
-    "ph": "",
-    "note": "Glasses - eyewear",
+    "en": "wenta វ៉ែនតា",
+    "km": "Glasses - eyewear",
+    "note": "",
     "e": "ខ្ញុំមានវ៉ែនតាថ្មីឌីអ្នកស្រុកស្រីជូនចំពោះអតិថិជនចូលចិត្ត",
     "f": "khnhom mean vaenta thmei dei neak srok srei choun chom paoahte thechn chol-chett",
     "g": "I have new sunglasses for my local female customers.",
@@ -21875,11 +20125,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "876",
-    "en": "876",
-    "km": "cĭt l qâou ចិត្តល្អ",
-    "ph": "",
-    "note": "Kind - to be kind",
+    "en": "cĭt l qâou ចិត្តល្អ",
+    "km": "Kind - to be kind",
+    "note": "",
     "e": "ខ្ញុំចូលចិត្តអ្នកស្រុកស្រីឌីមានចិត្តល្អជូនចំពោះអតិថិជន",
     "f": "khnhom chol-chett neak srok srei dei mean chett lo-or choun chom paoahte thechn",
     "g": "I like that the locals are kind to their customers.",
@@ -21900,11 +20148,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "877",
-    "en": "877",
-    "km": "boh comruen បោះជំរុំ",
-    "ph": "",
-    "note": "A camping - to go camping",
+    "en": "boh comruen បោះជំរុំ",
+    "km": "A camping - to go camping",
+    "note": "",
     "e": "អ្នកដំណើរនិយាយភាគច្រើនតែភាសាខ្មែរពេលបោះជំរុំនៅភ្នំពេញ",
     "f": "neak dom naeurne yay phak chreun tae phasa khmaer pel baoah chom room nov phnom penh",
     "g": "Travelers mostly speak only Khmer when camping in Phnom Penh.",
@@ -21925,11 +20171,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "878",
-    "en": "878",
-    "km": "pôt ពោត",
-    "ph": "pô",
-    "note": "Corn",
+    "en": "pôt ពោត",
+    "km": "Corn",
+    "note": "",
     "e": "ខ្ញុំចូលចិត្តញាំពោតនៅពេលព្រឹក",
     "f": "khnhom chol-chett nhaom paot nov pel proek",
     "g": "I like to eat corn in the morning.",
@@ -21950,11 +20194,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "879",
-    "en": "879",
-    "km": "tèa mĕa nè èang តែម្នាក់ឯង",
-    "ph": "",
-    "note": "Alone",
+    "en": "tèa mĕa nè èang តែម្នាក់ឯង",
+    "km": "Alone",
+    "note": "",
     "e": "ខ្ញុំនៅនឹងមានអារម្មណ៍ក្រៀមក្រំតែម្នាក់ឯងពេលមិនក្នុងគេហដ្ឋានខ្ញុំ",
     "f": "khnhom nov noeng meanarmmn kriem krom tae mnakng pel min knong keh dthan khnhom",
     "g": "I still feel sad and alone when I'm not in my house.",
@@ -21975,11 +20217,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "880",
-    "en": "880",
-    "km": "pkapĕh pŏm  ខ្ទឹមបារាំង",
-    "ph": "",
-    "note": "Onion",
+    "en": "pkapĕh pŏm  ខ្ទឹមបារាំង",
+    "km": "Onion",
+    "note": "",
     "e": "ខ្ញុំចូលចិត្តដាំខ្ទឹមបារាំងច្រើននៅភ្នំពេញ",
     "f": "khnhom chol-chett daom khtoemba raomng chreun nov phnom penh",
     "g": "I like to grow a lot of onions in Phnom Penh.",
@@ -22000,11 +20240,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "881",
-    "en": "881",
-    "km": "slăk kbŏk krŏen  ផ្កាខាត់ណាខៀវ",
-    "ph": "",
-    "note": "Broccoli",
+    "en": "slăk kbŏk krŏen  ផ្កាខាត់ណាខៀវ",
+    "km": "Broccoli",
+    "note": "",
     "e": "ខ្ញុំចូលចិត្តដាំផ្កាខាត់ណាខៀវច្រើនកន្លែង?",
     "f": "khnhom chol-chett daom phka khatna khiev chreunk nlaeng?",
     "g": "I like to grow broccoli in many places?",
@@ -22025,11 +20263,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "882",
-    "en": "882",
-    "km": "Boun na sah បុណ្យណាស់",
-    "ph": "",
-    "note": "Expressing one is lucky - great blessing - great good fortune - Expressing relief - Expressing gratitude",
+    "en": "Boun na sah បុណ្យណាស់",
+    "km": "Expressing one is lucky - great blessing - great good fortune - Expressing relief - Expressing gratitude",
+    "note": "",
     "e": "បុណ្យណាស់ មិនឈឺ។?",
     "f": "bony nah min chheu?",
     "g": "Very festive, don't get sick?",
@@ -22050,11 +20286,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "883",
-    "en": "883",
-    "km": "phnhœr - phnae  ផ្ញើ.",
-    "ph": "",
-    "note": "To entrust someone with something - To entrust something to someone - To leave something with someone",
+    "en": "phnhœr - phnae  ផ្ញើ.",
+    "km": "To entrust someone with something - To entrust something to someone - To leave something with someone",
+    "note": "phnae  ផ្ញើ : This verb means also \"to send\"",
     "e": "តើខ្ញុំអាចផ្ញើម៉ូតូនៅទីនេះបានទេ?",
     "f": "tae khnhom ach phnhaeu mou tou nov ti-nih ban te?",
     "g": "Can I send a motorcycle here?",
@@ -22075,11 +20309,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "884",
-    "en": "884",
-    "km": "ខោអាវ (plach kaw qaw)",
-    "ph": "",
-    "note": "To change one's clothes",
+    "en": "ខោអាវ (plach kaw qaw)",
+    "km": "To change one's clothes",
+    "note": "",
     "e": "ខ្ញុំទើបតែផ្លាស់ខោអាវ។",
     "f": "khnhom taeub tae phlas khao-av.",
     "g": "I just changed my clothes.",
@@ -22100,11 +20332,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "885",
-    "en": "885",
-    "km": "krùoh thnàk",
-    "ph": "",
-    "note": "Dangerous",
+    "en": "krùoh thnàk",
+    "km": "Dangerous",
+    "note": "",
     "e": "កុំទៅទីនោះ គ្រោះថ្នាក់ណាស់!",
     "f": "kom tov tei naoah kraoah thnak nah!",
     "g": "Don't go there, it's very dangerous!",
@@ -22125,11 +20355,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "886",
-    "en": "886",
-    "km": "baouc បោស",
-    "ph": "",
-    "note": "To sweep",
+    "en": "baouc បោស",
+    "km": "To sweep",
+    "note": "",
     "e": "ខ្ញុំចេះបោសផ្ទះ",
     "f": "khnhom cheah baos phtah",
     "g": "I know how to clean the house.",
@@ -22150,11 +20378,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "887",
-    "en": "887",
-    "km": "pòul kà nòut ពុលកណ្ដុរ",
-    "ph": "",
-    "note": "To have seasickness",
+    "en": "pòul kà nòut ពុលកណ្ដុរ",
+    "km": "To have seasickness",
+    "note": "",
     "e": "ខ្ញុំពុលកណ្ដុរ",
     "f": "khnhom polk ndor",
     "g": "I am poisoned by rats.",
@@ -22175,11 +20401,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "888",
-    "en": "888",
-    "km": "pòul-klùon ពុលខ្លួន",
-    "ph": "",
-    "note": "Motion sickness - transportation sickness",
+    "en": "pòul-klùon ពុលខ្លួន",
+    "km": "Motion sickness - transportation sickness",
+    "note": "",
     "e": "ខ្ញុំពុលខ្លួនពេលធ្វើដំណើរ",
     "f": "khnhom pol khluon pel thveu dom naeur",
     "g": "I poisoned myself while traveling.",
@@ -22200,11 +20424,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "889",
-    "en": "889",
-    "km": "pòul-kà-ròt ពុលការថ",
-    "ph": "",
-    "note": "Car sickness",
+    "en": "pòul-kà-ròt ពុលការថ",
+    "km": "Car sickness",
+    "note": "",
     "e": "ខ្ញុំតែងតែពុលការថ",
     "f": "khnhom taeng tae pol kath",
     "g": "I always get drunk.",
@@ -22225,11 +20447,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "890",
-    "en": "890",
-    "km": "krǎeng tòk tòʊ  គ្រឿងតុទូ",
-    "ph": "",
-    "note": "Furnitures",
+    "en": "krǎeng tòk tòʊ  គ្រឿងតុទូ",
+    "km": "Furnitures",
+    "note": "",
     "e": "មានគ្រឿងតុទូច្រើនណាស់នៅក្នុងផ្ទះ?",
     "f": "mean kreuangto tou chreun nah nov knong phtah?",
     "g": "Are there a lot of tableware in the house?",
@@ -22250,11 +20470,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "891",
-    "en": "891",
-    "km": "hǔec sǎ bù ហួចសាប៊ូ",
-    "ph": "",
-    "note": "To put soap on something",
+    "en": "hǔec sǎ bù ហួចសាប៊ូ",
+    "km": "To put soap on something",
+    "note": "",
     "e": "ខ្ញុំហួចសាប៊ូនឹងទឹកដី",
     "f": "khnhom huochsa bou noeng toek dei",
     "g": "I whistle soap and land.",
@@ -22275,11 +20493,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "892",
-    "en": "892",
-    "km": "màn ម៉ាក",
-    "ph": "",
-    "note": "Brand",
+    "en": "màn ម៉ាក",
+    "km": "Brand",
+    "note": "",
     "e": "ខ្ញុំចង់ទិញម៉ាកនេះ",
     "f": "khnhom châng tinh mak nih",
     "g": "I want to buy this brand.",
@@ -22300,11 +20516,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "893",
-    "en": "893",
-    "km": "pòul ពុល",
-    "ph": "",
-    "note": "To be poisoned",
+    "en": "pòul ពុល",
+    "km": "To be poisoned",
+    "note": "",
     "e": "ខ្ញុំពុលម្ហូប",
     "f": "khnhom pol mhoub",
     "g": "I have food poisoning.",
@@ -22325,11 +20539,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "894",
-    "en": "894",
-    "km": "kǎ-sœk-kǎm កសិកម្ម",
-    "ph": "ka sé kam",
-    "note": "Agriculture",
+    "en": "kǎ-sœk-kǎm កសិកម្ម",
+    "km": "Agriculture",
+    "note": "",
     "e": "កសិកម្មជារើសនាវដ្ធខ្មែរ",
     "f": "k sekmm chea raeus nav dth khmaer",
     "g": "Agriculture is the Khmer language of choice",
@@ -22350,11 +20562,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "895",
-    "en": "895",
-    "km": "kǎ sœk kàa",
-    "ph": "ka sé kôô",
-    "note": "Farming",
+    "en": "kǎ sœk kàa",
+    "km": "Farming",
+    "note": "",
     "e": "កសិកម្មជារៀងរាល់ថ្ងៃ",
     "f": "k sekmm chea riengral thngai",
     "g": "Agriculture every day",
@@ -22375,11 +20585,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "896",
-    "en": "896",
-    "km": "thgnǎy qǎh nǎ kòt ថ្ងៃអនាគត",
-    "ph": "",
-    "note": "Future - in the future",
+    "en": "thgnǎy qǎh nǎ kòt ថ្ងៃអនាគត",
+    "km": "Future - in the future",
+    "note": "",
     "e": "ថ្ងៃអនាគតខ្ញុំចង់ត្រុវការណា?",
     "f": "thngai nakt khnhom châng trov kana?",
     "g": "What job do I want to do in the future?",
@@ -22400,11 +20608,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "897",
-    "en": "897",
-    "km": "cɨn cɨm cìi vìt ចិញ្ចឹមជីវិត",
-    "ph": "",
-    "note": "To support life - life supporting",
+    "en": "cɨn cɨm cìi vìt ចិញ្ចឹមជីវិត",
+    "km": "To support life - life supporting",
+    "note": "",
     "e": "ខ្ញុំជញ្ចឹមជីវិតដោយសច្ចកម្ម",
     "f": "khnhomch nhchoem chei vet daoys chchkmm",
     "g": "I live my life with truth.",
@@ -22425,11 +20631,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "898",
-    "en": "898",
-    "km": "ròʊ bèy kàa របាយការណ៍",
-    "ph": "",
-    "note": "A project",
+    "en": "ròʊ bèy kàa របាយការណ៍",
+    "km": "A project",
+    "note": "",
     "e": "ខ្ញុំមានរបាយការណ៍ថ្មី",
     "f": "khnhom meanr bay kan thmei",
     "g": "I have a new report.",
@@ -22450,11 +20654,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "899",
-    "en": "899",
-    "km": "srav criev ស្រាវជ្រាវ",
-    "ph": "",
-    "note": "Research",
+    "en": "srav criev ស្រាវជ្រាវ",
+    "km": "Research",
+    "note": "",
     "e": "ខ្ញុំទៅស្រាវជ្រាវពីរិសនា",
     "f": "khnhom tov srav chrav piesna",
     "g": "I'm going to research about the religion.",
@@ -22475,11 +20677,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "900",
-    "en": "900",
-    "km": "song kaet សង្កេត",
-    "ph": "",
-    "note": "To observe",
+    "en": "song kaet សង្កេត",
+    "km": "To observe",
+    "note": "",
     "e": "ការសង្កេតជាការចាំបាច់ដូពីត",
     "f": "kas ngket chea ka chaombach dou peit",
     "g": "Observation is essential.",
@@ -22500,11 +20700,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "901",
-    "en": "901",
-    "km": "phnaek ផ្នែក - phnaek pteak ផ្នែកជាក់",
-    "ph": "",
-    "note": "Part of something",
+    "en": "phnaek ផ្នែក - phnaek pteak ផ្នែកជាក់",
+    "km": "Part of something",
+    "note": "",
     "e": "ខ្ញុំចាប់អារម្មណ៍ផ្នែកជាក់នៃរិយាការ",
     "f": "khnhom chabarmmn phnaek cheak naireya ka",
     "g": "I am interested in the specific aspects of behavior.",
@@ -22525,11 +20723,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "902",
-    "en": "902",
-    "km": "phol lom bak ផលលំបាក",
-    "ph": "phô loum ba",
-    "note": "A challenge",
+    "en": "phol lom bak ផលលំបាក",
+    "km": "A challenge",
+    "note": "",
     "e": "ខ្ញុំទប់ទល់ប្រឈមនឹងផលលំបាក",
     "f": "khnhomtbtl brchhm noeng phl lom bak",
     "g": "I resist the consequences.",
@@ -22550,11 +20746,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "903",
-    "en": "903",
-    "km": "song koum - sŏng-kŏʊm សង្គម",
-    "ph": "",
-    "note": "Society",
+    "en": "song koum - sŏng-kŏʊm សង្គម",
+    "km": "Society",
+    "note": "",
     "e": "សង្គមកម្ពុជាកំពុងអភិវឌ្ឍ",
     "f": "s ngkmk mpo chea kom pong phev dth",
     "g": "Cambodian society is developing.",
@@ -22575,11 +20769,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "904",
-    "en": "904",
-    "km": "tèak-tòʊng ទាក់ទង",
-    "ph": "",
-    "note": "Related to",
+    "en": "tèak-tòʊng ទាក់ទង",
+    "km": "Related to",
+    "note": "",
     "e": "ខ្ញុំទំនាក់ទំនងទាក់ទងនឹងវិជ្ជាករិយា",
     "f": "khnhom tomnak tomnngtaktng noengve chchakreya",
     "g": "I am in touch with the Vijage Karya.",
@@ -22600,11 +20792,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "905",
-    "en": "905",
-    "km": "qat taa raen ប្រធានបទ",
-    "ph": "",
-    "note": "Topic",
+    "en": "qat taa raen ប្រធានបទ",
+    "km": "Topic",
+    "note": "",
     "e": "ខ្ញុំជជែកអធិប្បាយអំពីកត្តរេននេះ",
     "f": "khnhomch chaek the bbayom peiktt ren nih",
     "g": "I am discussing this topic.",
@@ -22625,11 +20815,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "906",
-    "en": "906",
-    "km": "rik com raen រីកចម្រើន - aphivoath អភិវឌ្ឍ.",
-    "ph": "",
-    "note": "To develop",
+    "en": "rik com raen រីកចម្រើន - aphivoath អភិវឌ្ឍ.",
+    "km": "To develop",
+    "note": "development = Kar rik-chmrœnការរីកចម្រើន: It is a noun meaning progress, growth, or development (the abstract concept or result of progressing).\n\nA-phi-vĭt អភិវឌ្ឍ: A more formal verb meaning to develop (typically used in institutional, governmental, or technical contexts, such as developing a country, economy, or official project).",
     "e": "ខ្ញុំចង់អភិវឌ្ឍបទពិសោធន៍អោយរីកចម្រើន",
     "f": "khnhom châng phev dthbtpe saothn aoy reikch mraeun",
     "g": "I want to develop my experience to grow.",
@@ -22650,11 +20838,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "907",
-    "en": "907",
-    "km": "seeh taa kee សេដ្ឋកិច្ច",
-    "ph": "",
-    "note": "Economy",
+    "en": "seeh taa kee សេដ្ឋកិច្ច",
+    "km": "Economy",
+    "note": "",
     "e": "សេដ្ឋកិច្ចកម្ពុជាកំពុងយឹងកើនឡើង",
     "f": "se dthke chchk mpo chea kom pong yoeng kaeun laeung",
     "g": "Cambodia's economy is growing",
@@ -22675,11 +20861,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "908",
-    "en": "908",
-    "km": "dòm naə kà ដំណើរការ",
-    "ph": "",
-    "note": "Process",
+    "en": "dòm naə kà ដំណើរការ",
+    "km": "Process",
+    "note": "",
     "e": "ដំណើរការនេះទៅដល់ការចប់",
     "f": "dom naeur ka nih tovdl kachb",
     "g": "This process is coming to an end.",
@@ -22700,11 +20884,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "909",
-    "en": "909",
-    "km": "lǒot ločh - lut loch លូតលាស់",
-    "ph": "",
-    "note": "To grow",
+    "en": "lǒot ločh - lut loch លូតលាស់",
+    "km": "To grow",
+    "note": "",
     "e": "ខ្ញុំចង់អោយកូនលូតលាស់",
     "f": "khnhom châng aoy koun loutlas",
     "g": "I want my child to grow up.",
@@ -22725,11 +20907,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "910",
-    "en": "910",
-    "km": "srɨw - srəv ស្រូវ",
-    "ph": "",
-    "note": "Paddy",
+    "en": "srɨw - srəv ស្រូវ",
+    "km": "Paddy",
+    "note": "",
     "e": "ស្រូវនេះមានគុណភាពល្អ",
     "f": "srouv nih mean koun-na-pheap lo-or",
     "g": "This rice is of good quality.",
@@ -22750,11 +20930,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "911",
-    "en": "911",
-    "km": "dòm năm ដំណាំ",
-    "ph": "",
-    "note": "A plant - crop",
+    "en": "dòm năm ដំណាំ",
+    "km": "A plant - crop",
+    "note": "",
     "e": "កសិករដាំដំណាំនេះអោយទៅរីកចម្រើន?",
     "f": "k sekr daom dom naom nih aoy tov reikch mraeun?",
     "g": "Do farmers grow this crop to prosper?",
@@ -22775,11 +20953,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "912",
-    "en": "912",
-    "km": "naem cenn - nɨm-cènh នាំចេញ",
-    "ph": "",
-    "note": "To export",
+    "en": "naem cenn - nɨm-cènh នាំចេញ",
+    "km": "To export",
+    "note": "",
     "e": "ភោគធុករួចនាំចេញដំណាំ?",
     "f": "phaok thok ruoch naom chenh dom naom?",
     "g": "Eat well and then export crops?",
@@ -22800,11 +20976,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "913",
-    "en": "913",
-    "km": "noem col - nɨm-còolនាំចូល",
-    "ph": "",
-    "note": "To import",
+    "en": "noem col - nɨm-còolនាំចូល",
+    "km": "To import",
+    "note": "",
     "e": "កម្ពុជានាំចូលទឹកដីពីបរទេស",
     "f": "k mpo chea naom choul toek dei peibr tes",
     "g": "Cambodia imports land from abroad",
@@ -22825,11 +20999,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "914",
-    "en": "914",
-    "km": "mòk-nì នាទី",
-    "ph": "",
-    "note": "Function",
+    "en": "mòk-nì នាទី",
+    "km": "Function",
+    "note": "",
     "e": "នេះមាននាទីទៅកិច្ចការ",
     "f": "nih meanna tei tovke chch ka",
     "g": "This is a minute to work.",
@@ -22850,11 +21022,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "915",
-    "en": "915",
-    "km": "nèak nìe sàat អ្នកនេសាទ -",
-    "ph": "",
-    "note": "Fisherman",
+    "en": "nèak nìe sàat អ្នកនេសាទ -",
+    "km": "Fisherman",
+    "note": "",
     "e": "អ្នកនេសាទមានរូថូពិសេសក្នុងការបង់ត្រី",
     "f": "neakne sat mean rou thoupe ses knong kabng trei",
     "g": "Fishermen have a special ritual for catching fish.",
@@ -22875,11 +21045,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "916",
-    "en": "916",
-    "km": "à-phì-rì-kàh អភិរក្ស",
-    "ph": "",
-    "note": "To conserve",
+    "en": "à-phì-rì-kàh អភិរក្ស",
+    "km": "To conserve",
+    "note": "",
     "e": "ក្រុមហ៊ុនគណៈកម្មការអភិរក្សផលិតផលដោយការជូនជើង",
     "f": "krom honk nakmm ka pher ksph let phl daoy ka choun chaeung",
     "g": "The company is committed to preserving products by offering them to customers.",
@@ -22900,11 +21068,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "917",
-    "en": "917",
-    "km": "tou dak khaou av ទូដាក់ខោអាវ",
-    "ph": "",
-    "note": "Wardrobe - cabinet for clothes",
+    "en": "tou dak khaou av ទូដាក់ខោអាវ",
+    "km": "Wardrobe - cabinet for clothes",
+    "note": "",
     "e": "ខ្ញុំទិញទូដាក់ខោអាវថ្មីមួយសម្រាប់បន្ទប់គេងរបស់ខ្ញុំ។",
     "f": "khnhom tinh toudak khao-av thmei muoys mrabbntb keng ro-boh khnhom.",
     "g": "I bought a new wardrobe for my bedroom.",
@@ -22925,11 +21091,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "918",
-    "en": "918",
-    "km": "pro-dal ប្រដាល់",
-    "ph": "",
-    "note": "Boxing - boxer",
+    "en": "pro-dal ប្រដាល់",
+    "km": "Boxing - boxer",
+    "note": "",
     "e": "គាត់ជាអ្នកប្រដាល់ដ៏ល្បីល្បាញម្នាក់នៅកម្ពុជា។",
     "f": "koat chea neakbrdald lbei lbanh mnak novk mpo chea.",
     "g": "He is a famous boxer in Cambodia.",
@@ -22950,11 +21114,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "919",
-    "en": "919",
-    "km": "yul ding - youl diȠ យល់ដឹង",
-    "ph": "",
-    "note": "To be aware - awareness",
+    "en": "yul ding - youl diȠ យល់ដឹង",
+    "km": "To be aware - awareness",
+    "note": "",
     "e": "យល់ដឹងពីបញ្ហានេះគឺជារឿងសំខាន់ណាស់សម្រាប់ពួកយើង។?",
     "f": "yl doeng peib nhha nih keu chea reuang som-khan nahs mrab puok yeung?",
     "g": "Understanding this issue is very important for us.?",
@@ -22975,11 +21137,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "920",
-    "en": "920",
-    "km": "taek toung ning ទាក់ទង",
-    "ph": "",
-    "note": "Related to - to connect",
+    "en": "taek toung ning ទាក់ទង",
+    "km": "Related to - to connect",
+    "note": "",
     "e": "ទាក់ទងគ្នារវាងបញ្ហាទាំងពីរនេះគឺមានភាពស៊ីជម្រៅណាស់។?",
     "f": "taktng knar vea ngb nhha taomng pi nih keu mean phap seich mrau nah?",
     "g": "The connection between these two issues is very deep.",
@@ -23000,11 +21160,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "921",
-    "en": "921",
-    "km": "som andjun សូមអញ្ជើញ",
-    "ph": "",
-    "note": "Go ahead!",
+    "en": "som andjun សូមអញ្ជើញ",
+    "km": "Go ahead!",
+    "note": "",
     "e": "អញ្ជើញចុះ",
     "f": "nhchaeunh choah",
     "g": "Please come down.",
@@ -23025,11 +21183,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "922",
-    "en": "922",
-    "km": "raabiebរបៀប - vik thii វិធី - \nMa chaou baay ម្យ៉ាងទៀត",
-    "ph": "rôbip - wi tii",
-    "note": "A way to do something - a manner to do something",
+    "en": "raabiebរបៀប - vik thii វិធី - \nMa chaou baay ម្យ៉ាងទៀត",
+    "km": "A way to do something - a manner to do something",
+    "note": "",
     "e": "គាត់តែងតែធ្វើការងារដោយមានរបៀបរៀបរយល្អ។",
     "f": "koat taeng tae thveu ka ngar daoy meanr bieb riebry lo-or.",
     "g": "He always works in a well-organized manner.",
@@ -23050,11 +21206,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "923",
-    "en": "923",
-    "km": "krub pél គ្រប់ពេល",
-    "ph": "",
-    "note": "Everytime",
+    "en": "krub pél គ្រប់ពេល",
+    "km": "Everytime",
+    "note": "",
     "e": "គាត់មកទីនេះគ្រប់ពេលដើម្បីជួយការងារយើង។",
     "f": "koat mok ti-nihkrb pel daeu mbei chuoy ka ngar yeung.",
     "g": "He comes here all the time to help with our work.",
@@ -23075,11 +21229,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "924",
-    "en": "924",
-    "km": "com laɘy ចម្លើយ",
-    "ph": "",
-    "note": "An answer",
+    "en": "com laɘy ចម្លើយ",
+    "km": "An answer",
+    "note": "",
     "e": "ខ្ញុំកំពុងរង់ចាំចម្លើយពីអ្នក។",
     "f": "khnhom kom pongrng chaomch mlaeuy pei neak.",
     "g": "I am waiting for your answer.",
@@ -23100,11 +21252,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "925",
-    "en": "925",
-    "km": "kak taa កត្តា",
-    "ph": "",
-    "note": "Cause - factor",
+    "en": "kak taa កត្តា",
+    "km": "Cause - factor",
+    "note": "",
     "e": "កត្តា សំខាន់ បំផុត គឺ ការ ខិតខំ ប្រឹងប្រែង ផ្ទាល់ខ្លួន។",
     "f": "k tta som-khan bom phot keu ka khet khom broeng braeng phtal khluon.",
     "g": "The most important factor is personal effort.",
@@ -23125,11 +21275,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "926",
-    "en": "926",
-    "km": "rut yun រថយន្ត",
-    "ph": "",
-    "note": "Vehicle",
+    "en": "rut yun រថយន្ត",
+    "km": "Vehicle",
+    "note": "",
     "e": "គាត់ទើបតែទិញរថយន្តថ្មីមួយគ្រឿងកាលពីខែមុន។",
     "f": "koat taeub tae tinh rthynt thmei muoy kreuang kal pei khae moun.",
     "g": "He just bought a new car last month.",
@@ -23150,11 +21298,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "927",
-    "en": "927",
-    "km": "manuh mouy coum nuen មនុស្សមួយចំនួន",
-    "ph": "",
-    "note": "Many people",
+    "en": "manuh mouy coum nuen មនុស្សមួយចំនួន",
+    "km": "Many people",
+    "note": "",
     "e": "មានមនុស្សមួយចំនួនគាំទ្រគម្រោងថ្មីនេះ។",
     "f": "meanmnoss muoy chom nuon kaom trk mraong thmei nih.",
     "g": "There are some people who support this new project.",
@@ -23175,11 +21321,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "928",
-    "en": "928",
-    "km": "daouy min ban kit ដោយមិនបានគិត",
-    "ph": "",
-    "note": "Without thinking - without consideration of",
+    "en": "daouy min ban kit ដោយមិនបានគិត",
+    "km": "Without thinking - without consideration of",
+    "note": "",
     "e": "នាងបានសម្រេចចិត្តធ្វើរឿងនេះដោយមិនបានគិតឱ្យបានហ្មត់ចត់។",
     "f": "nang bans mrech chett thveu reuang nih daoy min ban kety banhm tcht.",
     "g": "She decided to do this without thinking carefully.",
@@ -23200,11 +21344,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "929",
-    "en": "929",
-    "km": "sma ra dey ស្មារតី",
-    "ph": "",
-    "note": "Attention - focus - spirit - mindfulness",
+    "en": "sma ra dey ស្មារតី",
+    "km": "Attention - focus - spirit - mindfulness",
+    "note": "",
     "e": "ការបាត់បង់ស្មារតីអាចកើតឡើងប្រសិនបើអ្នកសម្រាកមិនបានគ្រប់គ្រាន់។",
     "f": "kabatbng smar tei ach kaeut laeungbr sen baeu neaks mrak min bankrb kran.",
     "g": "Loss of consciousness can occur if you don't get enough rest.",
@@ -23225,11 +21367,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "930",
-    "en": "930",
-    "km": "voung  vaeng វង្វេង",
-    "ph": "",
-    "note": "To be lost - to be confused",
+    "en": "voung  vaeng វង្វេង",
+    "km": "To be lost - to be confused",
+    "note": "",
     "e": "ក្មេងប្រុសនោះបានវង្វេងពីឪពុកម្តាយនៅក្នុងផ្សារទំនើប។",
     "f": "kmeng bros naoah banv ngveng pei pok mtay nov knong phsa tom naeub.",
     "g": "The boy got lost from his parents in the mall.",
@@ -23250,11 +21390,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "931",
-    "en": "931",
-    "km": "kaet laeng កើតឡើង",
-    "ph": "",
-    "note": "To happen",
+    "en": "kaet laeng កើតឡើង",
+    "km": "To happen",
+    "note": "",
     "e": "គ្រោះថ្នាក់ចរាចរណ៍អាចកើតឡើងប្រសិនបើអ្នកមិនប្រុងប្រយ័ត្ន។!",
     "f": "kraoah thna kch rachrn ach kaeut laeungbr sen baeu neak min brongbrytn!",
     "g": "Traffic accidents can happen if you are not careful!",
@@ -23275,11 +21413,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "932",
-    "en": "932",
-    "km": "phliem phliem ភ្លាមៗ",
-    "ph": "",
-    "note": "Suddenly - immediatly",
+    "en": "phliem phliem ភ្លាមៗ",
+    "km": "Suddenly - immediatly",
+    "note": "",
     "e": "មេឃបានភ្លៀងធ្លាក់យ៉ាងខ្លាំងភ្លាមៗនៅពេលរសៀល។",
     "f": "mekh ban phlieng thlak yang khlang phlam nov pelr siel.",
     "g": "The sky suddenly rained heavily in the afternoon.",
@@ -23300,11 +21436,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "933",
-    "en": "933",
-    "km": "daouy qaouy puek kei ដោយឱ្យពួកគេ",
-    "ph": "",
-    "note": "To make them do something",
+    "en": "daouy qaouy puek kei ដោយឱ្យពួកគេ",
+    "km": "To make them do something",
+    "note": "",
     "e": "គ្រូបង្រៀនបានពន្យល់លំហាត់នេះដោយឱ្យពួកគេធ្វើដោយខ្លួនឯង។",
     "f": "kroub ngrien banpnyl lomhat nih daoyy puokke thveu daoy khluonng.",
     "g": "The teacher explained the exercise by letting them do it themselves.",
@@ -23325,11 +21459,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "934",
-    "en": "934",
-    "km": "kruech thnak គ្រោះថ្នាក់",
-    "ph": "",
-    "note": "Accident",
+    "en": "kruech thnak គ្រោះថ្នាក់",
+    "km": "Accident",
+    "note": "",
     "e": "គ្រោះថ្នាក់ចរាចរណ៍ កើតឡើងដោយសារការមិនប្រុងប្រយ័ត្ន។!",
     "f": "kraoah thna kch rachrn kaeut laeung daoy sar ka min brongbrytn!",
     "g": "Traffic accidents occur due to carelessness!",
@@ -23350,11 +21482,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "935",
-    "en": "935",
-    "km": "praa piy nɘy ប្រភ័យន័យ",
-    "ph": "",
-    "note": "Tradition",
+    "en": "praa piy nɘy ប្រភ័យន័យ",
+    "km": "Tradition",
+    "note": "",
     "e": "កងសមត្ថកិច្ចកំពុងស៊ើបអង្កេតពីមូលហេតុនៃប្រភ័យន័យនេះ។",
     "f": "kngsm tthke chch kom pong saeub ngket pei moulheto naibr phyny nih.",
     "g": "Authorities are investigating the cause of the threat.",
@@ -23375,11 +21505,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "936",
-    "en": "936",
-    "km": "ptéah somnak ផ្ទះសំណាក់",
-    "ph": "",
-    "note": "Guesthouse",
+    "en": "ptéah somnak ផ្ទះសំណាក់",
+    "km": "Guesthouse",
+    "note": "",
     "e": "ខ្ញុំ បាន ស្នាក់ នៅ ផ្ទះសំណាក់ មួយ យប់?",
     "f": "khnhom ban snak nov phtah somnak muoyyb?",
     "g": "I stayed at a guesthouse for one night?",
@@ -23400,11 +21528,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "937",
-    "en": "937",
-    "km": "hang bay [informal] ហាងបាយ -phocenie yeutan [formal] ភោជនីយដ្ឋាន",
-    "ph": "",
-    "note": "Restaurant",
+    "en": "hang bay [informal] ហាងបាយ -phocenie yeutan [formal] ភោជនីយដ្ឋាន",
+    "km": "Restaurant",
+    "note": "",
     "e": "ថ្ងៃត្រង់ នៅ ហាងបាយ ជាមួយ មិត្តភក្តិ។",
     "f": "thngaitrng nov hang bay chea muoyme ttph kte.",
     "g": "Lunch at the restaurant with friends.",
@@ -23425,11 +21551,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "938",
-    "en": "938",
-    "km": "spian ស្ពាន",
-    "ph": "",
-    "note": "Bridge",
+    "en": "spian ស្ពាន",
+    "km": "Bridge",
+    "note": "",
     "e": "ស្ពាន នេះ ត្រូវ បាន សាងសង់ ឡើង កាលពី ឆ្នាំ មុន។",
     "f": "span nih trov ban sangsng laeung kal pei chhnaom moun.",
     "g": "The bridge was built last year.",
@@ -23450,11 +21574,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "939",
-    "en": "939",
-    "km": "kariyalay prasneuy ការិយាល័យប្រៃសណីយ៍",
-    "ph": "",
-    "note": "Post office",
+    "en": "kariyalay prasneuy ការិយាល័យប្រៃសណីយ៍",
+    "km": "Post office",
+    "note": "",
     "e": "ខ្ញុំ ត្រូវ ផ្ញើ សំបុត្រ ទៅ បរទេស តាម ការិយាល័យប្រៃសណីយ៍។",
     "f": "khnhom trov phnhaeu sombotr tovbr tes tam kaeyaly brais neiy.",
     "g": "I have to send a letter abroad through the post office.",
@@ -23475,11 +21597,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "940",
-    "en": "940",
-    "km": "Vimean Ekareach  វិមានឯករាជ្យ.",
-    "ph": "",
-    "note": "Independance monument",
+    "en": "Vimean Ekareach  វិមានឯករាជ្យ.",
+    "km": "Independance monument",
+    "note": "vimeanវិមាន= palace, monumental building or memorial. \n\nekareachឯករាជ្យ= independence.",
     "e": "វិមានឯករាជ្យ មាន ទីតាំង នៅ ចំ កណ្តាល ទីក្រុង។",
     "f": "ve meankra chy mean tei taomng nov chomk ntal tei krong.",
     "g": "The Independence Monument is located in the center of the city.",
@@ -23500,11 +21620,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "941",
-    "en": "941",
-    "km": "staani polis ស្ថានីយប៉ូលិស",
-    "ph": "",
-    "note": "Police station",
+    "en": "staani polis ស្ថានីយប៉ូលិស",
+    "km": "Police station",
+    "note": "",
     "e": "តើ ស្ថានីយប៉ូលិស នៅ ជិត ទីនេះ ដែរ ឬ ទេ?",
     "f": "tae stha neiy bou les nov chet ti-nih dae reu te?",
     "g": "Is there a police station near here?",
@@ -23525,11 +21643,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "942",
-    "en": "942",
-    "km": "roteh pleung រថភ្លើង - ay smay yan អយស្ម័យយាន",
-    "ph": "",
-    "note": "Train",
+    "en": "roteh pleung រថភ្លើង - ay smay yan អយស្ម័យយាន",
+    "km": "Train",
+    "note": "",
     "e": "រថភ្លើង កំពុង ធ្វើ ដំណើរ ទៅ ខេត្តបាត់ដំបង។",
     "f": "rth phlaeung kom pong thveu dom naeur tov khettbat dombng.",
     "g": "The train is traveling to Battambang province.",
@@ -23550,11 +21666,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "943",
-    "en": "943",
-    "km": "staani roteh pleung ស្ថានីយរថភ្លើង",
-    "ph": "",
-    "note": "Railway station",
+    "en": "staani roteh pleung ស្ថានីយរថភ្លើង",
+    "km": "Railway station",
+    "note": "",
     "e": "ខ្ញុំ កំពុង រង់ចាំ មិត្តភក្តិ របស់ ខ្ញុំ នៅ ស្ថានីយរថភ្លើង។",
     "f": "khnhom kom pongrng chaomme ttph kte ro-boh khnhom nov stha neiy rth phlaeung.",
     "g": "I am waiting for my friends at the train station.",
@@ -23575,11 +21689,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "944",
-    "en": "944",
-    "km": "bantueb keegn បន្ទប់គេង",
-    "ph": "",
-    "note": "Bedroom",
+    "en": "bantueb keegn បន្ទប់គេង",
+    "km": "Bedroom",
+    "note": "",
     "e": "ខ្ញុំ ចូលចិត្ត គេង ក្នុង បន្ទប់ ផ្ទាល់ខ្លួន ព្រោះ វា ស្ងប់ស្ងាត់។",
     "f": "khnhom chol-chett keng knongbntb phtal khluon praoah vea sngb sngat.",
     "g": "I like to sleep in my own room because it's quiet.",
@@ -23600,11 +21712,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "945",
-    "en": "945",
-    "km": "bantueb bay បន្ទប់បាយ",
-    "ph": "",
-    "note": "Kitchen",
+    "en": "bantueb bay បន្ទប់បាយ",
+    "km": "Kitchen",
+    "note": "",
     "e": "ម្ហូប ឆ្ងាញ់ៗ ត្រូវ បាន ធ្វើ ឡើង នៅ ក្នុង បន្ទប់បាយ នេះ។",
     "f": "mhoub chhnganh trov ban thveu laeung nov knongbntb bay nih.",
     "g": "Delicious food is made in this kitchen.",
@@ -23625,11 +21735,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "946",
-    "en": "946",
-    "km": "ban tòp dtoo él pnyíev បន្ទប់ទទួលភ្ញៀវ",
-    "ph": "",
-    "note": "Living room",
+    "en": "ban tòp dtoo él pnyíev បន្ទប់ទទួលភ្ញៀវ",
+    "km": "Living room",
+    "note": "",
     "e": "យើង បាន រៀបចំ សាឡុង ថ្មី មួយ សម្រាប់ ទទួល ភ្ញៀវ នៅ បន្ទប់ទទួលភ្ញៀវ។",
     "f": "yeung ban rieb chomsa long thmei muoys mrabt tuol phnhiev novbntbt tuol phnhiev.",
     "g": "We have prepared a new sofa for receiving guests in the living room.",
@@ -23650,11 +21758,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "947",
-    "en": "947",
-    "km": "ba បារ",
-    "ph": "",
-    "note": "Bar",
+    "en": "ba បារ",
+    "km": "Bar",
+    "note": "",
     "e": "តើ មាន បារ ល្អៗ ណា ខ្លះ នៅ ក្បែរ នេះ?",
     "f": "tae mean bar lo-orna khlah nov kbaer nih?",
     "g": "Are there any good bars nearby?",
@@ -23675,11 +21781,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "948",
-    "en": "948",
-    "km": "kar ras ការាស់",
-    "ph": "",
-    "note": "Garage - car repairing workshop",
+    "en": "kar ras ការាស់",
+    "km": "Garage - car repairing workshop",
+    "note": "",
     "e": "ជាង កំពុង ជួសជុល ឡាន នៅ ក្នុង ការាស់។",
     "f": "cheang kom pong chuos chol lan nov knong kaas.",
     "g": "The mechanic is repairing the car in the garage.",
@@ -23700,11 +21804,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "949",
-    "en": "949",
-    "km": "Proleanh yonhoh ព្រលានយន្តហោះ",
-    "ph": "",
-    "note": "Airport",
+    "en": "Proleanh yonhoh ព្រលានយន្តហោះ",
+    "km": "Airport",
+    "note": "",
     "e": "គាត់ ត្រូវ ទៅ ព្រលានយន្តហោះ ឥឡូវ នេះ ។",
     "f": "koat trov tovpr lanynt haoah ei-lov nih.",
     "g": "He has to go to the airport now.",
@@ -23725,11 +21827,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "950",
-    "en": "950",
-    "km": "bantueb hat pran បន្ទប់ហាត់ប្រាណ",
-    "ph": "",
-    "note": "Fitness center - gym",
+    "en": "bantueb hat pran បន្ទប់ហាត់ប្រាណ",
+    "km": "Fitness center - gym",
+    "note": "",
     "e": "ឧបករណ៍ ទាំងអស់ នៅ ក្នុង បន្ទប់ហាត់ប្រាណ នេះ មាន ភាព ទំនើប។",
     "f": "bkrn taomngs nov knongbntbhat bran nih mean phap tom naeub.",
     "g": "All the equipment in this gym is state-of-the-art.",
@@ -23750,11 +21850,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "951",
-    "en": "951",
-    "km": "sthan tout ស្ថានទូត",
-    "ph": "",
-    "note": "Embassy",
+    "en": "sthan tout ស្ថានទូត",
+    "km": "Embassy",
+    "note": "",
     "e": "អគារ របស់ ស្ថានទូត ថ្មី មាន ទីតាំង នៅ កណ្តាល រាជធានី។",
     "f": "kar ro-boh sthan tout thmei mean tei taomng novk ntal rach tha nei.",
     "g": "The new embassy building is located in the center of the capital.",
@@ -23775,11 +21873,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "952",
-    "en": "952",
-    "km": "teli ទូរទស្សន៍",
-    "ph": "",
-    "note": "Remote control",
+    "en": "teli ទូរទស្សន៍",
+    "km": "Remote control",
+    "note": "",
     "e": "សូម យក មក ឱ្យ ខ្ញុំ បន្តិច មក ខ្ញុំ ចង់ ប្ដូរ ប៉ុស្តិ៍ មើល ព័ត៌មាន។",
     "f": "soumyk moky khnhomb ntech mok khnhom châng bdourbo ste meulpt mean.",
     "g": "Please bring me some, I want to change the channel to watch the news.",
@@ -23800,11 +21896,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "953",
-    "en": "953",
-    "km": "path muk តុបតែងមុខ",
-    "ph": "",
-    "note": "To make up - to put makeup",
+    "en": "path muk តុបតែងមុខ",
+    "km": "To make up - to put makeup",
+    "note": "",
     "e": "នាង ចំណាយ ពេល យូរ ក្នុង ការ តុបតែងមុខ មុន ពេល ចេញ ក្រៅ?",
     "f": "nang chom nay pel your knong ka tob taeng mokh moun pel chenh krau?",
     "g": "Does she spend a lot of time putting on makeup before going out?",
@@ -23825,11 +21919,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "954",
-    "en": "954",
-    "km": "coen ជាន់",
-    "ph": "",
-    "note": "Floor - floor level",
+    "en": "coen ជាន់",
+    "km": "Floor - floor level",
+    "note": "",
     "e": "ការិយាល័យ របស់ ខ្ញុំ ស្ថិត នៅ ជាន់ ទី បី នៃ អគារ នេះ?",
     "f": "kaeyaly ro-boh khnhom sthet nov chean tei bei nai kar nih?",
     "g": "My office is on the third floor of this building?",
@@ -23850,11 +21942,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "955",
-    "en": "955",
-    "km": "kanob loey កាបូបលុយ",
-    "ph": "",
-    "note": "Small bag - wallet",
+    "en": "kanob loey កាបូបលុយ",
+    "km": "Small bag - wallet",
+    "note": "",
     "e": "នាង បាន ទុក កាបូបលុយ របស់ នាង នៅ ក្នុង កាបូប ធំ មុន ពេល ចេញ ក្រៅ?",
     "f": "nang ban tokka boub loy ro-boh nang nov knongka boub thom moun pel chenh krau?",
     "g": "Did she leave her wallet in her big bag before going out?",
@@ -23875,11 +21965,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "956",
-    "en": "956",
-    "km": "kontrôk កន្ត្រក",
-    "ph": "",
-    "note": "Basket",
+    "en": "kontrôk កន្ត្រក",
+    "km": "Basket",
+    "note": "",
     "e": "នាង ដាក់ ផ្លែឈើ ស្រស់ៗ ទាំង អស់ ចូល ទៅ ក្នុង កន្ត្រក?",
     "f": "nangdak phlae-chheusrs taomngs choul tov knongk ntrk?",
     "g": "She put all the fresh fruit into the basket?",
@@ -23900,11 +21988,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "957",
-    "en": "957",
-    "km": "ban បាន",
-    "ph": "",
-    "note": "To get",
+    "en": "ban បាន",
+    "km": "To get",
+    "note": "",
     "e": "ខ្ញុំ បាន ទទួល សំបុត្រ មួយ ច្បាប់ ពី មិត្តភក្តិ របស់ ខ្ញុំ កាលពី ម្សិលមិញ?",
     "f": "khnhom bant tuol sombotr muoy chbab peime ttph kte ro-boh khnhom kal pei msel menh?",
     "g": "I received a letter from my friend yesterday?",
@@ -23925,11 +22011,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "958",
-    "en": "958",
-    "km": "Phlov kaay ផ្លូវកាយ",
-    "ph": "",
-    "note": "Physical <adjective>",
+    "en": "Phlov kaay ផ្លូវកាយ",
+    "km": "Physical <adjective>",
+    "note": "",
     "e": "ការ ហាត់ប្រាណ ទៀងទាត់ គឺ ល្អ ចំពោះ សុខភាព ផ្លូវកាយ និង ផ្លូវចិត្ត?",
     "f": "kahat bran tiengtat keu lo-or chom paoah sokh phap phlouv kay ning phlouv chett?",
     "g": "Is regular exercise good for physical and mental health?",
@@ -23950,11 +22034,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "959",
-    "en": "959",
-    "km": "plov cit ផ្លូវចិត្ត",
-    "ph": "",
-    "note": "Mental <adjective>",
+    "en": "plov cit ផ្លូវចិត្ត",
+    "km": "Mental <adjective>",
+    "note": "",
     "e": "ការ បារម្ភ ហ ហេតុ ពេក អាច ធ្វើ ឱ្យ ប៉ះពាល់ ដល់ តុល្យភាព ផ្លូវចិត្ត របស់ យើង។",
     "f": "ka bar mphhheto pek ach thveuy bahpaldltoly phap phlouv chett ro-boh yeung.",
     "g": "Worrying too much can affect our mental balance.",
@@ -23975,11 +22057,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "960",
-    "en": "960",
-    "km": "sroh sray ស្រស់ស្រាយ",
-    "ph": "",
-    "note": "Fresh feeling - to feel fresh - fo feel clear minded",
+    "en": "sroh sray ស្រស់ស្រាយ",
+    "km": "Fresh feeling - to feel fresh - fo feel clear minded",
+    "note": "",
     "e": "ការ ដើរលេង កម្សាន្ត នៅ ព្រៃ ធម្មជាតិ ធ្វើ ឱ្យ ខ្ញុំ មាន អារម្មណ៍ ស្រស់ស្រាយ និង ធូរស្រាល ក្នុង ខ្លួន?",
     "f": "ka daeur lengk msant nov praithmm cheate thveuy khnhom meanarmmnsrs sray ning thour sral knong khluon?",
     "g": "Does hiking in the natural forest make me feel refreshed and relaxed?",
@@ -24000,11 +22080,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "961",
-    "en": "961",
-    "km": "coum nɨɨ ជំងឺ",
-    "ph": "",
-    "note": "Illness",
+    "en": "coum nɨɨ ជំងឺ",
+    "km": "Illness",
+    "note": "",
     "e": "ការ ញ៉ាំ អាហារ ស្អាត និង មាន អនាម័យ ជួយ ការពារ យើង ពី ជំងឺ ផ្សេងៗ?",
     "f": "ka nhaoma har sat ning meannamy chuoy ka par yeung pei chom ngeu phseng?",
     "g": "Does eating clean and hygienic food help protect us from various diseases?",
@@ -24025,11 +22103,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "962",
-    "en": "962",
-    "km": "cie pik saek ជាពិសេស.",
-    "ph": "tchia pi(k) sé(h)",
-    "note": "Especially",
+    "en": "cie pik saek ជាពិសេស.",
+    "km": "Especially",
+    "note": "special (adjective) = pik saekពិសេស",
     "e": "គាត់ ចូលចិត្ត អាន សៀវភៅ ប្រវត្តិសាស្ត្រ ជាពិសេស គឺ សម័យ អង្គរ?",
     "f": "koat chol-chettan siev phau brv ttesa str cheape ses keusmy ngkr?",
     "g": "He likes to read history books, especially about the Angkor period.",
@@ -24050,11 +22126,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "963",
-    "en": "963",
-    "km": "ciet khlan ជាតិខ្លាញ់",
-    "ph": "",
-    "note": "Fat - fat things - cholesterol",
+    "en": "ciet khlan ជាតិខ្លាញ់",
+    "km": "Fat - fat things - cholesterol",
+    "note": "",
     "e": "ការ ញ៉ាំ អាហារ ដែលមាន ជាតិខ្លាញ់ ច្រើន ពេក អាច ធ្វើ ឱ្យ ប៉ះពាល់ ដល់ សុខភាព បេះដូង?",
     "f": "ka nhaoma har dael mean cheate khlanh chreun pek ach thveuy bahpaldl sokh phap beah doung?",
     "g": "Can eating too much fatty foods harm heart health?",
@@ -24075,11 +22149,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "964",
-    "en": "964",
-    "km": "qah nuh voet ហាត់ប្រាណ",
-    "ph": "",
-    "note": "To practice - practice",
+    "en": "qah nuh voet ហាត់ប្រាណ",
+    "km": "To practice - practice",
+    "note": "",
     "e": "គាត់ តែងតែ ចំណាយ ពេល ហាត់ប្រាណ រៀងរាល់ ព្រឹក ដើម្បី រក្សា សុខភាព រាងកាយ ឱ្យ បាន ល្អ?",
     "f": "koat taeng tae chom nay pelhat bran riengral proek daeu mbei roksa sokh phap reang kayy ban lo-or?",
     "g": "Does he always spend time exercising every morning to maintain good physical health?",
@@ -24100,11 +22172,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "965",
-    "en": "965",
-    "km": "o na ma my - qah na ma my អនាម័យ",
-    "ph": "",
-    "note": "Cleanliness",
+    "en": "o na ma my - qah na ma my អនាម័យ",
+    "km": "Cleanliness",
+    "note": "",
     "e": "សាលារៀន យកចិត្តទុកដាក់ ខ្លាំង ណាស់ ចំពោះ អនាម័យ ចំណីអាហារ នៅ ក្នុង កន់ទីន។?",
     "f": "sala rienyk chett tokdak khlang nah chom paoahnamy chom neia har nov knongkn tein?",
     "g": "The school pays great attention to food hygiene in the canteen.",
@@ -24125,11 +22195,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "966",
-    "en": "966",
-    "km": "nham ញ៉ាំ - houb ហូប",
-    "ph": "",
-    "note": "To eat",
+    "en": "nham ញ៉ាំ - houb ហូប",
+    "km": "To eat",
+    "note": "",
     "e": "ខ្ញុំចូលចិត្តញ៉ាំអាហារពេលព្រឹកជាមួយក្រុមគ្រួសារមុនពេលចេញទៅធ្វើការ",
     "f": "khnhom chol-chett nhaoma har pel proek chea muoy krom kruo sar moun pel chenh tov thveu ka",
     "g": "I like to have breakfast with my family before going to work.",
@@ -24150,11 +22218,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "967",
-    "en": "967",
-    "km": "dam tik ដាំទឹក",
-    "ph": "",
-    "note": "To boil <water>",
+    "en": "dam tik ដាំទឹក",
+    "km": "To boil <water>",
+    "note": "",
     "e": "សូម ដាំទឹក ឱ្យ ពុះ សិន មុន នឹង យក កាហ្វេ។",
     "f": "soum daom toeky poah sen moun noengykka hve.",
     "g": "Please boil the water before making coffee.",
@@ -24175,11 +22241,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "968",
-    "en": "968",
-    "km": "chqin - chom en ចម្អិន",
-    "ph": "",
-    "note": "To cook",
+    "en": "chqin - chom en ចម្អិន",
+    "km": "To cook",
+    "note": "",
     "e": "តើ អ្នក ចេះ ចម្អិន ម្ហូប ខ្មែរ ឬទេ?",
     "f": "tae neak cheahch men mhoub khmaer reu te?",
     "g": "Do you know how to cook Khmer food?",
@@ -24200,11 +22264,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "969",
-    "en": "969",
-    "km": "pak rik than បរិស្ថាន",
-    "ph": "",
-    "note": "Environment - life environment",
+    "en": "pak rik than បរិស្ថាន",
+    "km": "Environment - life environment",
+    "note": "",
     "e": "ការ ថែរក្សា ស្អាត ជា ភារកិច្ច របស់ មនុស្ស គ្រប់ រូប នៅ ក្នុង សង្គម។",
     "f": "ka thaer ksa sat chea pharke chch ro-bohmnosskrb roub nov knongs ngkm.",
     "g": "Maintaining cleanliness is the responsibility of everyone in society.",
@@ -24225,11 +22287,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "970",
-    "en": "970",
-    "km": "viy sey វាយសី",
-    "ph": "",
-    "note": "Badminton",
+    "en": "viy sey វាយសី",
+    "km": "Badminton",
+    "note": "",
     "e": "ក្មេងៗ ចូលចិត្ត លេង វាយសី ជាមួយ គ្នា នៅ មុខ ផ្ទះ ពេល ល្ងាច។",
     "f": "kmeng chol-chett leng veay sei chea muoy kna nov mokh phtah pel lngach.",
     "g": "The children like to play badminton together in front of the house in the evening.",
@@ -24250,11 +22310,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "971",
-    "en": "971",
-    "km": "sraoum caeng - srom cheung ស្រោមជើង",
-    "ph": "",
-    "note": "Socks",
+    "en": "sraoum caeng - srom cheung ស្រោមជើង",
+    "km": "Socks",
+    "note": "",
     "e": "គាត់ ពាក់ ស្រោមជើង ពណ៌ស មុន នឹង ពាក់ ស្បែកជើង ទៅ រៀន។",
     "f": "koat peak sraom chaeung po-so moun noeng peak sbaek chaeung tov rien.",
     "g": "He puts on white socks before putting on shoes to go to school.",
@@ -24275,11 +22333,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "972",
-    "en": "972",
-    "km": "kaatab កាបូប",
-    "ph": "",
-    "note": "Backpack - middle size bag",
+    "en": "kaatab កាបូប",
+    "km": "Backpack - middle size bag",
+    "note": "",
     "e": "សិស្ស គ្រប់រូប តែងតែ ពាយ កាបូប ទៅ សាលារៀន ជា រៀង រាល់ ថ្ងៃ?",
     "f": "sesskrb roub taeng tae payka boub tovsala rien chea riengral thngai?",
     "g": "Do all students always carry a backpack to school every day?",
@@ -24300,11 +22356,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "973",
-    "en": "973",
-    "km": "domloing barang ដំឡូងបារាំង",
-    "ph": "",
-    "note": "Potato",
+    "en": "domloing barang ដំឡូងបារាំង",
+    "km": "Potato",
+    "note": "",
     "e": "បងស្រី ធ្វើ ស៊ុប មាន់ ជាមួយ ដំឡូងបារាំង សម្រាប់ អាហារ ពេល ល្ងាច។",
     "f": "bng srei thveu sob mean chea muoy dom loungba raomngs mraba har pel lngach.",
     "g": "My sister made chicken soup with potatoes for dinner.",
@@ -24325,11 +22379,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "974",
-    "en": "974",
-    "km": "mahoub ម្ហូប - qaha អាហារ",
-    "ph": "",
-    "note": "Food",
+    "en": "mahoub ម្ហូប - qaha អាហារ",
+    "km": "Food",
+    "note": "",
     "e": "ម៉ាក់ កំពុង ចម្អិន ម្ហូប ខ្មែរ យ៉ាង ឆ្ងាញ់ សម្រាប់ ក្រុម គ្រួសារ។",
     "f": "mak kom pongch men mhoub khmaer yang chhnganhs mrab krom kruo sar.",
     "g": "Mom is cooking delicious Khmer food for the family.",
@@ -24350,11 +22402,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "975",
-    "en": "975",
-    "km": "dombo mean ដំបូន្មាន",
-    "ph": "",
-    "note": "An advice - a piece of advice",
+    "en": "dombo mean ដំបូន្មាន",
+    "km": "An advice - a piece of advice",
+    "note": "",
     "e": "ខ្ញុំ ស្ដាប់ ដំបូន្មាន របស់ ឪពុកម្ដាយ ទើប ខ្ញុំ មិន សូវ មាន បញ្ហា។",
     "f": "khnhom sdab dom bou nman ro-boh pok mday taeub khnhom min souv meanb nhha.",
     "g": "I listen to my parents' advice so I don't have many problems.",
@@ -24375,11 +22425,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "976",
-    "en": "976",
-    "km": "phdol dombo-mean ផ្ដល់ដំបូន្មាន.",
-    "ph": "",
-    "note": "To give an advice - to advise",
+    "en": "phdol dombo-mean ផ្ដល់ដំបូន្មាន.",
+    "km": "To give an advice - to advise",
+    "note": "phdolផ្ដល់= to give or to offer",
     "e": "ឪពុកម្ដាយ តែងតែ ផ្ដល់ដំបូន្មាន ដល់ កូនៗ ឱ្យ ក្លាយ ជា មនុស្ស ល្អ។",
     "f": "pok mday taeng tae phdl dom bou nmandl kouny klay cheamnoss lo-or.",
     "g": "Parents always advise their children to become good people.",
@@ -24400,11 +22448,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "977",
-    "en": "977",
-    "km": "cien ចៀន",
-    "ph": "",
-    "note": "Fried <food>",
+    "en": "cien ចៀន",
+    "km": "Fried <food>",
+    "note": "",
     "e": "បងស្រី កំពុង ចៀន ត្រី សម្រាប់ ធ្វើ ជា អាហារ ពេល ល្ងាច។",
     "f": "bng srei kom pong chien treis mrab thveu cheaa har pel lngach.",
     "g": "Sister is frying fish for dinner.",
@@ -24425,11 +22471,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "978",
-    "en": "978",
-    "km": "Hang luɘk thnam ហាងលក់ថ្នាំ.",
-    "ph": "",
-    "note": "Pharmacy",
+    "en": "Hang luɘk thnam ហាងលក់ថ្នាំ.",
+    "km": "Pharmacy",
+    "note": "hang ហាង = shop \n\nluɘkលក់ = to sell\n \nthnamថ្នាំ = medicine",
     "e": "ខ្ញុំ ត្រូវ ទៅ ហាងលក់ថ្នាំ ដើម្បី ទិញ ថ្នាំ",
     "f": "khnhom trov tov hanglk thnaom daeu mbei tinh thnaom",
     "g": "I have to go to the drugstore to buy medicine.",
@@ -24450,11 +22494,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "979",
-    "en": "979",
-    "km": "min ot thmut មិនអត់ធ្មត់",
-    "ph": "",
-    "note": "To be impatient",
+    "en": "min ot thmut មិនអត់ធ្មត់",
+    "km": "To be impatient",
+    "note": "",
     "e": "ភ្លែតមិនអត់ធ្មត់ទេ គោលដៅធ្វើការ។",
     "f": "phlaet mint thmt te kaol dau thveu ka.",
     "g": "Momentarily impatient, the goal is working.",
@@ -24475,11 +22517,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "980",
-    "en": "980",
-    "km": "qon cɨt ខ្សន់ចិត្ត",
-    "ph": "",
-    "note": "To be upset",
+    "en": "qon cɨt ខ្សន់ចិត្ត",
+    "km": "To be upset",
+    "note": "",
     "e": "កូនក្នុងខ្សន់ចិត្តវែលម៉ោងទិញខេយុន។",
     "f": "koun knong khsn chett vael maong tinh khe yon.",
     "g": "The child is in a state of despair when buying a car.",
@@ -24500,11 +22540,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "981",
-    "en": "981",
-    "km": "chɨɨ cab. ឈឺចាប់",
-    "ph": "tchou tchap",
-    "note": "To hurt",
+    "en": "chɨɨ cab. ឈឺចាប់",
+    "km": "To hurt",
+    "note": "chɨɨ = to be sick",
     "e": "ឈឺចាប់ក្នុងពេលដើរលេងជើង។",
     "f": "chheu chab knong pel daeur leng chaeung.",
     "g": "Pain when walking.",
@@ -24525,11 +22563,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "982",
-    "en": "982",
-    "km": "chab chɨɨ cab ចាប់ឈឺចាប់.",
-    "ph": "",
-    "note": "Sensitive",
+    "en": "chab chɨɨ cab ចាប់ឈឺចាប់.",
+    "km": "Sensitive",
+    "note": "Chab = quickly",
     "e": "ខ្ញុំចាប់ឈឺចាប់នេះពេលនិយាយហើយ។?",
     "f": "khnhom chab chheu chab nih pelne yay haey?",
     "g": "I'm feeling this pain when I speak.",
@@ -24550,11 +22586,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "983",
-    "en": "983",
-    "km": "sqob ស្អប់",
-    "ph": "s'op",
-    "note": "To hate",
+    "en": "sqob ស្អប់",
+    "km": "To hate",
+    "note": "",
     "e": "ខ្ញុំស្អប់នេះពេលនិយាយមិនត្រូវ។",
     "f": "khnhomsb nih pelne yay min trov.",
     "g": "I hate it when I say it wrong.",
@@ -24575,11 +22609,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "984",
-    "en": "984",
-    "km": "muɘ maw មួម៉ៅ",
-    "ph": "",
-    "note": "Frustrated",
+    "en": "muɘ maw មួម៉ៅ",
+    "km": "Frustrated",
+    "note": "",
     "e": "ខ្ញុំមួម៉ៅនេះពេលធ្វើការមិនដើរ។?",
     "f": "khnhom muo mau nih pel thveu ka min daeur?",
     "g": "I'm so annoyed that I can't walk at work.",
@@ -24600,11 +22632,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "985",
-    "en": "985",
-    "km": "qom poul plaɘȠ កោំបូលភ្លើង",
-    "ph": "",
-    "note": "Lamp",
+    "en": "qom poul plaɘȠ កោំបូលភ្លើង",
+    "km": "Lamp",
+    "note": "",
     "e": "ខ្ញុំភ្លឺកោំបូលភ្លើងនេះពេលយប់។",
     "f": "khnhom phleu kaoom boul phlaeung nih pelyb.",
     "g": "I light this lamp at night.",
@@ -24625,11 +22655,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "986",
-    "en": "986",
-    "km": "salon - saaloȠ សាឡុង",
-    "ph": "",
-    "note": "Sofa",
+    "en": "salon - saaloȠ សាឡុង",
+    "km": "Sofa",
+    "note": "",
     "e": "ខ្ញុំអង្គុយសាឡុងនេះពេលឆ្កុយ។",
     "f": "khnhom ngkoysa long nih pel chhkoy.",
     "g": "I sit on this sofa when I'm bored.",
@@ -24650,11 +22678,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "987",
-    "en": "987",
-    "km": "baȠ quɘc បង្អួច",
-    "ph": "bong ouï(tch)",
-    "note": "Window",
+    "en": "baȠ quɘc បង្អួច",
+    "km": "Window",
+    "note": "",
     "e": "ខ្ញុំបញ្ឈះបង្អួចនេះពេលក្ដៅ។",
     "f": "khnhomb nhchhahb nguoch nih pel kdau.",
     "g": "I wipe this window when it's hot.",
@@ -24675,11 +22701,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "988",
-    "en": "988",
-    "km": "tviɘ ទ្វារ",
-    "ph": "",
-    "note": "Door",
+    "en": "tviɘ ទ្វារ",
+    "km": "Door",
+    "note": "",
     "e": "ខ្ញុំពេកទ្វារនេះពេលបញ្ចចប់។",
     "f": "khnhom pek tvar nih pelb nhchchb.",
     "g": "I'll close this door when I'm done.",
@@ -24700,11 +22724,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "989",
-    "en": "989",
-    "km": "kōrúp គោរព",
-    "ph": "",
-    "note": "To protect",
+    "en": "kōrúp គោរព",
+    "km": "To protect",
+    "note": "",
     "e": "គោរពច្បាប់?",
     "f": "kaorp chbab?",
     "g": "Respect the law?",
@@ -24725,11 +22747,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "990",
-    "en": "990",
-    "km": "Baech tech vi tea បច្ចេកវិទ្យា",
-    "ph": "",
-    "note": "Technology",
+    "en": "Baech tech vi tea បច្ចេកវិទ្យា",
+    "km": "Technology",
+    "note": "",
     "e": "ខ្ញុំចូលចិត្តសិក្សាអំពីបច្ចេកវិទ្យាថ្មីៗ។",
     "f": "khnhom chol-chettse ksaom peib chchekve tya thmei.",
     "g": "I like learning about new technologies.",
@@ -24750,11 +22770,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "991",
-    "en": "991",
-    "km": "paa raa mean - \nPor tchearmean ព័ត៌មាន",
-    "ph": "pô ra min",
-    "note": "Information",
+    "en": "paa raa mean - \nPor tchearmean ព័ត៌មាន",
+    "km": "Information",
+    "note": "",
     "e": "សូមផ្តល់ព័ត៌មានបន្ថែមដល់ខ្ញុំ។",
     "f": "soum phtlpt meanb nthaemdl khnhom.",
     "g": "Please give me more information.",
@@ -24775,11 +22793,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "992",
-    "en": "992",
-    "km": "sambot សំបុត្រ",
-    "ph": "",
-    "note": "Letter, message, email",
+    "en": "sambot សំបុត្រ",
+    "km": "Letter, message, email",
+    "note": "",
     "e": "ផ្ញើសំបុត្រ",
     "f": "phnhaeu sombotr",
     "g": "Send a letter",
@@ -24800,11 +22816,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "993",
-    "en": "993",
-    "km": "Daouy saa tae ដោយសារតែ - Pii proue ពីព្រោះ",
-    "ph": "",
-    "note": "Because",
+    "en": "Daouy saa tae ដោយសារតែ - Pii proue ពីព្រោះ",
+    "km": "Because",
+    "note": "",
     "e": "ខ្ញុំមិនបានមកការិយាល័យទេ ថ្ងៃនេះដោយសារតែខ្ញុំឈឺ។",
     "f": "khnhom min ban mok kaeyaly te thngai-nih daoy sar tae khnhom chheu.",
     "g": "I didn't come to the office today because I was sick.",
@@ -24825,11 +22839,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "994",
-    "en": "994",
-    "km": "Pel kom not ពេលកំណត់",
-    "ph": "",
-    "note": "Time limit",
+    "en": "Pel kom not ពេលកំណត់",
+    "km": "Time limit",
+    "note": "",
     "e": "ពេលកំណត់សម្រាប់ការដាក់ពាក្យគឺថ្ងៃស្អែក។",
     "f": "pel komnts mrab kadakpaky keu thngai saek.",
     "g": "The deadline for applications is tomorrow.",
@@ -24850,11 +22862,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "995",
-    "en": "995",
-    "km": "ប្រធានបទ\nPrat thean bot",
-    "ph": "",
-    "note": "Topic",
+    "en": "ប្រធានបទ\nPrat thean bot",
+    "km": "Topic",
+    "note": "",
     "e": "តើប្រធានបទនៃកិច្ចប្រជុំថ្ងៃនេះជាអ្វី?",
     "f": "taebr thanbt naike chchbr choom thngai-nih chea vei?",
     "g": "What is the topic of today's meeting?",
@@ -24875,11 +22885,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "996",
-    "en": "996",
-    "km": "Muoy jom nuon មួយចំនួន - muoy comnuɘn",
-    "ph": "",
-    "note": "Many (or some / a number of)",
+    "en": "Muoy jom nuon មួយចំនួន - muoy comnuɘn",
+    "km": "Many (or some / a number of)",
+    "note": "",
     "e": "នាងបានទិញផ្លែឈើមួយចំនួនពីផ្សារ។",
     "f": "nang ban tinh phlae-chheu muoy chom nuon pei phsa.",
     "g": "She bought some fruits from the market.",
@@ -24900,11 +22908,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "997",
-    "en": "997",
-    "km": "Kar pdal ការផ្តល់",
-    "ph": "",
-    "note": "To provide",
+    "en": "Kar pdal ការផ្តល់",
+    "km": "To provide",
+    "note": "",
     "e": "ការផ្តល់ព័ត៌មាននេះមានសារៈសំខាន់ណាស់សម្រាប់យើង។?",
     "f": "ka phtlpt mean nih meansara som-khan nahs mrab yeung?",
     "g": "Providing this information is very important to us.?",
@@ -24925,11 +22931,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "998",
-    "en": "998",
-    "km": "Tam ro yeak តាមរยะ",
-    "ph": "",
-    "note": "Throughout",
+    "en": "Tam ro yeak តាមរยะ",
+    "km": "Throughout",
+    "note": "",
     "e": "ខ្ញុំបានធ្វើដំណើរទូទាំងប្រទេសកម្ពុជាតាមរ ពេលមួយឆ្នាំ។",
     "f": "khnhom ban thveu dom naeur tou taomngbr tesk mpo chea tamr pel muoy chhnaom.",
     "g": "I traveled all over Cambodia twice a year.",
@@ -24950,11 +22954,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "999",
-    "en": "999",
-    "km": "Pô raa mean ព័ត៌មាន",
-    "ph": "",
-    "note": "News",
+    "en": "Pô raa mean ព័ត៌មាន",
+    "km": "News",
+    "note": "",
     "e": "ខ្ញុំ ស្តាប់ព័ត៌មានពេលព្រឹកនៅលើទូរទស្សន៍។",
     "f": "khnhom stabpt mean pel proek nov laeu tourtssn.",
     "g": "I listen to the morning news on TV.",
@@ -24975,11 +22977,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1000",
-    "en": "1000",
-    "km": "Chné sakmot ឆ្នេរសមុទ្រ",
-    "ph": "",
-    "note": "Beach",
+    "en": "Chné sakmot ឆ្នេរសមុទ្រ",
+    "km": "Beach",
+    "note": "",
     "e": "យើងនឹងទៅលេងឆ្នេរសមុទ្រនៅថ្ងៃចុងសប្តាហ៍នេះ។",
     "f": "yeung noeng tov leng chhnersmotr nov thngai chongs btah nih.",
     "g": "We are going to the beach this weekend.",
@@ -25000,11 +23000,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1001",
-    "en": "1001",
-    "km": "Brae bruel ប្រែប្រួល -",
-    "ph": "",
-    "note": "To change, to vary, to shift, to transform, to fluctuate, to undergo a change",
+    "en": "Brae bruel ប្រែប្រួល -",
+    "km": "To change, to vary, to shift, to transform, to fluctuate, to undergo a change",
+    "note": "",
     "e": "មនុស្សយើងម្នាក់ៗតែងតែមានការប្រែប្រួលក្នុងជីវិត។",
     "f": "mnoss yeung mnak taeng tae mean ka brae bruol knong chei vet.",
     "g": "Each of us always has changes in our lives.",
@@ -25025,11 +23023,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1002",
-    "en": "1002",
-    "km": "Plas ផ្លាស់",
-    "ph": "",
-    "note": "To change, to move, to switch, to replace",
+    "en": "Plas ផ្លាស់",
+    "km": "To change, to move, to switch, to replace",
+    "note": "",
     "e": "ខ្ញុំត្រូវផ្លាស់ខោអាវមុនពេលចេញទៅក្រៅ។",
     "f": "khnhom trov phlas khao-av moun pel chenh tov krau.",
     "g": "I need to change my clothes before going out.",
@@ -25050,11 +23046,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1003",
-    "en": "1003",
-    "km": "sahak koum សហគមន៍",
-    "ph": "",
-    "note": "Community",
+    "en": "sahak koum សហគមន៍",
+    "km": "Community",
+    "note": "",
     "e": "កម្ពុជាមានសហគមន៍ល្អ។?",
     "f": "k mpo chea meanshkmn lo-or?",
     "g": "Does Cambodia have a good community?",
@@ -25075,11 +23069,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1004",
-    "en": "1004",
-    "km": "neak kroup krong អ្នកគ្រប់គ្រង",
-    "ph": "",
-    "note": "Manager",
+    "en": "neak kroup krong អ្នកគ្រប់គ្រង",
+    "km": "Manager",
+    "note": "",
     "e": "អ្នកគ្រប់គ្រងធ្វើការអូនណាប់។?",
     "f": "neakkrb krng thveu ka ounnab?",
     "g": "What kind of work do you do?",
@@ -25100,11 +23092,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1005",
-    "en": "1005",
-    "km": "neak kroup krong tou tiw អ្នកគ្រប់គ្រងទូទៅ",
-    "ph": "",
-    "note": "General manager",
+    "en": "neak kroup krong tou tiw អ្នកគ្រប់គ្រងទូទៅ",
+    "km": "General manager",
+    "note": "",
     "e": "អ្នកគ្រប់គ្រងទូទៅបានជួបផ្ទាល់។",
     "f": "neakkrb krng tou tov ban chuob phtal.",
     "g": "The general manager met in person.",
@@ -25125,11 +23115,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1006",
-    "en": "1006",
-    "km": "maɘ cheak mondoul  មជ្ឈមណ្ឌល",
-    "ph": "",
-    "note": "A center (a complex)",
+    "en": "maɘ cheak mondoul  មជ្ឈមណ្ឌល",
+    "km": "A center (a complex)",
+    "note": "",
     "e": "ម៉ាលីទួលមជ្ឈមណ្ឌលល្អណាស់។?",
     "f": "ma lei tuolm chchhm ndl lo-or nah?",
     "g": "Mali Toul is a very good center.?",
@@ -25150,11 +23138,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1007",
-    "en": "1007",
-    "km": "phciɘ bal ព្យាបាល",
-    "ph": "",
-    "note": "To treat (illness)",
+    "en": "phciɘ bal ព្យាបាល",
+    "km": "To treat (illness)",
+    "note": "",
     "e": "គ្រូពេទ្យព្យាបាលអ្នកជំងឺ។",
     "f": "kroupety pya bal neak chom ngeu.",
     "g": "The doctor treats the patient.",
@@ -25175,11 +23161,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1008",
-    "en": "1008",
-    "km": "kang saek ថ្ងៃខ្សែក",
-    "ph": "",
-    "note": "The day after tomorrow",
+    "en": "kang saek ថ្ងៃខ្សែក",
+    "km": "The day after tomorrow",
+    "note": "",
     "e": "ថ្ងៃខ្សែកនឹងធ្វើការ។",
     "f": "thngai khsaek noeng thveu ka.",
     "g": "The necklace will work.",
@@ -25200,11 +23184,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1009",
-    "en": "1009",
-    "km": "youk tiw ចែករំលែក",
-    "ph": "",
-    "note": "To share",
+    "en": "youk tiw ចែករំលែក",
+    "km": "To share",
+    "note": "",
     "e": "យើងយកទៅធ្វើបន្តិច។",
     "f": "yeungyk tov thveub ntech.",
     "g": "We take it a little bit.",
@@ -25225,11 +23207,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1010",
-    "en": "1010",
-    "km": "somphea reak សម្ភារៈ",
-    "ph": "",
-    "note": "Material (noun) - equipment",
+    "en": "somphea reak សម្ភារៈ",
+    "km": "Material (noun) - equipment",
+    "note": "",
     "e": "កម្ពុជាត្រូវការសម្ភារៈថ្មី។",
     "f": "k mpo chea trov kas mphara thmei.",
     "g": "Cambodia needs new materials.",
@@ -25250,11 +23230,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1011",
-    "en": "1011",
-    "km": "bak doub បាក់ឌុប - diplom ឌីប្លូម",
-    "ph": "",
-    "note": "Bacc - baccalaureate - highschool graduation",
+    "en": "bak doub បាក់ឌុប - diplom ឌីប្លូម",
+    "km": "Bacc - baccalaureate - highschool graduation",
+    "note": "",
     "e": "យើងចូលរួមប្រឡងបាក់ឌុប។",
     "f": "yeung choul ruom brlngbak dob.",
     "g": "We are taking the baccalaureate exam.",
@@ -25275,11 +23253,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1012",
-    "en": "1012",
-    "km": "compuch ខំប្រឹង",
-    "ph": "",
-    "note": "To persevere - to stick with",
+    "en": "compuch ខំប្រឹង",
+    "km": "To persevere - to stick with",
+    "note": "",
     "e": "ខំប្រឹងធ្វើការងារថ្ងៃនេះ។",
     "f": "khom broeng thveu ka ngar thngai-nih.",
     "g": "Work hard today.",
@@ -25300,11 +23276,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1013",
-    "en": "1013",
-    "km": "ប្រាកដប្រជា (prakat pracha)",
-    "ph": "",
-    "note": "Serious",
+    "en": "ប្រាកដប្រជា (prakat pracha)",
+    "km": "Serious",
+    "note": "",
     "e": "គាត់ជាបុគ្គលិកប្រាកដប្រជា",
     "f": "koat cheabokk lek brakdbr chea",
     "g": "He is a true employee.",
@@ -25325,11 +23299,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1014",
-    "en": "1014",
-    "km": "ធ្ងន់ធ្ងរ (thgnon thngor)",
-    "ph": "",
-    "note": "Serious, grave, critical",
+    "en": "ធ្ងន់ធ្ងរ (thgnon thngor)",
+    "km": "Serious, grave, critical",
+    "note": "",
     "e": "គាត់មានជំងឺធ្ងន់ធ្ងរ",
     "f": "koat mean chom ngeu thngn thngr",
     "g": "He has a serious illness.",
@@ -25350,11 +23322,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1015",
-    "en": "1015",
-    "km": "prokot  ប្រាកដ\n- cbah ច្បាស់",
-    "ph": "",
-    "note": "Sure",
+    "en": "prokot  ប្រាកដ\n- cbah ច្បាស់",
+    "km": "Sure",
+    "note": "",
     "e": "ព័ត៌មាន នេះ ប្រាកដ ណាស់។?",
     "f": "pt mean nih brakd nah?",
     "g": "Is this information really true?",
@@ -25375,11 +23345,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1016",
-    "en": "1016",
-    "km": "tou liay ទូលាយ",
-    "ph": "",
-    "note": "Wide",
+    "en": "tou liay ទូលាយ",
+    "km": "Wide",
+    "note": "",
     "e": "ផ្លូវ នេះ ធំទូលាយ ណាស់។?",
     "f": "phlouv nih thom tou lay nah?",
     "g": "Is this road very wide?",
@@ -25400,11 +23368,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1017",
-    "en": "1017",
-    "km": "thun ធុញ",
-    "ph": "",
-    "note": "Boring",
+    "en": "thun ធុញ",
+    "km": "Boring",
+    "note": "",
     "e": "ថ្ងៃ នេះ ធុញ ណាស់។?",
     "f": "thngai nih thonh nah?",
     "g": "Very boring today?",
@@ -25425,11 +23391,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1018",
-    "en": "1018",
-    "km": "kou qaoy srolaign គួរឱ្យស្រឡាញ់",
-    "ph": "",
-    "note": "Cute",
+    "en": "kou qaoy srolaign គួរឱ្យស្រឡាញ់",
+    "km": "Cute",
+    "note": "",
     "e": "ក្មេង តូច នេះ គួរ ឱ្យ ស្រឡាញ់ ណាស់។?",
     "f": "kmeng touch nih kuorysrlanh nah?",
     "g": "This little boy is so cute.",
@@ -25450,11 +23414,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1019",
-    "en": "1019",
-    "km": "lbey lbaign  ល្បីល្បាញ",
-    "ph": "",
-    "note": "Famous",
+    "en": "lbey lbaign  ល្បីល្បាញ",
+    "km": "Famous",
+    "note": "",
     "e": "ទីក្រុង នេះ ល្បីល្បាញ ណាស់។?",
     "f": "tei krong nih lbei lbanh nah?",
     "g": "Is this city very famous?",
@@ -25475,11 +23437,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1020",
-    "en": "1020",
-    "km": "ngeu neudt ងងឹត",
-    "ph": "",
-    "note": "Dark",
+    "en": "ngeu neudt ងងឹត",
+    "km": "Dark",
+    "note": "",
     "e": "បន្ទប់ នេះ ងងឹត។",
     "f": "bntb nihng ngoet.",
     "g": "This room is dark.",
@@ -25500,11 +23460,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1021",
-    "en": "1021",
-    "km": "ien អៀន",
-    "ph": "",
-    "note": "Shy",
+    "en": "ien អៀន",
+    "km": "Shy",
+    "note": "",
     "e": "គាត់ ជា មនុស្ស អៀន។",
     "f": "koat cheamnoss ien.",
     "g": "He is a shy person.",
@@ -25525,11 +23483,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1022",
-    "en": "1022",
-    "km": "leu ឮ",
-    "ph": "lou",
-    "note": "Loud",
+    "en": "leu ឮ",
+    "km": "Loud",
+    "note": "",
     "e": "កុំ និយាយ ឮ ពេក។",
     "f": "komne yay pek.",
     "g": "Don't talk too loudly.",
@@ -25550,11 +23506,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1023",
-    "en": "1023",
-    "km": "plɄ ភ្លឺ",
-    "ph": "",
-    "note": "Bright",
+    "en": "plɄ ភ្លឺ",
+    "km": "Bright",
+    "note": "",
     "e": "ពន្លឺ ថ្ងៃ នេះ ភ្លឺ ណាស់។?",
     "f": "p nleu thngai nih phleu nah?",
     "g": "Is the light very bright today?",
@@ -25575,11 +23529,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1024",
-    "en": "1024",
-    "km": "keu krek / ko khvak កខ្វក់",
-    "ph": "",
-    "note": "Dirty",
+    "en": "keu krek / ko khvak កខ្វក់",
+    "km": "Dirty",
+    "note": "",
     "e": "ខោអាវ នេះ កខ្វក់។",
     "f": "khao-av nihk khvk.",
     "g": "These clothes are dirty.",
@@ -25600,11 +23552,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1025",
-    "en": "1025",
-    "km": "kom-plaeng កំប្លែង",
-    "ph": "",
-    "note": "Funny",
+    "en": "kom-plaeng កំប្លែង",
+    "km": "Funny",
+    "note": "",
     "e": "គាត់ ជា មនុស្ស កំប្លែង។",
     "f": "koat cheamnoss kom blaeng.",
     "g": "He is a funny person.",
@@ -25625,11 +23575,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1026",
-    "en": "1026",
-    "km": "ah jaa / ah tcaa អស្ចារ្យ",
-    "ph": "ah tchaa",
-    "note": "Great",
+    "en": "ah jaa / ah tcaa អស្ចារ្យ",
+    "km": "Great",
+    "note": "",
     "e": "ថ្ងៃ នេះ អស្ចារ្យ ណាស់។?",
     "f": "thngai nih schary nah?",
     "g": "How wonderful is today?",
@@ -25650,11 +23598,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1027",
-    "en": "1027",
-    "km": "thum ធំ",
-    "ph": "",
-    "note": "Large",
+    "en": "thum ធំ",
+    "km": "Large",
+    "note": "",
     "e": "គាត់ មាន ឡាន ធំ។",
     "f": "koat mean lan thom.",
     "g": "He has a big car.",
@@ -25675,11 +23621,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1028",
-    "en": "1028",
-    "km": "tieb ទាប",
-    "ph": "",
-    "note": "Low",
+    "en": "tieb ទាប",
+    "km": "Low",
+    "note": "",
     "e": "ដើមឈើ នេះ ទាប។",
     "f": "daeum chhaeu nih tab.",
     "g": "This tree is low.",
@@ -25700,11 +23644,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1029",
-    "en": "1029",
-    "km": "jet-ak-rak ចិត្តអាក្រក់",
-    "ph": "",
-    "note": "Mean (not kind)",
+    "en": "jet-ak-rak ចិត្តអាក្រក់",
+    "km": "Mean (not kind)",
+    "note": "",
     "e": "មនុស្ស នេះ ចិត្តអាក្រក់។",
     "f": "mnoss nih chettakrk.",
     "g": "This person has an evil heart.",
@@ -25725,11 +23667,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1030",
-    "en": "1030",
-    "km": "kroh - groh ក្រ",
-    "ph": "",
-    "note": "Poor",
+    "en": "kroh - groh ក្រ",
+    "km": "Poor",
+    "note": "",
     "e": "គ្រួសារ នេះ ក្រ។",
     "f": "kruo sar nihkr.",
     "g": "This family is poor.",
@@ -25750,11 +23690,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1031",
-    "en": "1031",
-    "km": "mian មាន",
-    "ph": "",
-    "note": "Rich",
+    "en": "mian មាន",
+    "km": "Rich",
+    "note": "",
     "e": "គ្រួសារ នេះ មាន។",
     "f": "kruo sar nih mean.",
     "g": "This family has.",
@@ -25775,11 +23713,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1032",
-    "en": "1032",
-    "km": "koh ខុស",
-    "ph": "",
-    "note": "Wrong",
+    "en": "koh ខុស",
+    "km": "Wrong",
+    "note": "",
     "e": "ចម្លើយ នេះ ខុស។",
     "f": "ch mlaeuy nih khos.",
     "g": "This answer is wrong.",
@@ -25800,11 +23736,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1033",
-    "en": "1033",
-    "km": "juu ជូរ",
-    "ph": "tchou",
-    "note": "Sour",
+    "en": "juu ជូរ",
+    "km": "Sour",
+    "note": "",
     "e": "ទឹក ផ្លែឈើ នេះ ជូរ។",
     "f": "toek phlae-chheu nih chour.",
     "g": "This fruit juice is sour.",
@@ -25825,11 +23759,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1034",
-    "en": "1034",
-    "km": "linh ល្ហ្ង",
-    "ph": "lwiing",
-    "note": "Bitter",
+    "en": "linh ល្ហ្ង",
+    "km": "Bitter",
+    "note": "",
     "e": "ថ្នាំ នេះ ល្ហ្ង។",
     "f": "thnaom nih lhng.",
     "g": "This medicine is safe.",
@@ -25850,11 +23782,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1035",
-    "en": "1035",
-    "km": "niw leivនៅលីវ",
-    "ph": "now liew",
-    "note": "Single",
+    "en": "niw leivនៅលីវ",
+    "km": "Single",
+    "note": "",
     "e": "ខ្ញុំ នៅ លីវ។",
     "f": "khnhom nov leiv.",
     "g": "I am single.",
@@ -25875,11 +23805,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1036",
-    "en": "1036",
-    "km": "dtun ទន់",
-    "ph": "",
-    "note": "Soft",
+    "en": "dtun ទន់",
+    "km": "Soft",
+    "note": "",
     "e": "ខ្នើយ នេះ ទន់។",
     "f": "khnaeuy nihtn.",
     "g": "This pillow is soft.",
@@ -25900,11 +23828,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1037",
-    "en": "1037",
-    "km": "srey tɨk ស្រេកទឹក",
-    "ph": "",
-    "note": "Thirsty",
+    "en": "srey tɨk ស្រេកទឹក",
+    "km": "Thirsty",
+    "note": "",
     "e": "គាត់ ស្រេកទឹក។",
     "f": "koat srek toek.",
     "g": "He is thirsty.",
@@ -25925,11 +23851,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1038",
-    "en": "1038",
-    "km": "pɨt pra kot ពិតប្រាកដ",
-    "ph": "peut pra kot",
-    "note": "True",
+    "en": "pɨt pra kot ពិតប្រាកដ",
+    "km": "True",
+    "note": "",
     "e": "ព័ត៌មាន នេះ ពិតប្រាកដ។",
     "f": "pt mean nih pet brakd.",
     "g": "This information is true.",
@@ -25950,11 +23874,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1039",
-    "en": "1039",
-    "km": "tam da ធម្មតា",
-    "ph": "",
-    "note": "Simple, ordinary, basic, plain, Unpretentious",
+    "en": "tam da ធម្មតា",
+    "km": "Simple, ordinary, basic, plain, Unpretentious",
+    "note": "",
     "e": "នេះ ជា រឿង ធម្មតា។?",
     "f": "nih chea reuangthmmta?",
     "g": "Is this normal?",
@@ -25975,11 +23897,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1040",
-    "en": "1040",
-    "km": "jom laeg ចំលែក",
-    "ph": "",
-    "note": "Strange",
+    "en": "jom laeg ចំលែក",
+    "km": "Strange",
+    "note": "",
     "e": "ឥរិយាបថ នេះ ចំលែក។",
     "f": "re yabth nih chom laek.",
     "g": "This behavior is strange.",
@@ -26000,11 +23920,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1041",
-    "en": "1041",
-    "km": "bdei ប្តី",
-    "ph": "",
-    "note": "Husband",
+    "en": "bdei ប្តី",
+    "km": "Husband",
+    "note": "",
     "e": "ប្តីខ្ញុំធ្វើការជាគ្រូបង្រៀន។",
     "f": "btei khnhom thveu ka chea kroub ngrien.",
     "g": "My husband works as a teacher.",
@@ -26025,11 +23943,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1042",
-    "en": "1042",
-    "km": "propun ប្រពន្ធ",
-    "ph": "",
-    "note": "Wife",
+    "en": "propun ប្រពន្ធ",
+    "km": "Wife",
+    "note": "",
     "e": "ប្រពន្ធខ្ញុំធ្វើការនៅសណ្ឋាគារ។",
     "f": "brp nth khnhom thveu ka novs ntha kar.",
     "g": "My wife works at a hotel.",
@@ -26050,11 +23966,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1043",
-    "en": "1043",
-    "km": "qaek kaou ឯកោ",
-    "ph": "",
-    "note": "Lonely",
+    "en": "qaek kaou ឯកោ",
+    "km": "Lonely",
+    "note": "",
     "e": "គាត់មានអារម្មណ៍ឯកោពេលនៅផ្ទះម្នាក់ឯង។",
     "f": "koat meanarmmn kao pel nov phtah mnakng.",
     "g": "He feels lonely when he is home alone.",
@@ -26075,11 +23989,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1044",
-    "en": "1044",
-    "km": "cun dae yun  ជណ្តើរយន្ត",
-    "ph": "tchoun daï youn",
-    "note": "Escalator",
+    "en": "cun dae yun  ជណ្តើរយន្ត",
+    "km": "Escalator",
+    "note": "",
     "e": "ជណ្តើរយន្តនេះខូច។?",
     "f": "ch ntaeurynt nih kôou k?",
     "g": "Is this elevator broken?",
@@ -26100,11 +24012,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1045",
-    "en": "1045",
-    "km": "cun dae ជណ្តើរ",
-    "ph": "tchoun daï",
-    "note": "Stairs - steps",
+    "en": "cun dae ជណ្តើរ",
+    "km": "Stairs - steps",
+    "note": "",
     "e": "ខ្ញុំដើរឡើងជណ្តើរ។?",
     "f": "khnhom daeur laeungch ntaeur?",
     "g": "I walked up the stairs.?",
@@ -26125,11 +24035,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1046",
-    "en": "1046",
-    "km": "Sam phiĕas - sompheak សម្ភាសន៍ - kaa sompheak",
-    "ph": "somphiɘ",
-    "note": "Interview",
+    "en": "Sam phiĕas - sompheak សម្ភាសន៍ - kaa sompheak",
+    "km": "Interview",
+    "note": "",
     "e": "ការសម្ភាសន៍បានចប់ហើយ។",
     "f": "kas mphasn banchb haey.",
     "g": "The interview is over.",
@@ -26150,11 +24058,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1047",
-    "en": "1047",
-    "km": "Kraou pi ក្រៅពី",
-    "ph": "",
-    "note": "Except - beside of",
+    "en": "Kraou pi ក្រៅពី",
+    "km": "Except - beside of",
+    "note": "",
     "e": "ក្រៅពីផ្លែប៉ោម ខ្ញុំចូលចិត្តញ៉ាំចេក។",
     "f": "krau pei phlae baom khnhom chol-chett nhaom chek.",
     "g": "Besides apples, I like to eat bananas.",
@@ -26175,11 +24081,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1048",
-    "en": "1048",
-    "km": "raec.",
-    "ph": "rou - tchrou rou",
-    "note": "To choose - to select - to hire - to sort - to filter",
+    "en": "raec.",
+    "km": "To choose - to select - to hire - to sort - to filter",
+    "note": "\"cruerues\" (formal) means also to choose",
     "e": "ក្រុមហ៊ុនរើសបុគ្គលិកថ្មី។",
     "f": "krom hon raeusbokk lek thmei.",
     "g": "The company is recruiting new employees.",
@@ -26200,11 +24104,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1049",
-    "en": "1049",
-    "km": "cruerues / Chrĕis rĕis ជ្រើសរើស",
-    "ph": "tchrou rou",
-    "note": "To choose",
+    "en": "cruerues / Chrĕis rĕis ជ្រើសរើស",
+    "km": "To choose",
+    "note": "",
     "e": "តើអ្នកបានជ្រើសរើសរួចហើយឬនៅ?",
     "f": "tae neak ban chraeus raeus ruoch haey reu nov?",
     "g": "Have you already chosen?",
@@ -26225,11 +24127,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1050",
-    "en": "1050",
-    "km": "bokeuleuk  បុគ្គលិក",
-    "ph": "bokeuleuk",
-    "note": "Staff",
+    "en": "bokeuleuk  បុគ្គលិក",
+    "km": "Staff",
+    "note": "",
     "e": "គាត់ជាបុគ្គលិកថ្មី។",
     "f": "koat cheabokk lek thmei.",
     "g": "He is a new employee.",
@@ -26250,11 +24150,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1051",
-    "en": "1051",
-    "km": "ផ្នែក\nPhnaek",
-    "ph": "",
-    "note": "Part - division - department (of a company)",
+    "en": "ផ្នែក\nPhnaek",
+    "km": "Part - division - department (of a company)",
+    "note": "",
     "e": "ក្រុមហ៊ុននេះ ផ្នែក។",
     "f": "krom hon nih phnaek.",
     "g": "This company is a part.",
@@ -26275,11 +24173,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1052",
-    "en": "1052",
-    "km": "niw tae នៅតែ",
-    "ph": "",
-    "note": "Still",
+    "en": "niw tae នៅតែ",
+    "km": "Still",
+    "note": "",
     "e": "ខ្ញុំនៅតែរ ះនៅទីនេះ។",
     "f": "khnhom nov taerah nov ti-nih.",
     "g": "I'm still here.",
@@ -26300,11 +24196,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1053",
-    "en": "1053",
-    "km": "Neak to-toul phnhieu អ្នកទទួលភ្ញៀវ",
-    "ph": "",
-    "note": "Receptionist",
+    "en": "Neak to-toul phnhieu អ្នកទទួលភ្ញៀវ",
+    "km": "Receptionist",
+    "note": "",
     "e": "គាត់ធ្វើការជាអ្នកទទួលភ្ញៀវ។",
     "f": "koat thveu ka chea neakt tuol phnhiev.",
     "g": "He works as a receptionist.",
@@ -26325,11 +24219,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1054",
-    "en": "1054",
-    "km": "Nae namណែនាំ",
-    "ph": "",
-    "note": "To introduce",
+    "en": "Nae namណែនាំ",
+    "km": "To introduce",
+    "note": "",
     "e": "សូមណែនាំខ្លួនអ្នក។",
     "f": "soum nae naom khluon neak.",
     "g": "Please introduce yourself.",
@@ -26350,11 +24242,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1055",
-    "en": "1055",
-    "km": "Banh chob kar sĕk sa vi tyal aiបញ្ចប់ការសិក្សាវិទ្យាល័យ",
-    "ph": "",
-    "note": "To finish highschool",
+    "en": "Banh chob kar sĕk sa vi tyal aiបញ្ចប់ការសិក្សាវិទ្យាល័យ",
+    "km": "To finish highschool",
+    "note": "",
     "e": "បន្ទាប់ពីបញ្ចប់ការសិក្សាវិទ្យាល័យ នាងទៅរៀនមហាវិទ្យាល័យ។?",
     "f": "b ntab peib nhchb kase ksave tyaly nang tov rienmhave tyaly?",
     "g": "After graduating from high school, she went to college.?",
@@ -26375,11 +24265,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1056",
-    "en": "1056",
-    "km": "Thnak bo rĭn nya băt ថ្នាក់បរិញ្ញាបត្រ",
-    "ph": "",
-    "note": "Bachelor degree",
+    "en": "Thnak bo rĭn nya băt ថ្នាក់បរិញ្ញាបត្រ",
+    "km": "Bachelor degree",
+    "note": "",
     "e": "គាត់កំពុងសិក្សាថ្នាក់បរិញ្ញាបត្រ។",
     "f": "koat kom pongse ksa thnakbre nhnhabtr.",
     "g": "He is studying for a bachelor's degree.",
@@ -26400,11 +24288,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1057",
-    "en": "1057",
-    "km": "Bot pĭk saut បទពិសោធន៍",
-    "ph": "",
-    "note": "Experience [It refers to lived experience, practical background, or professional expertise accumulated over time (for example, professional experience on a CV).]",
+    "en": "Bot pĭk saut បទពិសោធន៍",
+    "km": "Experience [It refers to lived experience, practical background, or professional expertise accumulated over time (for example, professional experience on a CV).]",
+    "note": "",
     "e": "ខ្ញុំមានបទពិសោធន៍ការងារច្រើនឆ្នាំ។",
     "f": "khnhom meanbtpe saothn ka ngar chreun chhnaom.",
     "g": "I have many years of work experience.",
@@ -26425,11 +24311,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1058",
-    "en": "1058",
-    "km": "Com neak ចំណែកឯ",
-    "ph": "",
-    "note": "Whereas",
+    "en": "Com neak ចំណែកឯ",
+    "km": "Whereas",
+    "note": "",
     "e": "គាត់ធ្វើការងារនេះ ចំណែកឯខ្ញុំសម្រាក។",
     "f": "koat thveu ka ngar nih chom naek khnhoms mrak.",
     "g": "He does this work while I rest.",
@@ -26450,11 +24334,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1059",
-    "en": "1059",
-    "km": "Sa mat ta pheap សមត្ថភាព",
-    "ph": "sa ma ta piep",
-    "note": "Ability",
+    "en": "Sa mat ta pheap សមត្ថភាព",
+    "km": "Ability",
+    "note": "",
     "e": "ខ្ញុំចង់អភិវឌ្ឍសមត្ថភាពរបស់ខ្ញុំ។",
     "f": "khnhom châng phev dthsm tth phap ro-boh khnhom.",
     "g": "I want to develop my abilities.",
@@ -26475,11 +24357,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1060",
-    "en": "1060",
-    "km": "Kar rik chmrœn ការរីកចម្រើន : A noun meaning progress, growth, or development (the abstract concept or result of progressing).",
-    "ph": "",
-    "note": "Development",
+    "en": "Kar rik chmrœn ការរីកចម្រើន : A noun meaning progress, growth, or development (the abstract concept or result of progressing).",
+    "km": "Development",
+    "note": "",
     "e": "ការរីកចម្រើន របស់ប្រទេសជាតិគឺជារឿងសំខាន់។",
     "f": "ka reikch mraeun ro-bohbr tes cheate keu chea reuang som-khan.",
     "g": "The development of the nation is important.",
@@ -26500,11 +24380,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1061",
-    "en": "1061",
-    "km": "Thgnay bon ទិវាបុណ្យ / ថ្ងៃបុណ្យ",
-    "ph": "",
-    "note": "Vacation, holidays",
+    "en": "Thgnay bon ទិវាបុណ្យ / ថ្ងៃបុណ្យ",
+    "km": "Vacation, holidays",
+    "note": "",
     "e": "រោងចក្រនឹងបិទនៅ ថ្ងៃបុណ្យ ជាតិ។",
     "f": "raongchkr noeng bet nov thngaibony cheate.",
     "g": "The factory will be closed on National Day.",
@@ -26525,11 +24403,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1062",
-    "en": "1062",
-    "km": "Laek khaan kania លក្ខខណ្ឌការងារ",
-    "ph": "",
-    "note": "Job conditions",
+    "en": "Laek khaan kania លក្ខខណ្ឌការងារ",
+    "km": "Job conditions",
+    "note": "",
     "e": "ពួកគេកំពុងពិភាក្សាអំពី លក្ខខណ្ឌការងារ។",
     "f": "puokke kom pongpe pha ksaom peil kkhkhnd ka ngar.",
     "g": "They are discussing working conditions.",
@@ -26550,11 +24426,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1063",
-    "en": "1063",
-    "km": "Luey tik cit លុយទឹកចិត្ត",
-    "ph": "",
-    "note": "Incentive",
+    "en": "Luey tik cit លុយទឹកចិត្ត",
+    "km": "Incentive",
+    "note": "",
     "e": "ក្រុមហ៊ុនផ្តល់ លុយទឹកចិត្ត ដល់អ្នកធ្វើការល្អ។",
     "f": "krom hon phtl loy toek chettdl neak thveu ka lo-or.",
     "g": "The company gives incentives to good employees.",
@@ -26575,11 +24449,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1064",
-    "en": "1064",
-    "km": "qou saa hak kam ឧស្សាហកម្ម",
-    "ph": "",
-    "note": "Industry",
+    "en": "qou saa hak kam ឧស្សាហកម្ម",
+    "km": "Industry",
+    "note": "",
     "e": "ឧស្សាហកម្ម នៅក្នុងប្រទេសកំពុងរីកចម្រើន។",
     "f": "ssahkmm nov knongbr tes kom pong reikch mraeun.",
     "g": "Industry in the country is growing.",
@@ -26600,11 +24472,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1065",
-    "en": "1065",
-    "km": "Ak ki să ni អគ្គិសនី",
-    "ph": "",
-    "note": "Electric (adjective) - electricity",
+    "en": "Ak ki să ni អគ្គិសនី",
+    "km": "Electric (adjective) - electricity",
+    "note": "",
     "e": "ផ្ទះនេះគ្មាន អគ្គិសនី ទេ។?",
     "f": "phtah nih kman kkes nei te?",
     "g": "This house has no electricity.",
@@ -26625,11 +24495,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1066",
-    "en": "1066",
-    "km": "pik saek ពិសេស.",
-    "ph": "pi(k) sé(h)",
-    "note": "Special (adjective)",
+    "en": "pik saek ពិសេស.",
+    "km": "Special (adjective)",
+    "note": "especially = cie pik saekជាពិសេស.",
     "e": "ថ្ងៃនេះជាថ្ងៃ ពិសេស សម្រាប់ខ្ញុំ។?",
     "f": "thngai-nih chea thngaipe sess mrab khnhom?",
     "g": "Today is a special day for me.",
@@ -26650,11 +24518,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1067",
-    "en": "1067",
-    "km": "Sŏm-bŏt សំបុត្រ",
-    "ph": "",
-    "note": "A letter (A written or printed message addressed to a person or organization and usually sent by mail.)",
+    "en": "Sŏm-bŏt សំបុត្រ",
+    "km": "A letter (A written or printed message addressed to a person or organization and usually sent by mail.)",
+    "note": "",
     "e": "ខ្ញុំបានទទួល សំបុត្រ ពីមិត្តភក្តិ។",
     "f": "khnhom bant tuol sombotr peime ttph kte.",
     "g": "I received a letter from a friend.",
@@ -26675,11 +24541,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1068",
-    "en": "1068",
-    "km": "kam vĭ thii កម្មវិធី",
-    "ph": "",
-    "note": "Program",
+    "en": "kam vĭ thii កម្មវិធី",
+    "km": "Program",
+    "note": "",
     "e": "តើ កម្មវិធី នេះចាប់ផ្តើមនៅម៉ោងប៉ុន្មាន?",
     "f": "taekmmve thei nih chab phtaeum nov maong pon-mīan?",
     "g": "What time does this program start?",
@@ -26700,11 +24564,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1069",
-    "en": "1069",
-    "km": "ro bay kaa របៀបការ",
-    "ph": "",
-    "note": "Method - procedure",
+    "en": "ro bay kaa របៀបការ",
+    "km": "Method - procedure",
+    "note": "",
     "e": "តើ របៀបការ នេះដំណើរការយ៉ាងដូចម្តេច?",
     "f": "taer bieb ka nih dom naeur ka yang douch mtech?",
     "g": "How does this method work?",
@@ -26725,11 +24587,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1070",
-    "en": "1070",
-    "km": "tik tnaout ទឹកត្នោត",
-    "ph": "",
-    "note": "Palm juice",
+    "en": "tik tnaout ទឹកត្នោត",
+    "km": "Palm juice",
+    "note": "",
     "e": "ខ្ញុំចូលចិត្តផឹក ទឹកត្នោត ស្រស់នៅពេលព្រឹក។?",
     "f": "khnhom chol-chett phoek toek tnaotsrs nov pel proek?",
     "g": "I like to drink coconut water in the morning.",
@@ -26750,11 +24610,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1071",
-    "en": "1071",
-    "km": "yul prom យល់ព្រម - sŏk cĕt សោកចិត្ត",
-    "ph": "",
-    "note": "To agree",
+    "en": "yul prom យល់ព្រម - sŏk cĕt សោកចិត្ត",
+    "km": "To agree",
+    "note": "",
     "e": "តើអ្នក យល់ព្រម ទេ?",
     "f": "tae neakyl prm te?",
     "g": "Do you agree?",
@@ -26775,11 +24633,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1072",
-    "en": "1072",
-    "km": "kjil ខ្ជិល",
-    "ph": "ktcheu",
-    "note": "Lazy",
+    "en": "kjil ខ្ជិល",
+    "km": "Lazy",
+    "note": "",
     "e": "គាត់ ខ្ជិល ធ្វើការងារផ្ទះណាស់។?",
     "f": "koat khchel thveu ka ngar phtah nah?",
     "g": "Is he too lazy to do housework?",
@@ -26800,11 +24656,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1073",
-    "en": "1073",
-    "km": "thuech sas naa vay dey / thosnâvâdei ទស្សនាវដ្តី",
-    "ph": "",
-    "note": "Magazine",
+    "en": "thuech sas naa vay dey / thosnâvâdei ទស្សនាវដ្តី",
+    "km": "Magazine",
+    "note": "",
     "e": "គាត់ធ្វើការនៅការិយាល័យទស្សនាវដ្តី។",
     "f": "koat thveu ka nov kaeyalytss nav dtei.",
     "g": "He works in a magazine office.",
@@ -26825,11 +24679,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1074",
-    "en": "1074",
-    "km": "song saa  សង្សារ",
-    "ph": "",
-    "note": "Boyfriend - Girlfriend -\nPartner -\nLover - Soulmate - Sweetheart",
+    "en": "song saa  សង្សារ",
+    "km": "Boyfriend - Girlfriend -\nPartner -\nLover - Soulmate - Sweetheart",
+    "note": "",
     "e": "ជាសង្សាររបស់ខ្ញុំ?",
     "f": "cheas ngsar ro-boh khnhom?",
     "g": "Are you my boyfriend?",
@@ -26850,11 +24702,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1075",
-    "en": "1075",
-    "km": "khmiĕn / kmean / kméan  គ្មាន - tôtê ទទេ.",
-    "ph": "",
-    "note": "Nothing",
+    "en": "khmiĕn / kmean / kméan  គ្មាន - tôtê ទទេ.",
+    "km": "Nothing",
+    "note": "here, \"khmiĕn\" and \"tôtê\" mean  \"empty\" or \"nothing\"",
     "e": "គ្មានអីនៅផ្ទះទេ។?",
     "f": "kman e nov phtah te?",
     "g": "Is there nothing at home?",
@@ -26875,11 +24725,9 @@ window.KHMER_DATA = [
     "v": "Alone at home?"
   },
   {
-    "id": "1076",
-    "en": "1076",
-    "km": "khmiĕn / kmean / kméan  គ្មាន - tôtê ទទេ.",
-    "ph": "",
-    "note": "Empty",
+    "en": "khmiĕn / kmean / kméan  គ្មាន - tôtê ទទេ.",
+    "km": "Empty",
+    "note": "here, \"khmiĕn\" and \"tôtê\" mean  \"empty\" or \"nothing\"",
     "e": "ដបនេះគ្មានទេ។?",
     "f": "db nih kman te?",
     "g": "Is this bottle missing?",
@@ -26900,11 +24748,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1077",
-    "en": "1077",
-    "km": "vik nik yaouk / viniyokវិនិយោគ",
-    "ph": "viniyok / vi ni yoak",
-    "note": "To invest",
+    "en": "vik nik yaouk / viniyokវិនិយោគ",
+    "km": "To invest",
+    "note": "",
     "e": "ខ្ញុំចូលចិត្តវិនិយោគនៅលើភាគហ៊ុន។",
     "f": "khnhom chol-chettvene yaok nov laeu phak hon.",
     "g": "I like investing in stocks.",
@@ -26925,11 +24771,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1078",
-    "en": "1078",
-    "km": "Ka viniyok \nการវិនិយោគ",
-    "ph": "",
-    "note": "Investment",
+    "en": "Ka viniyok \nการវិនិយោគ",
+    "km": "Investment",
+    "note": "",
     "e": "យើងត្រូវការការវិនិយោគច្រើន។",
     "f": "yeung trov ka kavene yaok chreun.",
     "g": "We need a lot of investment.",
@@ -26950,11 +24794,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1079",
-    "en": "1079",
-    "km": "Neak viniyok \nអ្នកវិនិយោគ",
-    "ph": "",
-    "note": "Investor",
+    "en": "Neak viniyok \nអ្នកវិនិយោគ",
+    "km": "Investor",
+    "note": "",
     "e": "អ្នកវិនិយោគបរទេសមករកស៊ីនៅកម្ពុជា។",
     "f": "neakvene yaokbr tesmkrk sei novk mpo chea.",
     "g": "Foreign investors come to do business in Cambodia.",
@@ -26975,11 +24817,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1080",
-    "en": "1080",
-    "km": "a sân hă ră vă tă  អចលនទ្រព្យ.",
-    "ph": "",
-    "note": "Real estate - immovable property, or property/properties",
+    "en": "a sân hă ră vă tă  អចលនទ្រព្យ.",
+    "km": "Real estate - immovable property, or property/properties",
+    "note": "A-sân-hă-ră-vă (or A-chan-la-na): Immobile / Non-moving\n\na-: prefix meaning 'not' or 'without' (negation).\n\nân hă ră: Movement, moving, or mobile.\n\na sân hă ră: Immobile or 'that which cannot move'.\n\nVă-tă: Property / Wealth / Possessions:\nRefers to goods, assets.",
     "e": "គាត់ជាអ្នកជំនាញអចលនទ្រព្យ។?",
     "f": "koat chea neak chom nanhchlntrpy?",
     "g": "He is a real estate expert.?",
@@ -27000,11 +24840,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1081",
-    "en": "1081",
-    "km": "taek toung ទាក់ទង.",
-    "ph": "",
-    "note": "To contact - to get in touch - to connect - to be related - to be connected to.\n\nMain Usages\nFor Communication: Used when reaching out to someone via phone, email, or in person (e.g., contacting a company or a person).\n\nFor Relationships/Relevance: Used to express that a topic, issue, or question is related or connected to something else.",
+    "en": "taek toung ទាក់ទង.",
+    "km": "To contact - to get in touch - to connect - to be related - to be connected to.\n\nMain Usages\nFor Communication: Used when reaching out to someone via phone, email, or in person (e.g., contacting a company or a person).\n\nFor Relationships/Relevance: Used to express that a topic, issue, or question is related or connected to something else.",
+    "note": "Taek (ទាក់): To hook, bind, catch, or engage.\n\nToung (ទង): A stem, vine, or connecting link (like what connects a fruit to a branch).",
     "e": "ខ្ញុំត្រូវទាក់ទងនឹងក្រុមហ៊ុននេះ។",
     "f": "khnhom trovtaktng noeng krom hon nih.",
     "g": "I need to contact this company.",
@@ -27025,11 +24863,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1082",
-    "en": "1082",
-    "km": "choul ni văt  - choul nik voet ចូលនិវត្តន៍",
-    "ph": "",
-    "note": "To retire",
+    "en": "choul ni văt  - choul nik voet ចូលនិវត្តន៍",
+    "km": "To retire",
+    "note": "",
     "e": "គាត់ជាអ្នកចូលនិវត្តន៍មានបទពិសោធន៍។",
     "f": "koat chea neak choul nevttn meanbtpe saothn.",
     "g": "He is an experienced retiree.",
@@ -27050,11 +24886,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1083",
-    "en": "1083",
-    "km": "saa kha   សាខា",
-    "ph": "",
-    "note": "Subsidiary - branch",
+    "en": "saa kha   សាខា",
+    "km": "Subsidiary - branch",
+    "note": "",
     "e": "ក្រុមហ៊ុននេះមានសាខាច្រើននៅកម្ពុជា។",
     "f": "krom hon nih meansa kha chreun novk mpo chea.",
     "g": "This company has many branches in Cambodia.",
@@ -27075,11 +24909,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1084",
-    "en": "1084",
-    "km": "kan gáar krom - kagnia kromការងារក្រុម",
-    "ph": "",
-    "note": "Teamwork",
+    "en": "kan gáar krom - kagnia kromការងារក្រុម",
+    "km": "Teamwork",
+    "note": "",
     "e": "ការងារក្រុមជួយក្រុមហ៊ុន។",
     "f": "ka ngar krom chuoy krom hon.",
     "g": "Teamwork helps the company.",
@@ -27100,11 +24932,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1085",
-    "en": "1085",
-    "km": "kom troo គាំទ្រ",
-    "ph": "",
-    "note": "To support a project, a person, a team, or an idea.",
+    "en": "kom troo គាំទ្រ",
+    "km": "To support a project, a person, a team, or an idea.",
+    "note": "",
     "e": "ខ្ញុំគាំទ្រអ្នក។",
     "f": "khnhom kaomtr neak.",
     "g": "I support you.",
@@ -27125,11 +24955,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1086",
-    "en": "1086",
-    "km": "vik-pheak វិភាគ",
-    "ph": "wi phiɘk",
-    "note": "To analyze - analyze - analyzing",
+    "en": "vik-pheak វិភាគ",
+    "km": "To analyze - analyze - analyzing",
+    "note": "",
     "e": "ខ្ញុំត្រូវវិភាគទិន្នន័យ។?",
     "f": "khnhom trovve phaktennny?",
     "g": "I need to analyze the data.?",
@@ -27150,11 +24978,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1087",
-    "en": "1087",
-    "km": "sa hak kaa - sahakkar សហការ.",
-    "ph": "",
-    "note": "To cooperate - to collaborate",
+    "en": "sa hak kaa - sahakkar សហការ.",
+    "km": "To cooperate - to collaborate",
+    "note": "cooperation = Sahakkarpheapសហការភាព",
     "e": "យើងសហការគ្ន ក្នុងការងារ",
     "f": "yeungsh kakn knong ka ngar",
     "g": "We collaborate in work.",
@@ -27175,11 +25001,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1088",
-    "en": "1088",
-    "km": "Sahakkarpheap សហការភាព",
-    "ph": "",
-    "note": "Cooperation",
+    "en": "Sahakkarpheap សហការភាព",
+    "km": "Cooperation",
+    "note": "to cooperate = sa hak kaa (sahakkar) សហការ.",
     "e": "យើងត្រូវការសហការភាពថ្មី។",
     "f": "yeung trov kash ka phap thmei.",
     "g": "We need new collaboration.",
@@ -27200,11 +25024,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1089",
-    "en": "1089",
-    "km": "Raccana  រចនា",
-    "ph": "",
-    "note": "Design - Conception - arrangement",
+    "en": "Raccana  រចនា",
+    "km": "Design - Conception - arrangement",
+    "note": "",
     "e": "គ្រូបង្រៀនឱ្យយើងរចនាផែនទី។",
     "f": "kroub ngrieny yeung rchna phaen tei.",
     "g": "The teacher asked us to design a map.",
@@ -27225,11 +25047,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1090",
-    "en": "1090",
-    "km": "muk nie / mukh-ngéar  មុខងារ.",
-    "ph": "",
-    "note": "Function - position",
+    "en": "muk nie / mukh-ngéar  មុខងារ.",
+    "km": "Function - position",
+    "note": "",
     "e": "មុខងារនៃកន្លែងនេះគឺជ្រើសរើសអគ្គរាជទូតដែលបានបំពេញការងារល្អ។",
     "f": "mokh ngar naik nlaeng nih keu chraeus raeuskk rach tout dael ban bom penh ka ngar lo-or.",
     "g": "The function of this place is to select ambassadors who have done a good job.",
@@ -27250,11 +25070,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1091",
-    "en": "1091",
-    "km": "raoung cak / roong chak  โรงចក្រ",
-    "ph": "roung tcha",
-    "note": "Factory",
+    "en": "raoung cak / roong chak  โรงចក្រ",
+    "km": "Factory",
+    "note": "",
     "e": "ចក្រនេះធ្វើគ្រឿងស្រុក។",
     "f": "chkr nih thveu kreuang srok.",
     "g": "This factory makes local products.",
@@ -27275,11 +25093,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1092",
-    "en": "1092",
-    "km": "qa tak thek cun / a-te-tech-unអតិថិជន.",
-    "ph": "ah té(k) té(k) tchoun",
-    "note": "Client",
+    "en": "qa tak thek cun / a-te-tech-unអតិថិជន.",
+    "km": "Client",
+    "note": "popular meaning of customer =ភ្ញៀវPhniev",
     "e": "អតិថិជននេះទិញទំនិញច្រើន។",
     "f": "te thechn nih tinh tum-nenh chreun.",
     "g": "This customer buys a lot of goods.",
@@ -27300,11 +25116,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1093",
-    "en": "1093",
-    "km": "phukt phkung - phkŭət ផ្គត់ផ្គង់",
-    "ph": "phkou(k) phkoung",
-    "note": "To supply",
+    "en": "phukt phkung - phkŭət ផ្គត់ផ្គង់",
+    "km": "To supply",
+    "note": "",
     "e": "រោងចក្រនេះផ្គត់ផ្គង់ទំនិញច្រើន។",
     "f": "raongchkr nih phkt phkng tum-nenh chreun.",
     "g": "This factory supplies a lot of goods.",
@@ -27325,11 +25139,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1094",
-    "en": "1094",
-    "km": "kar phkŭət phkŭəng ការផ្គត់ផ្គង់",
-    "ph": "",
-    "note": "Supply (noun)",
+    "en": "kar phkŭət phkŭəng ការផ្គត់ផ្គង់",
+    "km": "Supply (noun)",
+    "note": "",
     "e": "គេត្រូវការការផ្គត់ផ្គង់ថ្មី។",
     "f": "ke trov ka ka phkt phkng thmei.",
     "g": "They need new supplies.",
@@ -27350,11 +25162,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1095",
-    "en": "1095",
-    "km": "Neak phkŭət phkŭəng  អ្នកផ្គត់ផ្គង់",
-    "ph": "",
-    "note": "Supplier",
+    "en": "Neak phkŭət phkŭəng  អ្នកផ្គត់ផ្គង់",
+    "km": "Supplier",
+    "note": "",
     "e": "យើងត្រូវរបសអ្នកផ្គត់ផ្គង់ថ្មី។",
     "f": "yeung trovrbs neak phkt phkng thmei.",
     "g": "We need to find a new supplier.",
@@ -27375,11 +25185,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1096",
-    "en": "1096",
-    "km": "tha vik kaa ថវិកា",
-    "ph": "tha wi(kà kaa",
-    "note": "Budget",
+    "en": "tha vik kaa ថវិកា",
+    "km": "Budget",
+    "note": "",
     "e": "រោងចក្រនេះរៀបចំថវិកាធំមួយ។",
     "f": "raongchkr nih rieb chomthveka thom muoy.",
     "g": "The factory prepared a large budget.",
@@ -27400,11 +25208,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1097",
-    "en": "1097",
-    "km": "pong reugn - pâng rins  ពង្រឹង",
-    "ph": "",
-    "note": "To improve",
+    "en": "pong reugn - pâng rins  ពង្រឹង",
+    "km": "To improve",
+    "note": "",
     "e": "យើងត្រូវពង្រឹងថវិកាថ្មី។",
     "f": "yeung trovp ngroengthveka thmei.",
     "g": "We need to strengthen the new budget.",
@@ -27425,11 +25231,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1098",
-    "en": "1098",
-    "km": "phea raa kec -  phi-ra-kic̆  ភារកិច្ច",
-    "ph": "",
-    "note": "Duty",
+    "en": "phea raa kec -  phi-ra-kic̆  ភារកិច្ច",
+    "km": "Duty",
+    "note": "",
     "e": "អតិថិជនគោរពភារកិច្ច។",
     "f": "te thechn kaorp pharke chch.",
     "g": "Customers respect the task.",
@@ -27450,11 +25254,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1099",
-    "en": "1099",
-    "km": "neak twee kaa \nអ្នកធ្វើការ",
-    "ph": "",
-    "note": "Co-worker",
+    "en": "neak twee kaa \nអ្នកធ្វើការ",
+    "km": "Co-worker",
+    "note": "",
     "e": "អ្នកធ្វើការរបស់ខ្ញុំមានការងារច្រើន។",
     "f": "neak thveu ka ro-boh khnhom mean ka ngar chreun.",
     "g": "My employees are very busy.",
@@ -27475,11 +25277,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1100",
-    "en": "1100",
-    "km": "ban chii បញ្ជី",
-    "ph": "",
-    "note": "List",
+    "en": "ban chii បញ្ជី",
+    "km": "List",
+    "note": "",
     "e": "យើងរៀបចំបញ្ជីសម្រាប់ការងារ។",
     "f": "yeung rieb chomb nhcheis mrab ka ngar.",
     "g": "We prepare a list for work.",
@@ -27500,11 +25300,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1101",
-    "en": "1101",
-    "km": "sii nié ស៊ីញ៉េ",
-    "ph": "",
-    "note": "To sign",
+    "en": "sii nié ស៊ីញ៉េ",
+    "km": "To sign",
+    "note": "",
     "e": "គាត់ស៊ីញ៉េលើកិច្ចសន្យា។",
     "f": "koat sei nhe laeuke chchs nya.",
     "g": "He signed the contract.",
@@ -27525,11 +25323,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1102",
-    "en": "1102",
-    "km": "hât thă lé kha ហត្ថលេខា",
-    "ph": "",
-    "note": "Signature",
+    "en": "hât thă lé kha ហត្ថលេខា",
+    "km": "Signature",
+    "note": "\"hât thă lé kha\" is a compound word derived from Sanskrit roots \"hât-thă\" (hand) and \"lé-kha\" (writing or line), literally meaning \"handwriting\" or \"signature\".\n\nFor everyday or informal contexts, native speakers also frequently use the loanword derived from French \"sii nie\" ស៊ីញ៉េ, but \"hât-thă-lé-kha\" is standard for official documents, contracts, and administrative paperwork.",
     "e": "គាត់ដាក់ហត្ថលេខាលើកិច្ចសន្យា។",
     "f": "koatdakh tthle kha laeuke chchs nya.",
     "g": "He signed the contract.",
@@ -27550,11 +25346,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1103",
-    "en": "1103",
-    "km": "Lok pruos (លោកប្រុស): Literally 'Sir' or 'the boss,' it is a very common and polite term to designate a chief, manager, or director.\n\nNeayok (នាយក): Director, president, or head of department (used for a company or factory director).\n\nMe (មេ): It is the familiar and direct word to say 'chief' or 'boss' (very commonly used among colleagues on a daily basis, often combined with the role, like me cnea / team leader).\n\npraa thiɘn ប្រធាន",
-    "ph": "",
-    "note": "Boss - director - chief",
+    "en": "Lok pruos (លោកប្រុស): Literally 'Sir' or 'the boss,' it is a very common and polite term to designate a chief, manager, or director.\n\nNeayok (នាយក): Director, president, or head of department (used for a company or factory director).\n\nMe (មេ): It is the familiar and direct word to say 'chief' or 'boss' (very commonly used among colleagues on a daily basis, often combined with the role, like me cnea / team leader).\n\npraa thiɘn ប្រធាន",
+    "km": "Boss - director - chief",
+    "note": "",
     "e": "លោកប្រុសស៊ីញ៉េលើកិច្ចសន្យា។",
     "f": "laok bros sei nhe laeuke chchs nya.",
     "g": "The man signed the contract.",
@@ -27575,11 +25369,9 @@ window.KHMER_DATA = [
     "v": "Company President"
   },
   {
-    "id": "1104",
-    "en": "1104",
-    "km": "sagnaa - sanh nhanh cha ra choan  សញ្ញាចរាចរណ៍",
-    "ph": "",
-    "note": "Traffic signs - circulation signals",
+    "en": "sagnaa - sanh nhanh cha ra choan  សញ្ញាចរាចរណ៍",
+    "km": "Traffic signs - circulation signals",
+    "note": "",
     "e": "អ្នកបើកបរមើលសញ្ញាចរាចរណ៍។",
     "f": "neak baeukbr meuls nhnhach rachrn.",
     "g": "The driver watches the traffic signs.",
@@ -27600,11 +25392,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1105",
-    "en": "1105",
-    "km": "tok ka rik yaa lay  โต๊ะทำงาน",
-    "ph": "",
-    "note": "Desk",
+    "en": "tok ka rik yaa lay  โต๊ะทำงาน",
+    "km": "Desk",
+    "note": "",
     "e": "គាត់ដាក់ក្ដារខៀនលើកោតការងារលាយ",
     "f": "koatdak kdar khien laeu kaot ka ngar lay",
     "g": "He put the blackboard on the mixing bowl.",
@@ -27625,11 +25415,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1106",
-    "en": "1106",
-    "km": "lie choub - lea chhob   លាឈប់",
-    "ph": "",
-    "note": "To resign",
+    "en": "lie choub - lea chhob   លាឈប់",
+    "km": "To resign",
+    "note": "resignation = kaa lea chhobការលាឈប់",
     "e": "គាត់លាឈប់ពីការងារថ្ងៃនេះ។",
     "f": "koat lachhb pei ka ngar thngai-nih.",
     "g": "He quit his job today.",
@@ -27650,11 +25438,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1107",
-    "en": "1107",
-    "km": "kaa lea chhob ការលាឈប់",
-    "ph": "",
-    "note": "Resignation",
+    "en": "kaa lea chhob ការលាឈប់",
+    "km": "Resignation",
+    "note": "",
     "e": "គាត់ផ្ញើការលាឈប់ថ្ងៃនេះ។",
     "f": "koat phnhaeu ka lachhb thngai-nih.",
     "g": "He sent his resignation today.",
@@ -27675,11 +25461,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1108",
-    "en": "1108",
-    "km": "raey kaa / rãy kār រាយការណ៍",
-    "ph": "ri kaa",
-    "note": "To report",
+    "en": "raey kaa / rãy kār រាយការណ៍",
+    "km": "To report",
+    "note": "",
     "e": "ជំនួយការរាយការណ៍ថ្ងៃនេះ។",
     "f": "chom nuoy ka ray kan thngai-nih.",
     "g": "Assistant reports today.",
@@ -27700,11 +25484,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1109",
-    "en": "1109",
-    "km": "kec son naa yaa / kic-să-n-nā  កិច្ចសន្យា",
-    "ph": "",
-    "note": "Contract",
+    "en": "kec son naa yaa / kic-să-n-nā  កិច្ចសន្យា",
+    "km": "Contract",
+    "note": "",
     "e": "សុខាធ្វើកិច្ចសន្យាថ្មីមួយ។",
     "f": "so kha thveuke chchs nya thmei muoy.",
     "g": "Sokha makes a new contract.",
@@ -27725,11 +25507,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1110",
-    "en": "1110",
-    "km": "tvé bot bong hân / thvœœ bot-bong-hân   ทำបទបង្ហាញ).",
-    "ph": "",
-    "note": "To present - to make a presentation",
+    "en": "tvé bot bong hân / thvœœ bot-bong-hân   ทำបទបង្ហាញ).",
+    "km": "To present - to make a presentation",
+    "note": "",
     "e": "តារាធ្វើបទបង្ហាញពីការងាររបស់ខ្លួន។",
     "f": "tara thveubtb nghanh pei ka ngar ro-boh khluon.",
     "g": "Stars present their work.",
@@ -27750,11 +25530,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1111",
-    "en": "1111",
-    "km": "pik pheak saa   / pek phea sa ពិភាក្សា",
-    "ph": "",
-    "note": "To discuss",
+    "en": "pik pheak saa   / pek phea sa ពិភាក្សា",
+    "km": "To discuss",
+    "note": "",
     "e": "ឯ គាត់ត្រូវពិភាក្សាខ្លួនឯង។?",
     "f": "koat trovpe pha ksa khluonng?",
     "g": "And he has to discuss himself?",
@@ -27775,11 +25553,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1112",
-    "en": "1112",
-    "km": "ban tup pro chum  បន្ទប់ប្រជុំ",
-    "ph": "",
-    "note": "Meeting room",
+    "en": "ban tup pro chum  បន្ទប់ប្រជុំ",
+    "km": "Meeting room",
+    "note": "",
     "e": "ក្រុមប្រជុំកំពុងពិភាក្សាបញ្ហាថ្មីក្នុងបន្ទប់ប្រជុំ។",
     "f": "krombr choom kom pongpe pha ksab nhha thmei knongbntbbr choom.",
     "g": "The meeting group is discussing a new issue in the meeting room.",
@@ -27800,11 +25576,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1113",
-    "en": "1113",
-    "km": "neak truet pik nit អ្នកត្រួតពិនិត្យ",
-    "ph": "",
-    "note": "Supervisor",
+    "en": "neak truet pik nit អ្នកត្រួតពិនិត្យ",
+    "km": "Supervisor",
+    "note": "",
     "e": "អ្នកត្រួតពិនិត្យនឹងធ្វើបទបង្ហាញថ្ងៃស្អែក។?",
     "f": "neak truotpenety noeng thveubtb nghanh thngai saek?",
     "g": "The supervisor will make a presentation tomorrow.?",
@@ -27825,11 +25599,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1114",
-    "en": "1114",
-    "km": "caa ca / chor chor (formal) ចរចា",
-    "ph": "",
-    "note": "To negociate",
+    "en": "caa ca / chor chor (formal) ចរចា",
+    "km": "To negociate",
+    "note": "",
     "e": "អ្នកត្រួតពិនិត្យនឹងចរចាជាមួយបុគ្គលិកថ្ងៃស្អែក។?",
     "f": "neak truotpenety noeng chr cha chea muoybokk lek thngai saek?",
     "g": "The supervisor will negotiate with the staff tomorrow.?",
@@ -27850,11 +25622,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1115",
-    "en": "1115",
-    "km": "Krom ngan - krohom ngan ក្រុមងារ",
-    "ph": "",
-    "note": "Work team - team",
+    "en": "Krom ngan - krohom ngan ក្រុមងារ",
+    "km": "Work team - team",
+    "note": "",
     "e": "បុគ្គលិកនៅក្នុងក្រុមងារបានធ្វើបទបង្ហាញថ្ងៃនេះ។",
     "f": "bokk lek nov knong krom ngar ban thveubtb nghanh thngai-nih.",
     "g": "The staff in the working group made a presentation today.",
@@ -27875,11 +25645,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1116",
-    "en": "1116",
-    "km": "cieh veang ជៀសវាង",
-    "ph": "",
-    "note": "To avoid",
+    "en": "cieh veang ជៀសវាង",
+    "km": "To avoid",
+    "note": "",
     "e": "យើងត្រូវតែជៀសវាងធ្វើការច្រើនពេក",
     "f": "yeung trov tae chies veang thveu ka chreun pek",
     "g": "We must avoid working too much.",
@@ -27900,11 +25668,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1117",
-    "en": "1117",
-    "km": "baan taang os បានទាំងអស់",
-    "ph": "",
-    "note": "All good! - all is ok!",
+    "en": "baan taang os បានទាំងអស់",
+    "km": "All good! - all is ok!",
+    "note": "",
     "e": "ធ្វើការបានទាំងអស់ហើយ",
     "f": "thveu ka ban taomngs haey",
     "g": "Everything works.",
@@ -27925,11 +25691,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1118",
-    "en": "1118",
-    "km": "praa kat naah! ប្រាកដណាស់!",
-    "ph": "",
-    "note": "Sure! - for sure",
+    "en": "praa kat naah! ប្រាកដណាស់!",
+    "km": "Sure! - for sure",
+    "note": "",
     "e": "គាត់នឹងមកចូលរួមប្រាកដណាស់?",
     "f": "koat noeng mok choul ruom brakd nah?",
     "g": "He will definitely come?",
@@ -27950,11 +25714,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1119",
-    "en": "1119",
-    "km": "mên te ? មែនទេ ? - pit mên ?  ពិតមែន ? - pit teen ?  ពិតទែន ?",
-    "ph": "",
-    "note": "Really?",
+    "en": "mên te ? មែនទេ ? - pit mên ?  ពិតមែន ? - pit teen ?  ពិតទែន ?",
+    "km": "Really?",
+    "note": "",
     "e": "មែនទេ យើងត្រូវតែទៅក្នុងពេលនេះ?",
     "f": "men te yeung trov tae tov knong pel nih?",
     "g": "Do we have to go in now?",
@@ -27975,11 +25737,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1120",
-    "en": "1120",
-    "km": "chkuat (informal) ឆ្កួត - chngarn nah មិនគួរឱ្យជឿ(meaning incredible)",
-    "ph": "",
-    "note": "Crazy!",
+    "en": "chkuat (informal) ឆ្កួត - chngarn nah មិនគួរឱ្យជឿ(meaning incredible)",
+    "km": "Crazy!",
+    "note": "",
     "e": "គាត់ធ្វើការឆ្កួតណាស់រោងពេលនេះ?",
     "f": "koat thveu ka chhkuot nah raong pel nih?",
     "g": "Is he working crazy right now?",
@@ -28000,11 +25760,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1121",
-    "en": "1121",
-    "km": "aschar  អស្ចារ្យ",
-    "ph": "",
-    "note": "Awesome",
+    "en": "aschar  អស្ចារ្យ",
+    "km": "Awesome",
+    "note": "",
     "e": "ការងារនេះអស្ចារ្យណាស់!",
     "f": "ka ngar nih schary nah!",
     "g": "This work is amazing!",
@@ -28025,11 +25783,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1122",
-    "en": "1122",
-    "km": "suupaa  ស៊ុបពើ",
-    "ph": "",
-    "note": "Super!",
+    "en": "suupaa  ស៊ុបពើ",
+    "km": "Super!",
+    "note": "",
     "e": "ស៊ុបពើ យើងបានធ្វើការនេះហើយ!",
     "f": "sob paeu yeung ban thveu ka nih haey!",
     "g": "Super, we did it!",
@@ -28050,11 +25806,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1123",
-    "en": "1123",
-    "km": "bat sé  (formal) បដិសេធ - min yul tork  មិនយល់ព្រម - min yul មិនយល់",
-    "ph": "",
-    "note": "To refuse - to reject",
+    "en": "bat sé  (formal) បដិសេធ - min yul tork  មិនយល់ព្រម - min yul មិនយល់",
+    "km": "To refuse - to reject",
+    "note": "",
     "e": "គាត់បានបដិសេធការស្នើសុំនេះ",
     "f": "koat banbde seth ka snaeu som nih",
     "g": "He refused this request.",
@@ -28075,11 +25829,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1124",
-    "en": "1124",
-    "km": "cham meul  ចាំមើល",
-    "ph": "",
-    "note": "We'll see - wait and see - let's see",
+    "en": "cham meul  ចាំមើល",
+    "km": "We'll see - wait and see - let's see",
+    "note": "",
     "e": "ចាំមើលសាច់ការនឹង!",
     "f": "chaom meul sach ka noeng!",
     "g": "Let's see what happens!",
@@ -28100,11 +25852,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1125",
-    "en": "1125",
-    "km": "char a ko sa l គួរឱ្យស្តាយ - daoy krak ជាអកុសល",
-    "ph": "",
-    "note": "Unfortunately",
+    "en": "char a ko sa l គួរឱ្យស្តាយ - daoy krak ជាអកុសល",
+    "km": "Unfortunately",
+    "note": "",
     "e": "គួរឱ្យស្តាយណាស់ គាត់មិនបានចូលរួមទេ?",
     "f": "kuory stay nah koat min ban choul ruom te?",
     "g": "Too bad he didn't join?",
@@ -28125,11 +25875,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1126",
-    "en": "1126",
-    "km": "sam nang lqaa សំណាងល្អ",
-    "ph": "",
-    "note": "Fortunately",
+    "en": "sam nang lqaa សំណាងល្អ",
+    "km": "Fortunately",
+    "note": "",
     "e": "សំណាងល្អណាស់ យើងបានជួបគ្នាក្នុងករណីនេះ!",
     "f": "som nang lo-or nah yeung ban chuob kna knongkr nei nih!",
     "g": "How fortunate we met in this case!",
@@ -28150,11 +25898,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1127",
-    "en": "1127",
-    "km": "leung saen sran លេងឱ្យសប្បាយ - ryk-reay baan heuy រីករាយ",
-    "ph": "",
-    "note": "Have fun",
+    "en": "leung saen sran លេងឱ្យសប្បាយ - ryk-reay baan heuy រីករាយ",
+    "km": "Have fun",
+    "note": "",
     "e": "នៅពេលទៅស្រុកឆ្ងាយ សូមលេងឱ្យសប្បាយឱ្យបានច្រើន!",
     "f": "nov pel tov srok chhngay soum lengys bbayy ban chreun!",
     "g": "When you go to a distant land, have lots of fun!",
@@ -28175,11 +25921,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1128",
-    "en": "1128",
-    "km": "Nyam oy chraen chraen ញ៉ាំអោយច្រើនៗ",
-    "ph": "",
-    "note": "Enjoy your meal",
+    "en": "Nyam oy chraen chraen ញ៉ាំអោយច្រើនៗ",
+    "km": "Enjoy your meal",
+    "note": "",
     "e": "ថ្ងៃនេះខ្ញុំធ្វើហើយ ញ៉ាំអោយច្រើនៗ ណា!",
     "f": "thngai-nih khnhom thveu haey nhaom aoy chreunna!",
     "g": "I made it today and ate a lot!",
@@ -28200,11 +25944,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1129",
-    "en": "1129",
-    "km": "Chul kaev ! ជល់កែវ - Choun por ! ជូនពរ",
-    "ph": "",
-    "note": "Cheers",
+    "en": "Chul kaev ! ជល់កែវ - Choun por ! ជូនពរ",
+    "km": "Cheers",
+    "note": "chulជល់= to bump, to hit, to collide.\n\nChounជូន= To give, to offer, or to present. \n\nPorពរ= A blessing, a wish, or good fortune.",
     "e": "មកយើងជល់កែវសម្រាប់ការសម្រេចដោយមែន!",
     "f": "mok yeungchl kaevs mrab kas mrech daoy maen!",
     "g": "Let's toast to the real deal!",
@@ -28225,11 +25967,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1130",
-    "en": "1130",
-    "km": "kôm barâm កុំបារម្ភ",
-    "ph": "kom barom",
-    "note": "Don't worry",
+    "en": "kôm barâm កុំបារម្ភ",
+    "km": "Don't worry",
+    "note": "",
     "e": "កុំបារម្ភ ការងារនេះនឹងបានសម្រេច!",
     "f": "kom bar mph ka ngar nih noeng bans mrech!",
     "g": "Don't worry, this job will get done!",
@@ -28250,11 +25990,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1131",
-    "en": "1131",
-    "km": "jiêu ជឿ",
-    "ph": "tchou",
-    "note": "To believe",
+    "en": "jiêu ជឿ",
+    "km": "To believe",
+    "note": "",
     "e": "ខ្ញុំជឿអ្នកដោយមែន!",
     "f": "khnhom cheua neak daoy maen!",
     "g": "I really believe you!",
@@ -28275,11 +26013,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1132",
-    "en": "1132",
-    "km": "slap ស្លាប់",
-    "ph": "",
-    "note": "To die",
+    "en": "slap ស្លាប់",
+    "km": "To die",
+    "note": "",
     "e": "គាត់បានស្លាប់នៅស្រុកខ្មែរ",
     "f": "koat ban slab nov srok khmaer",
     "g": "He died in Cambodia.",
@@ -28300,11 +26036,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1133",
-    "en": "1133",
-    "km": "kohak កុហក - koh កុហ (informal)",
-    "ph": "",
-    "note": "To lie",
+    "en": "kohak កុហក - koh កុហ (informal)",
+    "km": "To lie",
+    "note": "",
     "e": "កុំបារម្ភ ខ្ញុំមិនដែលកុហកអ្នកទេ!",
     "f": "kom bar mph khnhom min dael kohk neak te!",
     "g": "Don't worry, I'll never lie to you!",
@@ -28325,11 +26059,9 @@ window.KHMER_DATA = [
     "v": "Luckily I know he's a scumbag."
   },
   {
-    "id": "1134",
-    "en": "1134",
-    "km": "tov daer oy sok sabay ទៅដើរឱ្យសុខសប្បាយ",
-    "ph": "",
-    "note": "Have a nice trip",
+    "en": "tov daer oy sok sabay ទៅដើរឱ្យសុខសប្បាយ",
+    "km": "Have a nice trip",
+    "note": "\"tov daer oy sok sabay\" ទៅដើរឱ្យសុខសប្បាយ literally means: \"Go walk/travel and be peaceful and happy.\"",
     "e": "ទៅដើរឱ្យសុខសប្បាយ ណា កុំបារម្ភពីការងារទេ!",
     "f": "tov daeury sokhs bbayna kom bar mph pei ka ngar te!",
     "g": "Go for a walk and have fun, don't worry about work!",
@@ -28350,11 +26082,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1135",
-    "en": "1135",
-    "km": "Mœl thae kluon aeng  មើលថែខ្លួនឯង",
-    "ph": "",
-    "note": "Take care!",
+    "en": "Mœl thae kluon aeng  មើលថែខ្លួនឯង",
+    "km": "Take care!",
+    "note": "",
     "e": "កុំបារម្ភ មើលថែខ្លួនឯងទៅ!",
     "f": "kom bar mph meul thae khluonng tov!",
     "g": "Don't worry, take care of yourself!",
@@ -28375,11 +26105,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1136",
-    "en": "1136",
-    "km": "sa-nav  សើច",
-    "ph": "",
-    "note": "To laugh",
+    "en": "sa-nav  សើច",
+    "km": "To laugh",
+    "note": "",
     "e": "គាត់បានសើចនឹងពេលដែលយើងនិយាយគ្នា",
     "f": "koat ban saeuch noeng pel dael yeungne yay kna",
     "g": "He laughed when we talked.",
@@ -28400,11 +26128,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1137",
-    "en": "1137",
-    "km": "doas ដោះ - doas khao ao ដោះខោអាវ",
-    "ph": "",
-    "note": "To take off (clothes) - To get undressed",
+    "en": "doas ដោះ - doas khao ao ដោះខោអាវ",
+    "km": "To take off (clothes) - To get undressed",
+    "note": "",
     "e": "សូមដោះស្បែកជើងមុនចូលក្នុងផ្ទះ។",
     "f": "soum daoah sbaek chaeung moun choul knong phtah.",
     "g": "Please take off your shoes before entering the house.",
@@ -28425,11 +26151,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1138",
-    "en": "1138",
-    "km": "mean arom  មានអារម្មណ៍",
-    "ph": "",
-    "note": "To feel",
+    "en": "mean arom  មានអារម្មណ៍",
+    "km": "To feel",
+    "note": "",
     "e": "ខ្ញុំមានអារម្មណ៍ថាថ្ងៃនេះល្អណាស់?",
     "f": "khnhom meanarmmn tha thngai-nih lo-or nah?",
     "g": "I feel good today?",
@@ -28450,11 +26174,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1139",
-    "en": "1139",
-    "km": "1. ព្យាយាម (phea-yeam) : To try / To strive / To make an effort\n / To attempt\n\n2. សាកល្បង (sak-lbong) : To test / To try out / To experiment\n\nសាក (sak) = To test / To check\n\nល្បង (lbong) = To test / To trial \n\n3. សាក...មើល (sak ... meul) : To give (something) a try / To try doing \n\nStructure : សាក (sak = to test) + action Verb  + មើល (meul = to look at /to see)",
-    "ph": "",
-    "note": "To try",
+    "en": "1. ព្យាយាម (phea-yeam) : To try / To strive / To make an effort\n / To attempt\n\n2. សាកល្បង (sak-lbong) : To test / To try out / To experiment\n\nសាក (sak) = To test / To check\n\nល្បង (lbong) = To test / To trial \n\n3. សាក...មើល (sak ... meul) : To give (something) a try / To try doing \n\nStructure : សាក (sak = to test) + action Verb  + មើល (meul = to look at /to see)",
+    "km": "To try",
+    "note": "",
     "e": "កុំបារម្ភ ព្យាយាមមើលថែខ្លួនឯង ណា!",
     "f": "kom bar mph pya yam meul thae khluonngna!",
     "g": "Don't worry, try to take care of yourself!",
@@ -28475,11 +26197,9 @@ window.KHMER_DATA = [
     "v": "We need to try this method. We need to try to finish this project on time."
   },
   {
-    "id": "1140",
-    "en": "1140",
-    "km": "sman  ស្មាន",
-    "ph": "",
-    "note": "To guess",
+    "en": "sman  ស្មាន",
+    "km": "To guess",
+    "note": "",
     "e": "ខ្ញុំមិនដែលស្មានថាគាត់នឹងនិយាយមែនទេ?",
     "f": "khnhom min dael sman tha koat noengne yay men te?",
     "g": "I never thought he would say that, did I?",
@@ -28500,11 +26220,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1141",
-    "en": "1141",
-    "km": "lat tha phiep លទ្ធភាព",
-    "ph": "",
-    "note": "Possibility",
+    "en": "lat tha phiep លទ្ធភាព",
+    "km": "Possibility",
+    "note": "",
     "e": "គ្មានលទ្ធភាពទេ",
     "f": "kmanl tth phap te",
     "g": "No way.",
@@ -28525,11 +26243,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1142",
-    "en": "1142",
-    "km": "khcel ខ្ជិល",
-    "ph": "",
-    "note": "Lazy",
+    "en": "khcel ខ្ជិល",
+    "km": "Lazy",
+    "note": "",
     "e": "ថ្ងៃនេះខ្ញុំខ្ជិលធ្វើការណាស់?",
     "f": "thngai-nih khnhom khchel thveu ka nah?",
     "g": "Am I too lazy to work today?",
@@ -28550,11 +26266,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1143",
-    "en": "1143",
-    "km": "chhlœuy  ឈ្លើយ",
-    "ph": "",
-    "note": "Rude",
+    "en": "chhlœuy  ឈ្លើយ",
+    "km": "Rude",
+    "note": "",
     "e": "កុំនិយាយបែបចំហ្លើយណាស់ មិនល្អទេ?",
     "f": "komne yay baeb chom hlaeuy nah min lo-or te?",
     "g": "Don't talk so casually, okay?",
@@ -28575,11 +26289,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1144",
-    "en": "1144",
-    "km": "kuor som  គួរសម",
-    "ph": "",
-    "note": "Polite",
+    "en": "kuor som  គួរសម",
+    "km": "Polite",
+    "note": "",
     "e": "គាត់ចេះនិយាយដោយគួរសមនឹងគ្រូ",
     "f": "koat cheahne yay daoy kuorsm noeng krou",
     "g": "He knows how to speak politely to the teacher.",
@@ -28600,11 +26312,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1145",
-    "en": "1145",
-    "km": "min-kuor-som  មិនគួរសម - chhlœuy  ឈ្លើយ",
-    "ph": "",
-    "note": "Impolite",
+    "en": "min-kuor-som  មិនគួរសម - chhlœuy  ឈ្លើយ",
+    "km": "Impolite",
+    "note": "",
     "e": "កុំឈ្លើយ ព្យាយាមនិយាយឱ្យគួរសម!",
     "f": "kom chhlaeuy pya yamne yayy kuorsm!",
     "g": "Don't be rude, try to speak politely!",
@@ -28625,11 +26335,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1146",
-    "en": "1146",
-    "km": "qu saa",
-    "ph": "",
-    "note": "Diligent",
+    "en": "qu saa",
+    "km": "Diligent",
+    "note": "",
     "e": "គាត់ជាអ្នកឧស្សាហ៍ណាស់។?",
     "f": "koat chea neak ssah nah?",
     "g": "Is he very diligent?",
@@ -28650,11 +26358,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1147",
-    "en": "1147",
-    "km": "niyey craen និយាយច្រើន",
-    "ph": "",
-    "note": "Talkative",
+    "en": "niyey craen និយាយច្រើន",
+    "km": "Talkative",
+    "note": "",
     "e": "គាត់ជាមនុស្សនិយាយច្រើន។",
     "f": "koat cheamnossne yay chreun.",
     "g": "He is a talkative person.",
@@ -28675,11 +26381,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1148",
-    "en": "1148",
-    "km": "praa can ប្រចណ្ឌ",
-    "ph": "",
-    "note": "To be jealous - to be possessive",
+    "en": "praa can ប្រចណ្ឌ",
+    "km": "To be jealous - to be possessive",
+    "note": "To be envious (of someone) or To envy (someone) = chro-naenច្រណែន",
     "e": "គាត់ប្រចណ្ឌប្រពន្ធរបស់គាត់ណាស់។?",
     "f": "koat brchnd brp nthrbs koat nah?",
     "g": "Is he jealous of his wife?",
@@ -28700,11 +26404,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1149",
-    "en": "1149",
-    "km": "loy nah ! ឡូយណាស់ !",
-    "ph": "",
-    "note": "So cool!",
+    "en": "loy nah ! ឡូយណាស់ !",
+    "km": "So cool!",
+    "note": "",
     "e": "អាវនេះឡូយណាស់ !",
     "f": "aav nih loy nah !",
     "g": "This shirt is so cool!",
@@ -28725,11 +26427,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1150",
-    "en": "1150",
-    "km": "khnum min praa kan tee ខ្ញុំមិនប្រកាន់ទេ",
-    "ph": "",
-    "note": "I don't mind",
+    "en": "khnum min praa kan tee ខ្ញុំមិនប្រកាន់ទេ",
+    "km": "I don't mind",
+    "note": "",
     "e": "ខ្ញុំមិនប្រកាន់ទេ",
     "f": "khnhom minbrkan te",
     "g": "I don't mind.",
@@ -28750,11 +26450,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1151",
-    "en": "1151",
-    "km": "khmien qwey baan mook daoy niey tee គ្មានអ្វីបានមកដោយងាយទេ",
-    "ph": "",
-    "note": "Nothing comes easy",
+    "en": "khmien qwey baan mook daoy niey tee គ្មានអ្វីបានមកដោយងាយទេ",
+    "km": "Nothing comes easy",
+    "note": "",
     "e": "គ្មានអ្វីបានមកដោយងាយទេ?",
     "f": "kman vei ban mok daoy ngay te?",
     "g": "Nothing comes easy, right?",
@@ -28775,11 +26473,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1152",
-    "en": "1152",
-    "km": "kom qien qey កុំអៀនអី",
-    "ph": "",
-    "note": "Don't be shy",
+    "en": "kom qien qey កុំអៀនអី",
+    "km": "Don't be shy",
+    "note": "",
     "e": "កុំអៀនអី",
     "f": "kom ien e",
     "g": "Don't be shy.",
@@ -28800,11 +26496,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1153",
-    "en": "1153",
-    "km": "cii wit kii cia kaa taa suu ជីវិតគឺជារឿងការតស៊ូ",
-    "ph": "",
-    "note": "Life is a struggle",
+    "en": "cii wit kii cia kaa taa suu ជីវិតគឺជារឿងការតស៊ូ",
+    "km": "Life is a struggle",
+    "note": "",
     "e": "ជីវិតគឺជារឿងការតស៊ូ",
     "f": "chei vet keu chea reuang kat sou",
     "g": "Life is a struggle.",
@@ -28825,11 +26519,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1154",
-    "en": "1154",
-    "km": "kuu kum nuu គំនូរ",
-    "ph": "",
-    "note": "Painting",
+    "en": "kuu kum nuu គំនូរ",
+    "km": "Painting",
+    "note": "",
     "e": "ខ្ញុំចូលចិត្តមើលគំនូរ។",
     "f": "khnhom chol-chett meul kom nour.",
     "g": "I like looking at paintings.",
@@ -28850,11 +26542,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1155",
-    "en": "1155",
-    "km": "khnum qat khwal tee ខ្ញុំអត់ខ្វល់ទេ",
-    "ph": "",
-    "note": "I don't care",
+    "en": "khnum qat khwal tee ខ្ញុំអត់ខ្វល់ទេ",
+    "km": "I don't care",
+    "note": "",
     "e": "ខ្ញុំអត់ខ្វល់ទេ",
     "f": "khnhomt khvl te",
     "g": "I don't care.",
@@ -28875,11 +26565,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1156",
-    "en": "1156",
-    "km": "peel wee lie dae lien nah ពេលវេលាដើរលឿនណាស់",
-    "ph": "",
-    "note": "Time flies",
+    "en": "peel wee lie dae lien nah ពេលវេលាដើរលឿនណាស់",
+    "km": "Time flies",
+    "note": "",
     "e": "ពេលវេលាដើរលឿនណាស់?",
     "f": "pelvela daeur leuan nah?",
     "g": "Time flies so fast?",
@@ -28900,11 +26588,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1157",
-    "en": "1157",
-    "km": "kom khceah chciey peel wee lie robuh neak កុំខាតពេលពេលវេលារបស់អ្នក",
-    "ph": "",
-    "note": "Don't waste your time",
+    "en": "kom khceah chciey peel wee lie robuh neak កុំខាតពេលពេលវេលារបស់អ្នក",
+    "km": "Don't waste your time",
+    "note": "",
     "e": "កុំខាតពេលពេលវេលារបស់អ្នក",
     "f": "kom khat pel pelve larbs neak",
     "g": "Don't waste your time.",
@@ -28925,11 +26611,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1158",
-    "en": "1158",
-    "km": "kdaw haey saem ក្តៅហុយសែង",
-    "ph": "",
-    "note": "Hot and humid (weather)",
+    "en": "kdaw haey saem ក្តៅហុយសែង",
+    "km": "Hot and humid (weather)",
+    "note": "",
     "e": "ថ្ងៃនេះអាកាសធាតុក្តៅហុយសែង។",
     "f": "thngai-niha kas thato ktau hoy saeng.",
     "g": "The weather is hot and humid today.",
@@ -28950,11 +26634,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1159",
-    "en": "1159",
-    "km": "rↄↄ douw រដូវ / khae ខែ",
-    "ph": "",
-    "note": "Season",
+    "en": "rↄↄ douw រដូវ / khae ខែ",
+    "km": "Season",
+    "note": "",
     "e": "កម្ពុជាមានរដូវពីរ។",
     "f": "k mpo chea meanr douv pi.",
     "g": "Cambodia has two seasons.",
@@ -28975,11 +26657,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1160",
-    "en": "1160",
-    "km": "rↄↄ douw wↄↄ saa រដូវវស្សា / rↄↄ douw pliɘȠ រដូវភ្លៀង",
-    "ph": "",
-    "note": "Rainy season",
+    "en": "rↄↄ douw wↄↄ saa រដូវវស្សា / rↄↄ douw pliɘȠ រដូវភ្លៀង",
+    "km": "Rainy season",
+    "note": "",
     "e": "រដូវវស្សាមានភ្លៀងច្រើន។",
     "f": "r douvv ssa mean phlieng chreun.",
     "g": "There is a lot of rain in the rainy season.",
@@ -29000,11 +26680,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1161",
-    "en": "1161",
-    "km": "rↄↄ douw praȠ រដូវប្រាំង / rↄↄ douw kdaw រដូវក្តៅ",
-    "ph": "",
-    "note": "Dry season",
+    "en": "rↄↄ douw praȠ រដូវប្រាំង / rↄↄ douw kdaw រដូវក្តៅ",
+    "km": "Dry season",
+    "note": "",
     "e": "រដូវប្រាំង",
     "f": "r douv pramng",
     "g": "Dry season",
@@ -29025,11 +26703,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1162",
-    "en": "1162",
-    "km": "praa cam thgnay ប្រចាំថ្ងៃ",
-    "ph": "",
-    "note": "Daily",
+    "en": "praa cam thgnay ប្រចាំថ្ងៃ",
+    "km": "Daily",
+    "note": "",
     "e": "ប្រចាំថ្ងៃ",
     "f": "br chaom thngai",
     "g": "Daily",
@@ -29050,11 +26726,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1163",
-    "en": "1163",
-    "km": "praa cam khae ប្រចាំខែ",
-    "ph": "",
-    "note": "Monthly",
+    "en": "praa cam khae ប្រចាំខែ",
+    "km": "Monthly",
+    "note": "",
     "e": "ប្រចាំខែ",
     "f": "br chaom khae",
     "g": "Monthly",
@@ -29075,11 +26749,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1164",
-    "en": "1164",
-    "km": "praa cam sap pa daa ប្រចាំសប្តាហ៍",
-    "ph": "",
-    "note": "Weekly",
+    "en": "praa cam sap pa daa ប្រចាំសប្តាហ៍",
+    "km": "Weekly",
+    "note": "",
     "e": "ប្រចាំសប្តាហ៍",
     "f": "br chaoms btah",
     "g": "Weekly",
@@ -29100,11 +26772,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1165",
-    "en": "1165",
-    "km": "praa cam chnam ប្រចាំឆ្នាំ",
-    "ph": "",
-    "note": "Yearly",
+    "en": "praa cam chnam ប្រចាំឆ្នាំ",
+    "km": "Yearly",
+    "note": "",
     "e": "ប្រចាំឆ្នាំ",
     "f": "br chaom chhnaom",
     "g": "Annual",
@@ -29125,11 +26795,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1166",
-    "en": "1166",
-    "km": "tum loep praa cam thgnay ធ្លាប់ប្រចាំថ្ងៃ",
-    "ph": "",
-    "note": "Daily routine",
+    "en": "tum loep praa cam thgnay ធ្លាប់ប្រចាំថ្ងៃ",
+    "km": "Daily routine",
+    "note": "",
     "e": "ទម្លាប់ប្រចាំថ្ងៃរបស់ខ្ញុំគឺការក្រោកឡើងម៉ោង៦ព្រឹក។?",
     "f": "t mlabbr chaom thngairbs khnhom keu ka kraok laeung maong proek?",
     "g": "My daily routine is to wake up at 6 am.?",
@@ -29150,11 +26818,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1167",
-    "en": "1167",
-    "km": "cam naȠ cam noul cet ចំណង់ចំណូលចិត្ត",
-    "ph": "",
-    "note": "Hobby",
+    "en": "cam naȠ cam noul cet ចំណង់ចំណូលចិត្ត",
+    "km": "Hobby",
+    "note": "",
     "e": "តើចំណង់ចំណូលចិត្តរបស់អ្នកគឺជាអ្វី?",
     "f": "tae chomnng chom noul che ttrbs neak keu chea vei?",
     "g": "What is your hobby?",
@@ -29175,11 +26841,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1168",
-    "en": "1168",
-    "km": "kom ko hak កុំកុហក",
-    "ph": "",
-    "note": "Don't lie",
+    "en": "kom ko hak កុំកុហក",
+    "km": "Don't lie",
+    "note": "",
     "e": "កុំកុហក",
     "f": "kom kohk",
     "g": "Don't lie.",
@@ -29200,11 +26864,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1169",
-    "en": "1169",
-    "km": "kdɘy sraa may khlaay cie kaa pit ក្តីស្រមៃក្លាយជាការពិត",
-    "ph": "",
-    "note": "Dreams come true",
+    "en": "kdɘy sraa may khlaay cie kaa pit ក្តីស្រមៃក្លាយជាការពិត",
+    "km": "Dreams come true",
+    "note": "",
     "e": "ក្តីស្រមៃក្លាយជាការពិត",
     "f": "kteisr mai klay chea ka pet",
     "g": "Dreams come true.",
@@ -29225,11 +26887,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1170",
-    "en": "1170",
-    "km": "kom bah baȠ kdɘy sraa may robuh neak កុំបោះបង់ក្តីស្រមៃរបស់អ្នក",
-    "ph": "",
-    "note": "Don't give up your dreams",
+    "en": "kom bah baȠ kdɘy sraa may robuh neak កុំបោះបង់ក្តីស្រមៃរបស់អ្នក",
+    "km": "Don't give up your dreams",
+    "note": "",
     "e": "កុំបោះបង់ក្តីស្រមៃរបស់អ្នក",
     "f": "kom baoahbng kteisr mairbs neak",
     "g": "Don't give up on your dreams.",
@@ -29250,11 +26910,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1171",
-    "en": "1171",
-    "km": "mean nat មានណាត់",
-    "ph": "",
-    "note": "To have an appointment",
+    "en": "mean nat មានណាត់",
+    "km": "To have an appointment",
+    "note": "",
     "e": "ខ្ញុំមានណាត់នៅម៉ោងដប់ព្រឹក។?",
     "f": "khnhom meannat nov maong dop proek?",
     "g": "I have an appointment at ten in the morning.?",
@@ -29275,11 +26933,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1172",
-    "en": "1172",
-    "km": "qao kah ឱកាស",
-    "ph": "",
-    "note": "Opportunity - chance",
+    "en": "qao kah ឱកាស",
+    "km": "Opportunity - chance",
+    "note": "",
     "e": "នេះជាឱកាសល្អសម្រាប់យើង។?",
     "f": "nih chea kas lo-ors mrab yeung?",
     "g": "This is a good opportunity for us.?",
@@ -29300,11 +26956,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1173",
-    "en": "1173",
-    "km": "day kuu ដៃគូ",
-    "ph": "",
-    "note": "Partner (in business)",
+    "en": "day kuu ដៃគូ",
+    "km": "Partner (in business)",
+    "note": "",
     "e": "គាត់ជាដៃគូអាជីវកម្មរបស់ខ្ញុំ។",
     "f": "koat chea dai koua cheivk mmrbs khnhom.",
     "g": "He is my business partner.",
@@ -29325,11 +26979,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1174",
-    "en": "1174",
-    "km": "krom kaania ក្រុមការងារ",
-    "ph": "",
-    "note": "Team",
+    "en": "krom kaania ក្រុមការងារ",
+    "km": "Team",
+    "note": "",
     "e": "ក្រុមការងារយើងធ្វើការជាមួយគ្នា។",
     "f": "krom ka ngar yeung thveu ka chea muoy kna.",
     "g": "Our team works together.",
@@ -29350,11 +27002,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1175",
-    "en": "1175",
-    "km": "niɘ yuɘk praa te bat នាយកប្រតិបត្តិ",
-    "ph": "",
-    "note": "CEO",
+    "en": "niɘ yuɘk praa te bat នាយកប្រតិបត្តិ",
+    "km": "CEO",
+    "note": "",
     "e": "គាត់ជានាយកប្រតិបត្តិក្រុមហ៊ុន។",
     "f": "koat chea naykbr teb tte krom hon.",
     "g": "He is the CEO of the company.",
@@ -29375,11 +27025,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1176",
-    "en": "1176",
-    "km": "mcah krom hun ម្ចាស់ក្រុមហ៊ុន",
-    "ph": "",
-    "note": "Company owner",
+    "en": "mcah krom hun ម្ចាស់ក្រុមហ៊ុន",
+    "km": "Company owner",
+    "note": "",
     "e": "គាត់ជាម្ចាស់ក្រុមហ៊ុនតូចមួយ។",
     "f": "koat chea mchas krom hon touch muoy.",
     "g": "He owns a small company.",
@@ -29400,11 +27048,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1177",
-    "en": "1177",
-    "km": "tweu baan lqaa nah ធ្វើបានល្អណាស់",
-    "ph": "",
-    "note": "We'll done - good job",
+    "en": "tweu baan lqaa nah ធ្វើបានល្អណាស់",
+    "km": "We'll done - good job",
+    "note": "",
     "e": "ទោះបីពិបាក តែអ្នកធ្វើបានល្អណាស់។?",
     "f": "taoah beipe bak tae neak thveu ban lo-or nah?",
     "g": "Even though it's difficult, you're doing very well.",
@@ -29425,11 +27071,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1178",
-    "en": "1178",
-    "km": "meul tuu rɘ tuɘh មើលទូរទស្សន៍",
-    "ph": "",
-    "note": "Watch TV",
+    "en": "meul tuu rɘ tuɘh មើលទូរទស្សន៍",
+    "km": "Watch TV",
+    "note": "",
     "e": "ពេលល្ងាចខ្ញុំមើលទូរទស្សន៍។?",
     "f": "pel lngach khnhom meul tourtssn?",
     "g": "In the evening I watch TV.?",
@@ -29450,11 +27094,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1179",
-    "en": "1179",
-    "km": "karnhloanh nis  ក្នុងករណីនេះ",
-    "ph": "",
-    "note": "In this case",
+    "en": "karnhloanh nis  ក្នុងករណីនេះ",
+    "km": "In this case",
+    "note": "",
     "e": "ក្នុងករណីនេះ យើងត្រូវតែប្រយ័ត្ន!",
     "f": "knongkr nei nih yeung trov taebrytn!",
     "g": "In this case, we must be careful!",
@@ -29475,11 +27117,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1180",
-    "en": "1180",
-    "km": "chro-naen ច្រណែន",
-    "ph": "",
-    "note": "To be envious (of someone) or To envy (someone)",
+    "en": "chro-naen ច្រណែន",
+    "km": "To be envious (of someone) or To envy (someone)",
+    "note": "to be jealous, to be possessive = praa canប្រចណ្ឌ",
     "e": "គាត់ច្រណែនអ្នកផ្សេងដែលមានការងារល្អ។?",
     "f": "koat chr naen neak phseng dael mean ka ngar lo-or?",
     "g": "Is he jealous of others who have good jobs?",
@@ -29500,11 +27140,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1181",
-    "en": "1181",
-    "km": "To nak to nung ទំនាក់ទំនង",
-    "ph": "",
-    "note": "Relationship",
+    "en": "To nak to nung ទំនាក់ទំនង",
+    "km": "Relationship",
+    "note": "",
     "e": "ទំនាក់ទំនងរវាងខ្ញុំនិងគ្រួសារល្អខ្លាំង",
     "f": "tomnak tomn ngr veang khnhom ning kruo sar lo-or khlang",
     "g": "The relationship between me and my family is very good.",
@@ -29525,11 +27163,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1182",
-    "en": "1182",
-    "km": "Ro-veang  រវាង",
-    "ph": "",
-    "note": "Between",
+    "en": "Ro-veang  រវាង",
+    "km": "Between",
+    "note": "",
     "e": "ទំនាក់ទំនងរវាងខ្ញុំនិងគាត់ល្អណាស់។?",
     "f": "tomnak tomn ngr veang khnhom ning koat lo-or nah?",
     "g": "The relationship between me and him is very good.?",
@@ -29550,11 +27186,9 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
-    "id": "1183",
-    "en": "1183",
-    "km": "Tuoh-bei-chea ... kor-doy - ទោះបីជា ... ក៏ដោយ",
-    "ph": "",
-    "note": "Even though",
+    "en": "Tuoh-bei-chea ... kor-doy - ទោះបីជា ... ក៏ដោយ",
+    "km": "Even though",
+    "note": "Nevertheless = tou yea nang ka doyទោះយ៉ាងណាក៏ដោយ",
     "e": "ទោះបីពិបាក ក៏ខ្ញុំនៅតែធ្វើដែរ។?",
     "f": "taoah beipe bak ko khnhom nov tae thveu dae?",
     "g": "Even though it's hard, I still do it.",

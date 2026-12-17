@@ -353,10 +353,9 @@
       box-shadow: var(--panel-3d);
     }
 
-    /* Titre plat non-bouton avec police agrandie */
     .section-title-badge {
       display: inline-block;
-      font-size: 0.88rem;
+      font-size: 0.9rem;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.06em;
@@ -399,7 +398,7 @@
     }
 
     .english-word {
-      font-size: 0.96rem;
+      font-size: 0.98rem;
       font-weight: 700;
       color: #ffffff;
       margin: 0;
@@ -443,19 +442,11 @@
     }
 
     .khmer-answer {
-      font-size: 0.94rem;
+      font-size: 0.96rem;
       font-weight: 700;
       color: var(--accent-bright);
       margin: 0;
       line-height: 1.25;
-      overflow-wrap: anywhere;
-    }
-
-    .khmer-phonetic-sub {
-      font-size: 0.78rem;
-      color: var(--text-secondary);
-      margin: 2px 0 0;
-      line-height: 1.2;
       overflow-wrap: anywhere;
     }
 
@@ -770,7 +761,6 @@
               <div class="khmer-scroll-box">
                 <div class="section-title-badge">Khmer word/expression</div>
                 <p id="khmer-word" class="khmer-answer"></p>
-                <p id="khmer-phonetic" class="khmer-phonetic-sub"></p>
               </div>
               <button id="btn-note" type="button" class="note-mini-btn" title="Show note">Note</button>
             </div>
@@ -883,7 +873,6 @@
       const imageWrapper = document.getElementById("image-wrapper");
       const wordImageEl = document.getElementById("word-image");
       const khmerWordEl = document.getElementById("khmer-word");
-      const khmerPhoneticEl = document.getElementById("khmer-phonetic");
       const btnNote = document.getElementById("btn-note");
       const emptyNoteBanner = document.getElementById("empty-note-banner");
 
@@ -904,75 +893,38 @@
         return val == null ? "" : String(val).trim();
       }
 
-      function isPureNumber(str) {
-        return /^\d+$/.test(String(str || "").trim());
-      }
-
+      /* Colonne B = mot anglais (item.en) */
       function getEnglishValue(item) {
-        if (!item || typeof item !== "object") return "";
-
-        const directEn = String(item.en ?? item.english ?? item.word ?? "").trim();
-        if (directEn && !isPureNumber(directEn)) {
-          return directEn;
-        }
-
-        const kmText = String(item.km ?? item.khmer ?? "").trim();
-        if (kmText) {
-          const colonMatch = kmText.match(/:\s*([A-Za-z][^\n]*)$/);
-          if (colonMatch && colonMatch[1]) {
-            return colonMatch[1].trim();
-          }
-          const latinMatch = kmText.match(/[A-Za-z][A-Za-z0-9\s\-\/,;:'"()?!.]*/g);
-          if (latinMatch && latinMatch.length > 0) {
-            return latinMatch.join(" / ").trim();
-          }
-        }
-
-        const firstEn = readColField(item, "g");
-        if (firstEn) return firstEn;
-
-        return directEn;
+        return item && typeof item === "object" ? String(item.en || "").trim() : "";
       }
 
+      /* Colonne D = mot khmer (item.km) */
       function getKhmerValue(item) {
-        if (!item || typeof item !== "object") return "";
-        return String(item.km ?? item.khmer ?? "").trim();
+        return item && typeof item === "object" ? String(item.km || "").trim() : "";
       }
 
-      function getPhoneticValue(item) {
-        if (!item || typeof item !== "object") return "";
-        return String(item.ph ?? item.phonetic ?? "").trim();
-      }
-
-      function getEntryNumber(item, fallbackIndex) {
-        if (item && typeof item === "object") {
-          const idVal = String(item.id ?? item.num ?? item.numero ?? "").trim();
-          if (idVal && isPureNumber(idVal)) return idVal;
-          const enVal = String(item.en ?? "").trim();
-          if (enVal && isPureNumber(enVal)) return enVal;
-        }
-        return typeof fallbackIndex === "number" && fallbackIndex >= 0 ? String(fallbackIndex + 1) : "";
+      /* Note uniquement depuis item.note */
+      function getNoteValue(item) {
+        return item && typeof item === "object" ? String(item.note || "").trim() : "";
       }
 
       function getImageCandidates(item, fallbackIndex) {
-        if (!item || typeof item !== "object") return [];
         const candidates = [];
-        const rawImg = String(item.img ?? item.image ?? item.illustration ?? "").trim();
+        const rawImg = item && typeof item === "object"
+          ? String(item.img ?? item.image ?? item.illustration ?? "").trim()
+          : "";
 
-        if (rawImg) {
-          if (/^(https?:\/\/|data:image\/)/i.test(rawImg)) {
-            candidates.push(rawImg);
-          } else {
-            const cleanName = rawImg.replace(/^\.?\//, "");
-            candidates.push(cleanName);
-            candidates.push(`${IMAGES_BASE_URL}${encodeURIComponent(cleanName)}`);
-          }
-        }
+        const baseName = rawImg
+          ? rawImg.replace(/^\.?\//, "")
+          : `${fallbackIndex + 1}.png`;
 
-        const num = getEntryNumber(item, fallbackIndex);
-        if (num) {
-          candidates.push(`${num}.png`);
-          candidates.push(`${IMAGES_BASE_URL}${num}.png`);
+        if (/^(https?:\/\/|data:image\/)/i.test(baseName)) {
+          candidates.push(baseName);
+        } else {
+          candidates.push(baseName);
+          candidates.push(`images/${baseName}`);
+          candidates.push(`KhmerImages/${baseName}`);
+          candidates.push(`${IMAGES_BASE_URL}${encodeURIComponent(baseName)}`);
         }
 
         return [...new Set(candidates)];
@@ -1240,10 +1192,7 @@
         setNextButtonState(false);
 
         applyImageWithFallback(item, wordIdx);
-
         khmerWordEl.textContent = getKhmerValue(item);
-        const ph = getPhoneticValue(item);
-        khmerPhoneticEl.textContent = ph ? `(${ph})` : "";
 
         renderExamplesList(item);
         playSentences(getAudioKmListForItem(item));
@@ -1472,7 +1421,7 @@
           const item = words[order[currentIndex]];
           if (!item) return;
 
-          const cleanNote = String(item.note || "").trim();
+          const cleanNote = getNoteValue(item);
           if (cleanNote) {
             hideEmptyNoteBanner();
             openNoteModal(cleanNote);
