@@ -13,25 +13,16 @@
     :root {
       --bg: #000000;
       --surface: #0e0e14;
-      --surface-elevated: #181822;
       --border: #2e2e3d;
-      --border-subtle: #1f1f2b;
       --text: #f4f4f5;
       --text-secondary: #e4e4e7;
       --muted: #9ca3af;
-      --logo-blue: #38bdf8;
       --logo-blue-bright: #7dd3fc;
-      --logo-blue-mid: #0284c7;
-      --logo-blue-deep: #0c4a6e;
-      --accent: #d4af37;
       --accent-bright: #f7dc79;
       --accent-deep: #6e520c;
-      --accent-soft: rgba(212, 175, 55, 0.16);
       --accent-border: rgba(247, 220, 121, 0.78);
       --neutral-border: rgba(161, 161, 170, 0.36);
-      --neutral-soft: rgba(255, 255, 255, 0.06);
       --danger: #ef4444;
-      --danger-soft: rgba(239, 68, 68, 0.18);
       --danger-border: rgba(239, 68, 68, 0.58);
 
       --btn-3d-dark:
@@ -745,7 +736,7 @@
       <div class="top-bar-right">
         <img
           id="corner-logo"
-          src="https://raw.githubusercontent.com/Rija-ai/KhmerEcho/main/KhmerEcho%20Logo1%20d%C3%A9tour%C3%A9.png"
+          src="KhmerEcho Logo1 détouré.png"
           alt="KhmerEcho Logo"
           class="corner-logo"
         />
@@ -836,20 +827,16 @@
   <script src="data_khmer.js"></script>
   <script>
     (function () {
-      const REMOTE_DATA_URL = "https://raw.githubusercontent.com/Rija-ai/KhmerEcho/main/data_khmer.js";
-      const REMOTE_HTML_URL = "https://rija-ai.github.io/KhmerEcho/KhmerEcho.html";
-      const LOCAL_LOGO_FALLBACK = "KhmerEcho Logo1 détouré.png";
-      const CACHE_KEY = "khmerecho_cached_data_v14";
       const MAX_EXAMPLES = 6;
       const INTER_SENTENCE_PAUSE_MS = 500;
 
       /* Colonnes E à V uniquement :
-         Phrase 1 : E (km), F (ph), G (en)
-         Phrase 2 : H (km), I (ph), J (en)
-         Phrase 3 : K (km), L (ph), M (en)
-         Phrase 4 : N (km), O (ph), P (en)
-         Phrase 5 : Q (km), R (ph), S (en)
-         Phrase 6 : T (km), U (ph), V (en) */
+         Phrase 1 : e (km), f (ph), g (en)
+         Phrase 2 : h (km), i (ph), j (en)
+         Phrase 3 : k (km), l (ph), m (en)
+         Phrase 4 : n (km), o (ph), p (en)
+         Phrase 5 : q (km), r (ph), s (en)
+         Phrase 6 : t (km), u (ph), v (en) */
       const COLUMNS_E_TO_V_SPEC = [
         ["e", "f", "g"],
         ["h", "i", "j"],
@@ -859,7 +846,7 @@
         ["t", "u", "v"]
       ];
 
-      /* Colonnes d'audio uniquement : E, H, K, N, Q, T */
+      /* Colonnes d'audio uniquement : e, h, k, n, q, t */
       const AUDIO_KM_COLUMNS = ["e", "h", "k", "n", "q", "t"];
 
       let deferredPrompt = null;
@@ -870,16 +857,8 @@
         });
       } catch (_) {}
 
-      const logoEl = document.getElementById("corner-logo");
-      if (logoEl) {
-        logoEl.onerror = () => {
-          logoEl.onerror = null;
-          logoEl.src = LOCAL_LOGO_FALLBACK;
-        };
-      }
-
       const appRoot = document.getElementById("app-root");
-      let words = [];
+      let words = Array.isArray(window.KHMER_DATA) ? window.KHMER_DATA : [];
       let order = [];
       let currentIndex = 0;
       let showAllSix = false;
@@ -890,7 +869,6 @@
       let currentAudioEl = null;
       let emptyNoteTimerId = null;
       let modalOpen = false;
-      let pendingStartQuiz = false;
 
       const syncStatusEl = document.getElementById("sync-status");
       const installHelpEl = document.getElementById("install-help");
@@ -920,6 +898,45 @@
       const btnToggleMore = document.getElementById("btn-toggle-more");
       const examplesList = document.getElementById("examples-list");
       const btnNext = document.getElementById("btn-next");
+
+      function readColField(obj, key) {
+        if (!obj || typeof obj !== "object") return "";
+        const val = obj[key] ?? obj[key.toUpperCase()];
+        return val == null ? "" : String(val).trim();
+      }
+
+      /* Retourne uniquement les phrases issues des colonnes E à V */
+      function getAllSentencesForItem(item) {
+        if (!item || typeof item !== "object") return [];
+        const result = [];
+
+        for (let i = 0; i < COLUMNS_E_TO_V_SPEC.length; i++) {
+          const [colKm, colPh, colEn] = COLUMNS_E_TO_V_SPEC[i];
+          const km = readColField(item, colKm);
+          const ph = readColField(item, colPh);
+          const en = readColField(item, colEn);
+
+          if (km || ph || en) {
+            result.push({ km, ph, en });
+          }
+        }
+
+        return result.slice(0, MAX_EXAMPLES);
+      }
+
+      /* Retourne uniquement les caractères khmer des colonnes E, H, K, N, Q, T pour l'audio */
+      function getAudioKmListForItem(item) {
+        if (!item || typeof item !== "object") return [];
+        const cols = showAllSix ? AUDIO_KM_COLUMNS : AUDIO_KM_COLUMNS.slice(0, 3);
+        const list = [];
+        for (const col of cols) {
+          const km = readColField(item, col);
+          if (km) {
+            list.push(km);
+          }
+        }
+        return list.slice(0, MAX_EXAMPLES);
+      }
 
       function setAllAppButtonsBlocked(blocked) {
         if (!appRoot) return;
@@ -989,106 +1006,6 @@
         });
       }
 
-      function parseDataScriptText(jsText) {
-        try {
-          const match = jsText.match(/window\.KHMER_DATA\s*=\s*(\[[\s\S]*\])\s*;?\s*$/);
-          if (!match) return null;
-          const parsed = JSON.parse(match[1]);
-          return Array.isArray(parsed) ? parsed : null;
-        } catch (_) {
-          return null;
-        }
-      }
-
-      function saveToCache(list) {
-        if (!Array.isArray(list) || !list.length) return;
-        try {
-          localStorage.setItem(CACHE_KEY, JSON.stringify(list));
-        } catch (_) {}
-      }
-
-      function loadFromCache() {
-        try {
-          const raw = localStorage.getItem(CACHE_KEY);
-          if (!raw) return null;
-          const parsed = JSON.parse(raw);
-          return Array.isArray(parsed) && parsed.length ? parsed : null;
-        } catch (_) {
-          return null;
-        }
-      }
-
-      function loadRemoteDataViaScriptTag() {
-        return new Promise((resolve) => {
-          try {
-            const script = document.createElement("script");
-            script.src = `${REMOTE_DATA_URL}?v=${Date.now()}`;
-            script.async = true;
-            let done = false;
-            const finish = (ok) => {
-              if (!done) {
-                done = true;
-                try { script.remove(); } catch (_) {}
-                resolve(ok);
-              }
-            };
-            script.onload = () => {
-              if (Array.isArray(window.KHMER_DATA) && window.KHMER_DATA.length > 0) {
-                words = window.KHMER_DATA;
-                saveToCache(words);
-                finish(true);
-              } else {
-                finish(false);
-              }
-            };
-            script.onerror = () => finish(false);
-            (document.head || document.body || document.documentElement).appendChild(script);
-            setTimeout(() => finish(false), 7000);
-          } catch (_) {
-            resolve(false);
-          }
-        });
-      }
-
-      function readColField(obj, key) {
-        if (!obj || typeof obj !== "object") return "";
-        const val = obj[key] ?? obj[key.toUpperCase()];
-        return val == null ? "" : String(val).trim();
-      }
-
-      /* Retourne uniquement les phrases issues des colonnes E à V */
-      function getAllSentencesForItem(item) {
-        if (!item || typeof item !== "object") return [];
-        const result = [];
-
-        for (let i = 0; i < COLUMNS_E_TO_V_SPEC.length; i++) {
-          const [colKm, colPh, colEn] = COLUMNS_E_TO_V_SPEC[i];
-          const km = readColField(item, colKm);
-          const ph = readColField(item, colPh);
-          const en = readColField(item, colEn);
-
-          if (km || ph || en) {
-            result.push({ km, ph, en });
-          }
-        }
-
-        return result.slice(0, MAX_EXAMPLES);
-      }
-
-      /* Retourne uniquement les caractères khmer des colonnes E, H, K, N, Q, T pour l'audio */
-      function getAudioKmListForItem(item) {
-        if (!item || typeof item !== "object") return [];
-        const cols = showAllSix ? AUDIO_KM_COLUMNS : AUDIO_KM_COLUMNS.slice(0, 3);
-        const list = [];
-        for (const col of cols) {
-          const km = readColField(item, col);
-          if (km) {
-            list.push(km);
-          }
-        }
-        return list.slice(0, MAX_EXAMPLES);
-      }
-
       function createExampleCard(data) {
         const div = document.createElement("div");
         div.className = "example-item";
@@ -1138,40 +1055,20 @@
         return arr;
       }
 
-      function launchQuizNow() {
+      function startQuiz() {
+        if (modalOpen) return;
+        if (!words.length && Array.isArray(window.KHMER_DATA)) {
+          words = window.KHMER_DATA;
+        }
+        if (!words.length) {
+          if (syncStatusEl) syncStatusEl.textContent = "data_khmer.js introuvable ou vide.";
+          return;
+        }
         order = shuffleIndices(words.length);
         currentIndex = 0;
         if (syncStatusEl) syncStatusEl.textContent = "";
         showScreen(screenQuiz);
         renderQuestion();
-      }
-
-      async function startQuiz() {
-        if (modalOpen) return;
-        if (!words.length) {
-          if (Array.isArray(window.KHMER_DATA) && window.KHMER_DATA.length > 0) {
-            words = window.KHMER_DATA;
-            saveToCache(words);
-          } else {
-            const cached = loadFromCache();
-            if (cached) words = cached;
-          }
-        }
-        if (words.length > 0) {
-          launchQuizNow();
-          return;
-        }
-
-        pendingStartQuiz = true;
-        if (syncStatusEl) syncStatusEl.textContent = "Loading vocabulary...";
-        await refreshFromRemote();
-        pendingStartQuiz = false;
-
-        if (words.length > 0) {
-          launchQuizNow();
-        } else {
-          if (syncStatusEl) syncStatusEl.textContent = "Database unavailable. Check internet connection.";
-        }
       }
 
       function renderQuestion() {
@@ -1415,18 +1312,7 @@
       async function downloadLocalHtmlFile() {
         if (modalOpen) return;
         try {
-          let htmlContent = null;
-          if (typeof fetch === "function" && /^https?:/i.test(location.protocol)) {
-            const resp = await fetch(`${location.href.split("#")[0]}?dl=${Date.now()}`, { cache: "no-store" });
-            if (resp && resp.ok) htmlContent = await resp.text();
-          }
-          if (!htmlContent && typeof fetch === "function" && /^https?:/i.test(location.protocol)) {
-            const resp = await fetch(`${REMOTE_HTML_URL}?dl=${Date.now()}`, { cache: "no-store" });
-            if (resp && resp.ok) htmlContent = await resp.text();
-          }
-          if (!htmlContent) {
-            htmlContent = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
-          }
+          const htmlContent = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
           const blob = new Blob([htmlContent], { type: "text/html;charset=utf-8" });
           const url = URL.createObjectURL(blob);
           const a = document.createElement("a");
@@ -1438,14 +1324,9 @@
           setTimeout(() => URL.revokeObjectURL(url), 2000);
           if (installHelpEl) {
             installHelpEl.classList.remove("hidden");
-            installHelpEl.innerHTML = "<p><strong>KhmerEcho.html</strong> download started. Check your Downloads folder.</p>";
+            installHelpEl.innerHTML = "<p><strong>KhmerEcho.html</strong> download started.</p>";
           }
-        } catch (_) {
-          if (installHelpEl) {
-            installHelpEl.classList.remove("hidden");
-            installHelpEl.innerHTML = "<p>Open the browser menu and select <strong>Download</strong> or <strong>Share</strong> to save KhmerEcho.html.</p>";
-          }
-        }
+        } catch (_) {}
       }
 
       async function handleAddToHomeScreen() {
@@ -1460,9 +1341,7 @@
         }
         if (installHelpEl) {
           installHelpEl.classList.remove("hidden");
-          installHelpEl.innerHTML =
-            "<p><strong>Android (Chrome):</strong> open <code>https://rija-ai.github.io/KhmerEcho/KhmerEcho.html</code>, tap <strong>⋮</strong> → <strong>Add to Home screen</strong>.</p>" +
-            "<p><strong>iPhone (Safari):</strong> open the GitHub Pages URL, tap <strong>Share</strong> → <strong>Add to Home Screen</strong>.</p>";
+          installHelpEl.innerHTML = "<p>Use your browser menu to add this page to your home screen.</p>";
         }
       }
 
@@ -1552,55 +1431,9 @@
         });
       }
 
-      async function refreshFromRemote() {
-        if (typeof fetch === "function") {
-          try {
-            const res = await fetch(`${REMOTE_DATA_URL}?t=${Date.now()}`, { cache: "no-store" });
-            if (res && res.ok) {
-              const text = await res.text();
-              const remoteList = parseDataScriptText(text);
-              if (remoteList && remoteList.length > 0) {
-                words = remoteList;
-                saveToCache(words);
-                if (syncStatusEl) syncStatusEl.textContent = "";
-                return true;
-              }
-            }
-          } catch (_) {}
-        }
-
-        const loadedViaTag = await loadRemoteDataViaScriptTag();
-        if (loadedViaTag && words.length > 0) {
-          if (syncStatusEl) syncStatusEl.textContent = "";
-          return true;
-        }
-        return false;
+      if (!words.length && syncStatusEl) {
+        syncStatusEl.textContent = "data_khmer.js introuvable ou vide.";
       }
-
-      async function initDatabase() {
-        if (Array.isArray(window.KHMER_DATA) && window.KHMER_DATA.length > 0) {
-          words = window.KHMER_DATA;
-          saveToCache(words);
-        } else {
-          const cached = loadFromCache();
-          if (cached) {
-            words = cached;
-          }
-        }
-
-        if (!words.length && syncStatusEl) {
-          syncStatusEl.textContent = "Loading vocabulary...";
-        }
-
-        const ok = await refreshFromRemote();
-        if (!ok && !words.length && syncStatusEl) {
-          syncStatusEl.textContent = "Database unavailable offline.";
-        } else if (ok && pendingStartQuiz && words.length > 0) {
-          launchQuizNow();
-        }
-      }
-
-      initDatabase();
 
       if ("speechSynthesis" in window) {
         try {
