@@ -353,26 +353,24 @@
       box-shadow: var(--panel-3d);
     }
 
+    /* Titre plat non-bouton : sans relief 3D ni aspect cliquable */
     .section-title-badge {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 0.76rem;
+      display: inline-block;
+      font-size: 0.72rem;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: #ffffff;
-      background: linear-gradient(180deg, #0284c7 0%, #0369a1 55%, #0c4a6e 100%);
-      border: 1px solid rgba(125, 211, 252, 0.55);
-      border-radius: 8px;
-      padding: 3px 9px;
+      letter-spacing: 0.07em;
+      color: #e0f2fe;
+      background-color: rgba(2, 132, 199, 0.24);
+      border-left: 3px solid #38bdf8;
+      border-radius: 4px;
+      padding: 2px 7px;
       margin: 0 0 5px;
-      line-height: 1.2;
-      box-shadow:
-        0 2px 0 #072f49,
-        0 4px 10px rgba(2, 132, 199, 0.35),
-        inset 0 1px 0 rgba(255, 255, 255, 0.28);
-      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.65);
+      line-height: 1.25;
+      cursor: default;
+      user-select: text;
+      box-shadow: none;
+      transform: none;
     }
 
     .field-tag {
@@ -829,6 +827,7 @@
     (function () {
       const MAX_EXAMPLES = 6;
       const INTER_SENTENCE_PAUSE_MS = 500;
+      const IMAGES_BASE_URL = "https://raw.githubusercontent.com/Rija-ai/KhmerImages/main/";
 
       /* Colonnes E à V uniquement :
          Phrase 1 : e (km), f (ph), g (en)
@@ -903,6 +902,78 @@
         if (!obj || typeof obj !== "object") return "";
         const val = obj[key] ?? obj[key.toUpperCase()];
         return val == null ? "" : String(val).trim();
+      }
+
+      function getEnglishValue(item) {
+        if (!item || typeof item !== "object") return "";
+        return String(item.en ?? item.english ?? item.word ?? "").trim();
+      }
+
+      function getKhmerValue(item) {
+        if (!item || typeof item !== "object") return "";
+        return String(item.km ?? item.khmer ?? "").trim();
+      }
+
+      function getPhoneticValue(item) {
+        if (!item || typeof item !== "object") return "";
+        return String(item.ph ?? item.phonetic ?? "").trim();
+      }
+
+      function getImageCandidates(item, fallbackIndex) {
+        if (!item || typeof item !== "object") return [];
+        const rawImg = String(item.img ?? item.image ?? item.illustration ?? "").trim();
+        const candidates = [];
+
+        if (rawImg) {
+          if (/^(https?:\/\/|data:image\/)/i.test(rawImg)) {
+            candidates.push(rawImg);
+          } else {
+            const cleanName = rawImg.replace(/^\.?\//, "");
+            candidates.push(cleanName);
+            candidates.push(`${IMAGES_BASE_URL}${encodeURIComponent(cleanName)}`);
+          }
+        } else if (typeof fallbackIndex === "number" && fallbackIndex >= 0) {
+          const num = fallbackIndex + 1;
+          candidates.push(`${num}.png`);
+          candidates.push(`${IMAGES_BASE_URL}${num}.png`);
+        }
+
+        return candidates;
+      }
+
+      function applyImageWithFallback(item, fallbackIndex) {
+        if (!wordImageEl || !imageWrapper) return;
+        const candidates = getImageCandidates(item, fallbackIndex);
+        wordImageEl.classList.remove("slow-gif-motion");
+
+        if (!candidates.length) {
+          wordImageEl.removeAttribute("src");
+          imageWrapper.classList.add("hidden");
+          return;
+        }
+
+        let idx = 0;
+        imageWrapper.classList.remove("hidden");
+
+        wordImageEl.onload = () => {
+          imageWrapper.classList.remove("hidden");
+          restartImageGifMotion();
+        };
+
+        wordImageEl.onerror = () => {
+          idx++;
+          if (idx < candidates.length) {
+            wordImageEl.src = candidates[idx];
+          } else {
+            wordImageEl.onerror = null;
+            wordImageEl.onload = null;
+            wordImageEl.classList.remove("slow-gif-motion");
+            wordImageEl.removeAttribute("src");
+            imageWrapper.classList.add("hidden");
+          }
+        };
+
+        wordImageEl.src = candidates[0];
       }
 
       /* Retourne uniquement les phrases issues des colonnes E à V */
@@ -1078,20 +1149,17 @@
         hideEmptyNoteBanner();
         showAllSix = false;
         if (wordImageEl) wordImageEl.classList.remove("slow-gif-motion");
-        const item = words[order[currentIndex]];
+
+        const wordIdx = order[currentIndex];
+        const item = words[wordIdx];
         if (!item) return;
 
-        englishWordEl.textContent = item.en || "";
+        englishWordEl.textContent = getEnglishValue(item);
 
         btnSeeAnswer.classList.remove("hidden");
         answerSection.classList.add("hidden");
         setNextButtonState(false);
-
-        if (item.img && wordImageEl) {
-          wordImageEl.src = item.img;
-        } else if (wordImageEl) {
-          wordImageEl.removeAttribute("src");
-        }
+        applyImageWithFallback(item, wordIdx);
       }
 
       function getVisibleExamples(item) {
@@ -1125,7 +1193,8 @@
 
       function revealAnswer() {
         if (modalOpen) return;
-        const item = words[order[currentIndex]];
+        const wordIdx = order[currentIndex];
+        const item = words[wordIdx];
         if (!item) return;
 
         hideEmptyNoteBanner();
@@ -1133,20 +1202,11 @@
         answerSection.classList.remove("hidden");
         setNextButtonState(false);
 
-        if (item.img && wordImageEl && imageWrapper) {
-          imageWrapper.classList.remove("hidden");
-          wordImageEl.onerror = () => {
-            wordImageEl.classList.remove("slow-gif-motion");
-            imageWrapper.classList.add("hidden");
-          };
-          restartImageGifMotion();
-        } else if (imageWrapper) {
-          if (wordImageEl) wordImageEl.classList.remove("slow-gif-motion");
-          imageWrapper.classList.add("hidden");
-        }
+        applyImageWithFallback(item, wordIdx);
 
-        khmerWordEl.textContent = item.km || "";
-        khmerPhoneticEl.textContent = item.ph ? `(${item.ph})` : "";
+        khmerWordEl.textContent = getKhmerValue(item);
+        const ph = getPhoneticValue(item);
+        khmerPhoneticEl.textContent = ph ? `(${ph})` : "";
 
         renderExamplesList(item);
         playSentences(getAudioKmListForItem(item));
