@@ -361,9 +361,8 @@
       box-shadow: var(--panel-3d);
     }
 
-    /* Style unique, grand et lisible pour tous les titres de section en bleu du logo */
     .section-heading-blue {
-      font-size: 0.94rem;
+      font-size: 0.96rem;
       font-weight: 700;
       letter-spacing: 0.02em;
       color: var(--logo-blue-bright);
@@ -382,7 +381,7 @@
 
     .word-scroll-box {
       width: 100%;
-      max-height: 64px;
+      max-height: 66px;
       overflow-y: auto;
       padding: 6px 10px;
       border-radius: 13px;
@@ -399,7 +398,7 @@
     }
 
     .english-word {
-      font-size: 0.9rem;
+      font-size: 0.92rem;
       font-weight: 700;
       color: var(--text);
       margin: 0;
@@ -430,7 +429,7 @@
     .khmer-scroll-box {
       flex: 1;
       min-width: 0;
-      max-height: 74px;
+      max-height: 76px;
       overflow-y: auto;
       text-align: left;
       padding: 6px 10px;
@@ -443,7 +442,7 @@
     }
 
     .khmer-answer {
-      font-size: 0.9rem;
+      font-size: 0.92rem;
       font-weight: 700;
       color: var(--accent-bright);
       margin: 0;
@@ -610,30 +609,33 @@
         inset 0 1px 0 rgba(255, 248, 200, 0.45);
     }
 
-    /* 1. Caractères khmer */
+    /* 1. Caractères khmer en BLANC + saut de ligne */
     .example-khmer {
-      color: var(--text);
+      display: block;
+      color: #ffffff;
       font-weight: 600;
-      font-size: 0.86rem;
+      font-size: 0.88rem;
+      line-height: 1.3;
+      overflow-wrap: anywhere;
+    }
+
+    /* 2. Phonétique khmer en JAUNE + saut de ligne */
+    .example-phonetic {
+      display: block;
+      color: var(--accent-bright);
+      font-weight: 600;
+      font-size: 0.8rem;
       line-height: 1.25;
       overflow-wrap: anywhere;
     }
 
-    /* 2. Phonétique khmer */
-    .example-phonetic {
-      color: var(--accent-bright);
-      font-weight: 500;
-      font-size: 0.78rem;
-      line-height: 1.2;
-      overflow-wrap: anywhere;
-    }
-
-    /* 3. Traduction anglaise */
+    /* 3. Traduction anglaise en BLANC */
     .example-english {
-      color: var(--muted);
+      display: block;
+      color: #ffffff;
       font-weight: 400;
-      font-size: 0.76rem;
-      line-height: 1.2;
+      font-size: 0.78rem;
+      line-height: 1.25;
       overflow-wrap: anywhere;
     }
 
@@ -824,8 +826,9 @@
       const REMOTE_DATA_URL = "https://raw.githubusercontent.com/Rija-ai/KhmerEcho/main/data_khmer.js";
       const REMOTE_HTML_URL = "https://rija-ai.github.io/KhmerEcho/KhmerEcho.html";
       const LOCAL_LOGO_FALLBACK = "KhmerEcho Logo1 détouré.png";
-      const CACHE_KEY = "khmerecho_cached_data_v9";
+      const CACHE_KEY = "khmerecho_cached_data_v10";
       const MAX_EXAMPLES = 6;
+      const KHMER_RE = /[\u1780-\u17FF]+(?:[\s\u1780-\u17FF។៖៕•·]*[\u1780-\u17FF])*/g;
 
       let deferredPrompt = null;
       try {
@@ -1015,42 +1018,53 @@
         });
       }
 
-      /* Extraction déterministe des colonnes E à V (1 à 6) :
-         Ligne 1 = Caractère khmer (E, H, K, N, Q, T)
-         Ligne 2 = Phonétique khmer (F, I, L, O, R, U)
-         Ligne 3 = Traduction anglaise (G, J, M, P, S, V) */
+      /* Extrait systématiquement 3 champs propres pour chaque phrase exemple (colonnes E à V) :
+         1. km : caractères khmer seuls
+         2. ph : phonétique khmer seule
+         3. en : traduction anglaise seule */
       function normalizeSentenceEntry(ex) {
+        let km = "";
+        let ph = "";
+        let en = "";
+
         if (Array.isArray(ex)) {
-          return {
-            km: String(ex[0] || "").trim(),
-            ph: String(ex[1] || "").trim(),
-            en: String(ex[2] || "").trim()
-          };
+          km = String(ex[0] || "").trim();
+          ph = String(ex[1] || "").trim();
+          en = String(ex[2] || "").trim();
+        } else if (ex && typeof ex === "object") {
+          km = String(ex.km ?? ex.khmer ?? ex.e ?? ex.h ?? ex.k ?? ex.n ?? ex.q ?? ex.t ?? "").trim();
+          ph = String(ex.ph ?? ex.phonetic ?? ex.f ?? ex.i ?? ex.l ?? ex.o ?? ex.r ?? ex.u ?? "").trim();
+          en = String(ex.en ?? ex.english ?? ex.g ?? ex.j ?? ex.m ?? ex.p ?? ex.s ?? ex.v ?? "").trim();
+        } else {
+          const raw = String(ex || "").trim();
+          const khmerMatches = raw.match(KHMER_RE) || [];
+          km = khmerMatches.map(s => s.trim()).filter(Boolean).join(" ").trim();
+
+          let remainder = raw.replace(KHMER_RE, " ");
+          remainder = remainder
+            .replace(/\s+[–—-]+\s+(?=[A-Z])/g, " |SPLIT_EN| ")
+            .replace(/\s{2,}/g, " ")
+            .trim();
+
+          const splitParts = remainder.split("|SPLIT_EN|");
+          ph = String(splitParts[0] || "")
+            .replace(/\s*[–—-]+\s*$/g, "")
+            .replace(/^\s*[–—-]+\s*/g, "")
+            .trim();
+          en = String(splitParts.slice(1).join(" ") || "").trim();
+
+          if (!en) {
+            const dashMatch = ph.match(/\s+[–—-]+\s+([A-Z][^]*)$/);
+            if (dashMatch) {
+              en = dashMatch[1].trim();
+              ph = ph.slice(0, dashMatch.index).replace(/\s*[–—-]+\s*$/g, "").trim();
+            }
+          }
         }
-        if (ex && typeof ex === "object") {
-          return {
-            km: String(ex.km ?? ex.khmer ?? ex.e ?? ex.h ?? ex.k ?? ex.n ?? ex.q ?? ex.t ?? "").trim(),
-            ph: String(ex.ph ?? ex.phonetic ?? ex.f ?? ex.i ?? ex.l ?? ex.o ?? ex.r ?? ex.u ?? "").trim(),
-            en: String(ex.en ?? ex.english ?? ex.g ?? ex.j ?? ex.m ?? ex.p ?? ex.s ?? ex.v ?? "").trim()
-          };
-        }
-        const raw = String(ex || "").trim();
-        const lines = raw.split(/\r?\n|\s*\|\s*/).map(s => s.trim()).filter(Boolean);
-        if (lines.length >= 2) {
-          return {
-            km: lines[0] || "",
-            ph: lines[1] || "",
-            en: lines.slice(2).join(" ") || ""
-          };
-        }
-        return {
-          km: raw,
-          ph: "",
-          en: ""
-        };
+
+        return { km, ph, en };
       }
 
-      /* Construit les 6 phrases (colonnes E à V) depuis l'item si présentes séparément ou via item.examples */
       function getAllSentencesForItem(item) {
         if (!item || typeof item !== "object") return [];
         const colTriplets = [
@@ -1083,17 +1097,17 @@
 
         const kmEl = document.createElement("span");
         kmEl.className = "example-khmer";
-        kmEl.textContent = data.km || "—";
+        kmEl.textContent = data.km || "";
         div.appendChild(kmEl);
 
         const phEl = document.createElement("span");
         phEl.className = "example-phonetic";
-        phEl.textContent = data.ph || "—";
+        phEl.textContent = data.ph || "";
         div.appendChild(phEl);
 
         const enEl = document.createElement("span");
         enEl.className = "example-english";
-        enEl.textContent = data.en || "—";
+        enEl.textContent = data.en || "";
         div.appendChild(enEl);
 
         return div;
