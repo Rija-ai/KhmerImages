@@ -1,5 +1,6 @@
 window.KHMER_DATA = [
   {
+    "id": "1",
     "en": "1",
     "km": "tinh ទិញ",
     "ph": "teugn",
@@ -24,6 +25,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "2",
     "en": "2",
     "km": "ចុះថ្លៃ (coh thlay)",
     "ph": "tchôh tlaï",
@@ -48,6 +50,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "3",
     "en": "3",
     "km": "តថ្លៃ (taa thlay)",
     "ph": "tô tlaï",
@@ -72,6 +75,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "4",
     "en": "4",
     "km": "ថោក (thaouk)",
     "ph": "thaouk",
@@ -96,6 +100,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "5",
     "en": "5",
     "km": "តម្លៃ (domlay)",
     "ph": "domlay",
@@ -120,6 +125,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "6",
     "en": "6",
     "km": "ទឹកអប់ (tik qob)",
     "ph": "teuk ô (p)",
@@ -144,6 +150,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "7",
     "en": "7",
     "km": "គុណភាព (kun na pheab)",
     "ph": "koun na pip",
@@ -168,6 +175,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "8",
     "en": "8",
     "km": "អាវយឺត (qav yit)",
     "ph": "aw yout",
@@ -192,6 +200,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "9",
     "en": "9",
     "km": "ខូច (kouch)",
     "ph": "kôou (k)",
@@ -216,6 +225,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "10",
     "en": "10",
     "km": "ផ្លូវបំបែក (plov kaeng)",
     "ph": "plôw keng",
@@ -240,6 +250,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "11",
     "en": "11",
     "km": "sin - mun baȠqah - \nDŏm-boung ដំបូង",
     "ph": "seun - moun beun ah",
@@ -264,6 +275,7 @@ window.KHMER_DATA = [
     "v": "This is the first step.?"
   },
   {
+    "id": "12",
     "en": "12",
     "km": "ចុងក្រោយគេ (kroy banqah)",
     "ph": "kraou beun ah",
@@ -288,6 +300,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "13",
     "en": "13",
     "km": "ដឹង (ding - deng)",
     "ph": "deng",
@@ -312,6 +325,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "14",
     "en": "14",
     "km": "ស្តាប់ (sdab)",
     "ph": "sdap",
@@ -336,6 +350,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "15",
     "en": "15",
     "km": "baekបុកឡាន - bake ba បុកបរ",
     "ph": "baouk - bake bô",
@@ -360,6 +375,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "16",
     "en": "16",
     "km": "បិទ (bɘt)",
     "ph": "beut",
@@ -384,6 +400,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "17",
     "en": "17",
     "km": "prɘɘ ប្រើ - praw",
     "ph": "praaw (pronounced in a long manner)",
@@ -408,6 +425,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "18",
     "en": "18",
     "km": "យក (youk  [for things] - noem  [for persons or animals])",
     "ph": "youk  (or yôk)",
@@ -432,6 +450,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "19",
     "en": "19",
     "km": "រស់នៅ (ros niw)",
     "ph": "rou now",
@@ -456,6 +475,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "20",
     "en": "20",
     "km": "រ (rok)",
     "ph": "rô (k)",
@@ -480,6 +500,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "21",
     "en": "21",
     "km": "អំពី (qam pii)",
     "ph": "ôm pii",
@@ -504,6 +525,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "22",
     "en": "22",
     "km": "ប្អូនប្រុស (phoun bro)",
     "ph": "poun pro",
@@ -528,6 +550,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "23",
     "en": "23",
     "km": "រៀបការ (reab kaa)",
     "ph": "rip kaa",
@@ -552,6 +575,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "24",
     "en": "24",
     "km": "ការធ្វើដំណើរ (kaa twɘɘ domnaɘ)",
     "ph": "kaa tweu domnaw",
@@ -576,6 +600,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "25",
     "en": "25",
     "km": "ធ្វើដំណើរ (twɘɘ domnaɘ)",
     "ph": "tweu domnaw",
@@ -600,6 +625,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "26",
     "en": "26",
     "km": "ប្រាសាទ (braa sat)",
     "ph": "prô sat",
@@ -624,6 +650,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "27",
     "en": "27",
     "km": "ទេសចរណ៍ជាតិ (tech saa caa ciet)",
     "ph": "té sa tchô tchit",
@@ -648,6 +675,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "28",
     "en": "28",
     "km": "ម៉ាស៊ីនថតរូប (masin that rueb)",
     "ph": "massin tha (t) roua (p)",
@@ -672,6 +700,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "29",
     "en": "29",
     "km": "ឆ័ត្រ (chaat)",
     "ph": "tchat",
@@ -696,6 +725,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "30",
     "en": "30",
     "km": "ទៅលេង (tuech saa na)",
     "ph": "toua (k) sa na",
@@ -720,6 +750,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "31",
     "en": "31",
     "km": "សំខាន់ (somkhan)",
     "ph": "sômkhan",
@@ -744,6 +775,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "32",
     "en": "32",
     "km": "វ៉ាលី (va lii)",
     "ph": "vwa lii",
@@ -768,6 +800,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "33",
     "en": "33",
     "km": "prŏ-nyŏap ប្រញាប់",
     "ph": "",
@@ -792,6 +825,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "34",
     "en": "34",
     "km": "sathaa nii",
     "ph": "stani",
@@ -816,6 +850,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "35",
     "en": "35",
     "km": "sang",
     "ph": "san (g)",
@@ -840,6 +875,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "36",
     "en": "36",
     "km": "taeng tae",
     "ph": "taeng tai",
@@ -864,6 +900,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "37",
     "en": "37",
     "km": "way",
     "ph": "way",
@@ -888,6 +925,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "38",
     "en": "38",
     "km": "brab",
     "ph": "prap",
@@ -912,6 +950,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "39",
     "en": "39",
     "km": "bueh caoul",
     "ph": "bouh côl",
@@ -936,6 +975,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "40",
     "en": "40",
     "km": "lieng",
     "ph": "lie-n",
@@ -960,6 +1000,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "41",
     "en": "41",
     "km": "som aat",
     "ph": "som-at",
@@ -984,6 +1025,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "42",
     "en": "42",
     "km": "ពេលវេលា (you haey)",
     "ph": "you haouy",
@@ -1008,6 +1050,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "43",
     "en": "43",
     "km": "ចាស់ (cah)",
     "ph": "tchah",
@@ -1032,6 +1075,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "44",
     "en": "44",
     "km": "សៀវភៅ (tumpua)",
     "ph": "toumpoua",
@@ -1056,6 +1100,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "45",
     "en": "45",
     "km": "klie",
     "ph": "kli (a)",
@@ -1080,6 +1125,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "46",
     "en": "46",
     "km": "សំណួរ (sue somnue)",
     "ph": "sou somnou",
@@ -1104,6 +1150,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "47",
     "en": "47",
     "km": "piek",
     "ph": "pik",
@@ -1128,6 +1175,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "48",
     "en": "48",
     "km": "tean ah knia",
     "ph": "teagn ah knia",
@@ -1152,6 +1200,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "49",
     "en": "49",
     "km": "cia muey knie",
     "ph": "tchi mouy knia",
@@ -1176,6 +1225,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "50",
     "en": "50",
     "km": "taam",
     "ph": "tam",
@@ -1200,6 +1250,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "51",
     "en": "51",
     "km": "ទឹក (tik crueh)",
     "ph": "teuk tchrou (ah)",
@@ -1224,6 +1275,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "52",
     "en": "52",
     "km": "preuy -  preuy chaɘ",
     "ph": "preuy",
@@ -1248,6 +1300,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "53",
     "en": "53",
     "km": "somrap សម្រាប់ - compuch / chom-pôh / tchompou ចំពោះ",
     "ph": "somrap - tchompu(ch)",
@@ -1272,6 +1325,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "54",
     "en": "54",
     "km": "ផ្កា (deum phka)",
     "ph": "deum pka",
@@ -1296,6 +1350,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "55",
     "en": "55",
     "km": "suon chba",
     "ph": "suon tchba",
@@ -1320,6 +1375,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "56",
     "en": "56",
     "km": "kom siev",
     "ph": "kom siw",
@@ -1344,6 +1400,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "57",
     "en": "57",
     "km": "thloab",
     "ph": "tlôap",
@@ -1368,6 +1425,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "58",
     "en": "58",
     "km": "ruek",
     "ph": "roua (k)",
@@ -1392,6 +1450,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "59",
     "en": "59",
     "km": "សាលារៀន (vie cie lay)",
     "ph": "wia tchi (e) lay",
@@ -1416,6 +1475,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "60",
     "en": "60",
     "km": "toum loeb",
     "ph": "toum loup",
@@ -1440,6 +1500,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "61",
     "en": "61",
     "km": "braa cam",
     "ph": "bra tcham",
@@ -1464,6 +1525,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "62",
     "en": "62",
     "km": "toum neup",
     "ph": "toum neup",
@@ -1488,6 +1550,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "63",
     "en": "63",
     "km": "srolanh",
     "ph": "srôlan",
@@ -1512,6 +1575,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "64",
     "en": "64",
     "km": "yut - yit",
     "ph": "yout",
@@ -1536,6 +1600,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "65",
     "en": "65",
     "km": "qayuk",
     "ph": "ayouk",
@@ -1560,6 +1625,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "66",
     "en": "66",
     "km": "sakal vie cie lay",
     "ph": "saka wi tchi lay",
@@ -1584,6 +1650,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "67",
     "en": "67",
     "km": "reab com",
     "ph": "réab chom",
@@ -1608,6 +1675,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "68",
     "en": "68",
     "km": "pniou - pniew",
     "ph": "pniou",
@@ -1632,6 +1700,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "69",
     "en": "69",
     "km": "ពេលវេលា (tumne - pel toumne)",
     "ph": "toumné",
@@ -1656,6 +1725,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "70",
     "en": "70",
     "km": "vaek kat  វះកាត់ - veah kat]",
     "ph": "wéa ka (t)",
@@ -1680,6 +1750,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "71",
     "en": "71",
     "km": "dae phsaa",
     "ph": "da psa",
@@ -1704,6 +1775,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "72",
     "en": "72",
     "km": "យក (chliet pel)",
     "ph": "tchliet pel",
@@ -1728,6 +1800,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "73",
     "en": "73",
     "km": "hat prann  [ហាត់ប្រាណ]",
     "ph": "hat prann",
@@ -1752,6 +1825,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "74",
     "en": "74",
     "km": "bonna lay",
     "ph": "bonalay",
@@ -1776,6 +1850,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "75",
     "en": "75",
     "km": "braa voet",
     "ph": "prô woet",
@@ -1800,6 +1875,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "76",
     "en": "76",
     "km": "cii vit",
     "ph": "tchi wvit",
@@ -1824,6 +1900,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "77",
     "en": "77",
     "km": "ស (sakam ma pheab)",
     "ph": "saka (m) ma piep",
@@ -1848,6 +1925,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "78",
     "en": "78",
     "km": "bonta tiet",
     "ph": "Bon-tô tiét",
@@ -1872,6 +1950,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "79",
     "en": "79",
     "km": "kec kaa",
     "ph": "ké ka",
@@ -1896,6 +1975,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "80",
     "en": "80",
     "km": "cbab qaknuh yat",
     "ph": "tchbap agnunat",
@@ -1920,6 +2000,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "81",
     "en": "81",
     "km": "konleagn",
     "ph": "konlaign",
@@ -1944,6 +2025,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "82",
     "en": "82",
     "km": "kuey qaouy can គួរឱ្យចង់ - kuey qaouy cong",
     "ph": "kou aouy jong",
@@ -1968,6 +2050,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "83",
     "en": "83",
     "km": "ជួប (rik reay ban choup bong)",
     "ph": "rik réy ban tchoup bong",
@@ -1992,6 +2075,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "84",
     "en": "84",
     "km": "ទៅ (tah)",
     "ph": "tah",
@@ -2016,6 +2100,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "85",
     "en": "85",
     "km": "អំពី (juh bong winh ?)",
     "ph": "chôh bong winh ?",
@@ -2040,6 +2125,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "86",
     "en": "86",
     "km": "kaghaa - កញ្ញា",
     "ph": "Kanh Nha",
@@ -2064,6 +2150,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "87",
     "en": "87",
     "km": "via",
     "ph": "wia",
@@ -2088,6 +2175,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "88",
     "en": "88",
     "km": "ធាត់ (thôat)",
     "ph": "tôat",
@@ -2112,6 +2200,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "89",
     "en": "89",
     "km": "Rieng",
     "ph": "rieng",
@@ -2136,6 +2225,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "90",
     "en": "90",
     "km": "ស្គម (s-kom.)",
     "ph": "s-kom",
@@ -2160,6 +2250,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "91",
     "en": "91",
     "km": "chlang ឆ្លង",
     "ph": "",
@@ -2184,6 +2275,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "92",
     "en": "92",
     "km": "Ta  [តា]",
     "ph": "ta",
@@ -2208,6 +2300,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "93",
     "en": "93",
     "km": "Keo  [កែវ]",
     "ph": "kéo",
@@ -2232,6 +2325,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "94",
     "en": "94",
     "km": "Yeay   [យាយ]",
     "ph": "Yé-aille",
@@ -2256,6 +2350,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "95",
     "en": "95",
     "km": "Pouk néak",
     "ph": "pou néak",
@@ -2280,6 +2375,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "96",
     "en": "96",
     "km": "lok -  louk",
     "ph": "louk",
@@ -2304,6 +2400,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "97",
     "en": "97",
     "km": "Lok srey",
     "ph": "louk sréy",
@@ -2328,6 +2425,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "98",
     "en": "98",
     "km": "lok",
     "ph": "louk",
@@ -2352,6 +2450,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "99",
     "en": "99",
     "km": "bong poun",
     "ph": "bong poun",
@@ -2376,6 +2475,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "100",
     "en": "100",
     "km": "vie",
     "ph": "vie",
@@ -2400,6 +2500,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "101",
     "en": "101",
     "km": "knong ក្នុង",
     "ph": "knong - klong",
@@ -2424,6 +2525,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "102",
     "en": "102",
     "km": "khan knong",
     "ph": "khan knong",
@@ -2448,6 +2550,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "103",
     "en": "103",
     "km": "kraou",
     "ph": "kraou",
@@ -2472,6 +2575,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "104",
     "en": "104",
     "km": "lee",
     "ph": "lôu",
@@ -2496,6 +2600,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "105",
     "en": "105",
     "km": "khang lee",
     "ph": "khang lôu",
@@ -2520,6 +2625,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "106",
     "en": "106",
     "km": "kraoum",
     "ph": "kraoum",
@@ -2544,6 +2650,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "107",
     "en": "107",
     "km": "trong",
     "ph": "",
@@ -2568,6 +2675,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "108",
     "en": "108",
     "km": "ថ្ងៃ (khang sdam day - khang sdam)",
     "ph": "",
@@ -2592,6 +2700,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "109",
     "en": "109",
     "km": "ថ្ងៃ (khang chvieng day - khang chvieng)",
     "ph": "kagn tchwein",
@@ -2616,6 +2725,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "110",
     "en": "110",
     "km": "khang kraouy",
     "ph": "",
@@ -2640,6 +2750,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "111",
     "en": "111",
     "km": "mouk - khang mouk",
     "ph": "",
@@ -2664,6 +2775,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "112",
     "en": "112",
     "km": "prǒ dǎp prœ prǎh sǒm rǎp nyǎm bāy  ប្រដាប់ប្រើប្រាស់សម្រាប់ញ៉ាំបាយ",
     "ph": "",
@@ -2688,6 +2800,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "113",
     "en": "113",
     "km": "ប (bot)",
     "ph": "bat",
@@ -2712,6 +2825,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "114",
     "en": "114",
     "km": "ទៅ (tiw winh)",
     "ph": "",
@@ -2736,6 +2850,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "115",
     "en": "115",
     "km": "មក (mok winh)",
     "ph": "",
@@ -2760,6 +2875,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "116",
     "en": "116",
     "km": "ភ្ញាក់ពីគេង (phniak bikè)",
     "ph": "",
@@ -2784,6 +2900,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "117",
     "en": "117",
     "km": "គេង (keng)",
     "ph": "keign à verifier",
@@ -2808,6 +2925,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "118",
     "en": "118",
     "km": "daə",
     "ph": "daə ( r )",
@@ -2832,6 +2950,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "119",
     "en": "119",
     "km": "chlaey",
     "ph": "tchlaoui",
@@ -2856,6 +2975,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "120",
     "en": "120",
     "km": "ruut",
     "ph": "ruôt",
@@ -2880,6 +3000,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "121",
     "en": "121",
     "km": "yum",
     "ph": "youm",
@@ -2904,6 +3025,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "122",
     "en": "122",
     "km": "ជួយ (cuey)",
     "ph": "tchuey",
@@ -2928,6 +3050,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "123",
     "en": "123",
     "km": "ធនាគារ (thor neikei)",
     "ph": "thor nirkir",
@@ -2952,6 +3075,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "124",
     "en": "124",
     "km": "សណ្ឋាគារ (Santhéak-ankia .)",
     "ph": "san-takia",
@@ -2976,6 +3100,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "125",
     "en": "125",
     "km": "ផ្ទះ (pteah som neak)",
     "ph": "ptéah somnak",
@@ -3000,6 +3125,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "126",
     "en": "126",
     "km": "មន្ទីរពេទ្យ (moun tii pbêt)",
     "ph": "",
@@ -3024,6 +3150,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "127",
     "en": "127",
     "km": "reah vihea",
     "ph": "",
@@ -3048,6 +3175,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "128",
     "en": "128",
     "km": "kaareeyaa lay",
     "ph": "",
@@ -3072,6 +3200,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "129",
     "en": "129",
     "km": "ទីក្រុង (tiikrong - krong)",
     "ph": "",
@@ -3096,6 +3225,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "130",
     "en": "130",
     "km": "khaet",
     "ph": "",
@@ -3120,6 +3250,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "131",
     "en": "131",
     "km": "krôm hun",
     "ph": "krôm houn",
@@ -3144,6 +3275,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "132",
     "en": "132",
     "km": "orkaa - ankô",
     "ph": "ankô",
@@ -3168,6 +3300,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "133",
     "en": "133",
     "km": "rotha pei baal",
     "ph": "rotha pii baal",
@@ -3192,6 +3325,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "134",
     "en": "134",
     "km": "ប (ban tòp dtoo él pnyíev.)",
     "ph": "",
@@ -3216,6 +3350,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "135",
     "en": "135",
     "km": "saareah mountii",
     "ph": "",
@@ -3240,6 +3375,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "136",
     "en": "136",
     "km": "psaa toum loup - psaa toum noup.",
     "ph": "psaa toum loup - psaa toum noup.",
@@ -3264,6 +3400,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "137",
     "en": "137",
     "km": "moet tonle",
     "ph": "",
@@ -3288,6 +3425,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "138",
     "en": "138",
     "km": "phoum",
     "ph": "poum",
@@ -3312,6 +3450,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "139",
     "en": "139",
     "km": "neak naa",
     "ph": "",
@@ -3336,6 +3475,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "140",
     "en": "140",
     "km": "qakrac - ah krak អាក្រក់",
     "ph": "akro (k)",
@@ -3360,6 +3500,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "141",
     "en": "141",
     "km": "qakrac ciɘȠ",
     "ph": "",
@@ -3384,6 +3525,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "142",
     "en": "142",
     "km": "yit",
     "ph": "yout",
@@ -3408,6 +3550,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "143",
     "en": "143",
     "km": "vêeng",
     "ph": "vwéign",
@@ -3432,6 +3575,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "144",
     "en": "144",
     "km": "plov ផ្លូវ - dong plov ង់ផ្លូវ",
     "ph": "plôw",
@@ -3456,6 +3600,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "145",
     "en": "145",
     "km": "sàk",
     "ph": "sa (k)",
@@ -3480,6 +3625,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "146",
     "en": "146",
     "km": "kpueah",
     "ph": "kpoua",
@@ -3504,6 +3650,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "147",
     "en": "147",
     "km": "â kīa",
     "ph": "O-kii-a",
@@ -3528,6 +3675,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "148",
     "en": "148",
     "km": "មនុស្ស (tieb)",
     "ph": "tiip",
@@ -3552,6 +3700,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "149",
     "en": "149",
     "km": "khlay",
     "ph": "",
@@ -3576,6 +3725,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "150",
     "en": "150",
     "km": "សោកសៅ (pii baak jet)",
     "ph": "",
@@ -3600,6 +3750,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "151",
     "en": "151",
     "km": "sraal",
     "ph": "",
@@ -3624,6 +3775,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "152",
     "en": "152",
     "km": "thngòan",
     "ph": "tgnouan",
@@ -3648,6 +3800,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "153",
     "en": "153",
     "km": "ruɘc haey",
     "ph": "roui (k) haouy",
@@ -3672,6 +3825,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "154",
     "en": "154",
     "km": "bântoăp pī nùh - ruɘc pii nuh",
     "ph": "",
@@ -3696,6 +3850,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "155",
     "en": "155",
     "km": "āach sâm-rēak - sâm-rēak  [more used]",
     "ph": "a (ch) somrea (k) - somreak",
@@ -3720,6 +3875,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "156",
     "en": "156",
     "km": "rô haut dol - dol",
     "ph": "rô hô daoul",
@@ -3744,6 +3900,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "157",
     "en": "157",
     "km": "pii mun ពីមុន.",
     "ph": "",
@@ -3768,6 +3925,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "158",
     "en": "158",
     "km": "niyeay aajeag",
     "ph": "nik yei andjang",
@@ -3792,6 +3950,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "159",
     "en": "159",
     "km": "leuk laen tae",
     "ph": "leuk laegn tay",
@@ -3816,6 +3975,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "160",
     "en": "160",
     "km": "ខែ (khae)",
     "ph": "",
@@ -3840,6 +4000,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "161",
     "en": "161",
     "km": "cie tou tiw",
     "ph": "tchia tou tôw",
@@ -3864,6 +4025,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "162",
     "en": "162",
     "km": "kroen tae - krontai … tee",
     "ph": "kroan tai",
@@ -3888,6 +4050,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "163",
     "en": "163",
     "km": "tae  [តែ] -  ponnoh  [ប៉ុណ្ណោះ]",
     "ph": "tai - pônnôh",
@@ -3912,6 +4075,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "164",
     "en": "164",
     "km": "taen tae",
     "ph": "",
@@ -3936,6 +4100,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "165",
     "en": "165",
     "km": "niek noep",
     "ph": "nik noap",
@@ -3960,6 +4125,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "166",
     "en": "166",
     "km": "chab chab nih- bantuec tiet",
     "ph": "",
@@ -3984,6 +4150,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "167",
     "en": "167",
     "km": "thmay thmay nih",
     "ph": "",
@@ -4008,6 +4175,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "168",
     "en": "168",
     "km": "kom raa",
     "ph": "kôm rôô",
@@ -4032,6 +4200,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "169",
     "en": "169",
     "km": "ពេលវេលា (you you madong)",
     "ph": "",
@@ -4056,6 +4225,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "170",
     "en": "170",
     "km": "sab tgnay nih",
     "ph": "",
@@ -4080,6 +4250,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "171",
     "en": "171",
     "km": "ឥឡូវ (taɘb taɘ)",
     "ph": "",
@@ -4104,6 +4275,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "172",
     "en": "172",
     "km": "mei rean",
     "ph": "mei rin",
@@ -4128,6 +4300,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "173",
     "en": "173",
     "km": "sik  [សិស្ស]",
     "ph": "seu (k)",
@@ -4152,6 +4325,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "174",
     "en": "174",
     "km": "Niqsat  [និស្សិត] - Sih សិស្ស",
     "ph": "nik seu (t) - seuh  (ni-k- seuh  - seuh)",
@@ -4176,6 +4350,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "175",
     "en": "175",
     "km": "pél tgnay",
     "ph": "",
@@ -4200,6 +4375,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "176",
     "en": "176",
     "km": "ពេលយប់ (pél youb)",
     "ph": "",
@@ -4224,6 +4400,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "177",
     "en": "177",
     "km": "youb nih - pel youb",
     "ph": "",
@@ -4248,6 +4425,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "178",
     "en": "178",
     "km": "Monday: ថ្ងៃចន្ទ  [thngai chăn] - Tuesday: ថ្ងៃអង្គារ  [thngai ǎng-kea] - Wednesday: ថ្ងៃពុធ  [thngai pŭt] - Thursday: ថ្ងៃព្រហស្បតិ៍  [thngai prŏh-hĕah] - Friday: ថ្ងៃសុក្រ  [thngai sŏk] - Saturday: ថ្ងៃសៅរ៍  [thngai săo] - Sunday: ថ្ងៃអាទិត្យ  [thngai ādĭt]",
     "ph": "",
@@ -4272,6 +4450,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "179",
     "en": "179",
     "km": "សប្តាហ៍ (cong qatit)",
     "ph": "djong anteut",
@@ -4296,6 +4475,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "180",
     "en": "180",
     "km": "សប្តាហ៍ (qatit kraouy)",
     "ph": "",
@@ -4320,6 +4500,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "181",
     "en": "181",
     "km": "ចុងក្រោយ (qatit mun)",
     "ph": "anteut moun",
@@ -4344,6 +4525,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "182",
     "en": "182",
     "km": "knea",
     "ph": "knia",
@@ -4368,6 +4550,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "183",
     "en": "183",
     "km": "kuey tiev",
     "ph": "kouy tiw",
@@ -4392,6 +4575,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "184",
     "en": "184",
     "km": "mii",
     "ph": "",
@@ -4416,6 +4600,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "185",
     "en": "185",
     "km": "muey naa",
     "ph": "",
@@ -4440,6 +4625,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "186",
     "en": "186",
     "km": "somnaq  [formal] - snak  [informal]",
     "ph": "",
@@ -4464,6 +4650,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "187",
     "en": "187",
     "km": "mƐƐn",
     "ph": "mèn",
@@ -4488,6 +4675,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "188",
     "en": "188",
     "km": "tik kôw",
     "ph": "",
@@ -4512,6 +4700,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "189",
     "en": "189",
     "km": "cɘn",
     "ph": "djèn",
@@ -4536,6 +4725,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "190",
     "en": "190",
     "km": "qankaa - qankal - pél naa  [formal].",
     "ph": "ankô",
@@ -4560,6 +4750,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "191",
     "en": "191",
     "km": "pii qankaa kāl ṇā កាលណា  [formal] - kaal niw",
     "ph": "pii ankal kaa (l) naa - kal now",
@@ -4584,6 +4775,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "192",
     "en": "192",
     "km": "pel naa",
     "ph": "",
@@ -4608,6 +4800,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "193",
     "en": "193",
     "km": "cap",
     "ph": "tchap",
@@ -4632,6 +4825,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "194",
     "en": "194",
     "km": "cap phadaɘm",
     "ph": "tchap adaoum",
@@ -4656,6 +4850,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "195",
     "en": "195",
     "km": "ចាស់ (cah)",
     "ph": "tcha (h)",
@@ -4680,6 +4875,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "196",
     "en": "196",
     "km": "ថ្មី (thmey)",
     "ph": "thmay",
@@ -4704,6 +4900,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "197",
     "en": "197",
     "km": "k-mêng ក្មេង",
     "ph": "",
@@ -4728,6 +4925,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "198",
     "en": "198",
     "km": "het ey ហេតុអី - mek kaa ម៉េចក៏ - moul laa haet qey - mŭl lĕa hèts ĕy មូលហេតុអ្វី -",
     "ph": "hêt ey - mek kô",
@@ -4752,6 +4950,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "199",
     "en": "199",
     "km": "yaȠ mɘc - mɘc",
     "ph": "yang mék -  mék",
@@ -4776,6 +4975,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "200",
     "en": "200",
     "km": "rabuɘh neak naa របស់នាក់ណា",
     "ph": "robeuh neak naa",
@@ -4800,6 +5000,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "201",
     "en": "201",
     "km": "ពេលវេលា (maoung pram bai dop pram niatii)",
     "ph": "",
@@ -4824,6 +5025,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "202",
     "en": "202",
     "km": "mun",
     "ph": "moun",
@@ -4848,6 +5050,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "203",
     "en": "203",
     "km": "ពេលវេលា (dal pey)",
     "ph": "",
@@ -4872,6 +5075,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "204",
     "en": "204",
     "km": "haɘy niw",
     "ph": "haey now",
@@ -4896,6 +5100,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "205",
     "en": "205",
     "km": "ot toan … niw laey - niw laey",
     "ph": "",
@@ -4920,6 +5125,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "206",
     "en": "206",
     "km": "l-aaou ciɘȠ",
     "ph": "",
@@ -4944,6 +5150,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "207",
     "en": "207",
     "km": "ជ (ciɘȠ kei)",
     "ph": "",
@@ -4968,6 +5175,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "208",
     "en": "208",
     "km": "tic",
     "ph": "tèk",
@@ -4992,6 +5200,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "209",
     "en": "209",
     "km": "craɘn",
     "ph": "",
@@ -5016,6 +5225,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "210",
     "en": "210",
     "km": "chìəng kè ជាងគេ - bâm-phòt បំផុត.",
     "ph": "",
@@ -5040,6 +5250,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "211",
     "en": "211",
     "km": "ការងារ (kaaȠia)",
     "ph": "kagnia",
@@ -5064,6 +5275,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "212",
     "en": "212",
     "km": "tôw   [at the end of the sentence]",
     "ph": "",
@@ -5088,6 +5300,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "213",
     "en": "213",
     "km": "niȠ   [like the future tense]",
     "ph": "",
@@ -5112,6 +5325,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "214",
     "en": "214",
     "km": "ភោជនីយដ្ឋាន (neak bomrae)",
     "ph": "neak boumrae",
@@ -5136,6 +5350,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "215",
     "en": "215",
     "km": "chae kuh",
     "ph": "tcheu kouh",
@@ -5160,6 +5375,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "216",
     "en": "216",
     "km": "daek keh",
     "ph": "dai kéh",
@@ -5184,6 +5400,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "217",
     "en": "217",
     "km": "phlaɘȠ",
     "ph": "ploungh",
@@ -5208,6 +5425,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "218",
     "en": "218",
     "km": "អំពី (chouk bong winh ?)",
     "ph": "",
@@ -5232,6 +5450,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "219",
     "en": "219",
     "km": "dal",
     "ph": "",
@@ -5256,6 +5475,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "220",
     "en": "220",
     "km": "ដឹង (cɘh)",
     "ph": "tchéh",
@@ -5280,6 +5500,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "221",
     "en": "221",
     "km": "ដឹង (skoal)",
     "ph": "",
@@ -5304,6 +5525,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "222",
     "en": "222",
     "km": "ដឹង (diȠ)",
     "ph": "dègn",
@@ -5328,6 +5550,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "223",
     "en": "223",
     "km": "មិត្តភក្តិ (puah-maak  [informal] - mit [meut]  [formal] -  mit pheak [meut péak]  [formal])",
     "ph": "",
@@ -5352,6 +5575,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "224",
     "en": "224",
     "km": "min dael - ot dael",
     "ph": "",
@@ -5376,6 +5600,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "225",
     "en": "225",
     "km": "tiehien",
     "ph": "",
@@ -5400,6 +5625,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "226",
     "en": "226",
     "km": "cɘmnuen",
     "ph": "thoumnouan",
@@ -5424,6 +5650,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "227",
     "en": "227",
     "km": "neak cɘmnuen",
     "ph": "",
@@ -5448,6 +5675,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "228",
     "en": "228",
     "km": "ពេលវេលា (ciɘ yuu nah mↄↄk haey)",
     "ph": "",
@@ -5472,6 +5700,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "229",
     "en": "229",
     "km": "ciɘ",
     "ph": "",
@@ -5496,6 +5725,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "230",
     "en": "230",
     "km": "daɘl",
     "ph": "",
@@ -5520,6 +5750,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "231",
     "en": "231",
     "km": "daaȠ",
     "ph": "dongn",
@@ -5544,6 +5775,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "232",
     "en": "232",
     "km": "yuu haey rɨɨ ?",
     "ph": "you haouy rou",
@@ -5568,6 +5800,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "233",
     "en": "233",
     "km": "mahoub sakmot",
     "ph": "mahô (p) sa (k)môt",
@@ -5592,6 +5825,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "234",
     "en": "234",
     "km": "bœng",
     "ph": "boung",
@@ -5616,6 +5850,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "235",
     "en": "235",
     "km": "sahaq roɘt",
     "ph": "",
@@ -5640,6 +5875,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "236",
     "en": "236",
     "km": "ponman",
     "ph": "",
@@ -5664,6 +5900,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "237",
     "en": "237",
     "km": "noep  [informal] - loun  [formal] - rↄhah",
     "ph": "",
@@ -5688,6 +5925,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "238",
     "en": "238",
     "km": "ស្តាប់ (sdaap)",
     "ph": "",
@@ -5712,6 +5950,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "239",
     "en": "239",
     "km": "ល្អ (poukae - prasab [prôsap] -chlat [tchlat].)",
     "ph": "",
@@ -5736,6 +5975,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "240",
     "en": "240",
     "km": "chlat [tchlat] ឆ្លាត",
     "ph": "",
@@ -5760,6 +6000,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "241",
     "en": "241",
     "km": "kaa dae - kaa - phaaȠ",
     "ph": "kôô dai - kôô  - phôgn",
@@ -5784,6 +6025,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "242",
     "en": "242",
     "km": "dae",
     "ph": "dai",
@@ -5808,6 +6050,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "243",
     "en": "243",
     "km": "ទីក្រុង (kroȠ)",
     "ph": "",
@@ -5832,6 +6075,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "244",
     "en": "244",
     "km": "kraw pii.",
     "ph": "",
@@ -5856,6 +6100,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "245",
     "en": "245",
     "km": "ទេសចរណ៍ (teesacaa kromhoun)",
     "ph": "",
@@ -5880,6 +6125,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "246",
     "en": "246",
     "km": "kôm  -  ey  [a softener]   [អី]",
     "ph": "",
@@ -5904,6 +6150,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "247",
     "en": "247",
     "km": "phlic  [ភ្លេច]",
     "ph": "",
@@ -5928,6 +6175,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "248",
     "en": "248",
     "km": "kbal",
     "ph": "",
@@ -5952,6 +6200,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "249",
     "en": "249",
     "km": "neak",
     "ph": "",
@@ -5976,6 +6225,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "250",
     "en": "250",
     "km": "ផ្លែឈើ (lou)",
     "ph": "",
@@ -6000,6 +6250,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "251",
     "en": "251",
     "km": "bac",
     "ph": "",
@@ -6024,6 +6275,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "252",
     "en": "252",
     "km": "daap",
     "ph": "",
@@ -6048,6 +6300,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "253",
     "en": "253",
     "km": "ស្ករ (dom - skaa muey dom)",
     "ph": "",
@@ -6072,6 +6325,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "254",
     "en": "254",
     "km": "snɘt - ceik muey snɘt",
     "ph": "",
@@ -6096,6 +6350,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "255",
     "en": "255",
     "km": "daɘm",
     "ph": "",
@@ -6120,6 +6375,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "256",
     "en": "256",
     "km": "khlin",
     "ph": "klèn",
@@ -6144,6 +6400,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "257",
     "en": "257",
     "km": "rosciɘt រសជាតិ",
     "ph": "routchiɘt",
@@ -6168,6 +6425,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "258",
     "en": "258",
     "km": "រ (phluk)",
     "ph": "plou (k)",
@@ -6192,6 +6450,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "259",
     "en": "259",
     "km": "mokh  [មុខ]",
     "ph": "mo (kh)",
@@ -6216,6 +6475,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "260",
     "en": "260",
     "km": "douch",
     "ph": "",
@@ -6240,6 +6500,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "261",
     "en": "261",
     "km": "Bət  [បិទ]",
     "ph": "",
@@ -6264,6 +6525,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "262",
     "en": "262",
     "km": "khmaw day ខ្មៅដៃ  Literally  a pencil is called  black hand   It s a direct reference to the fact that historically  writing with charcoal or graphite would inevitably end up staining and blackening your fingers!",
     "ph": "",
@@ -6288,6 +6550,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "263",
     "en": "263",
     "km": "khmaw ខ្មៅ",
     "ph": "",
@@ -6312,6 +6575,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "264",
     "en": "264",
     "km": "day ដៃ",
     "ph": "",
@@ -6336,6 +6600,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "265",
     "en": "265",
     "km": "Kanhchap  [កញ្ចប់]",
     "ph": "Kan-tchap",
@@ -6360,6 +6625,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "266",
     "en": "266",
     "km": "Chap  [ខ្ចប់]",
     "ph": "",
@@ -6384,6 +6650,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "267",
     "en": "267",
     "km": "prɘqap - Prâ ap  [ប្រអប់]",
     "ph": "Prô (r)-ap",
@@ -6408,6 +6675,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "268",
     "en": "268",
     "km": "តុ (tok)",
     "ph": "",
@@ -6432,6 +6700,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "269",
     "en": "269",
     "km": "កៅអី (kawqey)",
     "ph": "",
@@ -6456,6 +6725,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "270",
     "en": "270",
     "km": "tii",
     "ph": "",
@@ -6480,6 +6750,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "271",
     "en": "271",
     "km": "Krueang  [គ្រឿង]",
     "ph": "Kreu-eung",
@@ -6504,6 +6775,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "272",
     "en": "272",
     "km": "Chaan  [ចាន]",
     "ph": "djaan",
@@ -6528,6 +6800,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "273",
     "en": "273",
     "km": "cham",
     "ph": "djam",
@@ -6552,6 +6825,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "274",
     "en": "274",
     "km": "ciɘ",
     "ph": "",
@@ -6576,6 +6850,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "275",
     "en": "275",
     "km": "tam pii t tang pii",
     "ph": "",
@@ -6600,6 +6875,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "276",
     "en": "276",
     "km": "ទឹកដោះគោ (tik soday)",
     "ph": "",
@@ -6624,6 +6900,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "277",
     "en": "277",
     "km": "គ្មាន (baat tee - ot tee)",
     "ph": "",
@@ -6648,6 +6925,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "278",
     "en": "278",
     "km": "ឃ្លាន (kliɘn)",
     "ph": "",
@@ -6672,6 +6950,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "279",
     "en": "279",
     "km": "យក (yↄↄk)",
     "ph": "",
@@ -6696,6 +6975,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "280",
     "en": "280",
     "km": "taeȠ qah - krueb",
     "ph": "",
@@ -6720,6 +7000,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "281",
     "en": "281",
     "km": "tumpↄa",
     "ph": "toumpoa",
@@ -6744,6 +7025,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "282",
     "en": "282",
     "km": "ព (mun pel)",
     "ph": "",
@@ -6768,6 +7050,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "283",
     "en": "283",
     "km": "យក (Ƞuɘt tik)",
     "ph": "nui (t) teu (k)",
@@ -6792,6 +7075,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "284",
     "en": "284",
     "km": "som … mↄↄk",
     "ph": "",
@@ -6816,6 +7100,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "285",
     "en": "285",
     "km": "kaa ... dae",
     "ph": "kôô … dae",
@@ -6840,6 +7125,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "286",
     "en": "286",
     "km": "lemom  [informal] - krob kroan  [formal]",
     "ph": "",
@@ -6864,6 +7150,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "287",
     "en": "287",
     "km": "rahout dal",
     "ph": "rahôt dal",
@@ -6888,6 +7175,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "288",
     "en": "288",
     "km": "taȠpii",
     "ph": "",
@@ -6912,6 +7200,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "289",
     "en": "289",
     "km": "thnak rin",
     "ph": "thnak rin",
@@ -6936,6 +7225,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "290",
     "en": "290",
     "km": "thaa",
     "ph": "",
@@ -6960,6 +7250,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "291",
     "en": "291",
     "km": "1 - thaa ថា: that  [of communication]  E g: Khnhom kɨt thaa viə l â : I think that it s good  2 - dael ដែល: – The  that   [of Description  -Relative Pronoun]  It always follows the noun it is describing  English Equivalent:  The car that I drive     or  The man who-that lives here     E g: Səuphŏu dael khnhom baan tinh   : the book that I have bought   -   3 -  oy ឱ្យ:  that   [of Intention or Purpose . oy  literally means  to give ] when you want someone to do something  Key Verbs: To want  [châng]  to tell someone to do something  [práp oy]  to order  English Equivalent:  I want that you go   [I want you to go]  Khnhom châng oy neak tǒu : I want you to go E g: Khnhom châng oy neak riən phiesaa khmer : I want that you learn [you to learn] the Khmer language",
     "ph": "",
@@ -6984,6 +7275,7 @@ window.KHMER_DATA = [
     "v": "Work for me."
   },
   {
+    "id": "292",
     "en": "292",
     "km": "taam",
     "ph": "",
@@ -7008,6 +7300,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "293",
     "en": "293",
     "km": "kit",
     "ph": "keut",
@@ -7032,6 +7325,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "294",
     "en": "294",
     "km": "traw",
     "ph": "trôw",
@@ -7056,6 +7350,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "295",
     "en": "295",
     "km": "kniɘ",
     "ph": "",
@@ -7080,6 +7375,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "296",
     "en": "296",
     "km": "lɨɨ",
     "ph": "lou",
@@ -7104,6 +7400,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "297",
     "en": "297",
     "km": "mɘc",
     "ph": "mèk",
@@ -7128,6 +7425,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "298",
     "en": "298",
     "km": "qah haey",
     "ph": "",
@@ -7152,6 +7450,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "299",
     "en": "299",
     "km": "តែ (teaȠ nuh)",
     "ph": "",
@@ -7176,6 +7475,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "300",
     "en": "300",
     "km": "haw [formal] - tee [informal].",
     "ph": "",
@@ -7200,6 +7500,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "301",
     "en": "301",
     "km": "cↄa loup",
     "ph": "tchôa loup",
@@ -7224,6 +7525,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "302",
     "en": "302",
     "km": "tik loup",
     "ph": "teuk loup",
@@ -7248,6 +7550,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "303",
     "en": "303",
     "km": "dadael",
     "ph": "dôdail",
@@ -7272,6 +7575,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "304",
     "en": "304",
     "km": "bantoɘb",
     "ph": "ban-toap",
@@ -7296,6 +7600,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "305",
     "en": "305",
     "km": "Chhob  [ឈប់]",
     "ph": "tchoup",
@@ -7320,6 +7625,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "306",
     "en": "306",
     "km": "praɘ  [informal] -  bok praɘ  [formal]",
     "ph": "praï bô (k) praï",
@@ -7344,6 +7650,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "307",
     "en": "307",
     "km": "Ekka sar  [ឯកសារ]",
     "ph": "(ekka sa (r))",
@@ -7368,6 +7675,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "308",
     "en": "308",
     "km": "ចម្លើយ (chlaey)",
     "ph": "tchlaoui",
@@ -7392,6 +7700,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "309",
     "en": "309",
     "km": "qañcɘn អញ្ចឹង[informal] - douch chneh  ដូច្នេះ[formal]",
     "ph": "andjoun - dô (k) tchnah",
@@ -7416,6 +7725,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "310",
     "en": "310",
     "km": "Choul  [ចូល]",
     "ph": "tchô (l)",
@@ -7440,6 +7750,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "311",
     "en": "311",
     "km": "មនុស្ស (manuh piibɘy)",
     "ph": "",
@@ -7464,6 +7775,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "312",
     "en": "312",
     "km": "មនុស្ស (manuh bɘy buɘn)",
     "ph": "",
@@ -7488,6 +7800,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "313",
     "en": "313",
     "km": "qaey cbab",
     "ph": "",
@@ -7512,6 +7825,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "314",
     "en": "314",
     "km": "creɘȠ",
     "ph": "tchrin",
@@ -7536,6 +7850,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "315",
     "en": "315",
     "km": "yuɘ",
     "ph": "",
@@ -7560,6 +7875,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "316",
     "en": "316",
     "km": "lii",
     "ph": "lii",
@@ -7584,6 +7900,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "317",
     "en": "317",
     "km": "raɘk",
     "ph": "rèk",
@@ -7608,6 +7925,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "318",
     "en": "318",
     "km": "bɘy",
     "ph": "bay",
@@ -7632,6 +7950,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "319",
     "en": "319",
     "km": "toul",
     "ph": "toul",
@@ -7656,6 +7975,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "320",
     "en": "320",
     "km": "lieng",
     "ph": "",
@@ -7680,6 +8000,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "321",
     "en": "321",
     "km": "ខោអាវ (baouk)",
     "ph": "",
@@ -7704,6 +8025,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "322",
     "en": "322",
     "km": "kak sǎk",
     "ph": "kô (k) sô(k)",
@@ -7728,6 +8050,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "323",
     "en": "323",
     "km": "loup",
     "ph": "lou (p)",
@@ -7752,6 +8075,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "324",
     "en": "324",
     "km": "phlas",
     "ph": "phla (s)",
@@ -7776,6 +8100,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "325",
     "en": "325",
     "km": "ruen",
     "ph": "roun",
@@ -7800,6 +8125,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "326",
     "en": "326",
     "km": "laek  - leak qeywan",
     "ph": "leuk",
@@ -7824,6 +8150,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "327",
     "en": "327",
     "km": "somran",
     "ph": "",
@@ -7848,6 +8175,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "328",
     "en": "328",
     "km": "naa tee",
     "ph": "",
@@ -7872,6 +8200,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "329",
     "en": "329",
     "km": "tik thlak",
     "ph": "teuk thléa (k)",
@@ -7896,6 +8225,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "330",
     "en": "330",
     "km": "daɘl",
     "ph": "",
@@ -7920,6 +8250,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "331",
     "en": "331",
     "km": "dam",
     "ph": "",
@@ -7944,6 +8275,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "332",
     "en": "332",
     "km": "they min baan  [why not] - nin haey - meɘn qey ប្រាកដជា",
     "ph": "",
@@ -7968,6 +8300,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "333",
     "en": "333",
     "km": "chqae",
     "ph": "tchaou",
@@ -7992,6 +8325,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "334",
     "en": "334",
     "km": "ស (coat)",
     "ph": "tchôat",
@@ -8016,6 +8350,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "335",
     "en": "335",
     "km": "comnot",
     "ph": "",
@@ -8040,6 +8375,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "336",
     "en": "336",
     "km": "ឡាន (comnot laan)",
     "ph": "",
@@ -8064,6 +8400,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "337",
     "en": "337",
     "km": "comȠay",
     "ph": "",
@@ -8088,6 +8425,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "338",
     "en": "338",
     "km": "min sɘw+Adjective",
     "ph": "",
@@ -8112,6 +8450,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "339",
     "en": "339",
     "km": "sou - somleiȠ",
     "ph": "",
@@ -8136,6 +8475,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "340",
     "en": "340",
     "km": "klaȠ",
     "ph": "",
@@ -8160,6 +8500,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "341",
     "en": "341",
     "km": "kaal niw pii touc",
     "ph": "",
@@ -8184,6 +8525,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "342",
     "en": "342",
     "km": "ស (sȠuɘt)",
     "ph": "",
@@ -8208,6 +8550,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "343",
     "en": "343",
     "km": "saɘm",
     "ph": "",
@@ -8232,6 +8575,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "344",
     "en": "344",
     "km": "taqtik",
     "ph": "tôteuk",
@@ -8256,6 +8600,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "345",
     "en": "345",
     "km": "douc cie",
     "ph": "",
@@ -8280,6 +8625,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "346",
     "en": "346",
     "km": "ជួយ (cuɘy)",
     "ph": "",
@@ -8304,6 +8650,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "347",
     "en": "347",
     "km": "ឪ (qawpuk mday)",
     "ph": "",
@@ -8328,6 +8675,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "348",
     "en": "348",
     "km": "baaȠ pqom",
     "ph": "bogn phôm",
@@ -8352,6 +8700,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "349",
     "en": "349",
     "km": "luɘk",
     "ph": "",
@@ -8376,6 +8725,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "350",
     "en": "350",
     "km": "qah praqk អស់ប្រាក់",
     "ph": "",
@@ -8400,6 +8750,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "351",
     "en": "351",
     "km": "Ah komlang អស់កម្លាំង",
     "ph": "",
@@ -8424,6 +8775,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "352",
     "en": "352",
     "km": "cuɘl - qaoy cuel",
     "ph": "",
@@ -8448,6 +8800,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "353",
     "en": "353",
     "km": "kcɘy",
     "ph": "",
@@ -8472,6 +8825,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "354",
     "en": "354",
     "km": "លុយ (prak  [formal] - leuy  [informal])",
     "ph": "",
@@ -8496,6 +8850,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "355",
     "en": "355",
     "km": "ឡាន (cueh-cuel  [formal] - twee ban lan  [informal])",
     "ph": "",
@@ -8520,6 +8875,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "356",
     "en": "356",
     "km": "ទូក (tuuk)",
     "ph": "",
@@ -8544,6 +8900,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "357",
     "en": "357",
     "km": "muk taɘ",
     "ph": "",
@@ -8568,6 +8925,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "358",
     "en": "358",
     "km": "ភ្លៀង (heak plieȠ)",
     "ph": "",
@@ -8592,6 +8950,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "359",
     "en": "359",
     "km": "បោះបង់  [baôh bâng] - ក្អួត  [k’uŏt]",
     "ph": "",
@@ -8616,6 +8975,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "360",
     "en": "360",
     "km": "kasaet",
     "ph": "",
@@ -8640,6 +9000,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "361",
     "en": "361",
     "km": "ស (sliɘk peak)",
     "ph": "",
@@ -8664,6 +9025,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "362",
     "en": "362",
     "km": "sɘt sak",
     "ph": "seut sô (k)",
@@ -8688,6 +9050,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "363",
     "en": "363",
     "km": "krah sit sak",
     "ph": "khrah seut sô (k)",
@@ -8712,6 +9075,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "364",
     "en": "364",
     "km": "dɘy",
     "ph": "",
@@ -8736,6 +9100,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "365",
     "en": "365",
     "km": "tiet rii ?",
     "ph": "tiet rou ?",
@@ -8760,6 +9125,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "366",
     "en": "366",
     "km": "cit dael haey",
     "ph": "",
@@ -8784,6 +9150,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "367",
     "en": "367",
     "km": "sah",
     "ph": "",
@@ -8808,6 +9175,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "368",
     "en": "368",
     "km": "ធំ (kanout - kapal)",
     "ph": "kanout - kôpal",
@@ -8832,6 +9200,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "369",
     "en": "369",
     "km": "taam moɘt tunlee",
     "ph": "",
@@ -8856,6 +9225,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "370",
     "en": "370",
     "km": "neak dɘmnaɘ",
     "ph": "",
@@ -8880,6 +9250,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "371",
     "en": "371",
     "km": "យន្តហោះ (yun hah - kɘpal hah)",
     "ph": "youn hôh - kopal hôh",
@@ -8904,6 +9275,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "372",
     "en": "372",
     "km": "បាយ (baay mouey chnaȠ)",
     "ph": "",
@@ -8928,6 +9300,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "373",
     "en": "373",
     "km": "ល្បែង (leeȠ lbɘȠ)",
     "ph": "léign lbaigne",
@@ -8952,6 +9325,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "374",
     "en": "374",
     "km": "lbɘȠ praa cie priy  ល្បែងប្រជាប្រិយ",
     "ph": "",
@@ -8976,6 +9350,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "375",
     "en": "375",
     "km": "យក (cuum -or- noem  [formal])",
     "ph": "tchoum",
@@ -9000,6 +9375,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "376",
     "en": "376",
     "km": "kue qaey coȠ+V",
     "ph": "",
@@ -9024,6 +9400,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "377",
     "en": "377",
     "km": "sarakmontii cɨɘt សារមន្ទីរជាតិ",
     "ph": "sara (k)monti tchit",
@@ -9048,6 +9425,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "378",
     "en": "378",
     "km": "cɨɘt",
     "ph": "",
@@ -9072,6 +9450,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "379",
     "en": "379",
     "km": "douc cie … cie daem",
     "ph": "",
@@ -9096,6 +9475,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "380",
     "en": "380",
     "km": "ចាស់ (psaa cah)",
     "ph": "",
@@ -9120,6 +9500,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "381",
     "en": "381",
     "km": "ចុងក្រោយ (kraouy baȠqah)",
     "ph": "kraouy beun-ah",
@@ -9144,6 +9525,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "382",
     "en": "382",
     "km": "មុនបង្អស់ (mun baȠqah)",
     "ph": "moun ben-ah",
@@ -9168,6 +9550,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "383",
     "en": "383",
     "km": "អាវ (qaaw)",
     "ph": "",
@@ -9192,6 +9575,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "384",
     "en": "384",
     "km": "អាវយឺត (qaaw yit)",
     "ph": "aw yout",
@@ -9216,6 +9600,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "385",
     "en": "385",
     "km": "yit",
     "ph": "yout",
@@ -9240,6 +9625,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "386",
     "en": "386",
     "km": "yum",
     "ph": "youm",
@@ -9264,6 +9650,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "387",
     "en": "387",
     "km": "dael",
     "ph": "",
@@ -9288,6 +9675,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "388",
     "en": "388",
     "km": "khpueh",
     "ph": "khpouah",
@@ -9312,6 +9700,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "389",
     "en": "389",
     "km": "cbab",
     "ph": "",
@@ -9336,6 +9725,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "390",
     "en": "390",
     "km": "qaknunaat",
     "ph": "a-nougnat",
@@ -9360,6 +9750,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "391",
     "en": "391",
     "km": "caaraca",
     "ph": "tchôratchô",
@@ -9384,6 +9775,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "392",
     "en": "392",
     "km": "cbab caaraca",
     "ph": "tchbap tchôratchô",
@@ -9408,6 +9800,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "393",
     "en": "393",
     "km": "steah plov   [informal] - steah caaraca   [formal]",
     "ph": "stéah plôw - stéah tchôratchô",
@@ -9432,6 +9825,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "394",
     "en": "394",
     "km": "steah",
     "ph": "",
@@ -9456,6 +9850,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "395",
     "en": "395",
     "km": "luɘk dou លក់ដូរ",
     "ph": "lou ək dôou",
@@ -9480,6 +9875,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "396",
     "en": "396",
     "km": "bŏn-tŏan បន្ទាន់",
     "ph": "",
@@ -9504,6 +9900,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "397",
     "en": "397",
     "km": "dăch  [ដាច់]",
     "ph": "da (t)",
@@ -9528,6 +9925,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "398",
     "en": "398",
     "km": "Soum + Subject + soum + cbab aanugnaat + Verb + Object        - Cbab  [ច្បាប់] = Law - Rule        - Aanugnaat  [អនុញ្ញាត] = To permit - authorize",
     "ph": "",
@@ -9552,6 +9950,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "399",
     "en": "399",
     "km": "ពេលយប់ (psaa riɘtrɘy)",
     "ph": "",
@@ -9576,6 +9975,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "400",
     "en": "400",
     "km": "rɔɔk  [រក]",
     "ph": "r-aw-k",
@@ -9600,6 +10000,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "401",
     "en": "401",
     "km": "robōh របស់.",
     "ph": "rôbeuh",
@@ -9624,6 +10025,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "402",
     "en": "402",
     "km": "ទៅលេង (tɨw leeȠ)",
     "ph": "tôw léign",
@@ -9648,6 +10050,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "403",
     "en": "403",
     "km": "ធ្វើការ (hat braan)",
     "ph": "hât praan",
@@ -9672,6 +10075,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "404",
     "en": "404",
     "km": "ប្រាណ  [Pran] - The Poetic or Formal Body  - ខ្លួន  [Kluen] - The Everyday Body",
     "ph": "praan - klouan",
@@ -9696,6 +10100,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "405",
     "en": "405",
     "km": "មួក (hat)",
     "ph": "hât",
@@ -9720,6 +10125,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "406",
     "en": "406",
     "km": "pheak rↄↄy",
     "ph": "pii rôy",
@@ -9744,6 +10150,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "407",
     "en": "407",
     "km": "kuɘ - kuɘ taɘ",
     "ph": "",
@@ -9768,6 +10175,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "408",
     "en": "408",
     "km": "mɨn bac មិនបាច់  Structure : Mìn bāch + Verb + tē",
     "ph": "meun ba (k)",
@@ -9792,6 +10200,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "409",
     "en": "409",
     "km": "អំពី (bā lǒm - barôm)",
     "ph": "",
@@ -9816,6 +10225,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "410",
     "en": "410",
     "km": "tǒu ទៅ  Verb +tǒu",
     "ph": "tiw - tah",
@@ -9840,6 +10250,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "411",
     "en": "411",
     "km": "tômnēe pēel thngāy tráng",
     "ph": "",
@@ -9864,6 +10275,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "412",
     "en": "412",
     "km": "ទំនេរពេញមួយថ្ងៃ Tùmnē pēnh mūoy thgnāy",
     "ph": "",
@@ -9888,6 +10300,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "413",
     "en": "413",
     "km": "Prákât  ប្រាកដ - cbah ច្បាស់",
     "ph": "pra-ka (t)",
@@ -9912,6 +10325,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "414",
     "en": "414",
     "km": "Tūom  [ទុំ]",
     "ph": "",
@@ -9936,6 +10350,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "415",
     "en": "415",
     "km": "Khchĕy  [ខ្ចី]",
     "ph": "",
@@ -9960,6 +10375,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "416",
     "en": "416",
     "km": "Boroh បុរស - Pū-rōh",
     "ph": "",
@@ -9984,6 +10400,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "417",
     "en": "417",
     "km": "Mǒh  មនុស្ស",
     "ph": "",
@@ -10008,6 +10425,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "418",
     "en": "418",
     "km": "Chɨə - chā គឺជា",
     "ph": "",
@@ -10032,6 +10450,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "419",
     "en": "419",
     "km": "Sotrĕy ស្ត្រី -Formal--Sɨtrĕy - Srey ស្រី",
     "ph": "",
@@ -10056,6 +10475,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "420",
     "en": "420",
     "km": "បុរស (komluh - komleuh)",
     "ph": "",
@@ -10080,6 +10500,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "421",
     "en": "421",
     "km": "ន (nǒv taɘ - nɨw taɘ)",
     "ph": "",
@@ -10104,6 +10525,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "422",
     "en": "422",
     "km": "som …  mok",
     "ph": "",
@@ -10128,6 +10550,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "423",
     "en": "423",
     "km": "qom srɘy",
     "ph": "ôm srey",
@@ -10152,6 +10575,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "424",
     "en": "424",
     "km": "miȠ",
     "ph": "min",
@@ -10176,6 +10600,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "425",
     "en": "425",
     "km": "qom bros",
     "ph": "ôm pro",
@@ -10200,6 +10625,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "426",
     "en": "426",
     "km": "pou",
     "ph": "pou",
@@ -10224,6 +10650,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "427",
     "en": "427",
     "km": "ប្អូនស្រី (p oun srey)",
     "ph": "",
@@ -10248,6 +10675,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "428",
     "en": "428",
     "km": "ប្អូនប្រុស (p oun bros)",
     "ph": "p-oun pro",
@@ -10272,6 +10700,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "429",
     "en": "429",
     "km": "យក (thaɘ roɘk saa  - meel thaɘ)",
     "ph": "taï rék saa",
@@ -10296,6 +10725,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "430",
     "en": "430",
     "km": "កូនប្រុស (kon bros)",
     "ph": "kôn prô",
@@ -10320,6 +10750,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "431",
     "en": "431",
     "km": "កូនស្រី (kon srey)",
     "ph": "",
@@ -10344,6 +10775,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "432",
     "en": "432",
     "km": "qayouk",
     "ph": "ayou (k)",
@@ -10368,6 +10800,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "433",
     "en": "433",
     "km": "គ្រួសារ (kruɘsaa)",
     "ph": "",
@@ -10392,6 +10825,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "434",
     "en": "434",
     "km": "មុនបង្អស់ (muɘy phlaɘt    [muɘy phlaɘt  comes sometimes with  sɨn  meaning  first])",
     "ph": "",
@@ -10416,6 +10850,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "435",
     "en": "435",
     "km": "bong phoun cii duɘn muɘy បងប្អូនជីដូនមួយ",
     "ph": "Bòng p ōun chí dōn mūoy",
@@ -10440,6 +10875,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "436",
     "en": "436",
     "km": "Bòng p ōun prōh chí dōn mūoy  បងប្អូនប្រុសជីដូនមួយ",
     "ph": "",
@@ -10464,6 +10900,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "437",
     "en": "437",
     "km": "Bòng p ōun srəy chí dōn mūoy   បងប្អូនស្រីជីដូនមួយ",
     "ph": "",
@@ -10488,6 +10925,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "438",
     "en": "438",
     "km": "Bòng chí dōn mūoy  [បងជីដូនមួយ]",
     "ph": "Bòng chí dōn mūoy",
@@ -10512,6 +10950,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "439",
     "en": "439",
     "km": "bòun-pròuh cie-dòun-mouy  ប្អូនប្រុសជីដូនមួយ",
     "ph": "P ōun pro chí dōn mūoy",
@@ -10536,6 +10975,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "440",
     "en": "440",
     "km": "k-muoy - kmūəy - ក្មួយ",
     "ph": "",
@@ -10560,6 +11000,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "441",
     "en": "441",
     "km": "រៀបការ (riebkaa)",
     "ph": "ripkaa",
@@ -10584,6 +11025,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "442",
     "en": "442",
     "km": "men thoan -   min thoan",
     "ph": "",
@@ -10608,6 +11050,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "443",
     "en": "443",
     "km": "Bòng p ōun chí dōn pī បងប្អូនជីដូនពីរ",
     "ph": "",
@@ -10632,6 +11075,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "444",
     "en": "444",
     "km": "look taa",
     "ph": "",
@@ -10656,6 +11100,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "445",
     "en": "445",
     "km": "look yaey [formel] - yaey",
     "ph": "look yey",
@@ -10680,6 +11125,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "446",
     "en": "446",
     "km": "ba ma - Ovpuk m’day  [ឪពុកម្តាយ]",
     "ph": "pa ma - Ŏwpouk m’dāy",
@@ -10704,6 +11150,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "447",
     "en": "447",
     "km": "daɘm bɘy",
     "ph": "",
@@ -10728,6 +11175,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "448",
     "en": "448",
     "km": "Sliek Peak  [ស្លៀកពាក់]",
     "ph": "",
@@ -10752,6 +11200,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "449",
     "en": "449",
     "km": "aôy lʉən",
     "ph": "",
@@ -10776,6 +11225,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "450",
     "en": "450",
     "km": "kraouk pii keegn",
     "ph": "",
@@ -10800,6 +11250,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "451",
     "en": "451",
     "km": "គ្រែ (pniak bike)",
     "ph": "",
@@ -10824,6 +11275,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "452",
     "en": "452",
     "km": "roumpheab រំភើប",
     "ph": "",
@@ -10848,6 +11300,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "453",
     "en": "453",
     "km": "mɨn sruɘl",
     "ph": "",
@@ -10872,6 +11325,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "454",
     "en": "454",
     "km": "qarôm  [អារម្មណ៍]",
     "ph": "arôm",
@@ -10896,6 +11350,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "455",
     "en": "455",
     "km": "khlaɘ ciɘ  [ក្លាយជា]",
     "ph": "",
@@ -10920,6 +11375,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "456",
     "en": "456",
     "km": "Khlaé tǒu  [ក្លាយទៅ] is a directional verbal phrase used to describe a transition or a shift from one state to another",
     "ph": "",
@@ -10944,6 +11400,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "457",
     "en": "457",
     "km": "qah",
     "ph": "ah  (អស់)",
@@ -10968,6 +11425,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "458",
     "en": "458",
     "km": "parik yaa kah - boriyakah  [បរិយាកាស]",
     "ph": "",
@@ -10992,6 +11450,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "459",
     "en": "459",
     "km": "Boristan  [បរិស្ថាន]  - pak rik than.",
     "ph": "",
@@ -11016,6 +11475,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "460",
     "en": "460",
     "km": "bon tor  [បន្ត]",
     "ph": "",
@@ -11040,6 +11500,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "461",
     "en": "461",
     "km": "saka ma pheap  [សកម្មភាព]",
     "ph": "",
@@ -11064,6 +11525,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "462",
     "en": "462",
     "km": "kru pét  [គ្រូពេទ្យ]",
     "ph": "kroup pét",
@@ -11088,6 +11550,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "463",
     "en": "463",
     "km": "cheap pek ses  [ជាពិសេស]",
     "ph": "tchiap peu-k- sé (s)",
@@ -11112,6 +11575,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "464",
     "en": "464",
     "km": "a ka sa thiet  [អាកាសធាតុ]",
     "ph": "",
@@ -11136,6 +11600,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "465",
     "en": "465",
     "km": "a sray leu  [អាស្រ័យលើ]",
     "ph": "a sray leu",
@@ -11160,6 +11625,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "466",
     "en": "466",
     "km": "tum hum  [ទំហំ]",
     "ph": "",
@@ -11184,6 +11650,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "467",
     "en": "467",
     "km": "sros  [ស្រស់]",
     "ph": "",
@@ -11208,6 +11675,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "468",
     "en": "468",
     "km": "Tho mo cheat  [ធម្មជាតិ]",
     "ph": "thô ma tchiet",
@@ -11232,6 +11700,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "469",
     "en": "469",
     "km": "Domlay  [តម្លៃ]",
     "ph": "",
@@ -11256,6 +11725,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "470",
     "en": "470",
     "km": "domrey",
     "ph": "",
@@ -11280,6 +11750,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "471",
     "en": "471",
     "km": "rouk kha cheat  [រុក្ខជាតិ]",
     "ph": "",
@@ -11304,6 +11775,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "472",
     "en": "472",
     "km": "Daem chheu  [ដើមឈើ]",
     "ph": "",
@@ -11328,6 +11800,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "473",
     "en": "473",
     "km": "cham kar  [ចំការ]",
     "ph": "tcham ka",
@@ -11352,6 +11825,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "474",
     "en": "474",
     "km": "daem  [ដើម].",
     "ph": "",
@@ -11376,6 +11850,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "475",
     "en": "475",
     "km": "Trâ baek  [ត្របែក]",
     "ph": "trô baek",
@@ -11400,6 +11875,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "476",
     "en": "476",
     "km": "ka rem  [ការ៉េម]",
     "ph": "ka rèm",
@@ -11424,6 +11900,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "477",
     "en": "477",
     "km": "domnab",
     "ph": "",
@@ -11448,6 +11925,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "478",
     "en": "478",
     "km": "Teuk krolok  [ទឹកក្រឡុក]",
     "ph": "teuk krô lok",
@@ -11472,6 +11950,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "479",
     "en": "479",
     "km": "Krolok  [ក្រឡុក]",
     "ph": "krôlok",
@@ -11496,6 +11975,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "480",
     "en": "480",
     "km": "dak  [ដាក់]",
     "ph": "",
@@ -11520,6 +12000,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "481",
     "en": "481",
     "km": "ke bae  [ក្បែរ]  Object+ke-bae+place",
     "ph": "",
@@ -11544,6 +12025,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "482",
     "en": "482",
     "km": "kom dav  [កំដៅ]",
     "ph": "",
@@ -11568,6 +12050,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "483",
     "en": "483",
     "km": "Phaen dey  [ផែនដី]",
     "ph": "pèn deï",
@@ -11592,6 +12075,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "484",
     "en": "484",
     "km": "kar loeung ការឡើង - kaa laɘȠ.",
     "ph": "ka  leugn",
@@ -11616,6 +12100,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "485",
     "en": "485",
     "km": "kar kay  [ការកាត់] - kat bontoy.",
     "ph": "kaa kay - kat bontoy",
@@ -11640,6 +12125,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "486",
     "en": "486",
     "km": "bam phlan  [បំផ្លាញ]",
     "ph": "bôm phlan",
@@ -11664,6 +12150,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "487",
     "en": "487",
     "km": "teak teanh  [ទាក់ទាញ]",
     "ph": "téak teanh",
@@ -11688,6 +12175,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "488",
     "en": "488",
     "km": "pniev teachsaacaa ciet",
     "ph": "",
@@ -11712,6 +12200,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "489",
     "en": "489",
     "km": "pniev",
     "ph": "pniew",
@@ -11736,6 +12225,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "490",
     "en": "490",
     "km": "an to reak cheat  [អន្តរជាតិ]",
     "ph": "an tara tchiet",
@@ -11760,6 +12250,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "491",
     "en": "491",
     "km": "masin thot roob  [ម៉ាស៊ីនថតរូប]",
     "ph": "massin thôh-Rou (p)",
@@ -11784,6 +12275,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "492",
     "en": "492",
     "km": "leay លាប",
     "ph": "ley",
@@ -11808,6 +12300,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "493",
     "en": "493",
     "km": "thnam  [ថ្នាំ]",
     "ph": "",
@@ -11832,6 +12325,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "494",
     "en": "494",
     "km": "teak sa pheap  [ទេសភាព]",
     "ph": "téy (k) sa Piip",
@@ -11856,6 +12350,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "495",
     "en": "495",
     "km": "Sang  [សាំង] :",
     "ph": "",
@@ -11880,6 +12375,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "496",
     "en": "496",
     "km": "Masout  [ម៉ាស៊ូត] :",
     "ph": "",
@@ -11904,6 +12400,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "497",
     "en": "497",
     "km": "Kŏn-lâeŋ chàk săng កន្លែងចាក់សាំង - Kà-ràs săng ការ៉ាសសាំង - Sthă-nìy prèang ĭn-thŏn-nĕa ស្ថានីយប្រេងឥន្ធនៈ",
     "ph": "",
@@ -11928,6 +12425,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "498",
     "en": "498",
     "km": "sâmbot  [សំបុត្រ]",
     "ph": "sômbôt",
@@ -11952,6 +12450,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "499",
     "en": "499",
     "km": "arom sabbay chett  [អារម្មណ៍សប្បាយចិត្ត]",
     "ph": "",
@@ -11976,6 +12475,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "500",
     "en": "500",
     "km": "krae  [គ្រែ]",
     "ph": "",
@@ -12000,6 +12500,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "501",
     "en": "501",
     "km": "añjung haey  [អញ្ចឹងហើយ]",
     "ph": "",
@@ -12024,6 +12525,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "502",
     "en": "502",
     "km": "añjung អញ្ចឹង - doch chné ដូច្នេះ",
     "ph": "andjoun dô (k) tchné",
@@ -12048,6 +12550,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "503",
     "en": "503",
     "km": "sab thgnay nih",
     "ph": "",
@@ -12072,6 +12575,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "504",
     "en": "504",
     "km": "pét thmen  [ពេទ្យធ្មេញ].",
     "ph": "pé (t) thmèn",
@@ -12096,6 +12600,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "505",
     "en": "505",
     "km": "pen chett  [ពេញចិត្ត]",
     "ph": "",
@@ -12120,6 +12625,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "506",
     "en": "506",
     "km": "kar pen chett  [ការពេញចិត្ត]",
     "ph": "",
@@ -12144,6 +12650,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "507",
     "en": "507",
     "km": "sthi ti",
     "ph": "",
@@ -12168,6 +12675,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "508",
     "en": "508",
     "km": "prak kae  [ប្រាក់ខែ]",
     "ph": "prô (k) kéi",
@@ -12192,6 +12700,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "509",
     "en": "509",
     "km": "chenh chem  ចិញ្ចឹម.",
     "ph": "tchègne tchèm",
@@ -12216,6 +12725,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "510",
     "en": "510",
     "km": "loum hae  [លំហែ]",
     "ph": "loum haï",
@@ -12240,6 +12750,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "511",
     "en": "511",
     "km": "ka bob  [កាបូប]",
     "ph": "",
@@ -12264,6 +12775,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "512",
     "en": "512",
     "km": "anu savary  [អនុស្សាវរីយ៍]",
     "ph": "ah-nouh sawary",
@@ -12288,6 +12800,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "513",
     "en": "513",
     "km": "kom san  [កម្សាន្ត]",
     "ph": "",
@@ -12312,6 +12825,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "514",
     "en": "514",
     "km": "kar kŏm săan - ការកម្សាន្ត",
     "ph": "",
@@ -12336,6 +12850,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "515",
     "en": "515",
     "km": "kam cruec",
     "ph": "",
@@ -12360,6 +12875,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "516",
     "en": "516",
     "km": "Chaul Chnam Thmey  [ចូលឆ្នាំថ្មី]",
     "ph": "",
@@ -12384,6 +12900,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "517",
     "en": "517",
     "km": "Bon Chaul Chnam Thmey  [បុណ្យចូលឆ្នាំថ្មី]",
     "ph": "",
@@ -12408,6 +12925,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "518",
     "en": "518",
     "km": "san tha nea  [សន្ទនា]",
     "ph": "san tha nia",
@@ -12432,6 +12950,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "519",
     "en": "519",
     "km": "raavoul",
     "ph": "rôwoul",
@@ -12456,6 +12975,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "520",
     "en": "520",
     "km": "sbek choeung  [ស្បែកជើង]",
     "ph": "",
@@ -12480,6 +13000,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "521",
     "en": "521",
     "km": "Ya ou  [យ៉ាអួ]   - teuk dos ko chhou  [ទឹកដោះគោជូរ]",
     "ph": "yaou - teuk da kô tchou",
@@ -12504,6 +13025,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "522",
     "en": "522",
     "km": "kroeung psom  [គ្រឿងផ្សំ] -   kroeung-tich  [គ្រឿងតិច]   [little or few ingredients]",
     "ph": "",
@@ -12528,6 +13050,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "523",
     "en": "523",
     "km": "Sngao  [ស្ងោរ] = Clear- healthy Soup  - Som lor  [សម្ល] = Rich- Traditional Soup",
     "ph": "",
@@ -12552,6 +13075,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "524",
     "en": "524",
     "km": "neak luek",
     "ph": "",
@@ -12576,6 +13100,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "525",
     "en": "525",
     "km": "អំពី (coh … vinh ?)",
     "ph": "",
@@ -12600,6 +13125,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "526",
     "en": "526",
     "km": "bom penh sangបំពេញសាំង -",
     "ph": "",
@@ -12624,6 +13150,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "527",
     "en": "527",
     "km": "vitciealay  [វិទ្យាល័យ]",
     "ph": "vi (k) tchi lay",
@@ -12648,6 +13175,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "528",
     "en": "528",
     "km": "vityea  [វិជ្ជា]",
     "ph": "vi cia",
@@ -12672,6 +13200,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "529",
     "en": "529",
     "km": "Ganit",
     "ph": "kô nit",
@@ -12696,6 +13225,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "530",
     "en": "530",
     "km": "rueb vik cie",
     "ph": "",
@@ -12720,6 +13250,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "531",
     "en": "531",
     "km": "Bon tor bon toap",
     "ph": "bontô bon toap",
@@ -12744,6 +13275,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "532",
     "en": "532",
     "km": "ពេលវេលា (dal maoung)",
     "ph": "",
@@ -12768,6 +13300,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "533",
     "en": "533",
     "km": "khan  ខាន",
     "ph": "",
@@ -12792,6 +13325,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "534",
     "en": "534",
     "km": "neuk … soss - neuk - nik",
     "ph": "",
@@ -12816,6 +13350,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "535",
     "en": "535",
     "km": "Soss សោះ  - pit-chea ពិតជា",
     "ph": "",
@@ -12840,6 +13375,7 @@ window.KHMER_DATA = [
     "v": "He is really very tall!"
   },
   {
+    "id": "536",
     "en": "536",
     "km": "សៀវភៅ (siephiw poum)",
     "ph": "",
@@ -12864,6 +13400,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "537",
     "en": "537",
     "km": "khlac",
     "ph": "kla (ch)",
@@ -12888,6 +13425,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "538",
     "en": "538",
     "km": "phiy ភ័យ",
     "ph": "pheuy",
@@ -12912,6 +13450,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "539",
     "en": "539",
     "km": "khaouc",
     "ph": "",
@@ -12936,6 +13475,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "540",
     "en": "540",
     "km": "pralorng  [ប្រឡង]",
     "ph": "prolong",
@@ -12960,6 +13500,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "541",
     "en": "541",
     "km": "cab qarom",
     "ph": "",
@@ -12984,6 +13525,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "542",
     "en": "542",
     "km": "tok slot",
     "ph": "",
@@ -13008,6 +13550,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "543",
     "en": "543",
     "km": "bal toet បាល់ទាត់ - băl bœ̆h បាល់បឺស",
     "ph": "",
@@ -13032,6 +13575,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "544",
     "en": "544",
     "km": "toet",
     "ph": "",
@@ -13056,6 +13600,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "545",
     "en": "545",
     "km": "yit yit",
     "ph": "yout yout",
@@ -13080,6 +13625,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "546",
     "en": "546",
     "km": "Poar  [ពណ៌]",
     "ph": "pôa",
@@ -13104,6 +13650,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "547",
     "en": "547",
     "km": "Poar  [ពណ៌]",
     "ph": "pôa",
@@ -13128,6 +13675,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "548",
     "en": "548",
     "km": "Poar  [ពណ៌]",
     "ph": "pôa",
@@ -13152,6 +13700,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "549",
     "en": "549",
     "km": "Konseng  [កន្សែង]",
     "ph": "",
@@ -13176,6 +13725,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "550",
     "en": "550",
     "km": "Konseng chut khluon  កន្សែងជូតខ្លួន",
     "ph": "",
@@ -13200,6 +13750,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "551",
     "en": "551",
     "km": "Konseng chut mukh  ន្សែងជូតមុខ",
     "ph": "",
@@ -13224,6 +13775,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "552",
     "en": "552",
     "km": "Konseng bong ko  កន្សែងបង់ក",
     "ph": "",
@@ -13248,6 +13800,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "553",
     "en": "553",
     "km": "hib ហឹប",
     "ph": "hip",
@@ -13272,6 +13825,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "554",
     "en": "554",
     "km": "Ka pau កាបូប",
     "ph": "ka pôw",
@@ -13296,6 +13850,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "555",
     "en": "555",
     "km": "hib qey van  [ហឹបអីវ៉ាន់]",
     "ph": "",
@@ -13320,6 +13875,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "556",
     "en": "556",
     "km": "Beab bot  [របៀបរបប]",
     "ph": "Baeub Bot",
@@ -13344,6 +13900,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "557",
     "en": "557",
     "km": "Thmor  [ថ្ម] - thmaa",
     "ph": "thmô",
@@ -13368,6 +13925,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "558",
     "en": "558",
     "km": "Kadeer  [កាត់ដេរ]",
     "ph": "kaadé",
@@ -13392,6 +13950,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "559",
     "en": "559",
     "km": "kok mong",
     "ph": "",
@@ -13416,6 +13975,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "560",
     "en": "560",
     "km": "Tam  [តាម]",
     "ph": "",
@@ -13440,6 +14000,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "561",
     "en": "561",
     "km": "Neak deuk chun choun  [អ្នកដឹកជញ្ជូន]",
     "ph": "",
@@ -13464,6 +14025,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "562",
     "en": "562",
     "km": "satch krôk",
     "ph": "",
@@ -13488,6 +14050,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "563",
     "en": "563",
     "km": "chut tom  [ឈុតធំ]",
     "ph": "tchout tôm",
@@ -13512,6 +14075,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "564",
     "en": "564",
     "km": "luek dach លក់ដាច់",
     "ph": "louək da (t)",
@@ -13536,6 +14100,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "565",
     "en": "565",
     "km": "phnae  [ផ្ញើ] -  bach  [បាញ់]  [money via bank  etc]",
     "ph": "phniaw",
@@ -13560,6 +14125,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "566",
     "en": "566",
     "km": "ti tang  [ទីតាំង]",
     "ph": "",
@@ -13584,6 +14150,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "567",
     "en": "567",
     "km": "té tu rĕa săp  [តេឡេហ្វូន] -  té",
     "ph": "tee tourasab  - té",
@@ -13608,6 +14175,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "568",
     "en": "568",
     "km": "bót  [បត់]",
     "ph": "bôt",
@@ -13632,6 +14200,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "569",
     "en": "569",
     "km": "plov kaeng  [ផ្លូវកែង]",
     "ph": "plôw kang",
@@ -13656,6 +14225,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "570",
     "en": "570",
     "km": "ket teang  [គិតទាំង] - taeng.",
     "ph": "Ket Teang",
@@ -13680,6 +14250,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "571",
     "en": "571",
     "km": "se va duk  [សេវាដឹក] - se va kam duk choun  [សេវាកម្មដឹកជញ្ជូន]",
     "ph": "sé wa deuk",
@@ -13704,6 +14275,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "572",
     "en": "572",
     "km": "bănh luy  [បាញ់លុយ]  - bong luy  [បង់លុយ]  [by cash]  - oy luy  [ឲ្យលុយ]  [by cash] - kĭt luy គិតលុយ",
     "ph": "ban luy",
@@ -13728,6 +14300,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "573",
     "en": "573",
     "km": "Ach  [អាច]:",
     "ph": "aaa (ch)",
@@ -13752,6 +14325,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "574",
     "en": "574",
     "km": "tŏ tŭŏl  [ទទួល]",
     "ph": "",
@@ -13776,6 +14350,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "575",
     "en": "575",
     "km": "sva kom  [ស្វាគមន៍]",
     "ph": "sva koum",
@@ -13800,6 +14375,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "576",
     "en": "576",
     "km": "ទៅ (col keegn)",
     "ph": "",
@@ -13824,6 +14400,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "577",
     "en": "577",
     "km": "rŏ hôt … dól  [រហូតដល់]",
     "ph": "",
@@ -13848,6 +14425,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "578",
     "en": "578",
     "km": "bŏng kŭon  [បង្គន់]",
     "ph": "bong kuon",
@@ -13872,6 +14450,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "579",
     "en": "579",
     "km": "laaȠ taxi",
     "ph": "",
@@ -13896,6 +14475,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "580",
     "en": "580",
     "km": "saamsɘp",
     "ph": "",
@@ -13920,6 +14500,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "581",
     "en": "581",
     "km": "saɘsɘp",
     "ph": "",
@@ -13944,6 +14525,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "582",
     "en": "582",
     "km": "haasɘp",
     "ph": "",
@@ -13968,6 +14550,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "583",
     "en": "583",
     "km": "hoksɘp",
     "ph": "",
@@ -13992,6 +14575,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "584",
     "en": "584",
     "km": "cɘtsɘp",
     "ph": "",
@@ -14016,6 +14600,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "585",
     "en": "585",
     "km": "paetsɘp",
     "ph": "",
@@ -14040,6 +14625,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "586",
     "en": "586",
     "km": "kawsɘp",
     "ph": "",
@@ -14064,6 +14650,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "587",
     "en": "587",
     "km": "muɘy rↄↄy",
     "ph": "",
@@ -14088,6 +14675,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "588",
     "en": "588",
     "km": "muɘy sɘn",
     "ph": "",
@@ -14112,6 +14700,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "589",
     "en": "589",
     "km": "muɘy liɘn",
     "ph": "",
@@ -14136,6 +14725,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "590",
     "en": "590",
     "km": "mƐƐn haey",
     "ph": "",
@@ -14160,6 +14750,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "591",
     "en": "591",
     "km": "sahaq roɘt  [សហរដ្ឋ]",
     "ph": "",
@@ -14184,6 +14775,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "592",
     "en": "592",
     "km": "caȠ",
     "ph": "",
@@ -14208,6 +14800,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "593",
     "en": "593",
     "km": "anak អ្នក",
     "ph": "ahnouhk  or  anak",
@@ -14232,6 +14825,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "594",
     "en": "594",
     "km": "fĕt kda khien  [ហ្វឺតក្តារខៀន]",
     "ph": "feut kha khiene",
@@ -14256,6 +14850,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "595",
     "en": "595",
     "km": "puen yuel  ពន្យល់",
     "ph": "Pun-yol  -  P ôun youl",
@@ -14280,6 +14875,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "596",
     "en": "596",
     "km": "អាហារ (chqae)",
     "ph": "",
@@ -14304,6 +14900,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "597",
     "en": "597",
     "km": "trasaqk",
     "ph": "trôssok",
@@ -14328,6 +14925,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "598",
     "en": "598",
     "km": "caat ចត",
     "ph": "tchôt",
@@ -14352,6 +14950,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "599",
     "en": "599",
     "km": "hăm  [ហាម]",
     "ph": "ham",
@@ -14376,6 +14975,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "600",
     "en": "600",
     "km": "mlup",
     "ph": "",
@@ -14400,6 +15000,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "601",
     "en": "601",
     "km": "hō  [ហូរ]",
     "ph": "",
@@ -14424,6 +15025,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "602",
     "en": "602",
     "km": "sou - so សូរ",
     "ph": "sô (h)",
@@ -14448,6 +15050,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "603",
     "en": "603",
     "km": "chriov  [ជ្រៅ] - crɨw",
     "ph": "tchrôw",
@@ -14472,6 +15075,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "604",
     "en": "604",
     "km": "reɘk",
     "ph": "",
@@ -14496,6 +15100,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "605",
     "en": "605",
     "km": "luɘȠ teuk - leung teuk - loeng teuk  លង់ទឹក",
     "ph": "lougn teuk",
@@ -14520,6 +15125,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "606",
     "en": "606",
     "km": "sraɘk - sraik  [ស្រែក]",
     "ph": "",
@@ -14544,6 +15150,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "607",
     "en": "607",
     "km": "noɘm kniɘ -   noam knia  [នាំគ្នា]",
     "ph": "",
@@ -14568,6 +15175,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "608",
     "en": "608",
     "km": "គ្មាន (noɘm)",
     "ph": "",
@@ -14592,6 +15200,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "609",
     "en": "609",
     "km": "pranaȠ - pɘnaȠ  ប្រណាំង",
     "ph": "",
@@ -14616,6 +15225,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "610",
     "en": "610",
     "km": "កង់  [kâng]",
     "ph": "",
@@ -14640,6 +15250,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "611",
     "en": "611",
     "km": "ស្ងួត snguot -   sȠuɘt",
     "ph": "sgnuo (t)",
@@ -14664,6 +15275,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "612",
     "en": "612",
     "km": "កម្លាំង kâmlăng - kamlaȠ   [think at qah-kâmlăng meaning  tired  = without strength]",
     "ph": "kômlagn",
@@ -14688,6 +15300,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "613",
     "en": "613",
     "km": "ហឹរ hĕr - hɘl",
     "ph": "haïl",
@@ -14712,6 +15325,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "614",
     "en": "614",
     "km": "Phat Rueb[ផាត់ រៀប  - ហឺរ heu [slang]",
     "ph": "heu",
@@ -14736,6 +15350,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "615",
     "en": "615",
     "km": "ម្ទេស mtés",
     "ph": "mté (s)",
@@ -14760,6 +15375,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "616",
     "en": "616",
     "km": "wɘɘy",
     "ph": "weuy",
@@ -14784,6 +15400,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "617",
     "en": "617",
     "km": "រងា rôgnéa",
     "ph": "rôgnia",
@@ -14808,6 +15425,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "618",
     "en": "618",
     "km": "អង្គុយ ângkuy",
     "ph": "angkouy",
@@ -14832,6 +15450,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "619",
     "en": "619",
     "km": "ឈរ chor - tchôw",
     "ph": "tchôw",
@@ -14856,6 +15475,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "620",
     "en": "620",
     "km": "tuɘh yaaȠ naa ka daoy ទោះយ៉ាងណាក៏ដោយ",
     "ph": "tou yeu na ka daouy",
@@ -14880,6 +15500,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "621",
     "en": "621",
     "km": "ជាង chéang",
     "ph": "",
@@ -14904,6 +15525,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "622",
     "en": "622",
     "km": "វត្តព្រះកែវមរកត Wat Preah Kaev Morokot -    Wat Preah Kaev",
     "ph": "",
@@ -14928,6 +15550,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "623",
     "en": "623",
     "km": "ប្រាក់ prak",
     "ph": "prôk",
@@ -14952,6 +15575,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "624",
     "en": "624",
     "km": "កែវ kaev",
     "ph": "",
@@ -14976,6 +15600,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "625",
     "en": "625",
     "km": "ប្រគេន prâkéan",
     "ph": "prôkeign",
@@ -15000,6 +15625,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "626",
     "en": "626",
     "km": "ថ្វាយ thvay -   twaay",
     "ph": "twaay",
@@ -15024,6 +15650,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "627",
     "en": "627",
     "km": "ផ្តល់ (qaoy)",
     "ph": "",
@@ -15048,6 +15675,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "628",
     "en": "628",
     "km": "បង្គំ bâng kum",
     "ph": "",
@@ -15072,6 +15700,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "629",
     "en": "629",
     "km": "ថ្វាយបង្គំ thvay bâng kum",
     "ph": "",
@@ -15096,6 +15725,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "630",
     "en": "630",
     "km": "tii konlenȠ",
     "ph": "",
@@ -15120,6 +15750,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "631",
     "en": "631",
     "km": "preah baromriecceweaȠ  - weaȠ  [informal]",
     "ph": "",
@@ -15144,6 +15775,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "632",
     "en": "632",
     "km": "stech ស្តេច.",
     "ph": "sté(k )",
@@ -15168,6 +15800,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "633",
     "en": "633",
     "km": "គង់ kóng - kuɘȠ",
     "ph": "",
@@ -15192,6 +15825,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "634",
     "en": "634",
     "km": "dɘmnak  - tɘmnak  ដំណាក់  [dâm-nak]",
     "ph": "damnak",
@@ -15216,6 +15850,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "635",
     "en": "635",
     "km": "kot",
     "ph": "",
@@ -15240,6 +15875,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "636",
     "en": "636",
     "km": "look saȠ",
     "ph": "",
@@ -15264,6 +15900,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "637",
     "en": "637",
     "km": "caetdey",
     "ph": "tcheud-day",
@@ -15288,6 +15925,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "638",
     "en": "638",
     "km": "pachaa",
     "ph": "pôtchaa",
@@ -15312,6 +15950,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "639",
     "en": "639",
     "km": "bamphot បំផុត -bâm phot",
     "ph": "",
@@ -15336,6 +15975,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "640",
     "en": "640",
     "km": "raccanaa",
     "ph": "",
@@ -15360,6 +16000,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "641",
     "en": "641",
     "km": "salaa raccanaa",
     "ph": "",
@@ -15384,6 +16025,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "642",
     "en": "642",
     "km": "taȠ",
     "ph": "",
@@ -15408,6 +16050,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "643",
     "en": "643",
     "km": "woetthok",
     "ph": "",
@@ -15432,6 +16075,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "644",
     "en": "644",
     "km": "bouraan - boraan",
     "ph": "",
@@ -15456,6 +16100,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "645",
     "en": "645",
     "km": "ចាស់ (woetthok bouraan)",
     "ph": "",
@@ -15480,6 +16125,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "646",
     "en": "646",
     "km": "kbac (ក្បាច់)",
     "ph": "",
@@ -15504,6 +16150,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "647",
     "en": "647",
     "km": "kbac camlak",
     "ph": "kba (k) tchômla (k)",
@@ -15528,6 +16175,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "648",
     "en": "648",
     "km": "miɘh",
     "ph": "",
@@ -15552,6 +16200,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "649",
     "en": "649",
     "km": "pik",
     "ph": "pék",
@@ -15576,6 +16225,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "650",
     "en": "650",
     "km": "kriɘȠ miɘh pic",
     "ph": "kroun mia pék",
@@ -15600,6 +16250,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "651",
     "en": "651",
     "km": "kriɘȠ preah riɘccɘtroɘp",
     "ph": "kroun préa (h) ritchatroup",
@@ -15624,6 +16275,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "652",
     "en": "652",
     "km": "ciɘ daɘm",
     "ph": "",
@@ -15648,6 +16300,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "653",
     "en": "653",
     "km": "robueh - qeywan",
     "ph": "",
@@ -15672,6 +16325,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "654",
     "en": "654",
     "km": "ច្រើន (craen yaaȠ - craen braaphiɘt)",
     "ph": "tchran yaagn - tchran prôp-hét",
@@ -15696,6 +16350,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "655",
     "en": "655",
     "km": "ផ្លែឈើ (lmut ciɘ)",
     "ph": "lmout tchia",
@@ -15720,6 +16375,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "656",
     "en": "656",
     "km": "ផ្លែឈើ (muk)",
     "ph": "",
@@ -15744,6 +16400,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "657",
     "en": "657",
     "km": "កូន (khmeiȠ)",
     "ph": "",
@@ -15768,6 +16425,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "658",
     "en": "658",
     "km": "ខោអាវ (qaaw cah)",
     "ph": "",
@@ -15792,6 +16450,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "659",
     "en": "659",
     "km": "krup kɘnlaɘȠ គ្រប់កន្លែង",
     "ph": "",
@@ -15816,6 +16475,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "660",
     "en": "660",
     "km": "ថ (daɘl)",
     "ph": "",
@@ -15840,6 +16500,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "661",
     "en": "661",
     "km": "piphup look",
     "ph": "",
@@ -15864,6 +16525,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "662",
     "en": "662",
     "km": "krɔ súəng",
     "ph": "krôsougn",
@@ -15888,6 +16550,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "663",
     "en": "663",
     "km": "cuən kaal",
     "ph": "",
@@ -15912,6 +16575,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "664",
     "en": "664",
     "km": "ច្រើន (craən dong)",
     "ph": "",
@@ -15936,6 +16600,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "665",
     "en": "665",
     "km": "ព (pii thii reab kaa)",
     "ph": "",
@@ -15960,6 +16625,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "666",
     "en": "666",
     "km": "bong qaem",
     "ph": "",
@@ -15984,6 +16650,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "667",
     "en": "667",
     "km": "ចម្រៀង (comreang)",
     "ph": "",
@@ -16008,6 +16675,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "668",
     "en": "668",
     "km": "coul ream",
     "ph": "",
@@ -16032,6 +16700,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "669",
     "en": "669",
     "km": "មាន់ (moen qang)",
     "ph": "",
@@ -16056,6 +16725,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "670",
     "en": "670",
     "km": "neak comreang",
     "ph": "",
@@ -16080,6 +16750,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "671",
     "en": "671",
     "km": "creaȠ",
     "ph": "tchrinng",
@@ -16104,6 +16775,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "672",
     "en": "672",
     "km": "ច្រើន (ot sɨw crean tee)",
     "ph": "",
@@ -16128,6 +16800,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "673",
     "en": "673",
     "km": "នាឡិកា (nie lik kaa)",
     "ph": "ni léi (k) kaa",
@@ -16152,6 +16825,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "674",
     "en": "674",
     "km": "pit rii - pit cie ពិតជា",
     "ph": "peut rou",
@@ -16176,6 +16850,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "675",
     "en": "675",
     "km": "qob qaa saa taa",
     "ph": "ôp ôô saat tôô",
@@ -16200,6 +16875,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "676",
     "en": "676",
     "km": "qaen caen",
     "ph": "",
@@ -16224,6 +16900,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "677",
     "en": "677",
     "km": "ផ (phka sla)",
     "ph": "ph ka slaa",
@@ -16248,6 +16925,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "678",
     "en": "678",
     "km": "pik thii reab kaa  ពិធីរៀបការ",
     "ph": "",
@@ -16272,6 +16950,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "679",
     "en": "679",
     "km": "Kone krah mom  កូនក្រមុំ",
     "ph": "koun krah mom",
@@ -16296,6 +16975,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "680",
     "en": "680",
     "km": "Kon kom loh  កូនកំលោះ",
     "ph": "koun kom lôh",
@@ -16320,6 +17000,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "681",
     "en": "681",
     "km": "phka sla  ផ្កាស្លា",
     "ph": "",
@@ -16344,6 +17025,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "682",
     "en": "682",
     "km": "neak roam",
     "ph": "",
@@ -16368,6 +17050,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "683",
     "en": "683",
     "km": "តន្ត្រី (don trey)",
     "ph": "",
@@ -16392,6 +17075,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "684",
     "en": "684",
     "km": "kom daa",
     "ph": "kom dôô",
@@ -16416,6 +17100,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "685",
     "en": "685",
     "km": "ម្ភៃ mphěi",
     "ph": "",
@@ -16440,6 +17125,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "686",
     "en": "686",
     "km": "សាមសិប sām sĕp",
     "ph": "",
@@ -16464,6 +17150,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "687",
     "en": "687",
     "km": "សែសិប sāe sĕp",
     "ph": "",
@@ -16488,6 +17175,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "688",
     "en": "688",
     "km": "ហាសិប hā sĕp",
     "ph": "",
@@ -16512,6 +17200,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "689",
     "en": "689",
     "km": "ហុកសិប hŏk sĕp",
     "ph": "",
@@ -16536,6 +17225,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "690",
     "en": "690",
     "km": "ចិតសិប chĕt sĕp",
     "ph": "",
@@ -16560,6 +17250,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "691",
     "en": "691",
     "km": "ប៉ែតសិប pāet sĕp",
     "ph": "",
@@ -16584,6 +17275,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "692",
     "en": "692",
     "km": "កៅសិប kǎo sĕp",
     "ph": "",
@@ -16608,6 +17300,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "693",
     "en": "693",
     "km": "ថ្ងៃច័ន្ទ Thngǎi Chǎn",
     "ph": "",
@@ -16632,6 +17325,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "694",
     "en": "694",
     "km": "ថ្ងៃអង្គារ Thngǎi Ăngkīə",
     "ph": "",
@@ -16656,6 +17350,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "695",
     "en": "695",
     "km": "ថ្ងៃពុធ Thngǎi Pŭth",
     "ph": "",
@@ -16680,6 +17375,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "696",
     "en": "696",
     "km": "ថ្ងៃព្រហស្បតិ៍ Thngǎi Prô hǒas păt",
     "ph": "",
@@ -16704,6 +17400,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "697",
     "en": "697",
     "km": "ថ្ងៃសុក្រ Thngǎi Sŏk",
     "ph": "",
@@ -16728,6 +17425,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "698",
     "en": "698",
     "km": "ថ្ងៃសៅរ៍ Thngǎi Sǎu",
     "ph": "",
@@ -16752,6 +17450,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "699",
     "en": "699",
     "km": "ថ្ងៃអាទិត្យ Thngǎi Ātĭt",
     "ph": "",
@@ -16776,6 +17475,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "700",
     "en": "700",
     "km": "ខែមករា Khāe Măkărā",
     "ph": "",
@@ -16800,6 +17500,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "701",
     "en": "701",
     "km": "ខែកុម្ភៈ Khāe Kŏm pheă",
     "ph": "",
@@ -16824,6 +17525,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "702",
     "en": "702",
     "km": "ខែមីនា Khāe Mī nā",
     "ph": "",
@@ -16848,6 +17550,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "703",
     "en": "703",
     "km": "ខែមេសា Khāe Mē sā",
     "ph": "",
@@ -16872,6 +17575,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "704",
     "en": "704",
     "km": "ខែឧសភា Khāe Ŏk să phīə",
     "ph": "",
@@ -16896,6 +17600,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "705",
     "en": "705",
     "km": "ខែមិថុនា Khāe Mĭ thŏ nā",
     "ph": "",
@@ -16920,6 +17625,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "706",
     "en": "706",
     "km": "ខែកក្កដា Khāe Kă kă dā",
     "ph": "",
@@ -16944,6 +17650,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "707",
     "en": "707",
     "km": "ខែសីហា Khāe Sĕi hā",
     "ph": "",
@@ -16968,6 +17675,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "708",
     "en": "708",
     "km": "ខែកញ្ញា Khāe Kǎ nyā",
     "ph": "",
@@ -16992,6 +17700,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "709",
     "en": "709",
     "km": "ខែតុលា Khāe Tŏ lā",
     "ph": "",
@@ -17016,6 +17725,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "710",
     "en": "710",
     "km": "ខែវិច្ឆិកា Khāe Vĭchhĕ kā",
     "ph": "",
@@ -17040,6 +17750,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "711",
     "en": "711",
     "km": "khgney ខ្ញី",
     "ph": "",
@@ -17064,6 +17775,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "712",
     "en": "712",
     "km": "phlaɘȠ caracaa ភ្លើងចរាចរណ៍",
     "ph": "pleung tchôratchô",
@@ -17088,6 +17800,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "713",
     "en": "713",
     "km": "mean qey mean tee មានអីមែនទេ? -  mean kaa qey mean tee ? មានការអីមីនទី？",
     "ph": "",
@@ -17112,6 +17825,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "714",
     "en": "714",
     "km": "mean rɨɨ ? មែនឬ?",
     "ph": "",
@@ -17136,6 +17850,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "715",
     "en": "715",
     "km": "roum maa ney yaa than រមណីយដ្ឋាន",
     "ph": "",
@@ -17160,6 +17875,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "716",
     "en": "716",
     "km": "voap pa thor - voap pa tↄↄ វប្បធម៌",
     "ph": "",
@@ -17184,6 +17900,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "717",
     "en": "717",
     "km": "krasuong voap pathor niȠ vicheat selpak ក្រសួងវប្បធម៌ និងវិចិត្រសិល្ប",
     "ph": "",
@@ -17208,6 +17925,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "718",
     "en": "718",
     "km": "braroub ប្រារព្ធ",
     "ph": "prarôb",
@@ -17232,6 +17950,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "719",
     "en": "719",
     "km": "tevada ទេវតា",
     "ph": "",
@@ -17256,6 +17975,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "720",
     "en": "720",
     "km": "caȠ haan ចង្ហាន់",
     "ph": "chang han",
@@ -17280,6 +18000,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "721",
     "en": "721",
     "km": "bonlae chay thav បន្លែឆៃថាវ",
     "ph": "",
@@ -17304,6 +18025,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "722",
     "en": "722",
     "km": "kam vik thii កម្មវិធី",
     "ph": "",
@@ -17328,6 +18050,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "723",
     "en": "723",
     "km": "toen pel ទាន់ពេល",
     "ph": "",
@@ -17352,6 +18075,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "724",
     "en": "724",
     "km": "bon បុណ្យ",
     "ph": "",
@@ -17376,6 +18100,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "725",
     "en": "725",
     "km": "suɘn cbaa សួនច្បារ",
     "ph": "",
@@ -17400,6 +18125,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "726",
     "en": "726",
     "km": "douc chnech ដូច្នេះ",
     "ph": "",
@@ -17424,6 +18150,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "727",
     "en": "727",
     "km": "song khim - song kheum សង្ឃឹម",
     "ph": "song kheum",
@@ -17448,6 +18175,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "728",
     "en": "728",
     "km": "roum pheab  [cit] រំភើប",
     "ph": "roum mapip",
@@ -17472,6 +18200,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "729",
     "en": "729",
     "km": "laek លើក",
     "ph": "louk",
@@ -17496,6 +18225,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "730",
     "en": "730",
     "km": "raa bieb របៀប",
     "ph": "rô pip",
@@ -17520,6 +18250,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "731",
     "en": "731",
     "km": "raa nie raa niy រញ៉េរញ៉ៃ",
     "ph": "rô nié rô niay",
@@ -17544,6 +18275,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "732",
     "en": "732",
     "km": "quh raa yeak pel រយៈពេល",
     "ph": "ôh rô ya (k) pel",
@@ -17568,6 +18300,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "733",
     "en": "733",
     "km": "qac អាច - ban",
     "ph": "",
@@ -17592,6 +18325,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "734",
     "en": "734",
     "km": "qom long pel អំឡុងពេល",
     "ph": "",
@@ -17616,6 +18350,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "735",
     "en": "735",
     "km": "sgnat ស្ងាត់",
     "ph": "",
@@ -17640,6 +18375,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "736",
     "en": "736",
     "km": "khmun ឃ្មុំ",
     "ph": "",
@@ -17664,6 +18400,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "737",
     "en": "737",
     "km": "tɨk khmun ទឹកឃ្មុំ",
     "ph": "",
@@ -17688,6 +18425,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "738",
     "en": "738",
     "km": "vik swak kaa វិស្វករ",
     "ph": "wi (k) swa (k kô",
@@ -17712,6 +18450,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "739",
     "en": "739",
     "km": "khmiɘn គ្មាន - ot mɘan អត់មាន",
     "ph": "",
@@ -17736,6 +18475,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "740",
     "en": "740",
     "km": "sva koum mok kan ស្វាគមន៍មកកាន់",
     "ph": "",
@@ -17760,6 +18500,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "741",
     "en": "741",
     "km": "sva koum ស្វាគមន៍",
     "ph": "",
@@ -17784,6 +18525,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "742",
     "en": "742",
     "km": "phaek saa ceak ភេសជ្ជៈ",
     "ph": "",
@@ -17808,6 +18550,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "743",
     "en": "743",
     "km": "comnoul cɨt ចំនូលចិត្ត",
     "ph": "",
@@ -17832,6 +18575,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "744",
     "en": "744",
     "km": "domruev kaa តម្រូវការ",
     "ph": "domrôw kaa",
@@ -17856,6 +18600,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "745",
     "en": "745",
     "km": "taɘ kruch chmaa ដើមក្រូចឆ្មា",
     "ph": "",
@@ -17880,6 +18625,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "746",
     "en": "746",
     "km": "pak rik yaa kah បរិយាកាស",
     "ph": "",
@@ -17904,6 +18650,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "747",
     "en": "747",
     "km": "khcal ខ្យល់",
     "ph": "khtchal",
@@ -17928,6 +18675,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "748",
     "en": "748",
     "km": "phka sroh ផ្កាស្រស់",
     "ph": "",
@@ -17952,6 +18700,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "749",
     "en": "749",
     "km": "kok កក់",
     "ph": "",
@@ -17976,6 +18725,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "750",
     "en": "750",
     "km": "sie vaa kam សេវាកម្ម",
     "ph": "siwva kam",
@@ -18000,6 +18750,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "751",
     "en": "751",
     "km": "mɨn … sah មិន...សោះ",
     "ph": "meun ... sôh",
@@ -18024,6 +18775,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "752",
     "en": "752",
     "km": "sabou សាប៊ូ",
     "ph": "",
@@ -18048,6 +18800,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "753",
     "en": "753",
     "km": "kou គូរ.",
     "ph": "kou",
@@ -18072,6 +18825,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "754",
     "en": "754",
     "km": "roup - ruek រូប - ruɘb pheap.",
     "ph": "",
@@ -18096,6 +18850,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "755",
     "en": "755",
     "km": "pañ qahaa បញ្ហា",
     "ph": "pagn ahaa",
@@ -18120,6 +18875,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "756",
     "en": "756",
     "km": "coul ruem ចូលរួម",
     "ph": "",
@@ -18144,6 +18900,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "757",
     "en": "757",
     "km": "neak twɘɘ kaa អ្នកធ្វើការ",
     "ph": "",
@@ -18168,6 +18925,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "758",
     "en": "758",
     "km": "qaa phien - kar phnoal ការភ្នាល់",
     "ph": "",
@@ -18192,6 +18950,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "759",
     "en": "759",
     "km": "braa voet ta rueb ប្រវត្តិរូប - bòt pì sŏ dâo បទពិសោធន៍ - bôt pik saout",
     "ph": "prô wouat ta roup",
@@ -18216,6 +18975,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "760",
     "en": "760",
     "km": "chon boroteh ជនបរទេស",
     "ph": "",
@@ -18240,6 +19000,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "761",
     "en": "761",
     "km": "pheap ksaouy ភាពខ្សោយ",
     "ph": "",
@@ -18264,6 +19025,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "762",
     "en": "762",
     "km": "pheap khlang ភាពខ្លាំង",
     "ph": "",
@@ -18288,6 +19050,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "763",
     "en": "763",
     "km": "ot thmut អត់ធ្មត់",
     "ph": "",
@@ -18312,6 +19075,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "764",
     "en": "764",
     "km": "kroub kroȠ គ្រប់គ្រង",
     "ph": "kroup krong",
@@ -18336,6 +19100,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "765",
     "en": "765",
     "km": "pel vie lie ពេលវេលា",
     "ph": "",
@@ -18360,6 +19125,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "766",
     "en": "766",
     "km": "kroub kroȠ pel vie lie  គ្រប់គ្រងពេលវេលា",
     "ph": "",
@@ -18384,6 +19150,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "767",
     "en": "767",
     "km": "toum neak toum noung ទំនាក់ទំនង",
     "ph": "",
@@ -18408,6 +19175,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "768",
     "en": "768",
     "km": "comnuɘn ចំនួន",
     "ph": "",
@@ -18432,6 +19200,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "769",
     "en": "769",
     "km": "tuɘniɘtii តួនាទី",
     "ph": "",
@@ -18456,6 +19225,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "770",
     "en": "770",
     "km": "paa cey ពរជ័យ",
     "ph": "pô tchéy",
@@ -18480,6 +19250,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "771",
     "en": "771",
     "km": "cueb coum ជួបជុំ",
     "ph": "",
@@ -18504,6 +19275,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "772",
     "en": "772",
     "km": "saac niet សាច់ញាតិ",
     "ph": "",
@@ -18528,6 +19300,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "773",
     "en": "773",
     "km": "srok kom naet ស្រុកកំណើត",
     "ph": "srô (k) kôm naaou",
@@ -18552,6 +19325,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "774",
     "en": "774",
     "km": "pik pheak saa  ពិភាក្សា - kaa pik pheak saa การពិភាក្សា",
     "ph": "",
@@ -18576,6 +19350,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "775",
     "en": "775",
     "km": "break com noul ប្រាក់ចំណូល",
     "ph": "",
@@ -18600,6 +19375,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "776",
     "en": "776",
     "km": "coum nuey kaa  ជំនួយការ",
     "ph": "",
@@ -18624,6 +19400,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "777",
     "en": "777",
     "km": "pik nit  ពិនិត្យ",
     "ph": "",
@@ -18648,6 +19425,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "778",
     "en": "778",
     "km": "qaek cuen ឯកជន",
     "ph": "",
@@ -18672,6 +19450,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "779",
     "en": "779",
     "km": "khaou khaa bouy  ខោខូវប៊យ",
     "ph": "",
@@ -18696,6 +19475,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "780",
     "en": "780",
     "km": "khaou vaeȠ  ខោវែង",
     "ph": "",
@@ -18720,6 +19500,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "781",
     "en": "781",
     "km": "tɨc ciəŋ kèe តិចជាងគេ",
     "ph": "",
@@ -18744,6 +19525,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "782",
     "en": "782",
     "km": "kheugn  ខឹង",
     "ph": "kögn",
@@ -18768,6 +19550,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "783",
     "en": "783",
     "km": "tang",
     "ph": "tang",
@@ -18792,6 +19575,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "784",
     "en": "784",
     "km": "kraouȠ raɘc",
     "ph": "krong rie-k- kroung rie-k-",
@@ -18816,6 +19600,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "785",
     "en": "785",
     "km": "qakarak",
     "ph": "akara-k-",
@@ -18840,6 +19625,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "786",
     "en": "786",
     "km": "vil mok",
     "ph": "",
@@ -18864,6 +19650,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "787",
     "en": "787",
     "km": "kdaw kluen",
     "ph": "",
@@ -18888,6 +19675,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "788",
     "en": "788",
     "km": "ប្រេង (braeȠ)",
     "ph": "préign",
@@ -18912,6 +19700,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "789",
     "en": "789",
     "km": "ប្រេង (braeȠ chaa)",
     "ph": "",
@@ -18936,6 +19725,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "790",
     "en": "790",
     "km": "tiɘȠ toɘt",
     "ph": "",
@@ -18960,6 +19750,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "791",
     "en": "791",
     "km": "laeb.",
     "ph": "lép",
@@ -18984,6 +19775,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "792",
     "en": "792",
     "km": "neak raɘk kaa",
     "ph": "",
@@ -19008,6 +19800,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "793",
     "en": "793",
     "km": "rotha piibal",
     "ph": "",
@@ -19032,6 +19825,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "794",
     "en": "794",
     "km": "chɨɨ",
     "ph": "tchou",
@@ -19056,6 +19850,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "795",
     "en": "795",
     "km": "koum raoung គម្រោង.",
     "ph": "",
@@ -19080,6 +19875,7 @@ window.KHMER_DATA = [
     "v": "I have a new work plan."
   },
   {
+    "id": "796",
     "en": "796",
     "km": "kroub braa phɨɘt",
     "ph": "krou-p- prô pét",
@@ -19104,6 +19900,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "797",
     "en": "797",
     "km": "laek tik cet",
     "ph": "",
@@ -19128,6 +19925,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "798",
     "en": "798",
     "km": "qaoub roum អប់រំ.",
     "ph": "",
@@ -19152,6 +19950,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "799",
     "en": "799",
     "km": "komnab",
     "ph": "",
@@ -19176,6 +19975,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "800",
     "en": "800",
     "km": "tuech saa nak vik cie",
     "ph": "",
@@ -19200,6 +20000,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "801",
     "en": "801",
     "km": "reang",
     "ph": "roung",
@@ -19224,6 +20025,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "802",
     "en": "802",
     "km": "ruɘb thoat",
     "ph": "",
@@ -19248,6 +20050,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "803",
     "en": "803",
     "km": "qak saa អក្សរ.",
     "ph": "ah sô",
@@ -19272,6 +20075,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "804",
     "en": "804",
     "km": "raeng រាំង",
     "ph": "Rèng",
@@ -19296,6 +20100,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "805",
     "en": "805",
     "km": "taɘk taȠ",
     "ph": "tè-k- togn",
@@ -19320,6 +20125,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "806",
     "en": "806",
     "km": "taɘb taɘ",
     "ph": "teu-b- tai",
@@ -19344,6 +20150,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "807",
     "en": "807",
     "km": "ចាន (caan)",
     "ph": "tchan",
@@ -19368,6 +20175,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "808",
     "en": "808",
     "km": "អំពី (qom pii)",
     "ph": "",
@@ -19392,6 +20200,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "809",
     "en": "809",
     "km": "lie ឡេ",
     "ph": "léy",
@@ -19416,6 +20225,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "810",
     "en": "810",
     "km": "thnam doc thmen ថ្នាំដុសធ្មេញ",
     "ph": "",
@@ -19440,6 +20250,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "811",
     "en": "811",
     "km": "crah doh thmen  ច្រាសដុសធ្មេញ",
     "ph": "",
@@ -19464,6 +20275,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "812",
     "en": "812",
     "km": "kaa koh",
     "ph": "",
@@ -19488,6 +20300,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "813",
     "en": "813",
     "km": "tou laey",
     "ph": "tou liéy",
@@ -19512,6 +20325,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "814",
     "en": "814",
     "km": "braa lim",
     "ph": "prô leum",
@@ -19536,6 +20350,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "815",
     "en": "815",
     "km": "bay thgnay trong",
     "ph": "",
@@ -19560,6 +20375,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "816",
     "en": "816",
     "km": "qahaa pel prik",
     "ph": "",
@@ -19584,6 +20400,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "817",
     "en": "817",
     "km": "ប (cen thlay)",
     "ph": "tchèn thlay",
@@ -19608,6 +20425,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "818",
     "en": "818",
     "km": "bom raɘ sie vaa kam phniev.",
     "ph": "",
@@ -19632,6 +20450,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "819",
     "en": "819",
     "km": "សាច់ (prohot cien)",
     "ph": "",
@@ -19656,6 +20475,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "820",
     "en": "820",
     "km": "noam banh cok",
     "ph": "Num ban cho-k-",
@@ -19680,6 +20500,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "821",
     "en": "821",
     "km": "ល្ហុង (bok lahong)",
     "ph": "",
@@ -19704,6 +20525,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "822",
     "en": "822",
     "km": "sal",
     "ph": "sô (l)",
@@ -19728,6 +20550,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "823",
     "en": "823",
     "km": "roum khan",
     "ph": "roum khan",
@@ -19752,6 +20575,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "824",
     "en": "824",
     "km": "niw taɘ",
     "ph": "",
@@ -19776,6 +20600,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "825",
     "en": "825",
     "km": "គំនិត (koum nit)",
     "ph": "koum neut",
@@ -19800,6 +20625,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "826",
     "en": "826",
     "km": "ការងារ (dak peak)",
     "ph": "da-k- pia-k-",
@@ -19824,6 +20650,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "827",
     "en": "827",
     "km": "tael",
     "ph": "",
@@ -19848,6 +20675,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "828",
     "en": "828",
     "km": "សាលារៀន (sala roat)",
     "ph": "",
@@ -19872,6 +20700,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "829",
     "en": "829",
     "km": "ឯ (qaak kaajun)",
     "ph": "aï katchoun",
@@ -19896,6 +20725,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "830",
     "en": "830",
     "km": "roat",
     "ph": "",
@@ -19920,6 +20750,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "831",
     "en": "831",
     "km": "muh",
     "ph": "mou-h-",
@@ -19944,6 +20775,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "832",
     "en": "832",
     "km": "praɘ",
     "ph": "",
@@ -19968,6 +20800,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "833",
     "en": "833",
     "km": "sab",
     "ph": "",
@@ -19992,6 +20825,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "834",
     "en": "834",
     "km": "marek",
     "ph": "",
@@ -20016,6 +20850,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "835",
     "en": "835",
     "km": "ថ្ងៃ (masel maniy)",
     "ph": "maseul magnay",
@@ -20040,6 +20875,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "836",
     "en": "836",
     "km": "braa coum. ប្រជុំ .",
     "ph": "brô tchoum",
@@ -20064,6 +20900,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "837",
     "en": "837",
     "km": "cong qiet",
     "ph": "jong -q-iet",
@@ -20088,6 +20925,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "838",
     "en": "838",
     "km": "naɘ noem",
     "ph": "",
@@ -20112,6 +20950,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "839",
     "en": "839",
     "km": "vik kaa yaa bat",
     "ph": "",
@@ -20136,6 +20975,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "840",
     "en": "840",
     "km": "ហាង (som phaout)",
     "ph": "",
@@ -20160,6 +21000,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "841",
     "en": "841",
     "km": "somdaeng",
     "ph": "somdaing",
@@ -20184,6 +21025,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "842",
     "en": "842",
     "km": "kaa somdaeng",
     "ph": "kaa somdaing",
@@ -20208,6 +21050,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "843",
     "en": "843",
     "km": "khluon-aeng ខ្លួនឯង",
     "ph": "",
@@ -20232,6 +21075,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "844",
     "en": "844",
     "km": "tii psar",
     "ph": "",
@@ -20256,6 +21100,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "845",
     "en": "845",
     "km": "cit vie cie",
     "ph": "",
@@ -20280,6 +21125,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "846",
     "en": "846",
     "km": "thaem",
     "ph": "",
@@ -20304,6 +21150,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "847",
     "en": "847",
     "km": "vie yaa kaa",
     "ph": "",
@@ -20328,6 +21175,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "848",
     "en": "848",
     "km": "muoy meun មួយម៉ឺន",
     "ph": "",
@@ -20352,6 +21200,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "849",
     "en": "849",
     "km": "muoy poan មួយពាន់",
     "ph": "",
@@ -20376,6 +21225,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "850",
     "en": "850",
     "km": "Muoy roay lean មួយរយលាន",
     "ph": "",
@@ -20400,6 +21250,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "851",
     "en": "851",
     "km": "Muoy poan lean- មួយពាន់លាន",
     "ph": "",
@@ -20424,6 +21275,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "852",
     "en": "852",
     "km": "Muoy meun lean-មួយម៉ឺនលាន",
     "ph": "",
@@ -20448,6 +21300,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "853",
     "en": "853",
     "km": "āng-kór អង្ករ",
     "ph": "ang kôô",
@@ -20472,6 +21325,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "854",
     "en": "854",
     "km": "srāa-mǎuc ស្រមោច",
     "ph": "",
@@ -20496,6 +21350,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "855",
     "en": "855",
     "km": "phǎat rūup ផាត់រូប",
     "ph": "",
@@ -20520,6 +21375,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "856",
     "en": "856",
     "km": "dēe ដេរ.",
     "ph": "",
@@ -20544,6 +21400,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "857",
     "en": "857",
     "km": "stūuc trēi ស្ទូចត្រី",
     "ph": "",
@@ -20568,6 +21425,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "858",
     "en": "858",
     "km": "pii mun ពីមុន.",
     "ph": "",
@@ -20592,6 +21450,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "859",
     "en": "859",
     "km": "phǎ lǐt phǒl ផលិតផល",
     "ph": "",
@@ -20616,6 +21475,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "860",
     "en": "860",
     "km": "ă fù sù អផ្សុក - thun throɘn - thun (informal)",
     "ph": "thuïn",
@@ -20640,6 +21500,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "861",
     "en": "861",
     "km": "tu tŭk kŏr ទូទឹកកក.",
     "ph": "",
@@ -20664,6 +21525,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "862",
     "en": "862",
     "km": "pheak craɘn ភាគច្រើន - phĭak crăĕn",
     "ph": "phĭak crăĕn",
@@ -20688,6 +21550,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "863",
     "en": "863",
     "km": "cong rit ចង្រិត",
     "ph": "jong reut",
@@ -20712,6 +21575,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "864",
     "en": "864",
     "km": "khlac ខ្លាច",
     "ph": "",
@@ -20736,6 +21600,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "865",
     "en": "865",
     "km": "sroc crâu ស្រុកក្រៅ - srok kraw",
     "ph": "",
@@ -20760,6 +21625,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "866",
     "en": "866",
     "km": "ŏa naa măy អនាម័យ",
     "ph": "",
@@ -20784,6 +21650,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "867",
     "en": "867",
     "km": "rŭech răey រាក់ទាក់",
     "ph": "",
@@ -20808,6 +21675,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "868",
     "en": "868",
     "km": "cab qarom ចាប់អារម្មណ៍",
     "ph": "",
@@ -20832,6 +21700,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "869",
     "en": "869",
     "km": "cŏum năen ជំនាញ",
     "ph": "",
@@ -20856,6 +21725,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "870",
     "en": "870",
     "km": "cŏm nŏch ding ចំណេះដឹង - comneh ding",
     "ph": "tchoumnéh deng",
@@ -20880,6 +21750,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "871",
     "en": "871",
     "km": "cun poo ជូនពរ",
     "ph": "",
@@ -20904,6 +21775,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "872",
     "en": "872",
     "km": "sŏ văt taa phéap សុវត្ថិភាព",
     "ph": "",
@@ -20928,6 +21800,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "873",
     "en": "873",
     "km": "smôh trong  ស្មោះត្រង់",
     "ph": "",
@@ -20952,6 +21825,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "874",
     "en": "874",
     "km": "samphot សំពត់.",
     "ph": "",
@@ -20976,6 +21850,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "875",
     "en": "875",
     "km": "wenta វ៉ែនតា",
     "ph": "",
@@ -21000,6 +21875,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "876",
     "en": "876",
     "km": "cĭt l qâou ចិត្តល្អ",
     "ph": "",
@@ -21024,6 +21900,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "877",
     "en": "877",
     "km": "boh comruen បោះជំរុំ",
     "ph": "",
@@ -21048,6 +21925,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "878",
     "en": "878",
     "km": "pôt ពោត",
     "ph": "pô",
@@ -21072,6 +21950,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "879",
     "en": "879",
     "km": "tèa mĕa nè èang តែម្នាក់ឯង",
     "ph": "",
@@ -21096,6 +21975,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "880",
     "en": "880",
     "km": "pkapĕh pŏm  ខ្ទឹមបារាំង",
     "ph": "",
@@ -21120,6 +22000,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "881",
     "en": "881",
     "km": "slăk kbŏk krŏen  ផ្កាខាត់ណាខៀវ",
     "ph": "",
@@ -21144,6 +22025,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "882",
     "en": "882",
     "km": "Boun na sah បុណ្យណាស់",
     "ph": "",
@@ -21168,6 +22050,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "883",
     "en": "883",
     "km": "phnhœr - phnae  ផ្ញើ.",
     "ph": "",
@@ -21192,6 +22075,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "884",
     "en": "884",
     "km": "ខោអាវ (plach kaw qaw)",
     "ph": "",
@@ -21216,6 +22100,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "885",
     "en": "885",
     "km": "krùoh thnàk",
     "ph": "",
@@ -21240,6 +22125,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "886",
     "en": "886",
     "km": "baouc បោស",
     "ph": "",
@@ -21264,6 +22150,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "887",
     "en": "887",
     "km": "pòul kà nòut ពុលកណ្ដុរ",
     "ph": "",
@@ -21288,6 +22175,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "888",
     "en": "888",
     "km": "pòul-klùon ពុលខ្លួន",
     "ph": "",
@@ -21312,6 +22200,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "889",
     "en": "889",
     "km": "pòul-kà-ròt ពុលការថ",
     "ph": "",
@@ -21336,6 +22225,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "890",
     "en": "890",
     "km": "krǎeng tòk tòʊ  គ្រឿងតុទូ",
     "ph": "",
@@ -21360,6 +22250,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "891",
     "en": "891",
     "km": "hǔec sǎ bù ហួចសាប៊ូ",
     "ph": "",
@@ -21384,6 +22275,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "892",
     "en": "892",
     "km": "màn ម៉ាក",
     "ph": "",
@@ -21408,6 +22300,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "893",
     "en": "893",
     "km": "pòul ពុល",
     "ph": "",
@@ -21432,6 +22325,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "894",
     "en": "894",
     "km": "kǎ-sœk-kǎm កសិកម្ម",
     "ph": "ka sé kam",
@@ -21456,6 +22350,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "895",
     "en": "895",
     "km": "kǎ sœk kàa",
     "ph": "ka sé kôô",
@@ -21480,6 +22375,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "896",
     "en": "896",
     "km": "thgnǎy qǎh nǎ kòt ថ្ងៃអនាគត",
     "ph": "",
@@ -21504,6 +22400,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "897",
     "en": "897",
     "km": "cɨn cɨm cìi vìt ចិញ្ចឹមជីវិត",
     "ph": "",
@@ -21528,6 +22425,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "898",
     "en": "898",
     "km": "ròʊ bèy kàa របាយការណ៍",
     "ph": "",
@@ -21552,6 +22450,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "899",
     "en": "899",
     "km": "srav criev ស្រាវជ្រាវ",
     "ph": "",
@@ -21576,6 +22475,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "900",
     "en": "900",
     "km": "song kaet សង្កេត",
     "ph": "",
@@ -21600,6 +22500,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "901",
     "en": "901",
     "km": "phnaek ផ្នែក - phnaek pteak ផ្នែកជាក់",
     "ph": "",
@@ -21624,6 +22525,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "902",
     "en": "902",
     "km": "phol lom bak ផលលំបាក",
     "ph": "phô loum ba",
@@ -21648,6 +22550,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "903",
     "en": "903",
     "km": "song koum - sŏng-kŏʊm សង្គម",
     "ph": "",
@@ -21672,6 +22575,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "904",
     "en": "904",
     "km": "tèak-tòʊng ទាក់ទង",
     "ph": "",
@@ -21696,6 +22600,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "905",
     "en": "905",
     "km": "qat taa raen ប្រធានបទ",
     "ph": "",
@@ -21720,6 +22625,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "906",
     "en": "906",
     "km": "rik com raen រីកចម្រើន - aphivoath អភិវឌ្ឍ.",
     "ph": "",
@@ -21744,6 +22650,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "907",
     "en": "907",
     "km": "seeh taa kee សេដ្ឋកិច្ច",
     "ph": "",
@@ -21768,6 +22675,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "908",
     "en": "908",
     "km": "dòm naə kà ដំណើរការ",
     "ph": "",
@@ -21792,6 +22700,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "909",
     "en": "909",
     "km": "lǒot ločh - lut loch លូតលាស់",
     "ph": "",
@@ -21816,6 +22725,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "910",
     "en": "910",
     "km": "srɨw - srəv ស្រូវ",
     "ph": "",
@@ -21840,6 +22750,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "911",
     "en": "911",
     "km": "dòm năm ដំណាំ",
     "ph": "",
@@ -21864,6 +22775,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "912",
     "en": "912",
     "km": "naem cenn - nɨm-cènh នាំចេញ",
     "ph": "",
@@ -21888,6 +22800,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "913",
     "en": "913",
     "km": "noem col - nɨm-còolនាំចូល",
     "ph": "",
@@ -21912,6 +22825,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "914",
     "en": "914",
     "km": "mòk-nì នាទី",
     "ph": "",
@@ -21936,6 +22850,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "915",
     "en": "915",
     "km": "nèak nìe sàat អ្នកនេសាទ -",
     "ph": "",
@@ -21960,6 +22875,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "916",
     "en": "916",
     "km": "à-phì-rì-kàh អភិរក្ស",
     "ph": "",
@@ -21984,6 +22900,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "917",
     "en": "917",
     "km": "tou dak khaou av ទូដាក់ខោអាវ",
     "ph": "",
@@ -22008,6 +22925,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "918",
     "en": "918",
     "km": "pro-dal ប្រដាល់",
     "ph": "",
@@ -22032,6 +22950,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "919",
     "en": "919",
     "km": "yul ding - youl diȠ យល់ដឹង",
     "ph": "",
@@ -22056,6 +22975,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "920",
     "en": "920",
     "km": "taek toung ning ទាក់ទង",
     "ph": "",
@@ -22080,6 +23000,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "921",
     "en": "921",
     "km": "som andjun សូមអញ្ជើញ",
     "ph": "",
@@ -22104,6 +23025,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "922",
     "en": "922",
     "km": "raabiebរបៀប - vik thii វិធី - \nMa chaou baay ម្យ៉ាងទៀត",
     "ph": "rôbip - wi tii",
@@ -22128,6 +23050,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "923",
     "en": "923",
     "km": "krub pél គ្រប់ពេល",
     "ph": "",
@@ -22152,6 +23075,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "924",
     "en": "924",
     "km": "com laɘy ចម្លើយ",
     "ph": "",
@@ -22176,6 +23100,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "925",
     "en": "925",
     "km": "kak taa កត្តា",
     "ph": "",
@@ -22200,6 +23125,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "926",
     "en": "926",
     "km": "rut yun រថយន្ត",
     "ph": "",
@@ -22224,6 +23150,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "927",
     "en": "927",
     "km": "manuh mouy coum nuen មនុស្សមួយចំនួន",
     "ph": "",
@@ -22248,6 +23175,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "928",
     "en": "928",
     "km": "daouy min ban kit ដោយមិនបានគិត",
     "ph": "",
@@ -22272,6 +23200,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "929",
     "en": "929",
     "km": "sma ra dey ស្មារតី",
     "ph": "",
@@ -22296,6 +23225,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "930",
     "en": "930",
     "km": "voung  vaeng វង្វេង",
     "ph": "",
@@ -22320,6 +23250,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "931",
     "en": "931",
     "km": "kaet laeng កើតឡើង",
     "ph": "",
@@ -22344,6 +23275,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "932",
     "en": "932",
     "km": "phliem phliem ភ្លាមៗ",
     "ph": "",
@@ -22368,6 +23300,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "933",
     "en": "933",
     "km": "daouy qaouy puek kei ដោយឱ្យពួកគេ",
     "ph": "",
@@ -22392,6 +23325,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "934",
     "en": "934",
     "km": "kruech thnak គ្រោះថ្នាក់",
     "ph": "",
@@ -22416,6 +23350,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "935",
     "en": "935",
     "km": "praa piy nɘy ប្រភ័យន័យ",
     "ph": "",
@@ -22440,6 +23375,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "936",
     "en": "936",
     "km": "ptéah somnak ផ្ទះសំណាក់",
     "ph": "",
@@ -22464,6 +23400,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "937",
     "en": "937",
     "km": "hang bay [informal] ហាងបាយ -phocenie yeutan [formal] ភោជនីយដ្ឋាន",
     "ph": "",
@@ -22488,6 +23425,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "938",
     "en": "938",
     "km": "spian ស្ពាន",
     "ph": "",
@@ -22512,6 +23450,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "939",
     "en": "939",
     "km": "kariyalay prasneuy ការិយាល័យប្រៃសណីយ៍",
     "ph": "",
@@ -22536,6 +23475,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "940",
     "en": "940",
     "km": "Vimean Ekareach  វិមានឯករាជ្យ.",
     "ph": "",
@@ -22560,6 +23500,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "941",
     "en": "941",
     "km": "staani polis ស្ថានីយប៉ូលិស",
     "ph": "",
@@ -22584,6 +23525,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "942",
     "en": "942",
     "km": "roteh pleung រថភ្លើង - ay smay yan អយស្ម័យយាន",
     "ph": "",
@@ -22608,6 +23550,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "943",
     "en": "943",
     "km": "staani roteh pleung ស្ថានីយរថភ្លើង",
     "ph": "",
@@ -22632,6 +23575,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "944",
     "en": "944",
     "km": "bantueb keegn បន្ទប់គេង",
     "ph": "",
@@ -22656,6 +23600,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "945",
     "en": "945",
     "km": "bantueb bay បន្ទប់បាយ",
     "ph": "",
@@ -22680,6 +23625,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "946",
     "en": "946",
     "km": "ban tòp dtoo él pnyíev បន្ទប់ទទួលភ្ញៀវ",
     "ph": "",
@@ -22704,6 +23650,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "947",
     "en": "947",
     "km": "ba បារ",
     "ph": "",
@@ -22728,6 +23675,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "948",
     "en": "948",
     "km": "kar ras ការាស់",
     "ph": "",
@@ -22752,6 +23700,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "949",
     "en": "949",
     "km": "Proleanh yonhoh ព្រលានយន្តហោះ",
     "ph": "",
@@ -22776,6 +23725,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "950",
     "en": "950",
     "km": "bantueb hat pran បន្ទប់ហាត់ប្រាណ",
     "ph": "",
@@ -22800,6 +23750,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "951",
     "en": "951",
     "km": "sthan tout ស្ថានទូត",
     "ph": "",
@@ -22824,6 +23775,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "952",
     "en": "952",
     "km": "teli ទូរទស្សន៍",
     "ph": "",
@@ -22848,6 +23800,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "953",
     "en": "953",
     "km": "path muk តុបតែងមុខ",
     "ph": "",
@@ -22872,6 +23825,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "954",
     "en": "954",
     "km": "coen ជាន់",
     "ph": "",
@@ -22896,6 +23850,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "955",
     "en": "955",
     "km": "kanob loey កាបូបលុយ",
     "ph": "",
@@ -22920,6 +23875,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "956",
     "en": "956",
     "km": "kontrôk កន្ត្រក",
     "ph": "",
@@ -22944,6 +23900,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "957",
     "en": "957",
     "km": "ban បាន",
     "ph": "",
@@ -22968,6 +23925,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "958",
     "en": "958",
     "km": "Phlov kaay ផ្លូវកាយ",
     "ph": "",
@@ -22992,6 +23950,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "959",
     "en": "959",
     "km": "plov cit ផ្លូវចិត្ត",
     "ph": "",
@@ -23016,6 +23975,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "960",
     "en": "960",
     "km": "sroh sray ស្រស់ស្រាយ",
     "ph": "",
@@ -23040,6 +24000,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "961",
     "en": "961",
     "km": "coum nɨɨ ជំងឺ",
     "ph": "",
@@ -23064,6 +24025,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "962",
     "en": "962",
     "km": "cie pik saek ជាពិសេស.",
     "ph": "tchia pi(k) sé(h)",
@@ -23088,6 +24050,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "963",
     "en": "963",
     "km": "ciet khlan ជាតិខ្លាញ់",
     "ph": "",
@@ -23112,6 +24075,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "964",
     "en": "964",
     "km": "qah nuh voet ហាត់ប្រាណ",
     "ph": "",
@@ -23136,6 +24100,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "965",
     "en": "965",
     "km": "o na ma my - qah na ma my អនាម័យ",
     "ph": "",
@@ -23160,6 +24125,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "966",
     "en": "966",
     "km": "nham ញ៉ាំ - houb ហូប",
     "ph": "",
@@ -23184,6 +24150,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "967",
     "en": "967",
     "km": "dam tik ដាំទឹក",
     "ph": "",
@@ -23208,6 +24175,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "968",
     "en": "968",
     "km": "chqin - chom en ចម្អិន",
     "ph": "",
@@ -23232,6 +24200,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "969",
     "en": "969",
     "km": "pak rik than បរិស្ថាន",
     "ph": "",
@@ -23256,6 +24225,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "970",
     "en": "970",
     "km": "viy sey វាយសី",
     "ph": "",
@@ -23280,6 +24250,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "971",
     "en": "971",
     "km": "sraoum caeng - srom cheung ស្រោមជើង",
     "ph": "",
@@ -23304,6 +24275,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "972",
     "en": "972",
     "km": "kaatab កាបូប",
     "ph": "",
@@ -23328,6 +24300,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "973",
     "en": "973",
     "km": "domloing barang ដំឡូងបារាំង",
     "ph": "",
@@ -23352,6 +24325,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "974",
     "en": "974",
     "km": "mahoub ម្ហូប - qaha អាហារ",
     "ph": "",
@@ -23376,6 +24350,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "975",
     "en": "975",
     "km": "dombo mean ដំបូន្មាន",
     "ph": "",
@@ -23400,6 +24375,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "976",
     "en": "976",
     "km": "phdol dombo-mean ផ្ដល់ដំបូន្មាន.",
     "ph": "",
@@ -23424,6 +24400,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "977",
     "en": "977",
     "km": "cien ចៀន",
     "ph": "",
@@ -23448,6 +24425,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "978",
     "en": "978",
     "km": "Hang luɘk thnam ហាងលក់ថ្នាំ.",
     "ph": "",
@@ -23472,6 +24450,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "979",
     "en": "979",
     "km": "min ot thmut មិនអត់ធ្មត់",
     "ph": "",
@@ -23496,6 +24475,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "980",
     "en": "980",
     "km": "qon cɨt ខ្សន់ចិត្ត",
     "ph": "",
@@ -23520,6 +24500,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "981",
     "en": "981",
     "km": "chɨɨ cab. ឈឺចាប់",
     "ph": "tchou tchap",
@@ -23544,6 +24525,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "982",
     "en": "982",
     "km": "chab chɨɨ cab ចាប់ឈឺចាប់.",
     "ph": "",
@@ -23568,6 +24550,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "983",
     "en": "983",
     "km": "sqob ស្អប់",
     "ph": "s'op",
@@ -23592,6 +24575,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "984",
     "en": "984",
     "km": "muɘ maw មួម៉ៅ",
     "ph": "",
@@ -23616,6 +24600,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "985",
     "en": "985",
     "km": "qom poul plaɘȠ កោំបូលភ្លើង",
     "ph": "",
@@ -23640,6 +24625,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "986",
     "en": "986",
     "km": "salon - saaloȠ សាឡុង",
     "ph": "",
@@ -23664,6 +24650,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "987",
     "en": "987",
     "km": "baȠ quɘc បង្អួច",
     "ph": "bong ouï(tch)",
@@ -23688,6 +24675,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "988",
     "en": "988",
     "km": "tviɘ ទ្វារ",
     "ph": "",
@@ -23712,6 +24700,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "989",
     "en": "989",
     "km": "kōrúp គោរព",
     "ph": "",
@@ -23736,6 +24725,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "990",
     "en": "990",
     "km": "Baech tech vi tea បច្ចេកវិទ្យា",
     "ph": "",
@@ -23760,6 +24750,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "991",
     "en": "991",
     "km": "paa raa mean - \nPor tchearmean ព័ត៌មាន",
     "ph": "pô ra min",
@@ -23784,6 +24775,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "992",
     "en": "992",
     "km": "sambot សំបុត្រ",
     "ph": "",
@@ -23808,6 +24800,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "993",
     "en": "993",
     "km": "Daouy saa tae ដោយសារតែ - Pii proue ពីព្រោះ",
     "ph": "",
@@ -23832,6 +24825,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "994",
     "en": "994",
     "km": "Pel kom not ពេលកំណត់",
     "ph": "",
@@ -23856,6 +24850,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "995",
     "en": "995",
     "km": "ប្រធានបទ\nPrat thean bot",
     "ph": "",
@@ -23880,6 +24875,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "996",
     "en": "996",
     "km": "Muoy jom nuon មួយចំនួន - muoy comnuɘn",
     "ph": "",
@@ -23904,6 +24900,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "997",
     "en": "997",
     "km": "Kar pdal ការផ្តល់",
     "ph": "",
@@ -23928,6 +24925,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "998",
     "en": "998",
     "km": "Tam ro yeak តាមរยะ",
     "ph": "",
@@ -23952,6 +24950,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "999",
     "en": "999",
     "km": "Pô raa mean ព័ត៌មាន",
     "ph": "",
@@ -23976,6 +24975,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1000",
     "en": "1000",
     "km": "Chné sakmot ឆ្នេរសមុទ្រ",
     "ph": "",
@@ -24000,6 +25000,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1001",
     "en": "1001",
     "km": "Brae bruel ប្រែប្រួល -",
     "ph": "",
@@ -24024,6 +25025,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1002",
     "en": "1002",
     "km": "Plas ផ្លាស់",
     "ph": "",
@@ -24048,6 +25050,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1003",
     "en": "1003",
     "km": "sahak koum សហគមន៍",
     "ph": "",
@@ -24072,6 +25075,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1004",
     "en": "1004",
     "km": "neak kroup krong អ្នកគ្រប់គ្រង",
     "ph": "",
@@ -24096,6 +25100,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1005",
     "en": "1005",
     "km": "neak kroup krong tou tiw អ្នកគ្រប់គ្រងទូទៅ",
     "ph": "",
@@ -24120,6 +25125,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1006",
     "en": "1006",
     "km": "maɘ cheak mondoul  មជ្ឈមណ្ឌល",
     "ph": "",
@@ -24144,6 +25150,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1007",
     "en": "1007",
     "km": "phciɘ bal ព្យាបាល",
     "ph": "",
@@ -24168,6 +25175,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1008",
     "en": "1008",
     "km": "kang saek ថ្ងៃខ្សែក",
     "ph": "",
@@ -24192,6 +25200,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1009",
     "en": "1009",
     "km": "youk tiw ចែករំលែក",
     "ph": "",
@@ -24216,6 +25225,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1010",
     "en": "1010",
     "km": "somphea reak សម្ភារៈ",
     "ph": "",
@@ -24240,6 +25250,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1011",
     "en": "1011",
     "km": "bak doub បាក់ឌុប - diplom ឌីប្លូម",
     "ph": "",
@@ -24264,6 +25275,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1012",
     "en": "1012",
     "km": "compuch ខំប្រឹង",
     "ph": "",
@@ -24288,6 +25300,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1013",
     "en": "1013",
     "km": "ប្រាកដប្រជា (prakat pracha)",
     "ph": "",
@@ -24312,6 +25325,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1014",
     "en": "1014",
     "km": "ធ្ងន់ធ្ងរ (thgnon thngor)",
     "ph": "",
@@ -24336,6 +25350,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1015",
     "en": "1015",
     "km": "prokot  ប្រាកដ\n- cbah ច្បាស់",
     "ph": "",
@@ -24360,6 +25375,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1016",
     "en": "1016",
     "km": "tou liay ទូលាយ",
     "ph": "",
@@ -24384,6 +25400,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1017",
     "en": "1017",
     "km": "thun ធុញ",
     "ph": "",
@@ -24408,6 +25425,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1018",
     "en": "1018",
     "km": "kou qaoy srolaign គួរឱ្យស្រឡាញ់",
     "ph": "",
@@ -24432,6 +25450,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1019",
     "en": "1019",
     "km": "lbey lbaign  ល្បីល្បាញ",
     "ph": "",
@@ -24456,6 +25475,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1020",
     "en": "1020",
     "km": "ngeu neudt ងងឹត",
     "ph": "",
@@ -24480,6 +25500,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1021",
     "en": "1021",
     "km": "ien អៀន",
     "ph": "",
@@ -24504,6 +25525,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1022",
     "en": "1022",
     "km": "leu ឮ",
     "ph": "lou",
@@ -24528,6 +25550,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1023",
     "en": "1023",
     "km": "plɄ ភ្លឺ",
     "ph": "",
@@ -24552,6 +25575,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1024",
     "en": "1024",
     "km": "keu krek / ko khvak កខ្វក់",
     "ph": "",
@@ -24576,6 +25600,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1025",
     "en": "1025",
     "km": "kom-plaeng កំប្លែង",
     "ph": "",
@@ -24600,6 +25625,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1026",
     "en": "1026",
     "km": "ah jaa / ah tcaa អស្ចារ្យ",
     "ph": "ah tchaa",
@@ -24624,6 +25650,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1027",
     "en": "1027",
     "km": "thum ធំ",
     "ph": "",
@@ -24648,6 +25675,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1028",
     "en": "1028",
     "km": "tieb ទាប",
     "ph": "",
@@ -24672,6 +25700,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1029",
     "en": "1029",
     "km": "jet-ak-rak ចិត្តអាក្រក់",
     "ph": "",
@@ -24696,6 +25725,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1030",
     "en": "1030",
     "km": "kroh - groh ក្រ",
     "ph": "",
@@ -24720,6 +25750,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1031",
     "en": "1031",
     "km": "mian មាន",
     "ph": "",
@@ -24744,6 +25775,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1032",
     "en": "1032",
     "km": "koh ខុស",
     "ph": "",
@@ -24768,6 +25800,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1033",
     "en": "1033",
     "km": "juu ជូរ",
     "ph": "tchou",
@@ -24792,6 +25825,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1034",
     "en": "1034",
     "km": "linh ល្ហ្ង",
     "ph": "lwiing",
@@ -24816,6 +25850,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1035",
     "en": "1035",
     "km": "niw leivនៅលីវ",
     "ph": "now liew",
@@ -24840,6 +25875,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1036",
     "en": "1036",
     "km": "dtun ទន់",
     "ph": "",
@@ -24864,6 +25900,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1037",
     "en": "1037",
     "km": "srey tɨk ស្រេកទឹក",
     "ph": "",
@@ -24888,6 +25925,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1038",
     "en": "1038",
     "km": "pɨt pra kot ពិតប្រាកដ",
     "ph": "peut pra kot",
@@ -24912,6 +25950,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1039",
     "en": "1039",
     "km": "tam da ធម្មតា",
     "ph": "",
@@ -24936,6 +25975,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1040",
     "en": "1040",
     "km": "jom laeg ចំលែក",
     "ph": "",
@@ -24960,6 +26000,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1041",
     "en": "1041",
     "km": "bdei ប្តី",
     "ph": "",
@@ -24984,6 +26025,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1042",
     "en": "1042",
     "km": "propun ប្រពន្ធ",
     "ph": "",
@@ -25008,6 +26050,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1043",
     "en": "1043",
     "km": "qaek kaou ឯកោ",
     "ph": "",
@@ -25032,6 +26075,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1044",
     "en": "1044",
     "km": "cun dae yun  ជណ្តើរយន្ត",
     "ph": "tchoun daï youn",
@@ -25056,6 +26100,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1045",
     "en": "1045",
     "km": "cun dae ជណ្តើរ",
     "ph": "tchoun daï",
@@ -25080,6 +26125,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1046",
     "en": "1046",
     "km": "Sam phiĕas - sompheak សម្ភាសន៍ - kaa sompheak",
     "ph": "somphiɘ",
@@ -25104,6 +26150,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1047",
     "en": "1047",
     "km": "Kraou pi ក្រៅពី",
     "ph": "",
@@ -25128,6 +26175,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1048",
     "en": "1048",
     "km": "raec.",
     "ph": "rou - tchrou rou",
@@ -25152,6 +26200,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1049",
     "en": "1049",
     "km": "cruerues / Chrĕis rĕis ជ្រើសរើស",
     "ph": "tchrou rou",
@@ -25176,6 +26225,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1050",
     "en": "1050",
     "km": "bokeuleuk  បុគ្គលិក",
     "ph": "bokeuleuk",
@@ -25200,6 +26250,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1051",
     "en": "1051",
     "km": "ផ្នែក\nPhnaek",
     "ph": "",
@@ -25224,6 +26275,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1052",
     "en": "1052",
     "km": "niw tae នៅតែ",
     "ph": "",
@@ -25248,6 +26300,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1053",
     "en": "1053",
     "km": "Neak to-toul phnhieu អ្នកទទួលភ្ញៀវ",
     "ph": "",
@@ -25272,6 +26325,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1054",
     "en": "1054",
     "km": "Nae namណែនាំ",
     "ph": "",
@@ -25296,6 +26350,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1055",
     "en": "1055",
     "km": "Banh chob kar sĕk sa vi tyal aiបញ្ចប់ការសិក្សាវិទ្យាល័យ",
     "ph": "",
@@ -25320,6 +26375,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1056",
     "en": "1056",
     "km": "Thnak bo rĭn nya băt ថ្នាក់បរិញ្ញាបត្រ",
     "ph": "",
@@ -25344,6 +26400,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1057",
     "en": "1057",
     "km": "Bot pĭk saut បទពិសោធន៍",
     "ph": "",
@@ -25368,6 +26425,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1058",
     "en": "1058",
     "km": "Com neak ចំណែកឯ",
     "ph": "",
@@ -25392,6 +26450,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1059",
     "en": "1059",
     "km": "Sa mat ta pheap សមត្ថភាព",
     "ph": "sa ma ta piep",
@@ -25416,6 +26475,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1060",
     "en": "1060",
     "km": "Kar rik chmrœn ការរីកចម្រើន : A noun meaning progress, growth, or development (the abstract concept or result of progressing).",
     "ph": "",
@@ -25440,6 +26500,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1061",
     "en": "1061",
     "km": "Thgnay bon ទិវាបុណ្យ / ថ្ងៃបុណ្យ",
     "ph": "",
@@ -25464,6 +26525,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1062",
     "en": "1062",
     "km": "Laek khaan kania លក្ខខណ្ឌការងារ",
     "ph": "",
@@ -25488,6 +26550,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1063",
     "en": "1063",
     "km": "Luey tik cit លុយទឹកចិត្ត",
     "ph": "",
@@ -25512,6 +26575,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1064",
     "en": "1064",
     "km": "qou saa hak kam ឧស្សាហកម្ម",
     "ph": "",
@@ -25536,6 +26600,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1065",
     "en": "1065",
     "km": "Ak ki să ni អគ្គិសនី",
     "ph": "",
@@ -25560,6 +26625,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1066",
     "en": "1066",
     "km": "pik saek ពិសេស.",
     "ph": "pi(k) sé(h)",
@@ -25584,6 +26650,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1067",
     "en": "1067",
     "km": "Sŏm-bŏt សំបុត្រ",
     "ph": "",
@@ -25608,6 +26675,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1068",
     "en": "1068",
     "km": "kam vĭ thii កម្មវិធី",
     "ph": "",
@@ -25632,6 +26700,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1069",
     "en": "1069",
     "km": "ro bay kaa របៀបការ",
     "ph": "",
@@ -25656,6 +26725,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1070",
     "en": "1070",
     "km": "tik tnaout ទឹកត្នោត",
     "ph": "",
@@ -25680,6 +26750,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1071",
     "en": "1071",
     "km": "yul prom យល់ព្រម - sŏk cĕt សោកចិត្ត",
     "ph": "",
@@ -25704,6 +26775,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1072",
     "en": "1072",
     "km": "kjil ខ្ជិល",
     "ph": "ktcheu",
@@ -25728,6 +26800,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1073",
     "en": "1073",
     "km": "thuech sas naa vay dey / thosnâvâdei ទស្សនាវដ្តី",
     "ph": "",
@@ -25752,6 +26825,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1074",
     "en": "1074",
     "km": "song saa  សង្សារ",
     "ph": "",
@@ -25776,6 +26850,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1075",
     "en": "1075",
     "km": "khmiĕn / kmean / kméan  គ្មាន - tôtê ទទេ.",
     "ph": "",
@@ -25800,6 +26875,7 @@ window.KHMER_DATA = [
     "v": "Alone at home?"
   },
   {
+    "id": "1076",
     "en": "1076",
     "km": "khmiĕn / kmean / kméan  គ្មាន - tôtê ទទេ.",
     "ph": "",
@@ -25824,6 +26900,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1077",
     "en": "1077",
     "km": "vik nik yaouk / viniyokវិនិយោគ",
     "ph": "viniyok / vi ni yoak",
@@ -25848,6 +26925,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1078",
     "en": "1078",
     "km": "Ka viniyok \nการវិនិយោគ",
     "ph": "",
@@ -25872,6 +26950,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1079",
     "en": "1079",
     "km": "Neak viniyok \nអ្នកវិនិយោគ",
     "ph": "",
@@ -25896,6 +26975,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1080",
     "en": "1080",
     "km": "a sân hă ră vă tă  អចលនទ្រព្យ.",
     "ph": "",
@@ -25920,6 +27000,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1081",
     "en": "1081",
     "km": "taek toung ទាក់ទង.",
     "ph": "",
@@ -25944,6 +27025,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1082",
     "en": "1082",
     "km": "choul ni văt  - choul nik voet ចូលនិវត្តន៍",
     "ph": "",
@@ -25968,6 +27050,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1083",
     "en": "1083",
     "km": "saa kha   សាខា",
     "ph": "",
@@ -25992,6 +27075,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1084",
     "en": "1084",
     "km": "kan gáar krom - kagnia kromការងារក្រុម",
     "ph": "",
@@ -26016,6 +27100,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1085",
     "en": "1085",
     "km": "kom troo គាំទ្រ",
     "ph": "",
@@ -26040,6 +27125,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1086",
     "en": "1086",
     "km": "vik-pheak វិភាគ",
     "ph": "wi phiɘk",
@@ -26064,6 +27150,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1087",
     "en": "1087",
     "km": "sa hak kaa - sahakkar សហការ.",
     "ph": "",
@@ -26088,6 +27175,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1088",
     "en": "1088",
     "km": "Sahakkarpheap សហការភាព",
     "ph": "",
@@ -26112,6 +27200,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1089",
     "en": "1089",
     "km": "Raccana  រចនា",
     "ph": "",
@@ -26136,6 +27225,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1090",
     "en": "1090",
     "km": "muk nie / mukh-ngéar  មុខងារ.",
     "ph": "",
@@ -26160,6 +27250,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1091",
     "en": "1091",
     "km": "raoung cak / roong chak  โรงចក្រ",
     "ph": "roung tcha",
@@ -26184,6 +27275,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1092",
     "en": "1092",
     "km": "qa tak thek cun / a-te-tech-unអតិថិជន.",
     "ph": "ah té(k) té(k) tchoun",
@@ -26208,6 +27300,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1093",
     "en": "1093",
     "km": "phukt phkung - phkŭət ផ្គត់ផ្គង់",
     "ph": "phkou(k) phkoung",
@@ -26232,6 +27325,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1094",
     "en": "1094",
     "km": "kar phkŭət phkŭəng ការផ្គត់ផ្គង់",
     "ph": "",
@@ -26256,6 +27350,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1095",
     "en": "1095",
     "km": "Neak phkŭət phkŭəng  អ្នកផ្គត់ផ្គង់",
     "ph": "",
@@ -26280,6 +27375,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1096",
     "en": "1096",
     "km": "tha vik kaa ថវិកា",
     "ph": "tha wi(kà kaa",
@@ -26304,6 +27400,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1097",
     "en": "1097",
     "km": "pong reugn - pâng rins  ពង្រឹង",
     "ph": "",
@@ -26328,6 +27425,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1098",
     "en": "1098",
     "km": "phea raa kec -  phi-ra-kic̆  ភារកិច្ច",
     "ph": "",
@@ -26352,6 +27450,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1099",
     "en": "1099",
     "km": "neak twee kaa \nអ្នកធ្វើការ",
     "ph": "",
@@ -26376,6 +27475,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1100",
     "en": "1100",
     "km": "ban chii បញ្ជី",
     "ph": "",
@@ -26400,6 +27500,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1101",
     "en": "1101",
     "km": "sii nié ស៊ីញ៉េ",
     "ph": "",
@@ -26424,6 +27525,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1102",
     "en": "1102",
     "km": "hât thă lé kha ហត្ថលេខា",
     "ph": "",
@@ -26448,6 +27550,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1103",
     "en": "1103",
     "km": "Lok pruos (លោកប្រុស): Literally 'Sir' or 'the boss,' it is a very common and polite term to designate a chief, manager, or director.\n\nNeayok (នាយក): Director, president, or head of department (used for a company or factory director).\n\nMe (មេ): It is the familiar and direct word to say 'chief' or 'boss' (very commonly used among colleagues on a daily basis, often combined with the role, like me cnea / team leader).\n\npraa thiɘn ប្រធាន",
     "ph": "",
@@ -26472,6 +27575,7 @@ window.KHMER_DATA = [
     "v": "Company President"
   },
   {
+    "id": "1104",
     "en": "1104",
     "km": "sagnaa - sanh nhanh cha ra choan  សញ្ញាចរាចរណ៍",
     "ph": "",
@@ -26496,6 +27600,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1105",
     "en": "1105",
     "km": "tok ka rik yaa lay  โต๊ะทำงาน",
     "ph": "",
@@ -26520,6 +27625,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1106",
     "en": "1106",
     "km": "lie choub - lea chhob   លាឈប់",
     "ph": "",
@@ -26544,6 +27650,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1107",
     "en": "1107",
     "km": "kaa lea chhob ការលាឈប់",
     "ph": "",
@@ -26568,6 +27675,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1108",
     "en": "1108",
     "km": "raey kaa / rãy kār រាយការណ៍",
     "ph": "ri kaa",
@@ -26592,6 +27700,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1109",
     "en": "1109",
     "km": "kec son naa yaa / kic-să-n-nā  កិច្ចសន្យា",
     "ph": "",
@@ -26616,6 +27725,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1110",
     "en": "1110",
     "km": "tvé bot bong hân / thvœœ bot-bong-hân   ทำបទបង្ហាញ).",
     "ph": "",
@@ -26640,6 +27750,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1111",
     "en": "1111",
     "km": "pik pheak saa   / pek phea sa ពិភាក្សា",
     "ph": "",
@@ -26664,6 +27775,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1112",
     "en": "1112",
     "km": "ban tup pro chum  បន្ទប់ប្រជុំ",
     "ph": "",
@@ -26688,6 +27800,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1113",
     "en": "1113",
     "km": "neak truet pik nit អ្នកត្រួតពិនិត្យ",
     "ph": "",
@@ -26712,6 +27825,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1114",
     "en": "1114",
     "km": "caa ca / chor chor (formal) ចរចា",
     "ph": "",
@@ -26736,6 +27850,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1115",
     "en": "1115",
     "km": "Krom ngan - krohom ngan ក្រុមងារ",
     "ph": "",
@@ -26760,6 +27875,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1116",
     "en": "1116",
     "km": "cieh veang ជៀសវាង",
     "ph": "",
@@ -26784,6 +27900,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1117",
     "en": "1117",
     "km": "baan taang os បានទាំងអស់",
     "ph": "",
@@ -26808,6 +27925,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1118",
     "en": "1118",
     "km": "praa kat naah! ប្រាកដណាស់!",
     "ph": "",
@@ -26832,6 +27950,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1119",
     "en": "1119",
     "km": "mên te ? មែនទេ ? - pit mên ?  ពិតមែន ? - pit teen ?  ពិតទែន ?",
     "ph": "",
@@ -26856,6 +27975,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1120",
     "en": "1120",
     "km": "chkuat (informal) ឆ្កួត - chngarn nah មិនគួរឱ្យជឿ(meaning incredible)",
     "ph": "",
@@ -26880,6 +28000,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1121",
     "en": "1121",
     "km": "aschar  អស្ចារ្យ",
     "ph": "",
@@ -26904,6 +28025,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1122",
     "en": "1122",
     "km": "suupaa  ស៊ុបពើ",
     "ph": "",
@@ -26928,6 +28050,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1123",
     "en": "1123",
     "km": "bat sé  (formal) បដិសេធ - min yul tork  មិនយល់ព្រម - min yul មិនយល់",
     "ph": "",
@@ -26952,6 +28075,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1124",
     "en": "1124",
     "km": "cham meul  ចាំមើល",
     "ph": "",
@@ -26976,6 +28100,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1125",
     "en": "1125",
     "km": "char a ko sa l គួរឱ្យស្តាយ - daoy krak ជាអកុសល",
     "ph": "",
@@ -27000,6 +28125,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1126",
     "en": "1126",
     "km": "sam nang lqaa សំណាងល្អ",
     "ph": "",
@@ -27024,6 +28150,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1127",
     "en": "1127",
     "km": "leung saen sran លេងឱ្យសប្បាយ - ryk-reay baan heuy រីករាយ",
     "ph": "",
@@ -27048,6 +28175,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1128",
     "en": "1128",
     "km": "Nyam oy chraen chraen ញ៉ាំអោយច្រើនៗ",
     "ph": "",
@@ -27072,6 +28200,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1129",
     "en": "1129",
     "km": "Chul kaev ! ជល់កែវ - Choun por ! ជូនពរ",
     "ph": "",
@@ -27096,6 +28225,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1130",
     "en": "1130",
     "km": "kôm barâm កុំបារម្ភ",
     "ph": "kom barom",
@@ -27120,6 +28250,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1131",
     "en": "1131",
     "km": "jiêu ជឿ",
     "ph": "tchou",
@@ -27144,6 +28275,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1132",
     "en": "1132",
     "km": "slap ស្លាប់",
     "ph": "",
@@ -27168,6 +28300,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1133",
     "en": "1133",
     "km": "kohak កុហក - koh កុហ (informal)",
     "ph": "",
@@ -27192,6 +28325,7 @@ window.KHMER_DATA = [
     "v": "Luckily I know he's a scumbag."
   },
   {
+    "id": "1134",
     "en": "1134",
     "km": "tov daer oy sok sabay ទៅដើរឱ្យសុខសប្បាយ",
     "ph": "",
@@ -27216,6 +28350,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1135",
     "en": "1135",
     "km": "Mœl thae kluon aeng  មើលថែខ្លួនឯង",
     "ph": "",
@@ -27240,6 +28375,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1136",
     "en": "1136",
     "km": "sa-nav  សើច",
     "ph": "",
@@ -27264,6 +28400,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1137",
     "en": "1137",
     "km": "doas ដោះ - doas khao ao ដោះខោអាវ",
     "ph": "",
@@ -27288,6 +28425,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1138",
     "en": "1138",
     "km": "mean arom  មានអារម្មណ៍",
     "ph": "",
@@ -27312,6 +28450,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1139",
     "en": "1139",
     "km": "1. ព្យាយាម (phea-yeam) : To try / To strive / To make an effort\n / To attempt\n\n2. សាកល្បង (sak-lbong) : To test / To try out / To experiment\n\nសាក (sak) = To test / To check\n\nល្បង (lbong) = To test / To trial \n\n3. សាក...មើល (sak ... meul) : To give (something) a try / To try doing \n\nStructure : សាក (sak = to test) + action Verb  + មើល (meul = to look at /to see)",
     "ph": "",
@@ -27336,6 +28475,7 @@ window.KHMER_DATA = [
     "v": "We need to try this method. We need to try to finish this project on time."
   },
   {
+    "id": "1140",
     "en": "1140",
     "km": "sman  ស្មាន",
     "ph": "",
@@ -27360,6 +28500,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1141",
     "en": "1141",
     "km": "lat tha phiep លទ្ធភាព",
     "ph": "",
@@ -27384,6 +28525,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1142",
     "en": "1142",
     "km": "khcel ខ្ជិល",
     "ph": "",
@@ -27408,6 +28550,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1143",
     "en": "1143",
     "km": "chhlœuy  ឈ្លើយ",
     "ph": "",
@@ -27432,6 +28575,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1144",
     "en": "1144",
     "km": "kuor som  គួរសម",
     "ph": "",
@@ -27456,6 +28600,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1145",
     "en": "1145",
     "km": "min-kuor-som  មិនគួរសម - chhlœuy  ឈ្លើយ",
     "ph": "",
@@ -27480,6 +28625,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1146",
     "en": "1146",
     "km": "qu saa",
     "ph": "",
@@ -27504,6 +28650,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1147",
     "en": "1147",
     "km": "niyey craen និយាយច្រើន",
     "ph": "",
@@ -27528,6 +28675,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1148",
     "en": "1148",
     "km": "praa can ប្រចណ្ឌ",
     "ph": "",
@@ -27552,6 +28700,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1149",
     "en": "1149",
     "km": "loy nah ! ឡូយណាស់ !",
     "ph": "",
@@ -27576,6 +28725,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1150",
     "en": "1150",
     "km": "khnum min praa kan tee ខ្ញុំមិនប្រកាន់ទេ",
     "ph": "",
@@ -27600,6 +28750,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1151",
     "en": "1151",
     "km": "khmien qwey baan mook daoy niey tee គ្មានអ្វីបានមកដោយងាយទេ",
     "ph": "",
@@ -27624,6 +28775,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1152",
     "en": "1152",
     "km": "kom qien qey កុំអៀនអី",
     "ph": "",
@@ -27648,6 +28800,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1153",
     "en": "1153",
     "km": "cii wit kii cia kaa taa suu ជីវិតគឺជារឿងការតស៊ូ",
     "ph": "",
@@ -27672,6 +28825,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1154",
     "en": "1154",
     "km": "kuu kum nuu គំនូរ",
     "ph": "",
@@ -27696,6 +28850,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1155",
     "en": "1155",
     "km": "khnum qat khwal tee ខ្ញុំអត់ខ្វល់ទេ",
     "ph": "",
@@ -27720,6 +28875,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1156",
     "en": "1156",
     "km": "peel wee lie dae lien nah ពេលវេលាដើរលឿនណាស់",
     "ph": "",
@@ -27744,6 +28900,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1157",
     "en": "1157",
     "km": "kom khceah chciey peel wee lie robuh neak កុំខាតពេលពេលវេលារបស់អ្នក",
     "ph": "",
@@ -27768,6 +28925,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1158",
     "en": "1158",
     "km": "kdaw haey saem ក្តៅហុយសែង",
     "ph": "",
@@ -27792,6 +28950,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1159",
     "en": "1159",
     "km": "rↄↄ douw រដូវ / khae ខែ",
     "ph": "",
@@ -27816,6 +28975,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1160",
     "en": "1160",
     "km": "rↄↄ douw wↄↄ saa រដូវវស្សា / rↄↄ douw pliɘȠ រដូវភ្លៀង",
     "ph": "",
@@ -27840,6 +29000,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1161",
     "en": "1161",
     "km": "rↄↄ douw praȠ រដូវប្រាំង / rↄↄ douw kdaw រដូវក្តៅ",
     "ph": "",
@@ -27864,6 +29025,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1162",
     "en": "1162",
     "km": "praa cam thgnay ប្រចាំថ្ងៃ",
     "ph": "",
@@ -27888,6 +29050,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1163",
     "en": "1163",
     "km": "praa cam khae ប្រចាំខែ",
     "ph": "",
@@ -27912,6 +29075,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1164",
     "en": "1164",
     "km": "praa cam sap pa daa ប្រចាំសប្តាហ៍",
     "ph": "",
@@ -27936,6 +29100,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1165",
     "en": "1165",
     "km": "praa cam chnam ប្រចាំឆ្នាំ",
     "ph": "",
@@ -27960,6 +29125,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1166",
     "en": "1166",
     "km": "tum loep praa cam thgnay ធ្លាប់ប្រចាំថ្ងៃ",
     "ph": "",
@@ -27984,6 +29150,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1167",
     "en": "1167",
     "km": "cam naȠ cam noul cet ចំណង់ចំណូលចិត្ត",
     "ph": "",
@@ -28008,6 +29175,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1168",
     "en": "1168",
     "km": "kom ko hak កុំកុហក",
     "ph": "",
@@ -28032,6 +29200,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1169",
     "en": "1169",
     "km": "kdɘy sraa may khlaay cie kaa pit ក្តីស្រមៃក្លាយជាការពិត",
     "ph": "",
@@ -28056,6 +29225,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1170",
     "en": "1170",
     "km": "kom bah baȠ kdɘy sraa may robuh neak កុំបោះបង់ក្តីស្រមៃរបស់អ្នក",
     "ph": "",
@@ -28080,6 +29250,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1171",
     "en": "1171",
     "km": "mean nat មានណាត់",
     "ph": "",
@@ -28104,6 +29275,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1172",
     "en": "1172",
     "km": "qao kah ឱកាស",
     "ph": "",
@@ -28128,6 +29300,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1173",
     "en": "1173",
     "km": "day kuu ដៃគូ",
     "ph": "",
@@ -28152,6 +29325,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1174",
     "en": "1174",
     "km": "krom kaania ក្រុមការងារ",
     "ph": "",
@@ -28176,6 +29350,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1175",
     "en": "1175",
     "km": "niɘ yuɘk praa te bat នាយកប្រតិបត្តិ",
     "ph": "",
@@ -28200,6 +29375,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1176",
     "en": "1176",
     "km": "mcah krom hun ម្ចាស់ក្រុមហ៊ុន",
     "ph": "",
@@ -28224,6 +29400,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1177",
     "en": "1177",
     "km": "tweu baan lqaa nah ធ្វើបានល្អណាស់",
     "ph": "",
@@ -28248,6 +29425,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1178",
     "en": "1178",
     "km": "meul tuu rɘ tuɘh មើលទូរទស្សន៍",
     "ph": "",
@@ -28272,6 +29450,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1179",
     "en": "1179",
     "km": "karnhloanh nis  ក្នុងករណីនេះ",
     "ph": "",
@@ -28296,6 +29475,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1180",
     "en": "1180",
     "km": "chro-naen ច្រណែន",
     "ph": "",
@@ -28320,6 +29500,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1181",
     "en": "1181",
     "km": "To nak to nung ទំនាក់ទំនង",
     "ph": "",
@@ -28344,6 +29525,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1182",
     "en": "1182",
     "km": "Ro-veang  រវាង",
     "ph": "",
@@ -28368,6 +29550,7 @@ window.KHMER_DATA = [
     "v": ""
   },
   {
+    "id": "1183",
     "en": "1183",
     "km": "Tuoh-bei-chea ... kor-doy - ទោះបីជា ... ក៏ដោយ",
     "ph": "",
