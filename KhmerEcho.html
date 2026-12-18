@@ -817,15 +817,8 @@
     (function () {
       const MAX_EXAMPLES = 6;
       const INTER_SENTENCE_PAUSE_MS = 500;
-      const IMAGES_BASE_URL = "https://raw.githubusercontent.com/Rija-ai/KhmerImages/main/";
+      const IMAGES_BASE_URL = "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/";
 
-      /* Colonnes E à V uniquement :
-         Phrase 1 : e (km), f (ph), g (en)
-         Phrase 2 : h (km), i (ph), j (en)
-         Phrase 3 : k (km), l (ph), m (en)
-         Phrase 4 : n (km), o (ph), p (en)
-         Phrase 5 : q (km), r (ph), s (en)
-         Phrase 6 : t (km), u (ph), v (en) */
       const COLUMNS_E_TO_V_SPEC = [
         ["e", "f", "g"],
         ["h", "i", "j"],
@@ -835,7 +828,6 @@
         ["t", "u", "v"]
       ];
 
-      /* Colonnes d'audio uniquement : e, h, k, n, q, t */
       const AUDIO_KM_COLUMNS = ["e", "h", "k", "n", "q", "t"];
 
       let deferredPrompt = null;
@@ -893,38 +885,51 @@
         return val == null ? "" : String(val).trim();
       }
 
-      /* Colonne B = mot anglais (item.en) */
       function getEnglishValue(item) {
         return item && typeof item === "object" ? String(item.en || "").trim() : "";
       }
 
-      /* Colonne D = mot khmer (item.km) */
       function getKhmerValue(item) {
         return item && typeof item === "object" ? String(item.km || "").trim() : "";
       }
 
-      /* Note uniquement depuis item.note */
       function getNoteValue(item) {
         return item && typeof item === "object" ? String(item.note || "").trim() : "";
       }
 
-      function getImageCandidates(item, fallbackIndex) {
+function getImageCandidates(item, fallbackIndex) {
         const candidates = [];
+        const rawNum = item && typeof item === "object"
+          ? String(item.num ?? item.id ?? "").trim()
+          : "";
         const rawImg = item && typeof item === "object"
           ? String(item.img ?? item.image ?? item.illustration ?? "").trim()
           : "";
 
-        const baseName = rawImg
-          ? rawImg.replace(/^\.?\//, "")
-          : `${fallbackIndex + 1}.png`;
+        const baseNames = [];
+        if (rawImg) {
+          baseNames.push(rawImg.replace(/^\.?\//, ""));
+        }
+        if (rawNum) {
+          const digits = rawNum.replace(/\D/g, "");
+          if (digits) {
+            baseNames.push(`${digits.padStart(4, "0")}.png`);
+          }
+          baseNames.push(`${rawNum}.png`);
+        }
+        if (typeof fallbackIndex === "number" && fallbackIndex >= 0) {
+          const idxStr = String(fallbackIndex + 1);
+          baseNames.push(`${idxStr.padStart(4, "0")}.png`);
+          baseNames.push(`${idxStr}.png`);
+        }
 
-        if (/^(https?:\/\/|data:image\/)/i.test(baseName)) {
-          candidates.push(baseName);
-        } else {
-          candidates.push(baseName);
-          candidates.push(`images/${baseName}`);
-          candidates.push(`KhmerImages/${baseName}`);
-          candidates.push(`${IMAGES_BASE_URL}${encodeURIComponent(baseName)}`);
+        for (const name of baseNames) {
+          if (!name) continue;
+          if (/^(https?:\/\/|data:image\/)/i.test(name)) {
+            candidates.push(name);
+          } else {
+            candidates.push(`${IMAGES_BASE_URL}${encodeURIComponent(name)}`);
+          }
         }
 
         return [...new Set(candidates)];
@@ -965,7 +970,6 @@
         wordImageEl.src = candidates[0];
       }
 
-      /* Retourne uniquement les phrases issues des colonnes E à V */
       function getAllSentencesForItem(item) {
         if (!item || typeof item !== "object") return [];
         const result = [];
@@ -984,7 +988,6 @@
         return result.slice(0, MAX_EXAMPLES);
       }
 
-      /* Retourne uniquement les caractères khmer des colonnes E, H, K, N, Q, T pour l'audio */
       function getAudioKmListForItem(item) {
         if (!item || typeof item !== "object") return [];
         const cols = showAllSix ? AUDIO_KM_COLUMNS : AUDIO_KM_COLUMNS.slice(0, 3);
