@@ -381,7 +381,7 @@
 
     .word-scroll-box {
       width: 100%;
-      max-height: 64px;
+      max-height: 76px;
       overflow-y: auto;
       padding: 7px 10px;
       border-radius: 13px;
@@ -817,7 +817,13 @@
     (function () {
       const MAX_EXAMPLES = 6;
       const INTER_SENTENCE_PAUSE_MS = 500;
-      const IMAGES_BASE_URL = "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/";
+      const IMAGE_BASES = [
+        "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/",
+        "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/",
+        "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/main/png_360/",
+        "./png_360/",
+        "./"
+      ];
 
       const COLUMNS_E_TO_V_SPEC = [
         ["e", "f", "g"],
@@ -928,8 +934,9 @@
           if (/^(https?:\/\/|data:image\/)/i.test(name)) {
             candidates.push(name);
           } else {
-            candidates.push(`${IMAGES_BASE_URL}${encodeURIComponent(name)}`);
-            candidates.push(`./png_360/${encodeURIComponent(name)}`);
+            for (const base of IMAGE_BASES) {
+              candidates.push(`${base}${encodeURIComponent(name)}`);
+            }
           }
         }
 
@@ -965,6 +972,9 @@
             wordImageEl.classList.remove("slow-gif-motion");
             wordImageEl.removeAttribute("src");
             imageWrapper.classList.add("hidden");
+            if (audioStatusEl && !isPlaying) {
+              audioStatusEl.textContent = "Image introuvable.";
+            }
           }
         };
 
@@ -1495,6 +1505,3 @@
   </script>
 </body>
 </html>
-```[cite: 1, 13]
-
-Le fichier téléchargeable est également joint : `KhmerEcho-v3.html`[cite: 13]. Si tu veux le tester sans re-téléverser sur GitHub, tu peux le placer à côté de `data_khmer.js` et de ton dossier `png_360/` (ou sur la branche `png-360`).
