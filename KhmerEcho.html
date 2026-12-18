@@ -429,7 +429,7 @@
     .khmer-scroll-box {
       flex: 1;
       min-width: 0;
-      max-height: 84px;
+      max-height: 70px;
       overflow-y: auto;
       text-align: left;
       padding: 7px 10px;
@@ -444,7 +444,7 @@
     .khmer-answer {
       font-size: 0.96rem;
       font-weight: 700;
-      color: var(--accent-bright);
+      color: #ffffff;
       margin: 0;
       line-height: 1.25;
       overflow-wrap: anywhere;
@@ -466,8 +466,8 @@
 
     .image-wrapper {
       width: 100%;
-      max-width: 96px;
-      max-height: 96px;
+      max-width: 84px;
+      max-height: 84px;
       aspect-ratio: 1 / 1;
       border-radius: 15px;
       overflow: hidden;
@@ -487,8 +487,8 @@
     .image-wrapper img {
       width: 100%;
       height: 100%;
-      max-width: 96px;
-      max-height: 96px;
+      max-width: 84px;
+      max-height: 84px;
       object-fit: contain;
       display: block;
       transform-origin: center center;
@@ -817,7 +817,13 @@
     (function () {
       const MAX_EXAMPLES = 6;
       const INTER_SENTENCE_PAUSE_MS = 500;
-      const IMAGES_BASE_URL = "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/";
+      const IMAGE_BASES = [
+        "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/",
+        "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/",
+        "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/main/png_360/",
+        "./png_360/",
+        "./"
+      ];
 
       const COLUMNS_E_TO_V_SPEC = [
         ["e", "f", "g"],
@@ -897,7 +903,7 @@
         return item && typeof item === "object" ? String(item.note || "").trim() : "";
       }
 
-function getImageCandidates(item, fallbackIndex) {
+      function getImageCandidates(item, fallbackIndex) {
         const candidates = [];
         const rawNum = item && typeof item === "object"
           ? String(item.num ?? item.id ?? "").trim()
@@ -928,7 +934,9 @@ function getImageCandidates(item, fallbackIndex) {
           if (/^(https?:\/\/|data:image\/)/i.test(name)) {
             candidates.push(name);
           } else {
-            candidates.push(`${IMAGES_BASE_URL}${encodeURIComponent(name)}`);
+            for (const base of IMAGE_BASES) {
+              candidates.push(`${base}${encodeURIComponent(name)}`);
+            }
           }
         }
 
@@ -964,6 +972,9 @@ function getImageCandidates(item, fallbackIndex) {
             wordImageEl.classList.remove("slow-gif-motion");
             wordImageEl.removeAttribute("src");
             imageWrapper.classList.add("hidden");
+            if (audioStatusEl && !isPlaying) {
+              audioStatusEl.textContent = "Image introuvable.";
+            }
           }
         };
 
@@ -1249,7 +1260,7 @@ function getImageCandidates(item, fallbackIndex) {
           }
           try {
             const voices = window.speechSynthesis.getVoices() || [];
-            const khmerVoice = voices.find(v => v.lang && v.lang.toLowerCase().startsWith("km"));
+            const khmerVoice = voices.find(v => v.lang && v.lang.toLowerCase().startsWith("km")) || null;
             const utter = new SpeechSynthesisUtterance(text);
             if (khmerVoice) utter.voice = khmerVoice;
             utter.lang = "km-KH";
