@@ -712,23 +712,6 @@
       box-shadow: 0 1px 0 var(--accent-deep);
     }
 
-    .lightbox {
-      position: fixed;
-      inset: 0;
-      background: rgba(0, 0, 0, 0.9);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 18px;
-      z-index: 1000;
-    }
-    .lightbox img {
-      max-width: 92vw;
-      max-height: 82vh;
-      border-radius: 14px;
-      border: 1px solid var(--border);
-      background: #050507;
-    }
     .hidden {
       display: none !important;
     }
@@ -829,9 +812,6 @@
     </div>
   </div>
 
-  <div id="lightbox" class="lightbox hidden" title="Tap to close">
-    <img id="lightbox-img" src="" alt="Zoomed illustration" />
-  </div>
   <script src="data_khmer.js"></script>
   <script>
     (function () {
@@ -949,6 +929,7 @@
             candidates.push(name);
           } else {
             candidates.push(`${IMAGES_BASE_URL}${encodeURIComponent(name)}`);
+            candidates.push(`./png_360/${encodeURIComponent(name)}`);
           }
         }
 
@@ -1269,7 +1250,7 @@
           }
           try {
             const voices = window.speechSynthesis.getVoices() || [];
-            const khmerVoice = voices.find(v => v.lang && v.lang.toLowerCase().startsWith("km"));
+            const khmerVoice = voices.find(v => v.lang && v.lang.toLowerCase().startsWith("km")) || null;
             const utter = new SpeechSynthesisUtterance(text);
             if (khmerVoice) utter.voice = khmerVoice;
             utter.lang = "km-KH";
@@ -1476,21 +1457,6 @@
         });
       }
 
-      const lightbox = document.getElementById("lightbox");
-      const lightboxImg = document.getElementById("lightbox-img");
-      if (imageWrapper && wordImageEl && lightbox && lightboxImg) {
-        imageWrapper.style.cursor = "zoom-in";
-        imageWrapper.addEventListener("click", () => {
-          if (modalOpen || !wordImageEl.src) return;
-          lightboxImg.src = wordImageEl.src;
-          lightbox.classList.remove("hidden");
-        });
-        lightbox.addEventListener("click", () => {
-          lightbox.classList.add("hidden");
-          lightboxImg.removeAttribute("src");
-        });
-      }
-
       if (btnAudio) {
         btnAudio.addEventListener("click", () => {
           if (modalOpen) return;
@@ -1529,3 +1495,6 @@
   </script>
 </body>
 </html>
+```[cite: 1, 13]
+
+Le fichier téléchargeable est également joint : `KhmerEcho-v3.html`[cite: 13]. Si tu veux le tester sans re-téléverser sur GitHub, tu peux le placer à côté de `data_khmer.js` et de ton dossier `png_360/` (ou sur la branche `png-360`).
