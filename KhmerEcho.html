@@ -9,12 +9,14 @@
   <meta name="apple-mobile-web-app-title" content="KhmerEcho" />
   <meta name="theme-color" content="#000000" />
   <title>KhmerEcho</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
       --bg: #050507;
       --surface: #0e0f15;
-      --surface-elevated: #141620;
-      --border: rgba(255, 255, 255, 0.12);
+      --border: rgba(255, 255, 255, 0.14);
       --text: #f4f4f6;
       --text-secondary: #d4d4d8;
       --muted: #9ca3af;
@@ -22,9 +24,10 @@
       --accent-mid: #d4af37;
       --accent-deep: #6e520c;
       --accent-border: rgba(247, 220, 121, 0.72);
-      --accent-soft: rgba(247, 220, 121, 0.12);
       --danger: #ef4444;
       --danger-border: rgba(239, 68, 68, 0.65);
+
+      --feu-bg: url("https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/feu.png");
 
       --btn-3d-dark:
         0 6px 0 #040406,
@@ -66,7 +69,7 @@
       padding: 0;
       background: radial-gradient(circle at 50% 0%, #16140c 0%, var(--bg) 58%);
       color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       height: 100dvh;
       overflow: hidden;
     }
@@ -91,6 +94,8 @@
       justify-content: space-between;
       gap: 8px;
       flex-shrink: 0;
+      position: relative;
+      z-index: 3;
     }
 
     .app.is-menu .top-bar {
@@ -103,7 +108,7 @@
       align-items: center;
       padding: 4px 7px;
       border-radius: 13px;
-      background: linear-gradient(180deg, #1d202c 0%, #0d0e14 100%);
+      background: linear-gradient(180deg, rgba(29, 32, 44, 0.88) 0%, rgba(13, 14, 20, 0.92) 100%);
       border: 1px solid var(--border);
       transform: perspective(700px) rotateX(4deg) rotateY(-5deg);
       box-shadow: 0 4px 0 #040406, 0 8px 16px rgba(0, 0, 0, 0.85), inset 0 1px 0 rgba(255, 255, 255, 0.16);
@@ -124,6 +129,8 @@
       flex: 1;
       min-height: 0;
       overflow: hidden;
+      position: relative;
+      z-index: 2;
     }
 
     .screen.active {
@@ -160,10 +167,7 @@
       padding: 8px;
       background: radial-gradient(circle at 30% 20%, rgba(247, 220, 121, 0.22), rgba(14, 15, 21, 0.95) 72%);
       border: 1px solid var(--accent-border);
-      box-shadow:
-        0 8px 0 #050507,
-        0 16px 32px rgba(0, 0, 0, 0.85),
-        0 0 28px rgba(247, 220, 121, 0.16);
+      box-shadow: 0 8px 0 #050507, 0 16px 32px rgba(0, 0, 0, 0.85), 0 0 28px rgba(247, 220, 121, 0.16);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -206,11 +210,12 @@
     button {
       appearance: none;
       -webkit-appearance: none;
+      font-family: "DM Sans", sans-serif;
       border: 1px solid rgba(255, 255, 255, 0.18);
-      background: linear-gradient(180deg, #272b3a 0%, #11131b 100%);
+      background: linear-gradient(180deg, rgba(39, 43, 58, 0.92) 0%, rgba(17, 19, 27, 0.94) 100%);
       color: var(--text);
       font-size: 0.94rem;
-      font-weight: 600;
+      font-weight: 700;
       padding: 11px 16px;
       border-radius: 15px;
       cursor: pointer;
@@ -234,7 +239,7 @@
 
     button.primary {
       border: 1px solid var(--accent-border);
-      background: linear-gradient(180deg, rgba(247, 220, 121, 0.34) 0%, rgba(110, 82, 12, 0.42) 100%);
+      background: linear-gradient(180deg, rgba(247, 220, 121, 0.38) 0%, rgba(110, 82, 12, 0.48) 100%);
       color: var(--accent-bright);
       box-shadow: var(--btn-3d-gold);
     }
@@ -246,7 +251,7 @@
 
     button.quit-btn {
       border: 1px solid var(--danger-border);
-      background: linear-gradient(180deg, rgba(239, 68, 68, 0.32) 0%, rgba(127, 29, 29, 0.38) 100%);
+      background: linear-gradient(180deg, rgba(239, 68, 68, 0.34) 0%, rgba(127, 29, 29, 0.42) 100%);
       color: #fecaca;
       box-shadow: var(--btn-3d-danger);
     }
@@ -270,7 +275,7 @@
 
     button.audio-btn {
       border: 1px solid var(--accent-border);
-      background: linear-gradient(180deg, rgba(247, 220, 121, 0.34) 0%, rgba(110, 82, 12, 0.4) 100%);
+      background: linear-gradient(180deg, rgba(247, 220, 121, 0.36) 0%, rgba(110, 82, 12, 0.45) 100%);
       color: var(--accent-bright);
       padding: 8px 10px;
       font-size: 0.8rem;
@@ -288,7 +293,7 @@
     button.stop-active {
       border-color: var(--danger);
       color: #fecaca;
-      background: linear-gradient(180deg, rgba(239, 68, 68, 0.38) 0%, rgba(127, 29, 29, 0.4) 100%);
+      background: linear-gradient(180deg, rgba(239, 68, 68, 0.42) 0%, rgba(127, 29, 29, 0.45) 100%);
       box-shadow: var(--btn-3d-danger);
     }
 
@@ -302,7 +307,7 @@
       padding: 8px 12px;
       border-radius: 13px;
       border: 1px solid var(--accent-border);
-      background: linear-gradient(180deg, #352b13 0%, #141008 100%);
+      background: linear-gradient(180deg, rgba(53, 43, 19, 0.92) 0%, rgba(20, 16, 8, 0.95) 100%);
       color: var(--accent-bright);
       box-shadow: var(--btn-3d-gold);
       width: 100%;
@@ -314,18 +319,18 @@
     }
 
     button.all-examples-btn {
-      font-size: 0.78rem;
-      padding: 7px 14px;
-      border-radius: 12px;
+      font-size: 0.82rem;
+      padding: 8px 16px;
+      border-radius: 13px;
       border: 1px solid var(--accent-border);
-      background: linear-gradient(180deg, #352b13 0%, #141008 100%);
-      color: var(--accent-bright);
+      background: linear-gradient(180deg, rgba(247, 220, 121, 0.42) 0%, rgba(110, 82, 12, 0.55) 100%);
+      color: #fff8d6;
       box-shadow: var(--btn-3d-gold);
       position: absolute;
-      bottom: 8px;
+      bottom: 10px;
       left: 50%;
       transform: perspective(750px) translateX(-50%) rotateX(3deg);
-      z-index: 10;
+      z-index: 15;
       white-space: nowrap;
     }
 
@@ -345,7 +350,8 @@
     }
 
     .card {
-      background: linear-gradient(180deg, #13151e 0%, #090a0f 100%);
+      position: relative;
+      background: linear-gradient(180deg, rgba(19, 21, 30, 0.86) 0%, rgba(9, 10, 15, 0.92) 100%);
       border: 1px solid var(--border);
       border-radius: 24px;
       padding: 12px;
@@ -358,42 +364,68 @@
       box-shadow: var(--panel-3d);
     }
 
-    /* Minimal editorial label without button-like border */
-    .section-title-badge {
-      display: inline-flex;
+    /* Enlarged background illustration across the quiz card with translucent overlays */
+    .quiz-bg-layer {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+      border-radius: 24px;
+      opacity: 0.28;
+      display: flex;
       align-items: center;
-      gap: 6px;
-      font-size: 0.7rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.14em;
-      color: var(--accent-bright);
-      background: transparent;
-      border: none;
-      padding: 0;
-      margin: 0 0 6px;
-      line-height: 1.2;
-      white-space: nowrap;
+      justify-content: center;
     }
 
-    .section-title-badge::before {
-      content: "";
-      width: 5px;
-      height: 5px;
-      border-radius: 50%;
-      background: var(--accent-bright);
-      flex-shrink: 0;
-      opacity: 0.85;
+    .quiz-bg-layer img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: saturate(1.1) contrast(1.06) blur(1.2px);
+      transform: scale(1.05);
+    }
+
+    .card > :not(.quiz-bg-layer) {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Fire-textured editorial title: DM Sans, white stroke, golden fill, no bullets/borders */
+    .fire-title {
+      display: inline-block;
+      font-family: "DM Sans", sans-serif;
+      font-size: 0.88rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      line-height: 1.15;
+      color: var(--accent-bright);
+      background-color: var(--accent-deep);
+      background-image:
+        linear-gradient(180deg, rgba(247, 220, 121, 0.42) 0%, rgba(110, 82, 12, 0.65) 100%),
+        var(--feu-bg);
+      background-size: cover;
+      background-position: center;
+      padding: 4px 10px 5px;
+      border-radius: 8px;
+      border: none;
+      margin: 0 0 6px;
+      -webkit-text-stroke: 0.9px #ffffff;
+      paint-order: stroke fill;
+      text-shadow: 0 2px 6px rgba(0, 0, 0, 0.85);
+      white-space: nowrap;
+      width: fit-content;
     }
 
     .word-box {
       width: 100%;
-      height: 92px;
+      height: 94px;
       padding: 10px 12px;
       border-radius: 16px;
-      background: linear-gradient(180deg, #181a24 0%, #0d0f16 100%);
-      border: 1px solid rgba(247, 220, 121, 0.25);
-      box-shadow: inset 0 4px 10px rgba(0, 0, 0, 0.72);
+      background: linear-gradient(180deg, rgba(24, 26, 36, 0.74) 0%, rgba(13, 15, 22, 0.8) 100%);
+      border: 1px solid rgba(247, 220, 121, 0.28);
+      box-shadow: inset 0 4px 10px rgba(0, 0, 0, 0.65);
       display: flex;
       flex-direction: column;
       align-items: flex-start;
@@ -406,7 +438,7 @@
 
     .word-text {
       width: 100%;
-      font-size: 1.05rem;
+      font-size: 1.06rem;
       font-weight: 700;
       color: #ffffff;
       margin: 0;
@@ -414,6 +446,7 @@
       white-space: normal;
       overflow-wrap: anywhere;
       word-break: break-word;
+      text-shadow: 0 1px 4px rgba(0, 0, 0, 0.85);
     }
 
     .question-image-stage {
@@ -432,7 +465,7 @@
       border-radius: 20px;
       overflow: hidden;
       border: 1px solid var(--accent-border);
-      background: #07080c;
+      background: rgba(7, 8, 12, 0.85);
       box-shadow: 0 7px 0 #040406, 0 14px 28px rgba(0, 0, 0, 0.85);
       display: flex;
       align-items: center;
@@ -492,7 +525,6 @@
       min-height: 172px;
     }
 
-    /* 3-column row keeping the image strictly centered between Read again and Note */
     .answer-mid-row {
       width: 100%;
       display: grid;
@@ -519,11 +551,12 @@
     }
 
     .audio-status {
-      font-size: 0.72rem;
-      color: var(--muted);
+      font-size: 0.74rem;
+      color: var(--text-secondary);
       text-align: center;
       min-height: 0.9em;
       flex-shrink: 0;
+      text-shadow: 0 1px 4px rgba(0, 0, 0, 0.9);
     }
 
     .examples-box {
@@ -532,7 +565,7 @@
       flex: 1;
       min-height: 108px;
       text-align: left;
-      border-top: 1px solid var(--border);
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
       padding-top: 7px;
       display: flex;
       flex-direction: column;
@@ -547,7 +580,7 @@
       flex-shrink: 0;
     }
 
-    .examples-header .section-title-badge {
+    .examples-header .fire-title {
       margin-bottom: 0;
     }
 
@@ -560,19 +593,23 @@
       flex-direction: column;
       gap: 8px;
       perspective: 900px;
+      transition: filter 0.22s ease, opacity 0.22s ease;
+    }
+
+    .examples-scroll.is-blurred {
+      filter: blur(4px);
+      opacity: 0.55;
+      pointer-events: none;
     }
 
     .example-item {
       width: 100%;
       padding: 8px 11px;
       border-radius: 14px;
-      border: 1px solid #323244;
-      background: linear-gradient(180deg, #1b1e2b 0%, #101219 100%);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: linear-gradient(180deg, rgba(27, 30, 43, 0.76) 0%, rgba(16, 18, 25, 0.82) 100%);
       transform: perspective(800px) rotateX(1.5deg) translateY(0);
-      box-shadow:
-        0 4px 0 #050507,
-        0 8px 14px rgba(0, 0, 0, 0.75),
-        inset 0 1px 0 rgba(255, 255, 255, 0.12);
+      box-shadow: 0 4px 0 #050507, 0 8px 14px rgba(0, 0, 0, 0.75), inset 0 1px 0 rgba(255, 255, 255, 0.12);
       display: flex;
       flex-direction: column;
       gap: 2px;
@@ -587,13 +624,10 @@
 
     .example-item.is-speaking {
       opacity: 1;
-      background: linear-gradient(180deg, #352b12 0%, #171207 100%);
+      background: linear-gradient(180deg, rgba(53, 43, 18, 0.88) 0%, rgba(23, 18, 7, 0.92) 100%);
       border-color: var(--accent-bright);
       transform: perspective(800px) rotateX(3.5deg) translateY(-3px);
-      box-shadow:
-        0 6px 0 var(--accent-deep),
-        0 15px 28px rgba(212, 175, 55, 0.4),
-        inset 0 1px 0 rgba(255, 248, 200, 0.48);
+      box-shadow: 0 6px 0 var(--accent-deep), 0 15px 28px rgba(212, 175, 55, 0.4), inset 0 1px 0 rgba(255, 248, 200, 0.48);
     }
 
     .example-khmer {
@@ -626,6 +660,8 @@
       flex-shrink: 0;
       display: flex;
       align-items: flex-start;
+      position: relative;
+      z-index: 3;
     }
 
     .bottom-action button {
@@ -670,8 +706,8 @@
 
     .modal-title {
       font-size: 0.92rem;
-      font-weight: 700;
-      letter-spacing: 0.06em;
+      font-weight: 800;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
       color: var(--accent-bright);
       margin: 0;
@@ -752,8 +788,12 @@
     <section id="screen-quiz" class="screen">
       <div class="quiz-top-group">
         <div id="quiz-card" class="card">
+          <div id="quiz-bg-layer" class="quiz-bg-layer">
+            <img id="word-image-bg" src="" alt="" aria-hidden="true" />
+          </div>
+
           <div class="word-box question-english-box">
-            <div class="section-title-badge">English</div>
+            <div class="fire-title">ENGLISH</div>
             <h2 id="english-word" class="word-text">...</h2>
           </div>
 
@@ -768,11 +808,11 @@
           <div id="answer-stack" class="answer-stack">
             <div class="words-pair-grid">
               <div class="word-box">
-                <div class="section-title-badge">English</div>
+                <div class="fire-title">ENGLISH</div>
                 <p id="english-word-answer" class="word-text"></p>
               </div>
               <div class="word-box">
-                <div class="section-title-badge">Khmer</div>
+                <div class="fire-title">KHMER</div>
                 <p id="khmer-word" class="word-text"></p>
               </div>
             </div>
@@ -793,7 +833,7 @@
 
             <div id="examples-box" class="examples-box">
               <div class="examples-header">
-                <h3 class="section-title-badge">Example sentence</h3>
+                <h3 class="fire-title">SENTENCES EXAMPLES</h3>
               </div>
               <div id="examples-list" class="examples-scroll"></div>
               <button id="btn-all-examples" type="button" class="all-examples-btn hidden">See all sentences</button>
@@ -830,7 +870,7 @@
   <div id="examples-modal-backdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="examples-modal-title">
     <div class="modal-card">
       <div class="modal-header">
-        <h3 id="examples-modal-title" class="modal-title">See all sentences</h3>
+        <h3 id="examples-modal-title" class="modal-title">EXAMPLES</h3>
         <button id="btn-close-examples" type="button" class="modal-close-btn">Close</button>
       </div>
       <div id="examples-modal-body" class="modal-body"></div>
@@ -900,6 +940,7 @@
       const imgQuestionEl = document.getElementById("word-image-question");
       const imgAnswerWrap = document.getElementById("image-wrapper-answer");
       const imgAnswerEl = document.getElementById("word-image-answer");
+      const imgBgEl = document.getElementById("word-image-bg");
 
       const btnNote = document.getElementById("btn-note");
       const noteModalBackdrop = document.getElementById("note-modal-backdrop");
@@ -998,20 +1039,22 @@
         return [...new Set(candidates)];
       }
 
-      function bindImageTarget(imgEl, wrapEl, candidates) {
-        if (!imgEl || !wrapEl) return;
+      function bindImageTarget(imgEl, wrapEl, candidates, isBg = false) {
+        if (!imgEl) return;
         imgEl.classList.remove("slow-gif-motion");
         if (!candidates.length) {
           imgEl.removeAttribute("src");
-          wrapEl.classList.add("hidden");
+          if (wrapEl) wrapEl.classList.add("hidden");
           return;
         }
         let idx = 0;
-        wrapEl.classList.remove("hidden");
+        if (wrapEl) wrapEl.classList.remove("hidden");
         imgEl.onload = () => {
-          wrapEl.classList.remove("hidden");
-          imgEl.classList.remove("slow-gif-motion");
-          requestAnimationFrame(() => requestAnimationFrame(() => imgEl.classList.add("slow-gif-motion")));
+          if (wrapEl) wrapEl.classList.remove("hidden");
+          if (!isBg) {
+            imgEl.classList.remove("slow-gif-motion");
+            requestAnimationFrame(() => requestAnimationFrame(() => imgEl.classList.add("slow-gif-motion")));
+          }
         };
         imgEl.onerror = () => {
           idx++;
@@ -1021,7 +1064,7 @@
             imgEl.onerror = null;
             imgEl.onload = null;
             imgEl.removeAttribute("src");
-            wrapEl.classList.add("hidden");
+            if (wrapEl) wrapEl.classList.add("hidden");
           }
         };
         imgEl.src = candidates[0];
@@ -1029,8 +1072,9 @@
 
       function applyImageWithFallback(item, fallbackIndex) {
         const candidates = getImageCandidates(item, fallbackIndex);
-        bindImageTarget(imgQuestionEl, imgQuestionWrap, candidates);
-        bindImageTarget(imgAnswerEl, imgAnswerWrap, candidates);
+        bindImageTarget(imgQuestionEl, imgQuestionWrap, candidates, false);
+        bindImageTarget(imgAnswerEl, imgAnswerWrap, candidates, false);
+        bindImageTarget(imgBgEl, null, candidates, true);
       }
 
       function getAllSentencesForItem(item) {
@@ -1138,6 +1182,9 @@
         const hasSentences = item ? getAllSentencesForItem(item).length > 0 : false;
         const shouldShow = hasSentences && hasPlayedOnce && !isPlaying && quizCard && quizCard.classList.contains("is-answered");
         btnAllExamples.classList.toggle("hidden", !shouldShow);
+        if (examplesList) {
+          examplesList.classList.toggle("is-blurred", shouldShow);
+        }
       }
 
       function createExampleCard(data) {
@@ -1210,6 +1257,7 @@
 
         btnSeeAnswer.classList.remove("hidden");
         if (btnAllExamples) btnAllExamples.classList.add("hidden");
+        if (examplesList) examplesList.classList.remove("is-blurred");
         setNextButtonState(false);
         applyImageWithFallback(item, order[currentIndex]);
       }
