@@ -62,6 +62,10 @@
     * {
       box-sizing: border-box;
       -webkit-tap-highlight-color: transparent;
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      user-select: none;
     }
 
     html, body {
@@ -72,6 +76,8 @@
       font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       height: 100dvh;
       overflow: hidden;
+      user-select: none;
+      -webkit-user-select: none;
     }
 
     .app {
@@ -121,6 +127,7 @@
       object-fit: contain;
       border-radius: 8px;
       display: block;
+      -webkit-user-drag: none;
     }
 
     .screen {
@@ -181,6 +188,7 @@
       object-fit: contain;
       border-radius: 20px;
       display: block;
+      -webkit-user-drag: none;
     }
 
     .brand-title {
@@ -275,10 +283,9 @@
       transform: perspective(700px) rotateX(0deg) rotateY(0deg) translateY(3px);
     }
 
-    /* Translucent side buttons over the enlarged background image */
     button.audio-btn {
       border: 1px solid var(--accent-border);
-      background: rgba(74, 55, 10, 0.56);
+      background: rgba(74, 55, 10, 0.54);
       backdrop-filter: blur(2px);
       color: var(--accent-bright);
       padding: 8px 10px;
@@ -287,7 +294,7 @@
       box-shadow: var(--btn-3d-gold);
       width: 100%;
       line-height: 1.2;
-      opacity: 0.86;
+      opacity: 0.84;
     }
 
     button.audio-btn:active:not(:disabled) {
@@ -317,7 +324,7 @@
       color: var(--accent-bright);
       box-shadow: var(--btn-3d-gold);
       width: 100%;
-      opacity: 0.86;
+      opacity: 0.84;
     }
 
     button.note-mini-btn:active:not(:disabled) {
@@ -330,14 +337,14 @@
       padding: 8px 16px;
       border-radius: 13px;
       border: 1px solid var(--accent-border);
-      background: rgba(65, 48, 9, 0.88);
+      background: rgba(65, 48, 9, 0.92);
       color: #fff8d6;
       box-shadow: var(--btn-3d-gold);
       position: absolute;
       bottom: 10px;
       left: 50%;
       transform: perspective(750px) translateX(-50%) rotateX(3deg);
-      z-index: 15;
+      z-index: 25;
       white-space: nowrap;
     }
 
@@ -371,37 +378,33 @@
       box-shadow: var(--panel-3d);
     }
 
-    /* Background image sized to the purple-outlined square behind words and side buttons */
-    .quiz-bg-layer {
+    /* Single image layer in answer view extending behind words, side buttons, and top of examples */
+    .quiz-answer-bg-img {
+      display: none;
       position: absolute;
-      top: 43%;
+      top: 16%;
       left: 50%;
-      width: min(268px, 70%);
-      height: 256px;
-      transform: translate(-50%, -50%);
-      z-index: 0;
-      pointer-events: none;
-      overflow: hidden;
-      border-radius: 18px;
-      opacity: 0.44;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .quiz-bg-layer img {
-      width: 100%;
-      height: 100%;
+      width: min(320px, 84%);
+      height: 360px;
+      transform: translateX(-50%);
       object-fit: cover;
-      filter: saturate(1.08) contrast(1.05);
+      border-radius: 18px;
+      opacity: 0.34;
+      pointer-events: none;
+      z-index: 0;
+      -webkit-user-drag: none;
     }
 
-    .card > :not(.quiz-bg-layer) {
+    .card.is-answered .quiz-answer-bg-img.has-img {
+      display: block;
+    }
+
+    .card > :not(.quiz-answer-bg-img) {
       position: relative;
       z-index: 1;
     }
 
-    /* Smoke-textured title with NO border and NO stroke, letting black show through */
+    /* Square-cornered smoke background (feu.png) with zero border or rounded button look */
     .fire-title {
       display: inline-block;
       font-family: "DM Sans", sans-serif;
@@ -413,14 +416,15 @@
       color: #ffffff;
       background-color: transparent;
       background-image:
-        linear-gradient(180deg, rgba(0, 0, 0, 0.35) 0%, rgba(0, 0, 0, 0.52) 100%),
+        linear-gradient(180deg, rgba(0, 0, 0, 0.25) 0%, rgba(0, 0, 0, 0.42) 100%),
         var(--feu-bg);
       background-size: cover;
       background-position: center;
       padding: 4px 12px 5px;
-      border-radius: 8px;
+      border-radius: 0;
       border: none;
       outline: none;
+      box-shadow: none;
       -webkit-text-stroke: 0;
       text-shadow: 0 2px 6px rgba(0, 0, 0, 0.9);
       margin: 0 0 6px;
@@ -428,16 +432,15 @@
       width: fit-content;
     }
 
-    /* Dark grey translucent boxes so the background image shows through slightly */
+    /* Black word boxes in answer view, translucent enough for the background image to show through */
     .word-box {
       width: 100%;
       height: 94px;
       padding: 10px 12px;
       border-radius: 16px;
-      background: rgba(24, 24, 28, 0.56);
-      backdrop-filter: blur(1.5px);
+      background: rgba(0, 0, 0, 0.66);
       border: 1px solid rgba(255, 255, 255, 0.14);
-      box-shadow: inset 0 4px 10px rgba(0, 0, 0, 0.55);
+      box-shadow: inset 0 4px 10px rgba(0, 0, 0, 0.65);
       display: flex;
       flex-direction: column;
       align-items: flex-start;
@@ -458,7 +461,7 @@
       white-space: normal;
       overflow-wrap: anywhere;
       word-break: break-word;
-      text-shadow: 0 1px 4px rgba(0, 0, 0, 0.9);
+      text-shadow: 0 1px 4px rgba(0, 0, 0, 0.95);
     }
 
     .question-image-stage {
@@ -470,6 +473,7 @@
       justify-content: center;
     }
 
+    /* Single clean image in question stage (no double background) */
     .image-wrapper {
       width: min(100%, 300px);
       aspect-ratio: 1 / 1;
@@ -477,8 +481,8 @@
       border-radius: 20px;
       overflow: hidden;
       border: 1px solid var(--accent-border);
-      background: #000000;
-      box-shadow: 0 7px 0 #000000, 0 14px 28px rgba(0, 0, 0, 0.85);
+      background: transparent;
+      box-shadow: 0 12px 26px rgba(0, 0, 0, 0.85);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -489,20 +493,40 @@
       height: 100%;
       object-fit: contain;
       display: block;
+      -webkit-user-drag: none;
     }
 
-    .image-wrapper img.slow-gif-motion {
-      animation: slowGifDrift 2.2s ease-in-out infinite alternate;
-    }
+    /* 10 varied entrance & living image animations */
+    .img-anim-0  { animation: imgZoomInReveal 0.65s cubic-bezier(0.22, 1, 0.36, 1) both, imgGentleBreath 4.2s ease-in-out 0.65s infinite alternate; }
+    .img-anim-1  { animation: imgZoomOutReveal 0.65s cubic-bezier(0.22, 1, 0.36, 1) both, imgFloatDrift 4.6s ease-in-out 0.65s infinite alternate; }
+    .img-anim-2  { animation: imgIrisPop 0.6s ease-out both, imgPulseScale 3.8s ease-in-out 0.6s infinite alternate; }
+    .img-anim-3  { animation: imgSlideUpZoom 0.65s ease-out both, imgPanLeftRight 5s ease-in-out 0.65s infinite alternate; }
+    .img-anim-4  { animation: imgTiltZoom 0.7s ease-out both, imgGentleRock 4.4s ease-in-out 0.7s infinite alternate; }
+    .img-anim-5  { animation: imgBlurFocusIn 0.75s ease-out both, imgGentleBreath 4s ease-in-out 0.75s infinite alternate; }
+    .img-anim-6  { animation: imgFlipZoom 0.7s ease-out both, imgFloatDrift 4.8s ease-in-out 0.7s infinite alternate; }
+    .img-anim-7  { animation: imgBounceZoom 0.72s ease-out both, imgPulseScale 3.6s ease-in-out 0.72s infinite alternate; }
+    .img-anim-8  { animation: imgCornerSweep 0.68s ease-out both, imgPanLeftRight 4.5s ease-in-out 0.68s infinite alternate; }
+    .img-anim-9  { animation: imgElasticZoom 0.75s ease-out both, imgGentleRock 4.2s ease-in-out 0.75s infinite alternate; }
 
-    @keyframes slowGifDrift {
-      0% { transform: scale(1) translate3d(0px, 0px, 0); }
-      50% { transform: scale(1.04) translate3d(2px, -2px, 0); }
-      100% { transform: scale(1.06) translate3d(-2px, 2px, 0); }
-    }
+    @keyframes imgZoomInReveal  { 0% { opacity: 0; transform: scale(0.62); } 100% { opacity: 1; transform: scale(1); } }
+    @keyframes imgZoomOutReveal { 0% { opacity: 0; transform: scale(1.38); } 100% { opacity: 1; transform: scale(1); } }
+    @keyframes imgIrisPop       { 0% { opacity: 0; clip-path: circle(14% at 50% 50%); transform: scale(1.15); } 100% { opacity: 1; clip-path: circle(75% at 50% 50%); transform: scale(1); } }
+    @keyframes imgSlideUpZoom   { 0% { opacity: 0; transform: translateY(22px) scale(0.86); } 100% { opacity: 1; transform: translateY(0) scale(1); } }
+    @keyframes imgTiltZoom      { 0% { opacity: 0; transform: rotate(-5deg) scale(0.82); } 100% { opacity: 1; transform: rotate(0deg) scale(1); } }
+    @keyframes imgBlurFocusIn   { 0% { opacity: 0; filter: blur(10px); transform: scale(1.12); } 100% { opacity: 1; filter: blur(0); transform: scale(1); } }
+    @keyframes imgFlipZoom      { 0% { opacity: 0; transform: perspective(600px) rotateY(28deg) scale(0.85); } 100% { opacity: 1; transform: perspective(600px) rotateY(0deg) scale(1); } }
+    @keyframes imgBounceZoom    { 0% { opacity: 0; transform: scale(0.7); } 65% { opacity: 1; transform: scale(1.06); } 100% { opacity: 1; transform: scale(1); } }
+    @keyframes imgCornerSweep   { 0% { opacity: 0; transform: translate(-14px, 14px) scale(0.9); } 100% { opacity: 1; transform: translate(0, 0) scale(1); } }
+    @keyframes imgElasticZoom   { 0% { opacity: 0; transform: scale(1.26) rotate(3deg); } 70% { opacity: 1; transform: scale(0.96) rotate(-1deg); } 100% { opacity: 1; transform: scale(1) rotate(0deg); } }
+
+    @keyframes imgGentleBreath  { 0% { transform: scale(1); } 100% { transform: scale(1.055); } }
+    @keyframes imgFloatDrift    { 0% { transform: translateY(0px) scale(1); } 100% { transform: translateY(-5px) scale(1.04); } }
+    @keyframes imgPulseScale    { 0% { transform: scale(0.985); } 100% { transform: scale(1.045); } }
+    @keyframes imgPanLeftRight  { 0% { transform: translateX(-4px) scale(1.04); } 100% { transform: translateX(4px) scale(1.04); } }
+    @keyframes imgGentleRock    { 0% { transform: rotate(-1.5deg) scale(1.02); } 100% { transform: rotate(1.5deg) scale(1.04); } }
 
     @media (prefers-reduced-motion: reduce) {
-      .image-wrapper img.slow-gif-motion { animation: none; }
+      [class*="img-anim-"] { animation: none !important; }
     }
 
     .answer-stack {
@@ -571,8 +595,10 @@
       text-shadow: 0 1px 4px rgba(0, 0, 0, 0.95);
     }
 
+    /* Examples section always in foreground above any overlapping background image */
     .examples-box {
       position: relative;
+      z-index: 5;
       width: 100%;
       flex: 1;
       min-height: 108px;
@@ -583,9 +609,12 @@
       flex-direction: column;
       gap: 5px;
       overflow: hidden;
+      background: linear-gradient(180deg, rgba(0, 0, 0, 0.62) 0%, rgba(0, 0, 0, 0.92) 34%, #000000 100%);
     }
 
     .examples-header {
+      position: relative;
+      z-index: 6;
       display: flex;
       align-items: center;
       justify-content: flex-start;
@@ -597,6 +626,8 @@
     }
 
     .examples-scroll {
+      position: relative;
+      z-index: 6;
       flex: 1;
       min-height: 0;
       overflow-y: auto;
@@ -619,7 +650,7 @@
       padding: 8px 11px;
       border-radius: 14px;
       border: 1px solid rgba(255, 255, 255, 0.14);
-      background: rgba(20, 20, 25, 0.78);
+      background: rgba(14, 14, 18, 0.9);
       transform: perspective(800px) rotateX(1.5deg) translateY(0);
       box-shadow: 0 4px 0 #000000, 0 8px 14px rgba(0, 0, 0, 0.75), inset 0 1px 0 rgba(255, 255, 255, 0.12);
       display: flex;
@@ -636,7 +667,7 @@
 
     .example-item.is-speaking {
       opacity: 1;
-      background: rgba(53, 43, 18, 0.88);
+      background: rgba(53, 43, 18, 0.94);
       border-color: var(--accent-bright);
       transform: perspective(800px) rotateX(3.5deg) translateY(-3px);
       box-shadow: 0 6px 0 var(--accent-deep), 0 15px 28px rgba(212, 175, 55, 0.4), inset 0 1px 0 rgba(255, 248, 200, 0.48);
@@ -764,7 +795,7 @@
     }
   </style>
 </head>
-<body>
+<body oncontextmenu="return false;" onselectstart="return false;">
   <main id="app-root" class="app is-menu">
     <header class="top-bar">
       <button id="btn-menu" type="button" class="hidden">← Go to menu</button>
@@ -800,9 +831,7 @@
     <section id="screen-quiz" class="screen">
       <div class="quiz-top-group">
         <div id="quiz-card" class="card">
-          <div id="quiz-bg-layer" class="quiz-bg-layer">
-            <img id="word-image-bg" src="" alt="" aria-hidden="true" />
-          </div>
+          <img id="word-image-bg" class="quiz-answer-bg-img" src="" alt="" aria-hidden="true" />
 
           <div class="word-box question-english-box">
             <div class="fire-title">ENGLISH</div>
@@ -848,7 +877,7 @@
                 <h3 class="fire-title">EXAMPLES</h3>
               </div>
               <div id="examples-list" class="examples-scroll"></div>
-              <button id="btn-all-examples" type="button" class="all-examples-btn hidden">See all sentences</button>
+              <button id="btn-all-examples" type="button" class="all-examples-btn hidden">see all examples</button>
             </div>
           </div>
         </div>
@@ -905,6 +934,7 @@
       const MAX_EXAMPLES = 6;
       const INTER_SENTENCE_PAUSE_MS = 500;
       const IDLE_TIMEOUT_MS = 30 * 60 * 1000;
+      const ANIMATION_COUNT = 10;
       const IMAGE_BASES = [
         "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/",
         "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/",
@@ -928,6 +958,7 @@
       let words = Array.isArray(window.KHMER_DATA) ? window.KHMER_DATA : [];
       let order = [];
       let currentIndex = 0;
+      let animCursor = 0;
 
       let isPlaying = false;
       let hasPlayedOnce = false;
@@ -1051,9 +1082,23 @@
         return [...new Set(candidates)];
       }
 
-      function bindImageTarget(imgEl, wrapEl, candidates, isBg = false) {
+      function clearAnimClasses(el) {
+        if (!el) return;
+        for (let i = 0; i < ANIMATION_COUNT; i++) {
+          el.classList.remove(`img-anim-${i}`);
+        }
+      }
+
+      function pickNextAnimationClass() {
+        const cls = `img-anim-${animCursor % ANIMATION_COUNT}`;
+        animCursor++;
+        return cls;
+      }
+
+      function bindImageTarget(imgEl, wrapEl, candidates, animClass, isBg = false) {
         if (!imgEl) return;
-        imgEl.classList.remove("slow-gif-motion");
+        clearAnimClasses(imgEl);
+        if (isBg) imgEl.classList.remove("has-img");
         if (!candidates.length) {
           imgEl.removeAttribute("src");
           if (wrapEl) wrapEl.classList.add("hidden");
@@ -1063,9 +1108,11 @@
         if (wrapEl) wrapEl.classList.remove("hidden");
         imgEl.onload = () => {
           if (wrapEl) wrapEl.classList.remove("hidden");
-          if (!isBg) {
-            imgEl.classList.remove("slow-gif-motion");
-            requestAnimationFrame(() => requestAnimationFrame(() => imgEl.classList.add("slow-gif-motion")));
+          if (isBg) {
+            imgEl.classList.add("has-img");
+          } else {
+            clearAnimClasses(imgEl);
+            requestAnimationFrame(() => requestAnimationFrame(() => imgEl.classList.add(animClass)));
           }
         };
         imgEl.onerror = () => {
@@ -1076,6 +1123,7 @@
             imgEl.onerror = null;
             imgEl.onload = null;
             imgEl.removeAttribute("src");
+            if (isBg) imgEl.classList.remove("has-img");
             if (wrapEl) wrapEl.classList.add("hidden");
           }
         };
@@ -1084,9 +1132,10 @@
 
       function applyImageWithFallback(item, fallbackIndex) {
         const candidates = getImageCandidates(item, fallbackIndex);
-        bindImageTarget(imgQuestionEl, imgQuestionWrap, candidates, false);
-        bindImageTarget(imgAnswerEl, imgAnswerWrap, candidates, false);
-        bindImageTarget(imgBgEl, null, candidates, true);
+        const animClass = pickNextAnimationClass();
+        bindImageTarget(imgQuestionEl, imgQuestionWrap, candidates, animClass, false);
+        bindImageTarget(imgAnswerEl, imgAnswerWrap, candidates, animClass, false);
+        bindImageTarget(imgBgEl, null, candidates, animClass, true);
       }
 
       function getAllSentencesForItem(item) {
