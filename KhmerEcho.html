@@ -285,8 +285,7 @@
 
     button.audio-btn {
       border: 1px solid var(--accent-border);
-      background: rgba(74, 55, 10, 0.54);
-      backdrop-filter: blur(2px);
+      background: #3b2c08;
       color: var(--accent-bright);
       padding: 8px 10px;
       font-size: 0.8rem;
@@ -294,7 +293,7 @@
       box-shadow: var(--btn-3d-gold);
       width: 100%;
       line-height: 1.2;
-      opacity: 0.84;
+      opacity: 1;
     }
 
     button.audio-btn:active:not(:disabled) {
@@ -305,8 +304,9 @@
     button.stop-active {
       border-color: var(--danger);
       color: #fecaca;
-      background: rgba(127, 29, 29, 0.62);
+      background: #5a1616;
       box-shadow: var(--btn-3d-danger);
+      opacity: 1;
     }
 
     button.stop-active:active:not(:disabled) {
@@ -319,12 +319,11 @@
       padding: 8px 12px;
       border-radius: 13px;
       border: 1px solid var(--accent-border);
-      background: rgba(24, 20, 12, 0.62);
-      backdrop-filter: blur(2px);
+      background: #1a160c;
       color: var(--accent-bright);
       box-shadow: var(--btn-3d-gold);
       width: 100%;
-      opacity: 0.84;
+      opacity: 1;
     }
 
     button.note-mini-btn:active:not(:disabled) {
@@ -337,7 +336,7 @@
       padding: 8px 16px;
       border-radius: 13px;
       border: 1px solid var(--accent-border);
-      background: rgba(65, 48, 9, 0.92);
+      background: #3d2d07;
       color: #fff8d6;
       box-shadow: var(--btn-3d-gold);
       position: absolute;
@@ -346,6 +345,7 @@
       transform: perspective(750px) translateX(-50%) rotateX(3deg);
       z-index: 25;
       white-space: nowrap;
+      opacity: 1;
     }
 
     button.all-examples-btn:active:not(:disabled) {
@@ -389,7 +389,7 @@
       transform: translateX(-50%);
       object-fit: cover;
       border-radius: 18px;
-      opacity: 0.34;
+      opacity: 0.52;
       pointer-events: none;
       z-index: 0;
       -webkit-user-drag: none;
@@ -432,13 +432,13 @@
       width: fit-content;
     }
 
-    /* Black word boxes in answer view, translucent enough for the background image to show through */
+    /* Black word boxes in answer view, opaque so they partially cover the background image */
     .word-box {
       width: 100%;
       height: 94px;
       padding: 10px 12px;
       border-radius: 16px;
-      background: rgba(0, 0, 0, 0.66);
+      background: #060608;
       border: 1px solid rgba(255, 255, 255, 0.14);
       box-shadow: inset 0 4px 10px rgba(0, 0, 0, 0.65);
       display: flex;
@@ -496,17 +496,17 @@
       -webkit-user-drag: none;
     }
 
-    /* 10 smooth, slow 4s animations inspired by the original calm tempo */
-    .img-anim-0  { animation: imgZoomInSlow 4s ease-in-out both; }
-    .img-anim-1  { animation: imgZoomOutSlow 4s ease-in-out both; }
-    .img-anim-2  { animation: imgBreathZoomIn 4s ease-in-out both; }
-    .img-anim-3  { animation: imgBreathZoomOut 4s ease-in-out both; }
-    .img-anim-4  { animation: imgGlideUpSlow 4s ease-in-out both; }
-    .img-anim-5  { animation: imgGlideDownSlow 4s ease-in-out both; }
-    .img-anim-6  { animation: imgIrisSlow 4s ease-in-out both; }
-    .img-anim-7  { animation: imgSoftFocusSlow 4s ease-in-out both; }
-    .img-anim-8  { animation: imgDriftLeftZoom 4s ease-in-out both; }
-    .img-anim-9  { animation: imgDriftRightZoom 4s ease-in-out both; }
+    /* 10 smooth 3.4s animations inspired by the original calm tempo (slightly faster than 4s) */
+    .img-anim-0  { animation: imgZoomInSlow 3.4s ease-in-out both; }
+    .img-anim-1  { animation: imgZoomOutSlow 3.4s ease-in-out both; }
+    .img-anim-2  { animation: imgBreathZoomIn 3.4s ease-in-out both; }
+    .img-anim-3  { animation: imgBreathZoomOut 3.4s ease-in-out both; }
+    .img-anim-4  { animation: imgGlideUpSlow 3.4s ease-in-out both; }
+    .img-anim-5  { animation: imgGlideDownSlow 3.4s ease-in-out both; }
+    .img-anim-6  { animation: imgIrisSlow 3.4s ease-in-out both; }
+    .img-anim-7  { animation: imgSoftFocusSlow 3.4s ease-in-out both; }
+    .img-anim-8  { animation: imgDriftLeftZoom 3.4s ease-in-out both; }
+    .img-anim-9  { animation: imgDriftRightZoom 3.4s ease-in-out both; }
 
     @keyframes imgZoomInSlow {
       0%   { opacity: 0.15; transform: scale(0.92); }
@@ -629,7 +629,7 @@
       text-shadow: 0 1px 4px rgba(0, 0, 0, 0.95);
     }
 
-    /* Examples section always in foreground above any overlapping background image */
+    /* Examples section opaque and in foreground above overlapping background image */
     .examples-box {
       position: relative;
       z-index: 5;
@@ -643,7 +643,7 @@
       flex-direction: column;
       gap: 5px;
       overflow: hidden;
-      background: linear-gradient(180deg, rgba(0, 0, 0, 0.62) 0%, rgba(0, 0, 0, 0.92) 34%, #000000 100%);
+      background: #000000;
     }
 
     .examples-header {
@@ -684,7 +684,7 @@
       padding: 8px 11px;
       border-radius: 14px;
       border: 1px solid rgba(255, 255, 255, 0.14);
-      background: rgba(14, 14, 18, 0.9);
+      background: #0e0e12;
       transform: perspective(800px) rotateX(1.5deg) translateY(0);
       box-shadow: 0 4px 0 #000000, 0 8px 14px rgba(0, 0, 0, 0.75), inset 0 1px 0 rgba(255, 255, 255, 0.12);
       display: flex;
@@ -701,7 +701,7 @@
 
     .example-item.is-speaking {
       opacity: 1;
-      background: rgba(53, 43, 18, 0.94);
+      background: #352b12;
       border-color: var(--accent-bright);
       transform: perspective(800px) rotateX(3.5deg) translateY(-3px);
       box-shadow: 0 6px 0 var(--accent-deep), 0 15px 28px rgba(212, 175, 55, 0.4), inset 0 1px 0 rgba(255, 248, 200, 0.48);
@@ -807,10 +807,11 @@
       font-size: 0.8rem;
       border-radius: 11px;
       border: 1px solid var(--accent-border);
-      background: rgba(110, 82, 12, 0.5);
+      background: #463408;
       color: var(--accent-bright);
       box-shadow: var(--btn-3d-gold);
       flex-shrink: 0;
+      opacity: 1;
     }
 
     .modal-close-btn:active:not(:disabled) {
@@ -1373,6 +1374,14 @@
         if (modalOpen) return;
         const item = words[order[currentIndex]];
         if (!item) return;
+
+        if (imgQuestionEl) {
+          clearAnimClasses(imgQuestionEl);
+          imgQuestionEl.onload = null;
+          imgQuestionEl.onerror = null;
+          imgQuestionEl.removeAttribute("src");
+        }
+        if (imgQuestionWrap) imgQuestionWrap.classList.add("hidden");
 
         if (quizCard) quizCard.classList.add("is-answered");
         btnSeeAnswer.classList.add("hidden");
