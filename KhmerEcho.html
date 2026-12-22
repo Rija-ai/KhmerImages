@@ -334,13 +334,14 @@
         const candidates = [];
         const directUrl = item ? String(item.image || item.img || "").trim() : "";
         if (/^https?:\/\//i.test(directUrl)) candidates.push(directUrl);
+
         const rawNum = item ? String(item.num ?? item.id ?? "").trim() : "";
         const digits = rawNum.replace(/\D/g, "");
         const names = [];
-        if (digits) names.push(`${digits}.png`, `${digits.padStart(4, "0")}.png`);
+        if (digits) names.push(`${digits.padStart(4, "0")}.png`, `${digits}.png`);
         if (typeof fallbackIndex === "number" && fallbackIndex >= 0) {
           const iStr = String(fallbackIndex + 1);
-          names.push(`${iStr}.png`, `${iStr.padStart(4, "0")}.png`);
+          names.push(`${iStr.padStart(4, "0")}.png`, `${iStr}.png`);
         }
         for (const base of IMAGE_BASES) {
           const normBase = base.endsWith("/") ? base : `${base}/`;
@@ -557,6 +558,7 @@
           try {
             const audio = new Audio();
             audio.preload = "auto";
+            audio.referrerPolicy = "no-referrer";
             currentAudioEl = audio;
             let doneFlag = false;
             const finish = ok => { if (!doneFlag) { doneFlag = true; if (currentAudioEl === audio) currentAudioEl = null; resolve(ok); } };
