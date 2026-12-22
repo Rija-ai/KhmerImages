@@ -3,330 +3,619 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="KhmerEcho" />
+  <meta name="theme-color" content="#000000" />
   <title>KhmerEcho</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
       --bg: #000000;
-      --panel: #111318;
-      --text: #f4f6fa;
-      --muted: #9aa3b2;
-      --accent: #d4a64a;
-      --danger: #b83b4a;
+      --surface: #0a0a0c;
       --border: rgba(255, 255, 255, 0.14);
+      --text: #f4f4f6;
+      --text-secondary: #d4d4d8;
+      --muted: #9ca3af;
+      --accent-bright: #f7dc79;
+      --accent-mid: #d4af37;
+      --accent-deep: #6e520c;
+      --accent-border: rgba(247, 220, 121, 0.72);
+      --danger: #ef4444;
+      --danger-border: rgba(239, 68, 68, 0.65);
+      --feu-bg: url("https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/feu.png");
+      --btn-3d-dark: 0 6px 0 #000000, 0 13px 24px rgba(0, 0, 0, 0.9), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+      --btn-3d-dark-active: 0 1px 0 #000000, 0 3px 6px rgba(0, 0, 0, 0.75), inset 0 2px 6px rgba(0, 0, 0, 0.8);
+      --btn-3d-gold: 0 6px 0 var(--accent-deep), 0 14px 26px rgba(212, 175, 55, 0.34), inset 0 1px 0 rgba(255, 248, 200, 0.52);
+      --btn-3d-gold-active: 0 1px 0 var(--accent-deep), 0 4px 9px rgba(212, 175, 55, 0.22), inset 0 2px 6px rgba(0, 0, 0, 0.62);
+      --btn-3d-danger: 0 6px 0 #691212, 0 13px 22px rgba(239, 68, 68, 0.32), inset 0 1px 0 rgba(255, 215, 215, 0.28);
+      --btn-3d-danger-active: 0 1px 0 #691212, 0 3px 7px rgba(239, 68, 68, 0.2), inset 0 2px 6px rgba(0, 0, 0, 0.7);
+      --panel-3d: 0 10px 0 #000000, 0 18px 36px rgba(0, 0, 0, 0.92), inset 0 1px 0 rgba(255, 255, 255, 0.1);
     }
-
-    * {
-      box-sizing: border-box;
-      -webkit-user-select: none;
-      user-select: none;
-      -webkit-tap-highlight-color: transparent;
-    }
-
-    html, body {
-      margin: 0;
-      padding: 0;
-      width: 100%;
-      height: 100%;
-      background: var(--bg);
-      color: var(--text);
-      font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      overflow: hidden;
-    }
-
-    #app-root {
-      width: 100%;
-      height: 100dvh;
-      max-width: 520px;
-      margin: 0 auto;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      padding: 20px;
-      gap: 16px;
-    }
-
-    .screen {
-      width: 100%;
-      display: none;
-      flex-direction: column;
-      align-items: center;
-      gap: 14px;
-      animation: fadeSlideIn 0.25s ease-out;
-    }
-
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; -webkit-user-select: none; user-select: none; }
+    html, body { margin: 0; padding: 0; background: #000000; color: var(--text); font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; height: 100dvh; overflow: hidden; }
+    .app { max-width: 560px; margin: 0 auto; height: 100dvh; padding: 10px 14px 16px; display: flex; flex-direction: column; gap: 8px; overflow: hidden; background: #000000; perspective: 1100px; }
+    .top-bar { width: 100%; min-height: 40px; display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-shrink: 0; position: relative; z-index: 3; }
+    .app.is-menu .top-bar { display: none; }
+    .top-bar-right { margin-left: auto; display: flex; align-items: center; padding: 4px 7px; border-radius: 13px; background: rgba(20, 20, 24, 0.88); border: 1px solid var(--border); transform: perspective(700px) rotateX(4deg) rotateY(-5deg); box-shadow: 0 4px 0 #000000, 0 8px 16px rgba(0, 0, 0, 0.85), inset 0 1px 0 rgba(255, 255, 255, 0.16); }
+    .corner-logo { width: 30px; height: 30px; object-fit: contain; border-radius: 8px; display: block; -webkit-user-drag: none; }
+    .screen { display: none; flex-direction: column; gap: 10px; flex: 1; min-height: 0; overflow: hidden; position: relative; z-index: 2; background: #000000; }
     .screen.active { display: flex; }
-
-    @keyframes fadeSlideIn {
-      from { opacity: 0; transform: translateY(8px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-
-    .logo-box {
-      width: 132px;
-      height: 132px;
-      border-radius: 24px;
-      border: 1px solid var(--border);
-      background: var(--panel);
-      display: grid;
-      place-items: center;
-      font-weight: 700;
-      font-size: 20px;
-      color: var(--accent);
-    }
-
-    h1 { margin: 0; font-size: 28px; }
-
-    .btn {
-      width: 100%;
-      max-width: 320px;
-      padding: 13px 18px;
-      border-radius: 14px;
-      border: 1px solid var(--border);
-      background: var(--panel);
-      color: var(--text);
-      font-family: inherit;
-      font-size: 16px;
-      font-weight: 600;
-      cursor: pointer;
-    }
-
-    .btn-primary { border-color: rgba(212, 166, 74, 0.55); color: var(--accent); }
-    .btn-danger { border-color: rgba(184, 59, 74, 0.6); background: rgba(184, 59, 74, 0.22); }
-
-    .topbar {
-      width: 100%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .btn-small { width: auto; padding: 9px 14px; font-size: 14px; border-radius: 10px; }
-
-    .card {
-      width: 100%;
-      background: var(--panel);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 16px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .label { font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: var(--accent); font-weight: 700; }
-    .prompt { font-size: 25px; font-weight: 700; text-align: center; }
-
-    .img-wrap {
-      width: 100%;
-      max-width: 280px;
-      aspect-ratio: 1 / 1;
-      border-radius: 16px;
-      overflow: hidden;
-      background: #090a0d;
-      border: 1px solid var(--border);
-      display: grid;
-      place-items: center;
-    }
-
-    .img-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .img-fallback { color: var(--muted); font-size: 13px; padding: 12px; text-align: center; }
-
-    .answer-box {
-      width: 100%;
-      display: none;
-      flex-direction: column;
-      align-items: center;
-      gap: 6px;
-      padding-top: 8px;
-      border-top: 1px solid var(--border);
-    }
-
-    .answer-box.visible { display: flex; }
-    .khmer-main { font-size: 21px; color: var(--accent); font-weight: 700; text-align: center; }
-    .roman { font-size: 16px; color: var(--text); text-align: center; }
-    .muted { font-size: 14px; color: var(--muted); text-align: center; }
-
-    .actions { width: 100%; display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
-
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(0, 0, 0, 0.8);
-      display: none;
-      place-items: center;
-      padding: 20px;
-      z-index: 50;
-    }
-
-    .modal-backdrop.open { display: grid; }
-    .modal {
-      width: 100%;
-      max-width: 360px;
-      background: var(--panel);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 20px;
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-      text-align: center;
-    }
+    #screen-menu.active, #screen-quit.active { justify-content: center; overflow-y: auto; }
+    #screen-quiz.active { justify-content: space-between; }
+    .menu-box { text-align: center; display: flex; flex-direction: column; align-items: center; gap: 16px; padding: 26px 18px; background: #08080a; border: 1px solid var(--border); border-radius: 26px; box-shadow: var(--panel-3d); }
+    .hero-logo-wrap { width: 124px; height: 124px; border-radius: 28px; padding: 8px; background: #050506; border: 1px solid var(--accent-border); box-shadow: 0 8px 0 #000000, 0 16px 32px rgba(0, 0, 0, 0.85), 0 0 28px rgba(247, 220, 121, 0.16); display: flex; align-items: center; justify-content: center; }
+    .hero-logo { width: 100%; height: 100%; object-fit: contain; border-radius: 20px; display: block; -webkit-user-drag: none; }
+    .brand-title { font-size: 2.05rem; font-weight: 800; letter-spacing: 0.04em; color: var(--text); margin: 0; }
+    .brand-title span { color: var(--accent-bright); }
+    .sync-status { font-size: 0.8rem; color: var(--muted); min-height: 1em; }
+    .menu-actions { width: 100%; max-width: 320px; display: flex; flex-direction: column; gap: 14px; }
+    button { appearance: none; -webkit-appearance: none; font-family: "DM Sans", sans-serif; border: 1px solid rgba(255, 255, 255, 0.18); background: rgba(28, 30, 38, 0.9); color: var(--text); font-size: 0.94rem; font-weight: 700; padding: 11px 16px; border-radius: 15px; cursor: pointer; transform: perspective(750px) rotateX(3deg) translateY(0); box-shadow: var(--btn-3d-dark); transition: transform 0.12s ease, box-shadow 0.12s ease, border-color 0.15s ease, background 0.15s ease, opacity 0.15s ease; }
+    button:active:not(:disabled) { transform: perspective(750px) rotateX(0deg) translateY(4px); box-shadow: var(--btn-3d-dark-active); }
+    button:disabled { opacity: 0.38; cursor: not-allowed; pointer-events: none; box-shadow: none; transform: none; }
+    button.primary { border: 1px solid var(--accent-border); background: rgba(110, 82, 12, 0.52); color: var(--accent-bright); box-shadow: var(--btn-3d-gold); }
+    button.primary:active:not(:disabled) { transform: perspective(750px) rotateX(0deg) translateY(4px); box-shadow: var(--btn-3d-gold-active); }
+    button.quit-btn { border: 1px solid var(--danger-border); background: rgba(127, 29, 29, 0.52); color: #fecaca; box-shadow: var(--btn-3d-danger); }
+    button.quit-btn:active:not(:disabled) { transform: perspective(750px) rotateX(0deg) translateY(4px); box-shadow: var(--btn-3d-danger-active); }
+    button#btn-menu { font-size: 0.82rem; padding: 6px 12px; border-radius: 12px; color: var(--text-secondary); transform: perspective(700px) rotateX(4deg) rotateY(4deg); }
+    button.audio-btn { border: 1px solid var(--accent-border); background: rgba(74, 55, 10, 0.54); backdrop-filter: blur(2px); color: var(--accent-bright); padding: 8px 10px; font-size: 0.8rem; border-radius: 13px; box-shadow: var(--btn-3d-gold); width: 100%; line-height: 1.2; opacity: 0.84; }
+    button.stop-active { border-color: var(--danger); color: #fecaca; background: rgba(127, 29, 29, 0.62); box-shadow: var(--btn-3d-danger); }
+    button.note-mini-btn { font-size: 0.8rem; padding: 8px 12px; border-radius: 13px; border: 1px solid var(--accent-border); background: rgba(24, 20, 12, 0.62); backdrop-filter: blur(2px); color: var(--accent-bright); box-shadow: var(--btn-3d-gold); width: 100%; opacity: 0.84; }
+    button.all-examples-btn { font-size: 0.82rem; padding: 8px 16px; border-radius: 13px; border: 1px solid var(--accent-border); background: rgba(65, 48, 9, 0.92); color: #fff8d6; box-shadow: var(--btn-3d-gold); position: absolute; bottom: 10px; left: 50%; transform: perspective(750px) translateX(-50%) rotateX(3deg); z-index: 25; white-space: nowrap; }
+    .quiz-top-group { display: flex; flex-direction: column; gap: 8px; width: 100%; min-height: 0; flex: 1; overflow: hidden; }
+    .card { position: relative; background: #000000; border: 1px solid var(--border); border-radius: 24px; padding: 12px; display: flex; flex-direction: column; gap: 9px; min-height: 0; flex: 1; overflow: hidden; box-shadow: var(--panel-3d); }
+    .quiz-answer-bg-img { display: none; position: absolute; top: 16%; left: 50%; width: min(320px, 84%); height: 360px; transform: translateX(-50%); object-fit: cover; border-radius: 18px; opacity: 0.34; pointer-events: none; z-index: 0; -webkit-user-drag: none; }
+    .card.is-answered .quiz-answer-bg-img.has-img { display: block; }
+    .card > :not(.quiz-answer-bg-img) { position: relative; z-index: 1; }
+    .fire-title { display: inline-block; font-family: "DM Sans", sans-serif; font-size: 0.88rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; line-height: 1.15; color: #ffffff; background-image: linear-gradient(180deg, rgba(0, 0, 0, 0.25) 0%, rgba(0, 0, 0, 0.42) 100%), var(--feu-bg); background-size: cover; background-position: center; padding: 4px 12px 5px; margin: 0 0 6px; white-space: nowrap; width: fit-content; }
+    .word-box { width: 100%; height: 94px; padding: 10px 12px; border-radius: 16px; background: rgba(0, 0, 0, 0.66); border: 1px solid rgba(255, 255, 255, 0.14); box-shadow: inset 0 4px 10px rgba(0, 0, 0, 0.65); display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-start; text-align: left; overflow-y: auto; overflow-x: hidden; flex-shrink: 0; }
+    .word-text { width: 100%; font-size: 1.06rem; font-weight: 700; color: #ffffff; margin: 0; line-height: 1.3; white-space: normal; overflow-wrap: anywhere; word-break: break-word; text-shadow: 0 1px 4px rgba(0, 0, 0, 0.95); }
+    .question-image-stage { flex: 1; min-height: 0; width: 100%; display: flex; align-items: center; justify-content: center; }
+    .image-wrapper { width: min(100%, 300px); aspect-ratio: 1 / 1; max-height: 100%; border-radius: 20px; overflow: hidden; border: 1px solid var(--accent-border); background: transparent; box-shadow: 0 12px 26px rgba(0, 0, 0, 0.85); display: flex; align-items: center; justify-content: center; }
+    .image-wrapper img { width: 100%; height: 100%; object-fit: contain; display: block; -webkit-user-drag: none; }
+    .img-anim-0 { animation: imgZoomInSlow 4s ease-in-out both; }
+    .img-anim-1 { animation: imgZoomOutSlow 4s ease-in-out both; }
+    .img-anim-2 { animation: imgBreathZoomIn 4s ease-in-out both; }
+    .img-anim-3 { animation: imgBreathZoomOut 4s ease-in-out both; }
+    .img-anim-4 { animation: imgGlideUpSlow 4s ease-in-out both; }
+    .img-anim-5 { animation: imgGlideDownSlow 4s ease-in-out both; }
+    .img-anim-6 { animation: imgIrisSlow 4s ease-in-out both; }
+    .img-anim-7 { animation: imgSoftFocusSlow 4s ease-in-out both; }
+    .img-anim-8 { animation: imgDriftLeftZoom 4s ease-in-out both; }
+    .img-anim-9 { animation: imgDriftRightZoom 4s ease-in-out both; }
+    @keyframes imgZoomInSlow { 0% { opacity: 0.15; transform: scale(0.92); } 50% { opacity: 1; transform: scale(1.03); } 100% { opacity: 1; transform: scale(1); } }
+    @keyframes imgZoomOutSlow { 0% { opacity: 0.15; transform: scale(1.09); } 50% { opacity: 1; transform: scale(0.98); } 100% { opacity: 1; transform: scale(1); } }
+    @keyframes imgBreathZoomIn { 0% { opacity: 0.2; transform: scale(0.94); } 55% { opacity: 1; transform: scale(1.045); } 100% { opacity: 1; transform: scale(1.01); } }
+    @keyframes imgBreathZoomOut { 0% { opacity: 0.2; transform: scale(1.07); } 55% { opacity: 1; transform: scale(0.96); } 100% { opacity: 1; transform: scale(1); } }
+    @keyframes imgGlideUpSlow { 0% { opacity: 0.15; transform: translateY(10px) scale(0.96); } 55% { opacity: 1; transform: translateY(-2px) scale(1.02); } 100% { opacity: 1; transform: translateY(0) scale(1); } }
+    @keyframes imgGlideDownSlow { 0% { opacity: 0.15; transform: translateY(-10px) scale(1.04); } 55% { opacity: 1; transform: translateY(2px) scale(1.01); } 100% { opacity: 1; transform: translateY(0) scale(1); } }
+    @keyframes imgIrisSlow { 0% { opacity: 0.25; clip-path: circle(48% at 50% 50%); transform: scale(1.05); } 60% { opacity: 1; clip-path: circle(76% at 50% 50%); transform: scale(1.01); } 100% { opacity: 1; clip-path: circle(80% at 50% 50%); transform: scale(1); } }
+    @keyframes imgSoftFocusSlow { 0% { opacity: 0.2; filter: blur(4px); transform: scale(1.04); } 55% { opacity: 1; filter: blur(0px); transform: scale(1.02); } 100% { opacity: 1; filter: blur(0px); transform: scale(1); } }
+    @keyframes imgDriftLeftZoom { 0% { opacity: 0.2; transform: translateX(6px) scale(0.96); } 55% { opacity: 1; transform: translateX(-2px) scale(1.03); } 100% { opacity: 1; transform: translateX(0) scale(1); } }
+    @keyframes imgDriftRightZoom { 0% { opacity: 0.2; transform: translateX(-6px) scale(1.05); } 55% { opacity: 1; transform: translateX(2px) scale(0.99); } 100% { opacity: 1; transform: translateX(0) scale(1); } }
+    .answer-stack { display: none; flex-direction: column; gap: 9px; flex: 1; min-height: 0; overflow: hidden; }
+    .card.is-answered .question-english-box, .card.is-answered .question-image-stage, .card.is-answered #btn-see-answer { display: none; }
+    .card.is-answered .answer-stack { display: flex; }
+    .words-pair-grid { width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; flex-shrink: 0; }
+    .words-pair-grid .word-box { height: 172px; min-height: 172px; }
+    .answer-mid-row { width: 100%; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 10px; flex-shrink: 0; }
+    .answer-side-slot { display: flex; flex-direction: column; align-items: center; justify-content: center; min-width: 0; }
+    .answer-mid-row .image-wrapper { width: 96px; height: 96px; max-width: 96px; max-height: 96px; border-radius: 16px; }
+    .audio-status { font-size: 0.74rem; color: var(--text-secondary); text-align: center; min-height: 0.9em; flex-shrink: 0; }
+    .examples-box { position: relative; z-index: 5; width: 100%; flex: 1; min-height: 108px; text-align: left; border-top: 1px solid rgba(255, 255, 255, 0.16); padding-top: 7px; display: flex; flex-direction: column; gap: 5px; overflow: hidden; background: linear-gradient(180deg, rgba(0, 0, 0, 0.62) 0%, rgba(0, 0, 0, 0.92) 34%, #000000 100%); }
+    .examples-header { position: relative; z-index: 6; display: flex; align-items: center; justify-content: flex-start; flex-shrink: 0; }
+    .examples-header .fire-title { margin-bottom: 0; }
+    .examples-scroll { position: relative; z-index: 6; flex: 1; min-height: 0; overflow-y: auto; padding: 4px 4px 48px; display: flex; flex-direction: column; gap: 8px; perspective: 900px; transition: filter 0.22s ease, opacity 0.22s ease; }
+    .examples-scroll.is-blurred { filter: blur(4px); opacity: 0.55; pointer-events: none; }
+    .example-item { width: 100%; padding: 8px 11px; border-radius: 14px; border: 1px solid rgba(255, 255, 255, 0.14); background: rgba(14, 14, 18, 0.9); box-shadow: 0 4px 0 #000000, 0 8px 14px rgba(0, 0, 0, 0.75); display: flex; flex-direction: column; gap: 2px; }
+    .examples-scroll.is-reading .example-item:not(.is-speaking) { opacity: 0.38; }
+    .example-item.is-speaking { opacity: 1; background: rgba(53, 43, 18, 0.94); border-color: var(--accent-bright); }
+    .example-khmer { color: #ffffff; font-weight: 600; font-size: 0.88rem; line-height: 1.3; overflow-wrap: anywhere; }
+    .example-phonetic { color: var(--accent-bright); font-weight: 600; font-size: 0.79rem; line-height: 1.25; overflow-wrap: anywhere; }
+    .example-english { color: var(--text-secondary); font-size: 0.78rem; line-height: 1.25; overflow-wrap: anywhere; }
+    .bottom-action { width: 100%; min-height: 54px; padding: 4px 0 10px; flex-shrink: 0; display: flex; align-items: flex-start; position: relative; z-index: 3; }
+    .bottom-action button { width: 100%; }
+    .modal-backdrop { position: fixed; inset: 0; z-index: 999; background: rgba(0, 0, 0, 0.86); backdrop-filter: blur(6px); display: flex; align-items: center; justify-content: center; padding: 16px; }
+    .modal-card { width: 100%; max-width: 460px; max-height: 82dvh; background: #0a0a0d; border: 1px solid var(--accent-bright); border-radius: 22px; padding: 16px; box-shadow: 0 10px 0 #000000, 0 22px 44px rgba(0, 0, 0, 0.94); display: flex; flex-direction: column; gap: 12px; overflow: hidden; }
+    .modal-header { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-shrink: 0; }
+    .modal-title { font-size: 0.92rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-bright); margin: 0; }
+    .modal-body { font-size: 0.9rem; line-height: 1.45; color: var(--text); overflow-y: auto; white-space: pre-line; text-align: left; display: flex; flex-direction: column; gap: 9px; }
+    .modal-close-btn { padding: 6px 13px; font-size: 0.8rem; border-radius: 11px; border: 1px solid var(--accent-border); background: rgba(110, 82, 12, 0.5); color: var(--accent-bright); flex-shrink: 0; }
+    .field-tag { font-size: 0.9rem; color: var(--text-secondary); margin: 0; }
+    .hidden { display: none !important; }
   </style>
 </head>
 <body oncontextmenu="return false;" onselectstart="return false;">
-  <main id="app-root">
-    <section id="menu-screen" class="screen active">
-      <div class="logo-box">KhmerEcho</div>
-      <h1>KhmerEcho</h1>
-      <button id="go-quiz-btn" class="btn btn-primary">Go to quiz</button>
-      <button id="quit-btn" class="btn btn-danger">Quit</button>
+  <main id="app-root" class="app is-menu">
+    <header class="top-bar">
+      <button id="btn-menu" type="button" class="hidden">← Go to menu</button>
+      <div class="top-bar-right">
+        <img id="corner-logo" src="KhmerEcho Logo1 détouré.png" alt="KhmerEcho Logo" class="corner-logo" />
+      </div>
+    </header>
+    <section id="screen-menu" class="screen active">
+      <div class="menu-box">
+        <div class="hero-logo-wrap">
+          <img id="hero-logo" src="KhmerEcho Logo1 détouré.png" alt="KhmerEcho Logo" class="hero-logo" />
+        </div>
+        <h1 class="brand-title">Khmer<span>Echo</span></h1>
+        <div id="sync-status" class="sync-status"></div>
+        <div class="menu-actions">
+          <button id="btn-go-quiz" type="button" class="primary">Go to quiz</button>
+          <button id="btn-quit" type="button" class="quit-btn">Quit</button>
+        </div>
+      </div>
     </section>
-
-    <section id="quiz-screen" class="screen">
-      <div class="topbar">
-        <button id="go-menu-btn" class="btn btn-small">&larr; Go to menu</button>
-        <span id="counter" class="muted">0 / 0</span>
-      </div>
-
-      <div class="card">
-        <span class="label">English</span>
-        <div id="english-word" class="prompt">-</div>
-
-        <div class="img-wrap">
-          <img id="card-img" alt="" />
-          <div id="img-fallback" class="img-fallback" hidden>Image indisponible</div>
+    <section id="screen-quiz" class="screen">
+      <div class="quiz-top-group">
+        <div id="quiz-card" class="card">
+          <img id="word-image-bg" class="quiz-answer-bg-img" src="" alt="" aria-hidden="true" />
+          <div class="word-box question-english-box">
+            <div class="fire-title">ENGLISH</div>
+            <h2 id="english-word" class="word-text">...</h2>
+          </div>
+          <div id="question-image-stage" class="question-image-stage">
+            <div id="image-wrapper-question" class="image-wrapper">
+              <img id="word-image-question" src="" alt="Illustration" loading="eager" />
+            </div>
+          </div>
+          <button id="btn-see-answer" type="button" class="primary">See the answer</button>
+          <div id="answer-stack" class="answer-stack">
+            <div class="words-pair-grid">
+              <div class="word-box">
+                <div class="fire-title">ENGLISH</div>
+                <p id="english-word-answer" class="word-text"></p>
+              </div>
+              <div class="word-box">
+                <div class="fire-title">KHMER</div>
+                <p id="khmer-word" class="word-text"></p>
+              </div>
+            </div>
+            <div class="answer-mid-row">
+              <div class="answer-side-slot">
+                <button id="btn-audio" type="button" class="audio-btn">Read sentences</button>
+              </div>
+              <div id="image-wrapper-answer" class="image-wrapper">
+                <img id="word-image-answer" src="" alt="Illustration" loading="eager" />
+              </div>
+              <div class="answer-side-slot">
+                <button id="btn-note" type="button" class="note-mini-btn" title="Show note">Note</button>
+              </div>
+            </div>
+            <div id="audio-status" class="audio-status"></div>
+            <div id="examples-box" class="examples-box">
+              <div class="examples-header">
+                <h3 class="fire-title">EXAMPLES</h3>
+              </div>
+              <div id="examples-list" class="examples-scroll"></div>
+              <button id="btn-all-examples" type="button" class="all-examples-btn hidden">see all examples</button>
+            </div>
+          </div>
         </div>
-
-        <div id="answer-box" class="answer-box">
-          <div id="khmer-word" class="khmer-main"></div>
-          <div id="pron-word" class="roman"></div>
-          <div id="example-word" class="muted"></div>
-          <div id="note-word" class="muted"></div>
-        </div>
       </div>
-
-      <div class="actions">
-        <button id="toggle-answer-btn" class="btn btn-primary btn-small">See the answer</button>
-        <button id="next-btn" class="btn btn-small">Next</button>
+      <div class="bottom-action">
+        <button id="btn-next" type="button" class="primary hidden">Next word / expression</button>
+      </div>
+    </section>
+    <section id="screen-quit" class="screen">
+      <div class="menu-box">
+        <p class="field-tag">Session ended. You can close this tab or app.</p>
+        <div class="menu-actions">
+          <button id="btn-back-menu" type="button" class="primary">Go to menu</button>
+        </div>
       </div>
     </section>
   </main>
-
-  <div id="idle-modal-backdrop" class="modal-backdrop" role="dialog" aria-modal="true">
-    <div class="modal">
-      <div class="label">Pause</div>
-      <div>Inactivité de 30 minutes détectée. Voulez-vous continuer ?</div>
-      <div class="actions">
-        <button id="stay-btn" class="btn btn-primary btn-small">Continuer</button>
-        <button id="idle-menu-btn" class="btn btn-small">Menu</button>
+  <div id="note-modal-backdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="note-modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="note-modal-title" class="modal-title">Note</h3>
+        <button id="btn-close-note" type="button" class="modal-close-btn">Close</button>
       </div>
+      <div id="note-modal-body" class="modal-body"></div>
     </div>
   </div>
-
+  <div id="examples-modal-backdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="examples-modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="examples-modal-title" class="modal-title">EXAMPLES</h3>
+        <button id="btn-close-examples" type="button" class="modal-close-btn">Close</button>
+      </div>
+      <div id="examples-modal-body" class="modal-body"></div>
+    </div>
+  </div>
+  <div id="idle-modal-backdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="idle-modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="idle-modal-title" class="modal-title">Session closed</h3>
+      </div>
+      <div class="modal-body">The app has been closed after 30 minutes of inactivity. Please press OK to close it.</div>
+      <button id="btn-idle-ok" type="button" class="primary">OK</button>
+    </div>
+  </div>
   <script src="data_khmer.js"></script>
   <script>
-    const BASE_URL = window.KHMER_IMAGE_BASE || "https://raw.githubusercontent.com/Rija-ai/KhmerImages/png-360/";
-    const data = Array.isArray(window.KHMER_DATA) ? window.KHMER_DATA : [];
-    let currentIndex = 0;
-    let answerVisible = false;
-    let idleTimer = null;
+    (function () {
+      const MAX_EXAMPLES = 6;
+      const INTER_SENTENCE_PAUSE_MS = 500;
+      const IDLE_TIMEOUT_MS = 30 * 60 * 1000;
+      const ANIMATION_COUNT = 10;
+      const IMAGE_BASES = [
+        window.KHMER_IMAGE_BASE || "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/",
+        "https://raw.githubusercontent.com/Rija-ai/KhmerImages/png-360/",
+        "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/",
+        "./"
+      ];
+      const COLUMNS_E_TO_V_SPEC = [
+        ["e", "f", "g"], ["h", "i", "j"], ["k", "l", "m"],
+        ["n", "o", "p"], ["q", "r", "s"], ["t", "u", "v"]
+      ];
+      const AUDIO_KM_COLUMNS = ["e", "h", "k", "n", "q", "t"];
+      const appRoot = document.getElementById("app-root");
+      let words = Array.isArray(window.KHMER_DATA) ? window.KHMER_DATA : [];
+      let order = [];
+      let currentIndex = 0;
+      let animCursor = 0;
+      let isPlaying = false;
+      let hasPlayedOnce = false;
+      let playbackToken = 0;
+      let currentAudioEl = null;
+      let modalOpen = false;
+      let idleTimerId = null;
 
-    const menuScreen = document.getElementById("menu-screen");
-    const quizScreen = document.getElementById("quiz-screen");
-    const englishEl = document.getElementById("english-word");
-    const khmerEl = document.getElementById("khmer-word");
-    const pronEl = document.getElementById("pron-word");
-    const exampleEl = document.getElementById("example-word");
-    const noteEl = document.getElementById("note-word");
-    const counterEl = document.getElementById("counter");
-    const answerBox = document.getElementById("answer-box");
-    const cardImg = document.getElementById("card-img");
-    const imgFallback = document.getElementById("img-fallback");
-    const toggleAnswerBtn = document.getElementById("toggle-answer-btn");
-    const idleModal = document.getElementById("idle-modal-backdrop");
+      const syncStatusEl = document.getElementById("sync-status");
+      const screenMenu = document.getElementById("screen-menu");
+      const screenQuiz = document.getElementById("screen-quiz");
+      const screenQuit = document.getElementById("screen-quit");
+      const btnMenu = document.getElementById("btn-menu");
+      const quizCard = document.getElementById("quiz-card");
+      const englishWordEl = document.getElementById("english-word");
+      const englishWordAnswerEl = document.getElementById("english-word-answer");
+      const khmerWordEl = document.getElementById("khmer-word");
+      const btnSeeAnswer = document.getElementById("btn-see-answer");
+      const imgQuestionWrap = document.getElementById("image-wrapper-question");
+      const imgQuestionEl = document.getElementById("word-image-question");
+      const imgAnswerWrap = document.getElementById("image-wrapper-answer");
+      const imgAnswerEl = document.getElementById("word-image-answer");
+      const imgBgEl = document.getElementById("word-image-bg");
+      const btnNote = document.getElementById("btn-note");
+      const noteModalBackdrop = document.getElementById("note-modal-backdrop");
+      const noteModalBody = document.getElementById("note-modal-body");
+      const btnCloseNote = document.getElementById("btn-close-note");
+      const btnAllExamples = document.getElementById("btn-all-examples");
+      const examplesModalBackdrop = document.getElementById("examples-modal-backdrop");
+      const examplesModalBody = document.getElementById("examples-modal-body");
+      const btnCloseExamples = document.getElementById("btn-close-examples");
+      const idleModalBackdrop = document.getElementById("idle-modal-backdrop");
+      const btnIdleOk = document.getElementById("btn-idle-ok");
+      const btnAudio = document.getElementById("btn-audio");
+      const audioStatusEl = document.getElementById("audio-status");
+      const examplesBox = document.getElementById("examples-box");
+      const examplesList = document.getElementById("examples-list");
+      const btnNext = document.getElementById("btn-next");
 
-    function renderCard() {
-      if (!data.length) {
-        englishEl.textContent = "Aucune donnée chargée";
-        counterEl.textContent = "0 / 0";
-        cardImg.hidden = true;
-        imgFallback.hidden = false;
-        return;
+      function resetIdleTimer() {
+        if (idleTimerId) clearTimeout(idleTimerId);
+        if (idleModalBackdrop && !idleModalBackdrop.classList.contains("hidden")) return;
+        idleTimerId = setTimeout(() => {
+          stopAudio();
+          modalOpen = true;
+          noteModalBackdrop.classList.add("hidden");
+          examplesModalBackdrop.classList.add("hidden");
+          idleModalBackdrop.classList.remove("hidden");
+          setAllAppButtonsBlocked(true);
+          btnIdleOk.focus();
+        }, IDLE_TIMEOUT_MS);
+      }
+      ["click", "touchstart", "keydown", "mousemove", "scroll"].forEach(evt => window.addEventListener(evt, resetIdleTimer, { passive: true }));
+      resetIdleTimer();
+
+      btnIdleOk.addEventListener("click", () => {
+        try { window.close(); } catch (_) {}
+        idleModalBackdrop.classList.add("hidden");
+        modalOpen = false;
+        setAllAppButtonsBlocked(false);
+        showScreen(screenQuit);
+      });
+
+      function readColField(obj, key) {
+        if (!obj || typeof obj !== "object") return "";
+        const val = obj[key] ?? obj[key.toUpperCase()];
+        return val == null ? "" : String(val).trim();
+      }
+      function getEnglishValue(item) { return item ? String(item.en || item.english || "").trim() : ""; }
+      function getKhmerValue(item) { return item ? String(item.km || item.khmer || "").trim() : ""; }
+      function getNoteValue(item) { return item ? String(item.note || "").trim() : ""; }
+
+      function getImageCandidates(item, fallbackIndex) {
+        const candidates = [];
+        const directUrl = item ? String(item.image || item.img || "").trim() : "";
+        if (/^https?:\/\//i.test(directUrl)) candidates.push(directUrl);
+        const rawNum = item ? String(item.num ?? item.id ?? "").trim() : "";
+        const digits = rawNum.replace(/\D/g, "");
+        const names = [];
+        if (digits) names.push(`${digits}.png`, `${digits.padStart(4, "0")}.png`);
+        if (typeof fallbackIndex === "number" && fallbackIndex >= 0) {
+          const iStr = String(fallbackIndex + 1);
+          names.push(`${iStr}.png`, `${iStr.padStart(4, "0")}.png`);
+        }
+        for (const base of IMAGE_BASES) {
+          const normBase = base.endsWith("/") ? base : `${base}/`;
+          for (const n of names) candidates.push(`${normBase}${n}`);
+        }
+        return [...new Set(candidates)];
       }
 
-      const item = data[currentIndex];
-      answerVisible = false;
-      answerBox.classList.remove("visible");
-      toggleAnswerBtn.textContent = "See the answer";
+      function clearAnimClasses(el) {
+        if (!el) return;
+        for (let i = 0; i < ANIMATION_COUNT; i++) el.classList.remove(`img-anim-${i}`);
+      }
+      function pickNextAnimationClass() { return `img-anim-${(animCursor++) % ANIMATION_COUNT}`; }
 
-      englishEl.textContent = item.english || `#${item.id}`;
-      khmerEl.textContent = item.khmer || "";
-      pronEl.textContent = item.pronunciation || "";
-      const ex = Array.isArray(item.examples) && item.examples[0] ? item.examples[0] : null;
-      exampleEl.textContent = ex ? [ex.phonetic, ex.english].filter(Boolean).join(" — ") : "";
-      noteEl.textContent = item.note || "";
-      counterEl.textContent = `${currentIndex + 1} / ${data.length}`;
+      function bindImageTarget(imgEl, wrapEl, candidates, animClass, isBg = false) {
+        if (!imgEl) return;
+        clearAnimClasses(imgEl);
+        if (isBg) imgEl.classList.remove("has-img");
+        if (!candidates.length) {
+          imgEl.removeAttribute("src");
+          if (wrapEl) wrapEl.classList.add("hidden");
+          return;
+        }
+        let idx = 0;
+        if (wrapEl) wrapEl.classList.remove("hidden");
+        imgEl.onload = () => {
+          if (wrapEl) wrapEl.classList.remove("hidden");
+          if (isBg) imgEl.classList.add("has-img");
+          else {
+            clearAnimClasses(imgEl);
+            requestAnimationFrame(() => requestAnimationFrame(() => imgEl.classList.add(animClass)));
+          }
+        };
+        imgEl.onerror = () => {
+          idx++;
+          if (idx < candidates.length) imgEl.src = candidates[idx];
+          else {
+            imgEl.onerror = null;
+            imgEl.onload = null;
+            imgEl.removeAttribute("src");
+            if (isBg) imgEl.classList.remove("has-img");
+            if (wrapEl) wrapEl.classList.add("hidden");
+          }
+        };
+        imgEl.src = candidates[0];
+      }
 
-      cardImg.src = "";
-      cardImg.hidden = true;
-      imgFallback.hidden = true;
+      function applyImageWithFallback(item, fallbackIndex) {
+        const candidates = getImageCandidates(item, fallbackIndex);
+        const animClass = pickNextAnimationClass();
+        bindImageTarget(imgQuestionEl, imgQuestionWrap, candidates, animClass, false);
+        bindImageTarget(imgAnswerEl, imgAnswerWrap, candidates, animClass, false);
+        bindImageTarget(imgBgEl, null, candidates, animClass, true);
+      }
 
-      const url = item.image || `${BASE_URL}${item.id}.png`;
-      cardImg.onload = () => {
-        cardImg.hidden = false;
-        imgFallback.hidden = true;
-      };
-      cardImg.onerror = () => {
-        cardImg.hidden = true;
-        imgFallback.hidden = false;
-        imgFallback.textContent = `Image introuvable (${item.id}.png)`;
-      };
-      cardImg.src = url;
-    }
+      function getAllSentencesForItem(item) {
+        if (!item) return [];
+        const result = [];
+        for (let i = 0; i < COLUMNS_E_TO_V_SPEC.length; i++) {
+          const [cKm, cPh, cEn] = COLUMNS_E_TO_V_SPEC[i];
+          const km = readColField(item, cKm);
+          const ph = readColField(item, cPh);
+          const en = readColField(item, cEn);
+          if (km || ph || en) result.push({ km, ph, en });
+        }
+        if (!result.length && Array.isArray(item.examples)) {
+          return item.examples.slice(0, MAX_EXAMPLES);
+        }
+        return result.slice(0, MAX_EXAMPLES);
+      }
 
-    function showQuiz() {
-      menuScreen.classList.remove("active");
-      quizScreen.classList.add("active");
-      renderCard();
-    }
+      function getAudioKmListForItem(item) {
+        if (!item) return [];
+        const list = AUDIO_KM_COLUMNS.map(col => readColField(item, col)).filter(Boolean);
+        if (!list.length && Array.isArray(item.examples)) {
+          return item.examples.map(ex => String(ex.km || "").trim()).filter(Boolean).slice(0, MAX_EXAMPLES);
+        }
+        return list.slice(0, MAX_EXAMPLES);
+      }
 
-    function showMenu() {
-      quizScreen.classList.remove("active");
-      menuScreen.classList.add("active");
-    }
+      function setAllAppButtonsBlocked(blocked) {
+        appRoot.querySelectorAll("button").forEach(btn => {
+          if (blocked) { btn.dataset.prevDisabled = btn.disabled ? "1" : "0"; btn.disabled = true; }
+          else { btn.disabled = btn.dataset.prevDisabled === "1"; delete btn.dataset.prevDisabled; }
+        });
+      }
+      function openNoteModal(noteText) { stopAudio(); modalOpen = true; noteModalBody.textContent = noteText; noteModalBackdrop.classList.remove("hidden"); setAllAppButtonsBlocked(true); btnCloseNote.focus(); }
+      function closeNoteModal() { modalOpen = false; noteModalBackdrop.classList.add("hidden"); setAllAppButtonsBlocked(false); updateAudioButton(); updateAllExamplesButton(); if (!isPlaying && quizCard.classList.contains("is-answered")) setNextButtonState(true); }
+      function openAllExamplesModal(sentences) {
+        stopAudio(); modalOpen = true; examplesModalBody.innerHTML = "";
+        sentences.forEach((d, i) => {
+          const card = createExampleCard(d);
+          const tag = document.createElement("span");
+          tag.className = "example-phonetic";
+          tag.textContent = `#${i + 1}${d.ph ? " · " + d.ph : ""}`;
+          card.replaceChild(tag, card.children[1]);
+          examplesModalBody.appendChild(card);
+        });
+        examplesModalBackdrop.classList.remove("hidden"); setAllAppButtonsBlocked(true); btnCloseExamples.focus();
+      }
+      function closeAllExamplesModal() { modalOpen = false; examplesModalBackdrop.classList.add("hidden"); setAllAppButtonsBlocked(false); updateAudioButton(); updateAllExamplesButton(); if (!isPlaying && quizCard.classList.contains("is-answered")) setNextButtonState(true); }
+      function setNextButtonState(canUse) {
+        if (canUse && !modalOpen && !isPlaying) { btnNext.disabled = false; btnNext.classList.remove("hidden"); }
+        else { btnNext.disabled = true; btnNext.classList.add("hidden"); }
+      }
+      function updateAllExamplesButton() {
+        const item = words[order[currentIndex]];
+        const hasSentences = item ? getAllSentencesForItem(item).length > 0 : false;
+        const shouldShow = hasSentences && hasPlayedOnce && !isPlaying && quizCard.classList.contains("is-answered");
+        btnAllExamples.classList.toggle("hidden", !shouldShow);
+        examplesList.classList.toggle("is-blurred", shouldShow);
+      }
+      function createExampleCard(d) {
+        const div = document.createElement("div");
+        div.className = "example-item";
+        const kmEl = document.createElement("span"); kmEl.className = "example-khmer"; kmEl.textContent = d.km || "";
+        const phEl = document.createElement("span"); phEl.className = "example-phonetic"; phEl.textContent = d.ph || "";
+        const enEl = document.createElement("span"); enEl.className = "example-english"; enEl.textContent = d.en || "";
+        div.append(kmEl, phEl, enEl);
+        return div;
+      }
+      function showScreen(target) {
+        if (!target || modalOpen) return;
+        stopAudio();
+        [screenMenu, screenQuiz, screenQuit].forEach(s => s && s.classList.remove("active"));
+        target.classList.add("active");
+        appRoot.classList.toggle("is-menu", target === screenMenu);
+        btnMenu.classList.toggle("hidden", target !== screenQuiz);
+      }
+      function shuffleIndices(len) {
+        const arr = Array.from({ length: len }, (_, i) => i);
+        for (let i = arr.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [arr[i], arr[j]] = [arr[j], arr[i]]; }
+        return arr;
+      }
+      function startQuiz() {
+        if (modalOpen) return;
+        if (!words.length && Array.isArray(window.KHMER_DATA)) words = window.KHMER_DATA;
+        if (!words.length) { syncStatusEl.textContent = "data_khmer.js not found or empty."; return; }
+        order = shuffleIndices(words.length);
+        currentIndex = 0;
+        syncStatusEl.textContent = "";
+        showScreen(screenQuiz);
+        renderQuestion();
+      }
+      function renderQuestion() {
+        stopAudio(); hasPlayedOnce = false; updateAudioButton();
+        const item = words[order[currentIndex]];
+        if (!item) return;
+        quizCard.classList.remove("is-answered");
+        const enText = getEnglishValue(item);
+        englishWordEl.textContent = enText;
+        englishWordAnswerEl.textContent = enText;
+        khmerWordEl.textContent = "";
+        btnSeeAnswer.classList.remove("hidden");
+        btnAllExamples.classList.add("hidden");
+        examplesList.classList.remove("is-blurred");
+        setNextButtonState(false);
+        applyImageWithFallback(item, order[currentIndex]);
+      }
+      function renderExamplesList(item) {
+        const allList = getAllSentencesForItem(item);
+        examplesList.innerHTML = "";
+        if (allList.length > 0) { examplesBox.classList.remove("hidden"); allList.forEach(d => examplesList.appendChild(createExampleCard(d))); }
+        else examplesBox.classList.add("hidden");
+        updateAllExamplesButton();
+      }
+      function revealAnswer() {
+        if (modalOpen) return;
+        const item = words[order[currentIndex]];
+        if (!item) return;
+        quizCard.classList.add("is-answered");
+        btnSeeAnswer.classList.add("hidden");
+        setNextButtonState(false);
+        khmerWordEl.textContent = getKhmerValue(item);
+        renderExamplesList(item);
+        playSentences(getAudioKmListForItem(item));
+      }
+      function updateAudioButton() {
+        if (isPlaying) { btnAudio.textContent = "Stop sound"; btnAudio.classList.add("stop-active"); }
+        else { btnAudio.textContent = hasPlayedOnce ? "Read again" : "Read sentences"; btnAudio.classList.remove("stop-active"); }
+      }
+      function clearSpeakingState() {
+        examplesList.classList.remove("is-reading");
+        examplesList.querySelectorAll(".example-item.is-speaking").forEach(el => el.classList.remove("is-speaking"));
+      }
+      function stopAudio() {
+        playbackToken++; isPlaying = false; clearSpeakingState();
+        if ("speechSynthesis" in window) { try { window.speechSynthesis.cancel(); } catch (_) {} }
+        if (currentAudioEl) { try { currentAudioEl.pause(); currentAudioEl.removeAttribute("src"); currentAudioEl.load(); } catch (_) {} currentAudioEl = null; }
+        audioStatusEl.textContent = "";
+        updateAudioButton(); updateAllExamplesButton();
+        if (quizCard.classList.contains("is-answered") && !modalOpen) setNextButtonState(true);
+      }
+      function speakWithSpeechSynthesis(text, token) {
+        return new Promise(resolve => {
+          if (token !== playbackToken || !("speechSynthesis" in window)) return resolve(false);
+          try {
+            const voices = window.speechSynthesis.getVoices() || [];
+            const khmerVoice = voices.find(v => v.lang && v.lang.toLowerCase().startsWith("km")) || null;
+            const utter = new SpeechSynthesisUtterance(text);
+            if (khmerVoice) utter.voice = khmerVoice;
+            utter.lang = "km-KH"; utter.rate = 0.92;
+            let doneFlag = false;
+            const done = ok => { if (!doneFlag) { doneFlag = true; resolve(ok); } };
+            utter.onend = () => done(true); utter.onerror = () => done(false);
+            window.speechSynthesis.speak(utter);
+            setTimeout(() => done(false), 12000);
+          } catch (_) { resolve(false); }
+        });
+      }
+      function speakWithGoogleAudio(text, token) {
+        return new Promise(resolve => {
+          if (token !== playbackToken) return resolve(false);
+          try {
+            const audio = new Audio();
+            audio.preload = "auto";
+            currentAudioEl = audio;
+            let doneFlag = false;
+            const finish = ok => { if (!doneFlag) { doneFlag = true; if (currentAudioEl === audio) currentAudioEl = null; resolve(ok); } };
+            audio.onended = () => finish(true); audio.onerror = () => finish(false); audio.onabort = () => finish(false);
+            audio.src = `https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=km&q=${encodeURIComponent(text)}`;
+            const p = audio.play();
+            if (p && typeof p.then === "function") p.then(() => {}).catch(() => finish(false));
+            setTimeout(() => finish(false), 15000);
+          } catch (_) { resolve(false); }
+        });
+      }
+      async function speakOneSentence(text, token) {
+        if (token !== playbackToken || !text) return;
+        const ok = await speakWithGoogleAudio(text, token);
+        if (!ok && token === playbackToken) await speakWithSpeechSynthesis(text, token);
+      }
+      async function playSentences(sentences) {
+        stopAudio(); setNextButtonState(false);
+        if (!sentences || !sentences.length) {
+          audioStatusEl.textContent = "No audio sentence available.";
+          hasPlayedOnce = true; updateAudioButton(); updateAllExamplesButton();
+          if (!modalOpen) setNextButtonState(true);
+          return;
+        }
+        const myToken = ++playbackToken;
+        isPlaying = true; hasPlayedOnce = true;
+        updateAudioButton(); updateAllExamplesButton();
+        const cards = Array.from(examplesList.querySelectorAll(".example-item"));
+        examplesList.classList.add("is-reading");
+        for (let i = 0; i < sentences.length; i++) {
+          if (myToken !== playbackToken) break;
+          cards.forEach(c => c.classList.remove("is-speaking"));
+          const activeCard = cards[i];
+          if (activeCard) { activeCard.classList.add("is-speaking"); activeCard.scrollIntoView({ behavior: "smooth", block: "nearest" }); }
+          audioStatusEl.textContent = `Reading sentence ${i + 1} of ${sentences.length}...`;
+          await speakOneSentence(sentences[i], myToken);
+          if (myToken === playbackToken && i < sentences.length - 1) await new Promise(r => setTimeout(r, INTER_SENTENCE_PAUSE_MS));
+        }
+        if (myToken === playbackToken) {
+          isPlaying = false; clearSpeakingState(); audioStatusEl.textContent = "";
+          updateAudioButton(); updateAllExamplesButton();
+          if (!modalOpen) setNextButtonState(true);
+        }
+      }
 
-    function resetIdleTimer() {
-      clearTimeout(idleTimer);
-      idleTimer = setTimeout(() => idleModal.classList.add("open"), 30 * 60 * 1000);
-    }
-
-    ["pointerdown", "keydown", "touchstart"].forEach((ev) => {
-      window.addEventListener(ev, resetIdleTimer, { passive: true });
-    });
-
-    document.getElementById("go-quiz-btn").addEventListener("click", showQuiz);
-    document.getElementById("go-menu-btn").addEventListener("click", showMenu);
-    document.getElementById("quit-btn").addEventListener("click", () => { window.close(); showMenu(); });
-    toggleAnswerBtn.addEventListener("click", () => {
-      answerVisible = !answerVisible;
-      answerBox.classList.toggle("visible", answerVisible);
-      toggleAnswerBtn.textContent = answerVisible ? "Hide the answer" : "See the answer";
-    });
-    document.getElementById("next-btn").addEventListener("click", () => {
-      if (!data.length) return;
-      currentIndex = (currentIndex + 1) % data.length;
-      renderCard();
-    });
-    document.getElementById("stay-btn").addEventListener("click", () => { idleModal.classList.remove("open"); resetIdleTimer(); });
-    document.getElementById("idle-menu-btn").addEventListener("click", () => { idleModal.classList.remove("open"); showMenu(); });
-
-    resetIdleTimer();
+      document.getElementById("btn-go-quiz").addEventListener("click", startQuiz);
+      document.getElementById("btn-quit").addEventListener("click", () => { if (!modalOpen) { stopAudio(); try { window.close(); } catch (_) {} showScreen(screenQuit); } });
+      document.getElementById("btn-back-menu").addEventListener("click", () => showScreen(screenMenu));
+      btnMenu.addEventListener("click", () => showScreen(screenMenu));
+      btnSeeAnswer.addEventListener("click", revealAnswer);
+      btnNote.addEventListener("click", () => { if (!modalOpen) { const item = words[order[currentIndex]]; if (item) openNoteModal(getNoteValue(item) || "No note for this word or expression."); } });
+      btnCloseNote.addEventListener("click", closeNoteModal);
+      btnAllExamples.addEventListener("click", () => { if (!modalOpen) { const item = words[order[currentIndex]]; const allList = item ? getAllSentencesForItem(item) : []; if (allList.length) openAllExamplesModal(allList); } });
+      btnCloseExamples.addEventListener("click", closeAllExamplesModal);
+      btnAudio.addEventListener("click", () => { if (!modalOpen) { if (isPlaying) stopAudio(); else { const item = words[order[currentIndex]]; if (item) playSentences(getAudioKmListForItem(item)); } } });
+      btnNext.addEventListener("click", () => { if (modalOpen || isPlaying || btnNext.disabled) return; currentIndex = (currentIndex + 1) % words.length; if (currentIndex === 0) order = shuffleIndices(words.length); renderQuestion(); });
+      if (!words.length) syncStatusEl.textContent = "data_khmer.js not found or empty.";
+      if ("speechSynthesis" in window) { try { window.speechSynthesis.getVoices(); window.speechSynthesis.onvoiceschanged = () => window.speechSynthesis.getVoices(); } catch (_) {} }
+    })();
   </script>
 </body>
 </html>
