@@ -241,8 +241,10 @@
     (function () {
       const BLANK_IMG = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";
       const MAX_EXAMPLES = 6;
-      const INTER_SENTENCE_PAUSE_MS = 500;
+      const INTER_SENTENCE_PAUSE_MS = 550;
       const FIRST_SENTENCE_WARMUP_MS = 220;
+      const SPEECH_RATE = 0.78;
+      const AUDIO_PLAYBACK_RATE = 0.88;
       const IDLE_TIMEOUT_MS = 30 * 60 * 1000;
       const ANIMATION_COUNT = 10;
       const IMAGE_BASES = [
@@ -368,9 +370,11 @@
         imgEl.onload = null;
         imgEl.onerror = null;
         imgEl.style.animation = "none";
+        imgEl.style.opacity = "0";
         clearAnimClasses(imgEl);
         if (isBg) imgEl.classList.remove("has-img");
         if (wrapEl) wrapEl.classList.add("hidden");
+        imgEl.removeAttribute("src");
         imgEl.src = BLANK_IMG;
       }
 
@@ -384,22 +388,37 @@
 
       function paintLoadedUrl(url, animClass, token) {
         if (token !== imageToken || !url) return;
-        imgQuestionEl.src = url;
-        if (imgQuestionWrap) imgQuestionWrap.classList.remove("hidden");
-        imgAnswerEl.src = url;
-        if (imgAnswerWrap) imgAnswerWrap.classList.remove("hidden");
-        imgBgEl.src = url;
-        imgBgEl.classList.add("has-img");
-
-        imgQuestionEl.style.animation = "";
-        imgAnswerEl.style.animation = "";
-        clearAnimClasses(imgQuestionEl);
-        clearAnimClasses(imgAnswerEl);
-        requestAnimationFrame(() => {
-          if (token !== imageToken) return;
-          imgQuestionEl.classList.add(animClass);
-          imgAnswerEl.classList.add(animClass);
+        [imgQuestionEl, imgAnswerEl, imgBgEl].forEach(el => {
+          el.style.animation = "none";
+          el.style.opacity = "0";
+          clearAnimClasses(el);
         });
+        imgQuestionEl.src = url;
+        imgAnswerEl.src = url;
+        imgBgEl.src = url;
+
+        const reveal = () => {
+          if (token !== imageToken) return;
+          if (imgQuestionWrap) imgQuestionWrap.classList.remove("hidden");
+          if (imgAnswerWrap) imgAnswerWrap.classList.remove("hidden");
+          imgBgEl.classList.add("has-img");
+          imgQuestionEl.style.opacity = "";
+          imgAnswerEl.style.opacity = "";
+          imgBgEl.style.opacity = "";
+          imgQuestionEl.style.animation = "";
+          imgAnswerEl.style.animation = "";
+          requestAnimationFrame(() => {
+            if (token !== imageToken) return;
+            imgQuestionEl.classList.add(animClass);
+            imgAnswerEl.classList.add(animClass);
+          });
+        };
+
+        if (typeof imgQuestionEl.decode === "function") {
+          imgQuestionEl.decode().then(reveal).catch(reveal);
+        } else {
+          requestAnimationFrame(reveal);
+        }
       }
 
       function applyImageWithFallback(item, fallbackIndex) {
@@ -412,7 +431,9 @@
 
         const cached = resolvedUrlCache.get(key);
         if (cached) {
-          paintLoadedUrl(cached, animClass, myToken);
+          requestAnimationFrame(() => requestAnimationFrame(() => {
+            if (myToken === imageToken) paintLoadedUrl(cached, animClass, myToken);
+          }));
           return;
         }
 
@@ -433,7 +454,9 @@
           };
           imgQuestionEl.src = url;
         };
-        tryNext();
+        requestAnimationFrame(() => requestAnimationFrame(() => {
+          if (myToken === imageToken) tryNext();
+        }));
       }
 
       function prefetchNextWordImage() {
@@ -449,7 +472,10 @@
         if (!candidates.length) return;
         const pre = new Image();
         pre.decoding = "async";
-        pre.onload = () => resolvedUrlCache.set(key, candidates[0]);
+        pre.onload = () => {
+          resolvedUrlCache.set(key, candidates[0]);
+          if (typeof pre.decode === "function") pre.decode().catch(() => {});
+        };
         pre.src = candidates[0];
       }
 
@@ -571,7 +597,6 @@
         if (modalOpen) return;
         const item = words[order[currentIndex]];
         if (!item) return;
-        // Ferme immédiatement l'image de la page question dès le clic sur "See the answer"
         resetImageEl(imgQuestionEl, imgQuestionWrap, false);
         void imgQuestionEl.offsetHeight;
         quizCard.classList.add("is-answered");
@@ -607,7 +632,7 @@
             const khmerVoice = voices.find(v => v.lang && v.lang.toLowerCase().startsWith("km")) || null;
             const utter = new SpeechSynthesisUtterance(text);
             if (khmerVoice) utter.voice = khmerVoice;
-            utter.lang = "km-KH"; utter.rate = 0.92;
+            utter.lang = "km-KH"; utter.rate = SPEECH_RATE;
             let doneFlag = false;
             const done = ok => { if (!doneFlag) { doneFlag = true; resolve(ok); } };
             utter.onend = () => done(true); utter.onerror = () => done(false);
@@ -617,7 +642,7 @@
             };
             if (isFirst) setTimeout(launch, FIRST_SENTENCE_WARMUP_MS);
             else launch();
-            setTimeout(() => done(false), 12000);
+            setTimeout(() => done(false), 14000);
           } catch (_) { resolve(false); }
         });
       }
@@ -647,6 +672,7 @@
               started = true;
               const doPlay = () => {
                 if (doneFlag || token !== playbackToken) return;
+                try { audio.playbackRate = AUDIO_PLAYBACK_RATE; } catch (_) {}
                 const p = audio.play();
                 if (p && typeof p.then === "function") p.then(() => {}).catch(() => finish(false));
               };
@@ -658,7 +684,7 @@
             audio.src = `https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=km&q=${encodeURIComponent(text)}`;
             audio.load();
             setTimeout(startPlayback, 850);
-            setTimeout(() => finish(false), 15000);
+            setTimeout(() => finish(false), 16000);
           } catch (_) { resolve(false); }
         });
       }
