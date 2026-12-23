@@ -267,12 +267,12 @@
       let hasPlayedOnce = false;
       let playbackToken = 0;
       let imageToken = 0;
+      let appliedAnimToken = -1;
       let currentAudioEl = null;
       let modalOpen = false;
       let idleTimerId = null;
       const resolvedUrlCache = new Map();
       const prefetchDone = new Set();
-
       const syncStatusEl = document.getElementById("sync-status");
       const screenMenu = document.getElementById("screen-menu");
       const screenQuiz = document.getElementById("screen-quiz");
@@ -303,7 +303,6 @@
       const examplesBox = document.getElementById("examples-box");
       const examplesList = document.getElementById("examples-list");
       const btnNext = document.getElementById("btn-next");
-
       function resetIdleTimer() {
         if (idleTimerId) clearTimeout(idleTimerId);
         if (idleModalBackdrop && !idleModalBackdrop.classList.contains("hidden")) return;
@@ -326,7 +325,6 @@
         setAllAppButtonsBlocked(false);
         showScreen(screenQuit);
       });
-
       function readColField(obj, key) {
         if (!obj || typeof obj !== "object") return "";
         const val = obj[key] ?? obj[key.toUpperCase()];
@@ -358,13 +356,11 @@
         }
         return [...new Set(candidates)];
       }
-
       function clearAnimClasses(el) {
         if (!el) return;
         for (let i = 0; i < ANIMATION_COUNT; i++) el.classList.remove(`img-anim-${i}`);
       }
       function pickNextAnimationClass() { return `img-anim-${(animCursor++) % ANIMATION_COUNT}`; }
-
       function resetImageEl(imgEl, wrapEl, isBg = false) {
         if (!imgEl) return;
         imgEl.onload = null;
@@ -377,26 +373,29 @@
         imgEl.removeAttribute("src");
         imgEl.src = BLANK_IMG;
       }
-
       function clearAllImages() {
         imageToken++;
+        appliedAnimToken = -1;
         resetImageEl(imgQuestionEl, imgQuestionWrap, false);
         resetImageEl(imgAnswerEl, imgAnswerWrap, false);
         resetImageEl(imgBgEl, null, true);
         void quizCard.offsetHeight;
       }
-
       function paintLoadedUrl(url, animClass, token) {
         if (token !== imageToken || !url) return;
+        const alreadyAnimated = (appliedAnimToken === token);
         [imgQuestionEl, imgAnswerEl, imgBgEl].forEach(el => {
-          el.style.animation = "none";
-          el.style.opacity = "0";
-          clearAnimClasses(el);
+          el.onload = null;
+          el.onerror = null;
+          if (!alreadyAnimated) {
+            el.style.animation = "none";
+            el.style.opacity = "0";
+            clearAnimClasses(el);
+          }
         });
-        imgQuestionEl.src = url;
-        imgAnswerEl.src = url;
-        imgBgEl.src = url;
-
+        if (imgQuestionEl.src !== url) imgQuestionEl.src = url;
+        if (imgAnswerEl.src !== url) imgAnswerEl.src = url;
+        if (imgBgEl.src !== url) imgBgEl.src = url;
         const reveal = () => {
           if (token !== imageToken) return;
           if (imgQuestionWrap) imgQuestionWrap.classList.remove("hidden");
@@ -405,22 +404,25 @@
           imgQuestionEl.style.opacity = "";
           imgAnswerEl.style.opacity = "";
           imgBgEl.style.opacity = "";
-          imgQuestionEl.style.animation = "";
-          imgAnswerEl.style.animation = "";
-          requestAnimationFrame(() => {
-            if (token !== imageToken) return;
-            imgQuestionEl.classList.add(animClass);
-            imgAnswerEl.classList.add(animClass);
-          });
+          if (!alreadyAnimated) {
+            appliedAnimToken = token;
+            imgQuestionEl.style.animation = "";
+            imgAnswerEl.style.animation = "";
+            requestAnimationFrame(() => {
+              if (token !== imageToken) return;
+              imgQuestionEl.classList.add(animClass);
+              imgAnswerEl.classList.add(animClass);
+            });
+          }
         };
-
-        if (typeof imgQuestionEl.decode === "function") {
+        if (imgQuestionEl.complete && imgQuestionEl.naturalWidth > 0) {
+          reveal();
+        } else if (typeof imgQuestionEl.decode === "function") {
           imgQuestionEl.decode().then(reveal).catch(reveal);
         } else {
-          requestAnimationFrame(reveal);
+          imgQuestionEl.onload = reveal;
         }
       }
-
       function applyImageWithFallback(item, fallbackIndex) {
         clearAllImages();
         const myToken = imageToken;
@@ -428,37 +430,32 @@
         const candidates = getImageCandidates(item, fallbackIndex);
         if (!candidates.length) return;
         const animClass = pickNextAnimationClass();
-
         const cached = resolvedUrlCache.get(key);
         if (cached) {
-          requestAnimationFrame(() => requestAnimationFrame(() => {
-            if (myToken === imageToken) paintLoadedUrl(cached, animClass, myToken);
-          }));
+          paintLoadedUrl(cached, animClass, myToken);
           return;
         }
-
         let idx = 0;
         const tryNext = () => {
           if (myToken !== imageToken) return;
           const url = candidates[idx];
-          imgQuestionEl.onload = () => {
+          const probe = new Image();
+          probe.decoding = "async";
+          probe.onload = () => {
             if (myToken !== imageToken) return;
             resolvedUrlCache.set(key, url);
             paintLoadedUrl(url, animClass, myToken);
           };
-          imgQuestionEl.onerror = () => {
+          probe.onerror = () => {
             if (myToken !== imageToken) return;
             idx++;
             if (idx < candidates.length) tryNext();
             else clearAllImages();
           };
-          imgQuestionEl.src = url;
+          probe.src = url;
         };
-        requestAnimationFrame(() => requestAnimationFrame(() => {
-          if (myToken === imageToken) tryNext();
-        }));
+        tryNext();
       }
-
       function prefetchNextWordImage() {
         if (!words.length || !order.length) return;
         const nextIdx = (currentIndex + 1) % words.length;
@@ -478,7 +475,6 @@
         };
         pre.src = candidates[0];
       }
-
       function getAllSentencesForItem(item) {
         if (!item) return [];
         const result = [];
@@ -666,7 +662,6 @@
             audio.onended = () => finish(true);
             audio.onerror = () => finish(false);
             audio.onabort = () => finish(false);
-
             const startPlayback = () => {
               if (started || doneFlag || token !== playbackToken) return;
               started = true;
@@ -679,7 +674,6 @@
               if (isFirst) setTimeout(doPlay, FIRST_SENTENCE_WARMUP_MS);
               else doPlay();
             };
-
             audio.addEventListener("canplaythrough", startPlayback, { once: true });
             audio.src = `https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=km&q=${encodeURIComponent(text)}`;
             audio.load();

@@ -33451,8 +33451,8 @@ window.KHMER_DATA = [
   {
     "num": 702,
     "id": 702,
-    "en": "March",
-    "english": "March",
+    "en": "March (month)",
+    "english": "March (month)",
     "km": "ខែមីនា Khāe Mī nā",
     "khmer": "ខែមីនា Khāe Mī nā",
     "pronunciation": "",
@@ -33547,8 +33547,8 @@ window.KHMER_DATA = [
   {
     "num": 704,
     "id": 704,
-    "en": "May",
-    "english": "May",
+    "en": "May (month)",
+    "english": "May (month)",
     "km": "ខែឧសភា Khāe Ŏk să phīə",
     "khmer": "ខែឧសភា Khāe Ŏk să phīə",
     "pronunciation": "",
@@ -49791,8 +49791,8 @@ window.KHMER_DATA = [
   {
     "num": 1057,
     "id": 1057,
-    "en": "Experience [It refers to lived experience, practical background, or professional expertise accumulated over time (for example, professional experience on a CV).]",
-    "english": "Experience [It refers to lived experience, practical background, or professional expertise accumulated over time (for example, professional experience on a CV).]",
+    "en": "Experience (refering to lived experience, practical background, or professional expertise accumulated over time,  for example, professional experience on a CV.)",
+    "english": "Experience (refering to lived experience, practical background, or professional expertise accumulated over time,  for example, professional experience on a CV.)",
     "km": "Bot pĭk saut បទពិសោធន៍",
     "khmer": "Bot pĭk saut បទពិសោធន៍",
     "pronunciation": "",
