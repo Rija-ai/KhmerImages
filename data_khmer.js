@@ -9,9 +9,9 @@ window.KHMER_DATA = [
     "khmer": "tinh ទិញ",
     "pronunciation": "teugn",
     "note": "",
-    "img_file": "icone_mot_1.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1.png",
+    "img_file": "0001_to_buy.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0001_to_buy.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0001_to_buy.png",
     "examples": [
       {
         "km": "ខ្ញុំចង់ទិញផ្លែឈើ។",
@@ -57,9 +57,9 @@ window.KHMER_DATA = [
     "khmer": "ចុះថ្លៃ (coh thlay)",
     "pronunciation": "tchôh tlaï",
     "note": "",
-    "img_file": "icone_mot_2.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_2.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_2.png",
+    "img_file": "0002_discount.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0002_discount.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0002_discount.png",
     "examples": [
       {
         "km": "ខ្ញុំសុំចុះថ្លៃបានទេ?",
@@ -105,9 +105,9 @@ window.KHMER_DATA = [
     "khmer": "តថ្លៃ (taa thlay)",
     "pronunciation": "tô tlaï",
     "note": "",
-    "img_file": "icone_mot_3.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_3.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_3.png",
+    "img_file": "0003_bargain.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0003_bargain.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0003_bargain.png",
     "examples": [
       {
         "km": "គាត់ចូលចិត្តតថ្លៃណាស់។?",
@@ -153,9 +153,9 @@ window.KHMER_DATA = [
     "khmer": "ថោក (thaouk)",
     "pronunciation": "thaouk",
     "note": "",
-    "img_file": "icone_mot_4.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_4.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_4.png",
+    "img_file": "0004_cheap.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0004_cheap.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0004_cheap.png",
     "examples": [
       {
         "km": "អីវ៉ាន់នេះថោកណាស់។?",
@@ -201,9 +201,9 @@ window.KHMER_DATA = [
     "khmer": "តម្លៃ (domlay)",
     "pronunciation": "domlay",
     "note": "",
-    "img_file": "icone_mot_5.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_5.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_5.png",
+    "img_file": "0005_price.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0005_price.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0005_price.png",
     "examples": [
       {
         "km": "តើវាមានតម្លៃប៉ុន្មាន?",
@@ -249,9 +249,9 @@ window.KHMER_DATA = [
     "khmer": "ទឹកអប់ (tik qob)",
     "pronunciation": "teuk ô (p)",
     "note": "",
-    "img_file": "icone_mot_6.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_6.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_6.png",
+    "img_file": "0006_perfume.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0006_perfume.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0006_perfume.png",
     "examples": [
       {
         "km": "ទឹកអប់នេះក្រអូបណាស់។?",
@@ -297,9 +297,9 @@ window.KHMER_DATA = [
     "khmer": "គុណភាព (kun na pheab)",
     "pronunciation": "koun na pip",
     "note": "",
-    "img_file": "icone_mot_7.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_7.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_7.png",
+    "img_file": "0007_quality.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0007_quality.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0007_quality.png",
     "examples": [
       {
         "km": "អាវនេះមានគុណភាពល្អ។?",
@@ -345,9 +345,9 @@ window.KHMER_DATA = [
     "khmer": "អាវយឺត (qav yit)",
     "pronunciation": "aw yout",
     "note": "",
-    "img_file": "icone_mot_8.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_8.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_8.png",
+    "img_file": "0008_t_shirt.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0008_t_shirt.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0008_t_shirt.png",
     "examples": [
       {
         "km": "ខ្ញុំពាក់អាវយឺតពណ៌ស។",
@@ -393,9 +393,9 @@ window.KHMER_DATA = [
     "khmer": "ខូច (kouch)",
     "pronunciation": "kôou (k)",
     "note": "",
-    "img_file": "icone_mot_9.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_9.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_9.png",
+    "img_file": "0009_to_break_down_to_be_broken.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0009_to_break_down_to_be_broken.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0009_to_break_down_to_be_broken.png",
     "examples": [
       {
         "km": "ឡានរបស់ខ្ញុំខូចហើយ។",
@@ -441,9 +441,9 @@ window.KHMER_DATA = [
     "khmer": "ផ្លូវបំបែក (plov kaeng)",
     "pronunciation": "plôw keng",
     "note": "",
-    "img_file": "icone_mot_10.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_10.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_10.png",
+    "img_file": "0010_crossroad.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0010_crossroad.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0010_crossroad.png",
     "examples": [
       {
         "km": "បត់ឆ្វេងនៅផ្លូវកែង",
@@ -489,9 +489,9 @@ window.KHMER_DATA = [
     "khmer": "sin - mun baȠqah - \nDŏm-boung ដំបូង",
     "pronunciation": "seun - moun beun ah",
     "note": "",
-    "img_file": "icone_mot_11.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_11.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_11.png",
+    "img_file": "0011_firstly_first_of_all.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0011_firstly_first_of_all.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0011_firstly_first_of_all.png",
     "examples": [
       {
         "km": "ដំបូងយើងត្រូវរៀបចំផែនការ។",
@@ -552,9 +552,9 @@ window.KHMER_DATA = [
     "khmer": "ចុងក្រោយគេ (kroy banqah)",
     "pronunciation": "kraou beun ah",
     "note": "",
-    "img_file": "icone_mot_12.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_12.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_12.png",
+    "img_file": "0012_last_of_all.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0012_last_of_all.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0012_last_of_all.png",
     "examples": [
       {
         "km": "គាត់មកដល់ក្រោយបង្អស់។?",
@@ -600,9 +600,9 @@ window.KHMER_DATA = [
     "khmer": "ដឹង (ding - deng)",
     "pronunciation": "deng",
     "note": "",
-    "img_file": "icone_mot_13.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_13.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_13.png",
+    "img_file": "0013_to_know.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0013_to_know.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0013_to_know.png",
     "examples": [
       {
         "km": "ខ្ញុំដឹងរឿងនេះហើយ។",
@@ -648,9 +648,9 @@ window.KHMER_DATA = [
     "khmer": "ស្តាប់ (sdab)",
     "pronunciation": "sdap",
     "note": "",
-    "img_file": "icone_mot_14.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_14.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_14.png",
+    "img_file": "0014_to_listen.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0014_to_listen.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0014_to_listen.png",
     "examples": [
       {
         "km": "សូមស្ដាប់ខ្ញុំសិន។",
@@ -696,9 +696,9 @@ window.KHMER_DATA = [
     "khmer": "baekបុកឡាន - bake ba បុកបរ",
     "pronunciation": "baouk - bake bô",
     "note": "",
-    "img_file": "icone_mot_15.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_15.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_15.png",
+    "img_file": "0015_to_open_something_to_drive_a_car.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0015_to_open_something_to_drive_a_car.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0015_to_open_something_to_drive_a_car.png",
     "examples": [
       {
         "km": "សូមបើកទ្វារឲ្យខ្ញុំ។?",
@@ -744,9 +744,9 @@ window.KHMER_DATA = [
     "khmer": "បិទ (bɘt)",
     "pronunciation": "beut",
     "note": "",
-    "img_file": "icone_mot_16.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_16.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_16.png",
+    "img_file": "0016_to_close.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0016_to_close.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0016_to_close.png",
     "examples": [
       {
         "km": "សូមបិទបង្អួចផង",
@@ -792,9 +792,9 @@ window.KHMER_DATA = [
     "khmer": "prɘɘ ប្រើ - praw",
     "pronunciation": "praaw (pronounced in a long manner)",
     "note": "",
-    "img_file": "icone_mot_17.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_17.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_17.png",
+    "img_file": "0017_to_use.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0017_to_use.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0017_to_use.png",
     "examples": [
       {
         "km": "ខ្ញុំប្រើប៊ិចនេះសម្រាប់ការប្រឡង។",
@@ -840,9 +840,9 @@ window.KHMER_DATA = [
     "khmer": "យក (youk  [for things] - noem  [for persons or animals])",
     "pronunciation": "youk  (or yôk)",
     "note": "",
-    "img_file": "icone_mot_18.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_18.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_18.png",
+    "img_file": "0018_to_take_to_pick_up.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0018_to_take_to_pick_up.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0018_to_take_to_pick_up.png",
     "examples": [
       {
         "km": "ខ្ញុំយកកាបូបទៅ។",
@@ -888,9 +888,9 @@ window.KHMER_DATA = [
     "khmer": "រស់នៅ (ros niw)",
     "pronunciation": "rou now",
     "note": "",
-    "img_file": "icone_mot_19.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_19.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_19.png",
+    "img_file": "0019_to_live_in.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0019_to_live_in.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0019_to_live_in.png",
     "examples": [
       {
         "km": "ខ្ញុំរស់នៅភ្នំពេញ។",
@@ -936,9 +936,9 @@ window.KHMER_DATA = [
     "khmer": "រ (rok)",
     "pronunciation": "rô (k)",
     "note": "",
-    "img_file": "icone_mot_20.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_20.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_20.png",
+    "img_file": "0020_to_find_to_look_for.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0020_to_find_to_look_for.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0020_to_find_to_look_for.png",
     "examples": [
       {
         "km": "ខ្ញុំរកមិនឃើញសោទេ។?",
@@ -984,9 +984,9 @@ window.KHMER_DATA = [
     "khmer": "អំពី (qam pii)",
     "pronunciation": "ôm pii",
     "note": "",
-    "img_file": "icone_mot_21.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_21.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_21.png",
+    "img_file": "0021_about.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0021_about.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0021_about.png",
     "examples": [
       {
         "km": "បងនិយាយអំពីអី",
@@ -1032,9 +1032,9 @@ window.KHMER_DATA = [
     "khmer": "ប្អូនប្រុស (phoun bro)",
     "pronunciation": "poun pro",
     "note": "",
-    "img_file": "icone_mot_22.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_22.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_22.png",
+    "img_file": "0022_young_brother.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0022_young_brother.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0022_young_brother.png",
     "examples": [
       {
         "km": "ប្អូនប្រុសលោក រៀបការជាមួយនរណា?",
@@ -1080,9 +1080,9 @@ window.KHMER_DATA = [
     "khmer": "រៀបការ (reab kaa)",
     "pronunciation": "rip kaa",
     "note": "",
-    "img_file": "icone_mot_23.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_23.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_23.png",
+    "img_file": "0023_to_be_married.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0023_to_be_married.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0023_to_be_married.png",
     "examples": [
       {
         "km": "ប្អូនប្រុសលោក រៀបការជាមួយនរណា?",
@@ -1128,9 +1128,9 @@ window.KHMER_DATA = [
     "khmer": "ការធ្វើដំណើរ (kaa twɘɘ domnaɘ)",
     "pronunciation": "kaa tweu domnaw",
     "note": "",
-    "img_file": "icone_mot_24.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_24.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_24.png",
+    "img_file": "0024_a_travel.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0024_a_travel.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0024_a_travel.png",
     "examples": [
       {
         "km": "ការធ្វើដំណើរយូរណាស់?",
@@ -1176,9 +1176,9 @@ window.KHMER_DATA = [
     "khmer": "ធ្វើដំណើរ (twɘɘ domnaɘ)",
     "pronunciation": "tweu domnaw",
     "note": "",
-    "img_file": "icone_mot_25.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_25.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_25.png",
+    "img_file": "0025_to_travel.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0025_to_travel.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0025_to_travel.png",
     "examples": [
       {
         "km": "ខ្ញុំចូលចិត្តធ្វើដំណើរ?",
@@ -1224,9 +1224,9 @@ window.KHMER_DATA = [
     "khmer": "ប្រាសាទ (braa sat)",
     "pronunciation": "prô sat",
     "note": "",
-    "img_file": "icone_mot_26.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_26.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_26.png",
+    "img_file": "0026_temple.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0026_temple.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0026_temple.png",
     "examples": [
       {
         "km": "ប្រាសាទអង្គរវត្តធំណាស់?",
@@ -1272,9 +1272,9 @@ window.KHMER_DATA = [
     "khmer": "ទេសចរណ៍ជាតិ (tech saa caa ciet)",
     "pronunciation": "té sa tchô tchit",
     "note": "",
-    "img_file": "icone_mot_27.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_27.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_27.png",
+    "img_file": "0027_national_tourism.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0027_national_tourism.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0027_national_tourism.png",
     "examples": [
       {
         "km": "ទេសចរណ៍ជាតិមានសារៈសំខាន់?",
@@ -1320,9 +1320,9 @@ window.KHMER_DATA = [
     "khmer": "ម៉ាស៊ីនថតរូប (masin that rueb)",
     "pronunciation": "massin tha (t) roua (p)",
     "note": "",
-    "img_file": "icone_mot_28.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_28.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_28.png",
+    "img_file": "0028_camera.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0028_camera.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0028_camera.png",
     "examples": [
       {
         "km": "ម៉ាស៊ីនថតរូបនេះថ្លៃណាស់?",
@@ -1368,9 +1368,9 @@ window.KHMER_DATA = [
     "khmer": "ឆ័ត្រ (chaat)",
     "pronunciation": "tchat",
     "note": "",
-    "img_file": "icone_mot_29.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_29.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_29.png",
+    "img_file": "0029_umbrella.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0029_umbrella.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0029_umbrella.png",
     "examples": [
       {
         "km": "យកឆ័ត្រមកជាមួយផង?",
@@ -1416,9 +1416,9 @@ window.KHMER_DATA = [
     "khmer": "ទៅលេង (tuech saa na)",
     "pronunciation": "toua (k) sa na",
     "note": "",
-    "img_file": "icone_mot_30.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_30.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_30.png",
+    "img_file": "0030_to_visit.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0030_to_visit.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0030_to_visit.png",
     "examples": [
       {
         "km": "ខ្ញុំចង់ទៅទស្សនាភ្នំពេញ?",
@@ -1464,9 +1464,9 @@ window.KHMER_DATA = [
     "khmer": "សំខាន់ (somkhan)",
     "pronunciation": "sômkhan",
     "note": "",
-    "img_file": "icone_mot_31.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_31.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_31.png",
+    "img_file": "0031_important.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0031_important.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0031_important.png",
     "examples": [
       {
         "km": "វាជាការងារសំ ាន់?",
@@ -1512,9 +1512,9 @@ window.KHMER_DATA = [
     "khmer": "វ៉ាលី (va lii)",
     "pronunciation": "vwa lii",
     "note": "",
-    "img_file": "icone_mot_32.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_32.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_32.png",
+    "img_file": "0032_suitcase.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0032_suitcase.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0032_suitcase.png",
     "examples": [
       {
         "km": "វ៉ាលីខ្ញុំធ្ងន់ណាស់?",
@@ -1560,9 +1560,9 @@ window.KHMER_DATA = [
     "khmer": "prŏ-nyŏap ប្រញាប់",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_33.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_33.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_33.png",
+    "img_file": "0033_to_be_in_a_hurry.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0033_to_be_in_a_hurry.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0033_to_be_in_a_hurry.png",
     "examples": [
       {
         "km": "អ្នកប្រញាប់រវល់នេះ ធ្វើឱ្យខ្ញុំធ្វើការខុសខ្លះ។",
@@ -1608,9 +1608,9 @@ window.KHMER_DATA = [
     "khmer": "sathaa nii",
     "pronunciation": "stani",
     "note": "",
-    "img_file": "icone_mot_34.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_34.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_34.png",
+    "img_file": "0034_station.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0034_station.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0034_station.png",
     "examples": [
       {
         "km": "ជួបគ្នានៅស្ថានីយ?",
@@ -1656,9 +1656,9 @@ window.KHMER_DATA = [
     "khmer": "sang",
     "pronunciation": "san (g)",
     "note": "",
-    "img_file": "icone_mot_35.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_35.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_35.png",
+    "img_file": "0035_gasoline.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0035_gasoline.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0035_gasoline.png",
     "examples": [
       {
         "km": "ឡានអស់សាំងហើយ?",
@@ -1704,9 +1704,9 @@ window.KHMER_DATA = [
     "khmer": "taeng tae",
     "pronunciation": "taeng tai",
     "note": "",
-    "img_file": "icone_mot_36.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_36.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_36.png",
+    "img_file": "0036_always.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0036_always.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0036_always.png",
     "examples": [
       {
         "km": "ខ្ញុំតែងតែញ៉ាំបាយនៅផ្ទះ?",
@@ -1752,9 +1752,9 @@ window.KHMER_DATA = [
     "khmer": "way",
     "pronunciation": "way",
     "note": "",
-    "img_file": "icone_mot_37.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_37.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_37.png",
+    "img_file": "0037_to_hit.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0037_to_hit.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0037_to_hit.png",
     "examples": [
       {
         "km": "កុំវាយឆ្កែ?",
@@ -1800,9 +1800,9 @@ window.KHMER_DATA = [
     "khmer": "brab",
     "pronunciation": "prap",
     "note": "",
-    "img_file": "icone_mot_38.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_38.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_38.png",
+    "img_file": "0038_to_tell.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0038_to_tell.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0038_to_tell.png",
     "examples": [
       {
         "km": "ប្រាប់ខ្ញុំតាមត្រង់?",
@@ -1848,9 +1848,9 @@ window.KHMER_DATA = [
     "khmer": "bueh caoul",
     "pronunciation": "bouh côl",
     "note": "",
-    "img_file": "icone_mot_39.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_39.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_39.png",
+    "img_file": "0039_to_throw.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0039_to_throw.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0039_to_throw.png",
     "examples": [
       {
         "km": "បោះចោលសម្រាមក្នុងធុង?",
@@ -1896,9 +1896,9 @@ window.KHMER_DATA = [
     "khmer": "lieng",
     "pronunciation": "lie-n",
     "note": "",
-    "img_file": "icone_mot_40.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_40.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_40.png",
+    "img_file": "0040_to_wash.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0040_to_wash.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0040_to_wash.png",
     "examples": [
       {
         "km": "លាងដៃមុនញ៉ាំបាយ?",
@@ -1944,9 +1944,9 @@ window.KHMER_DATA = [
     "khmer": "som aat",
     "pronunciation": "som-at",
     "note": "",
-    "img_file": "icone_mot_41.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_41.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_41.png",
+    "img_file": "0041_to_clean.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0041_to_clean.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0041_to_clean.png",
     "examples": [
       {
         "km": "ខ្ញុំសម្អាតបន្ទប់?",
@@ -1992,9 +1992,9 @@ window.KHMER_DATA = [
     "khmer": "ពេលវេលា (you haey)",
     "pronunciation": "you haouy",
     "note": "",
-    "img_file": "icone_mot_42.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_42.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_42.png",
+    "img_file": "0042_long_time_ago.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0042_long_time_ago.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0042_long_time_ago.png",
     "examples": [
       {
         "km": "ខ្ញុំមកដល់យូរហើយ?",
@@ -2040,9 +2040,9 @@ window.KHMER_DATA = [
     "khmer": "ចាស់ (cah)",
     "pronunciation": "tchah",
     "note": "",
-    "img_file": "icone_mot_43.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_43.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_43.png",
+    "img_file": "0043_old_person.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0043_old_person.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0043_old_person.png",
     "examples": [
       {
         "km": "គាត់អត់បានវាយបាល់យូរហើយ ពីព្រោះគាត់ចាស់ណាស់?",
@@ -2088,9 +2088,9 @@ window.KHMER_DATA = [
     "khmer": "សៀវភៅ (tumpua)",
     "pronunciation": "toumpoua",
     "note": "",
-    "img_file": "icone_mot_44.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_44.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_44.png",
+    "img_file": "0044_page_of_a_book.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0044_page_of_a_book.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0044_page_of_a_book.png",
     "examples": [
       {
         "km": "សូមបើកទំព័រនេះ?",
@@ -2136,9 +2136,9 @@ window.KHMER_DATA = [
     "khmer": "klie",
     "pronunciation": "kli (a)",
     "note": "",
-    "img_file": "icone_mot_45.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_45.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_45.png",
+    "img_file": "0045_sentence.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0045_sentence.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0045_sentence.png",
     "examples": [
       {
         "km": "សូម ឃ្លាមួយណា?",
@@ -2184,9 +2184,9 @@ window.KHMER_DATA = [
     "khmer": "សំណួរ (sue somnue)",
     "pronunciation": "sou somnou",
     "note": "",
-    "img_file": "icone_mot_46.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_46.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_46.png",
+    "img_file": "0046_to_ask_a_question.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0046_to_ask_a_question.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0046_to_ask_a_question.png",
     "examples": [
       {
         "km": "ខ្ញុំចង់សួរសំណួរ?",
@@ -2232,9 +2232,9 @@ window.KHMER_DATA = [
     "khmer": "piek",
     "pronunciation": "pik",
     "note": "",
-    "img_file": "icone_mot_47.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_47.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_47.png",
+    "img_file": "0047_word.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0047_word.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0047_word.png",
     "examples": [
       {
         "km": "ខ្ញុំមិនយល់ពាក្យខ្លះទេ?",
@@ -2280,9 +2280,9 @@ window.KHMER_DATA = [
     "khmer": "tean ah knia",
     "pronunciation": "teagn ah knia",
     "note": "",
-    "img_file": "icone_mot_48.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_48.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_48.png",
+    "img_file": "0048_altogether_together.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0048_altogether_together.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0048_altogether_together.png",
     "examples": [
       {
         "km": "សូមថាតាមទាំងអស់គ្នា?",
@@ -2328,9 +2328,9 @@ window.KHMER_DATA = [
     "khmer": "cia muey knie",
     "pronunciation": "tchi mouy knia",
     "note": "",
-    "img_file": "icone_mot_49.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_49.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_49.png",
+    "img_file": "0049_altogether_with_all.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0049_altogether_with_all.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0049_altogether_with_all.png",
     "examples": [
       {
         "km": "រស់នៅជាមួយគ្នា?",
@@ -2376,9 +2376,9 @@ window.KHMER_DATA = [
     "khmer": "taam",
     "pronunciation": "tam",
     "note": "",
-    "img_file": "icone_mot_50.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_50.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_50.png",
+    "img_file": "0050_to_follow_after.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0050_to_follow_after.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0050_to_follow_after.png",
     "examples": [
       {
         "km": "សូមថាតាមខ្ញុំ?",
@@ -2424,9 +2424,9 @@ window.KHMER_DATA = [
     "khmer": "ទឹក (tik crueh)",
     "pronunciation": "teuk tchrou (ah)",
     "note": "",
-    "img_file": "icone_mot_51.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_51.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_51.png",
+    "img_file": "0051_spring_of_water.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0051_spring_of_water.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0051_spring_of_water.png",
     "examples": [
       {
         "km": "ទឹកជ្រោះនេះត្រជាក់?",
@@ -2472,9 +2472,9 @@ window.KHMER_DATA = [
     "khmer": "preuy -  preuy chaɘ",
     "pronunciation": "preuy",
     "note": "",
-    "img_file": "icone_mot_52.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_52.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_52.png",
+    "img_file": "0052_forest.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0052_forest.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0052_forest.png",
     "examples": [
       {
         "km": "ព្រៃនេះធំណាស់?",
@@ -2520,9 +2520,9 @@ window.KHMER_DATA = [
     "khmer": "somrap សម្រាប់ - compuch / chom-pôh / tchompou ចំពោះ",
     "pronunciation": "somrap - tchompu(ch)",
     "note": "",
-    "img_file": "icone_mot_53.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_53.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_53.png",
+    "img_file": "0053_for_for_the_purpose.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0053_for_for_the_purpose.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0053_for_for_the_purpose.png",
     "examples": [
       {
         "km": "សម្រាប់ខ្ញុំវាស្រួល?",
@@ -2573,9 +2573,9 @@ window.KHMER_DATA = [
     "khmer": "ផ្កា (deum phka)",
     "pronunciation": "deum pka",
     "note": "",
-    "img_file": "icone_mot_54.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_54.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_54.png",
+    "img_file": "0054_flower_plant.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0054_flower_plant.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0054_flower_plant.png",
     "examples": [
       {
         "km": "ខ្ញុំស្រឡាញ់ដើមផ្កានេះ?",
@@ -2621,9 +2621,9 @@ window.KHMER_DATA = [
     "khmer": "suon chba",
     "pronunciation": "suon tchba",
     "note": "",
-    "img_file": "icone_mot_55.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_55.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_55.png",
+    "img_file": "0055_garden.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0055_garden.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0055_garden.png",
     "examples": [
       {
         "km": "សួនច្បារនៅក្រោយផ្ទះ?",
@@ -2669,9 +2669,9 @@ window.KHMER_DATA = [
     "khmer": "kom siev",
     "pronunciation": "kom siw",
     "note": "",
-    "img_file": "icone_mot_56.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_56.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_56.png",
+    "img_file": "0056_pot_kettle.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0056_pot_kettle.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0056_pot_kettle.png",
     "examples": [
       {
         "km": "ទឹកពុះក្នុងកំសៀវ?",
@@ -2717,9 +2717,9 @@ window.KHMER_DATA = [
     "khmer": "thloab",
     "pronunciation": "tlôap",
     "note": "",
-    "img_file": "icone_mot_57.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_57.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_57.png",
+    "img_file": "0057_to_be_used_to.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0057_to_be_used_to.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0057_to_be_used_to.png",
     "examples": [
       {
         "km": "ខ្ញុំធ្លាប់ទៅទីនេះ?",
@@ -2765,9 +2765,9 @@ window.KHMER_DATA = [
     "khmer": "ruek",
     "pronunciation": "roua (k)",
     "note": "",
-    "img_file": "icone_mot_58.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_58.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_58.png",
+    "img_file": "0058_to_finish.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0058_to_finish.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0058_to_finish.png",
     "examples": [
       {
         "km": "កាលណាយើងលេងកីឡារួច យើងនឹងទៅវត្ត?",
@@ -2813,9 +2813,9 @@ window.KHMER_DATA = [
     "khmer": "សាលារៀន (vie cie lay)",
     "pronunciation": "wia tchi (e) lay",
     "note": "",
-    "img_file": "icone_mot_59.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_59.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_59.png",
+    "img_file": "0059_high_school.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0059_high_school.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0059_high_school.png",
     "examples": [
       {
         "km": "ខ្ញុំរៀននៅវិទ្យាល័យ?",
@@ -2861,9 +2861,9 @@ window.KHMER_DATA = [
     "khmer": "toum loeb",
     "pronunciation": "toum loup",
     "note": "",
-    "img_file": "icone_mot_60.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_60.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_60.png",
+    "img_file": "0060_habit_custom_routine.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0060_habit_custom_routine.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0060_habit_custom_routine.png",
     "examples": [
       {
         "km": "គាត់មានទម្លាប់ធ្វើការខ្លាំងណាស់?",
@@ -2909,9 +2909,9 @@ window.KHMER_DATA = [
     "khmer": "braa cam",
     "pronunciation": "bra tcham",
     "note": "",
-    "img_file": "icone_mot_61.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_61.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_61.png",
+    "img_file": "0061_regular_regularly.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0061_regular_regularly.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0061_regular_regularly.png",
     "examples": [
       {
         "km": "ខ្ញុំហាត់ប្រាណប្រចាំថ្ងៃ?",
@@ -2957,9 +2957,9 @@ window.KHMER_DATA = [
     "khmer": "toum neup",
     "pronunciation": "toum neup",
     "note": "",
-    "img_file": "icone_mot_62.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_62.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_62.png",
+    "img_file": "0062_modern.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0062_modern.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0062_modern.png",
     "examples": [
       {
         "km": "ខ្ញុំស្រឡាញ់ស្រុកខ្មែរទំនើប?",
@@ -3005,9 +3005,9 @@ window.KHMER_DATA = [
     "khmer": "srolanh",
     "pronunciation": "srôlan",
     "note": "",
-    "img_file": "icone_mot_63.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_63.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_63.png",
+    "img_file": "0063_to_love.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0063_to_love.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0063_to_love.png",
     "examples": [
       {
         "km": "ខ្ញុំស្រឡាញ់អ្នក?",
@@ -3053,9 +3053,9 @@ window.KHMER_DATA = [
     "khmer": "yut - yit",
     "pronunciation": "yout",
     "note": "",
-    "img_file": "icone_mot_64.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_64.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_64.png",
+    "img_file": "0064_to_be_late.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0064_to_be_late.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0064_to_be_late.png",
     "examples": [
       {
         "km": "ខ្ញុំសុំទោស ខ្ញុំមកយឺត?",
@@ -3101,9 +3101,9 @@ window.KHMER_DATA = [
     "khmer": "qayuk",
     "pronunciation": "ayouk",
     "note": "",
-    "img_file": "icone_mot_65.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_65.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_65.png",
+    "img_file": "0065_age.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0065_age.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0065_age.png",
     "examples": [
       {
         "km": "តើអ្នកអាយុប៉ុន្មាន?",
@@ -3149,9 +3149,9 @@ window.KHMER_DATA = [
     "khmer": "sakal vie cie lay",
     "pronunciation": "saka wi tchi lay",
     "note": "",
-    "img_file": "icone_mot_66.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_66.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_66.png",
+    "img_file": "0066_college_university.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0066_college_university.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0066_college_university.png",
     "examples": [
       {
         "km": "ខ្ញុំរៀននៅសាកលវិទ្យាល័យ?",
@@ -3197,9 +3197,9 @@ window.KHMER_DATA = [
     "khmer": "reab com",
     "pronunciation": "réab chom",
     "note": "",
-    "img_file": "icone_mot_67.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_67.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_67.png",
+    "img_file": "0067_to_prepare.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0067_to_prepare.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0067_to_prepare.png",
     "examples": [
       {
         "km": "ខ្ញុំកំពុងរៀបចំទួរថ្មីនៅភ្នំពេញ?",
@@ -3245,9 +3245,9 @@ window.KHMER_DATA = [
     "khmer": "pniou - pniew",
     "pronunciation": "pniou",
     "note": "",
-    "img_file": "icone_mot_68.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_68.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_68.png",
+    "img_file": "0068_guest_customer.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0068_guest_customer.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0068_guest_customer.png",
     "examples": [
       {
         "km": "ភ្ញៀវថ្មីនឹងមកដល់ក្នុងពេលឆាប់ៗនេះ?",
@@ -3293,9 +3293,9 @@ window.KHMER_DATA = [
     "khmer": "ពេលវេលា (tumne - pel toumne)",
     "pronunciation": "toumné",
     "note": "",
-    "img_file": "icone_mot_69.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_69.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_69.png",
+    "img_file": "0069_free_time.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0069_free_time.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0069_free_time.png",
     "examples": [
       {
         "km": "ខ្ញុំទំនេរពេលព្រឹកនេះ?",
@@ -3341,9 +3341,9 @@ window.KHMER_DATA = [
     "khmer": "vaek kat  វះកាត់ - veah kat]",
     "pronunciation": "wéa ka (t)",
     "note": "",
-    "img_file": "icone_mot_70.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_70.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_70.png",
+    "img_file": "0070_to_make_a_surgery_to_have_a_surgery.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0070_to_make_a_surgery_to_have_a_surgery.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0070_to_make_a_surgery_to_have_a_surgery.png",
     "examples": [
       {
         "km": "ខ្ញុំត្រូវវះកាត់ខ្នង ពីព្រោះខ្ញុំឈឺណាស់?",
@@ -3389,9 +3389,9 @@ window.KHMER_DATA = [
     "khmer": "dae phsaa",
     "pronunciation": "da psa",
     "note": "",
-    "img_file": "icone_mot_71.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_71.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_71.png",
+    "img_file": "0071_to_do_shopping.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0071_to_do_shopping.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0071_to_do_shopping.png",
     "examples": [
       {
         "km": "ខ្ញុំទៅដើរផ្សារ?",
@@ -3437,9 +3437,9 @@ window.KHMER_DATA = [
     "khmer": "យក (chliet pel)",
     "pronunciation": "tchliet pel",
     "note": "",
-    "img_file": "icone_mot_72.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_72.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_72.png",
+    "img_file": "0072_to_take_time.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0072_to_take_time.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0072_to_take_time.png",
     "examples": [
       {
         "km": "ខ្ញុំឆ្លៀតពេលរៀនភាសាខ្មែរប្រចាំថ្ងៃ?",
@@ -3485,9 +3485,9 @@ window.KHMER_DATA = [
     "khmer": "hat prann  [ហាត់ប្រាណ]",
     "pronunciation": "hat prann",
     "note": "",
-    "img_file": "icone_mot_73.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_73.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_73.png",
+    "img_file": "0073_to_exercise_to_work_out.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0073_to_exercise_to_work_out.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0073_to_exercise_to_work_out.png",
     "examples": [
       {
         "km": "ហាត់ប្រាណជាទម្លាប់ល្អណាស់?",
@@ -3533,9 +3533,9 @@ window.KHMER_DATA = [
     "khmer": "bonna lay",
     "pronunciation": "bonalay",
     "note": "",
-    "img_file": "icone_mot_74.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_74.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_74.png",
+    "img_file": "0074_library.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0074_library.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0074_library.png",
     "examples": [
       {
         "km": "ខ្ញុំទៅបណ្ណាល័យ?",
@@ -3581,9 +3581,9 @@ window.KHMER_DATA = [
     "khmer": "braa voet",
     "pronunciation": "prô woet",
     "note": "",
-    "img_file": "icone_mot_75.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_75.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_75.png",
+    "img_file": "0075_history.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0075_history.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0075_history.png",
     "examples": [
       {
         "km": "ខ្ញុំរៀនប្រវត្តិ?",
@@ -3629,9 +3629,9 @@ window.KHMER_DATA = [
     "khmer": "cii vit",
     "pronunciation": "tchi wvit",
     "note": "",
-    "img_file": "icone_mot_76.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_76.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_76.png",
+    "img_file": "0076_life_daily_life_destiny_etc.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0076_life_daily_life_destiny_etc.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0076_life_daily_life_destiny_etc.png",
     "examples": [
       {
         "km": "ខ្ញុំស្រឡាញ់ជីវិតនៅស្រុកខ្មែរ?",
@@ -3677,9 +3677,9 @@ window.KHMER_DATA = [
     "khmer": "ស (sakam ma pheab)",
     "pronunciation": "saka (m) ma piep",
     "note": "",
-    "img_file": "icone_mot_77.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_77.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_77.png",
+    "img_file": "0077_activity.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0077_activity.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0077_activity.png",
     "examples": [
       {
         "km": "ខ្ញុំមានសកម្មភាពច្រើន?",
@@ -3725,9 +3725,9 @@ window.KHMER_DATA = [
     "khmer": "bonta tiet",
     "pronunciation": "Bon-tô tiét",
     "note": "",
-    "img_file": "icone_mot_78.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_78.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_78.png",
+    "img_file": "0078_to_continue_to_keep_going_furthermore.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0078_to_continue_to_keep_going_furthermore.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0078_to_continue_to_keep_going_furthermore.png",
     "examples": [
       {
         "km": "ខ្ញុំរៀនភាសាខ្មែរបន្តទៀត?",
@@ -3773,9 +3773,9 @@ window.KHMER_DATA = [
     "khmer": "kec kaa",
     "pronunciation": "ké ka",
     "note": "",
-    "img_file": "icone_mot_79.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_79.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_79.png",
+    "img_file": "0079_task.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0079_task.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0079_task.png",
     "examples": [
       {
         "km": "ខ្ញុំធ្វើការនេះ?",
@@ -3821,9 +3821,9 @@ window.KHMER_DATA = [
     "khmer": "cbab qaknuh yat",
     "pronunciation": "tchbap agnunat",
     "note": "",
-    "img_file": "icone_mot_80.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_80.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_80.png",
+    "img_file": "0080_permission.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0080_permission.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0080_permission.png",
     "examples": [
       {
         "km": "សូមច្បាប់អនុញ្ញាត?",
@@ -3869,9 +3869,9 @@ window.KHMER_DATA = [
     "khmer": "konleagn",
     "pronunciation": "konlaign",
     "note": "",
-    "img_file": "icone_mot_81.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_81.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_81.png",
+    "img_file": "0081_place.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0081_place.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0081_place.png",
     "examples": [
       {
         "km": "កន្លែងនេះស្អាតណាស់?",
@@ -3917,9 +3917,9 @@ window.KHMER_DATA = [
     "khmer": "kuey qaouy cong គួរឱ្យចង់",
     "pronunciation": "kou aouy jong",
     "note": "You use \"kuey qaouy cong គួរឱ្យចង់\" as an adjective before or after a noun to describe something that attracts you",
-    "img_file": "icone_mot_82.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_82.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_82.png",
+    "img_file": "0082_to_be_worthy_of_should_make_one_want_to.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0082_to_be_worthy_of_should_make_one_want_to.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0082_to_be_worthy_of_should_make_one_want_to.png",
     "examples": [
       {
         "km": "ម្ហូបនេះគួរឱ្យចង់ញ៉ាំណាស់?",
@@ -3965,9 +3965,9 @@ window.KHMER_DATA = [
     "khmer": "ជួប (rik reay ban choup bong)",
     "pronunciation": "rik réy ban tchoup bong",
     "note": "",
-    "img_file": "icone_mot_83.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_83.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_83.png",
+    "img_file": "0083_nice_to_meet_you.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0083_nice_to_meet_you.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0083_nice_to_meet_you.png",
     "examples": [
       {
         "km": "រីករាយដែលបានជួបបង?",
@@ -4013,9 +4013,9 @@ window.KHMER_DATA = [
     "khmer": "ទៅ (tah)",
     "pronunciation": "tah",
     "note": "",
-    "img_file": "icone_mot_84.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_84.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_84.png",
+    "img_file": "0084_let_s_go.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0084_let_s_go.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0084_let_s_go.png",
     "examples": [
       {
         "km": "តោះយើងទៅ?",
@@ -4061,9 +4061,9 @@ window.KHMER_DATA = [
     "khmer": "អំពី (juh bong winh ?)",
     "pronunciation": "chôh bong winh ?",
     "note": "",
-    "img_file": "icone_mot_85.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_85.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_85.png",
+    "img_file": "0085_what_about_you.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0085_what_about_you.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0085_what_about_you.png",
     "examples": [
       {
         "km": "ខ្ញុំសុខសប្បាយ ចុះបងវិញ",
@@ -4109,9 +4109,9 @@ window.KHMER_DATA = [
     "khmer": "kaghaa - កញ្ញា",
     "pronunciation": "Kanh Nha",
     "note": "",
-    "img_file": "icone_mot_86.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_86.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_86.png",
+    "img_file": "0086_miss_a_young_lady.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0086_miss_a_young_lady.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0086_miss_a_young_lady.png",
     "examples": [
       {
         "km": "កញ្ញា សុខា គឺជាគ្រូបង្រៀនភាសាខ្មែររបស់ខ្ញុំ។",
@@ -4157,9 +4157,9 @@ window.KHMER_DATA = [
     "khmer": "via",
     "pronunciation": "wia",
     "note": "",
-    "img_file": "icone_mot_87.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_87.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_87.png",
+    "img_file": "0087_it.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0087_it.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0087_it.png",
     "examples": [
       {
         "km": "វានៅទីនេះ?",
@@ -4205,9 +4205,9 @@ window.KHMER_DATA = [
     "khmer": "ធាត់ (thôat)",
     "pronunciation": "tôat",
     "note": "",
-    "img_file": "icone_mot_88.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_88.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_88.png",
+    "img_file": "0088_to_be_overweight_to_be_fat_to_be_chubby.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0088_to_be_overweight_to_be_fat_to_be_chubby.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0088_to_be_overweight_to_be_fat_to_be_chubby.png",
     "examples": [
       {
         "km": "មុនខ្ញុំធាត់ ឥឡូវខ្ញុំស្គម?",
@@ -4253,9 +4253,9 @@ window.KHMER_DATA = [
     "khmer": "Rieng",
     "pronunciation": "rieng",
     "note": "",
-    "img_file": "icone_mot_89.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_89.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_89.png",
+    "img_file": "0089_aligned_arranged_appearance_shape.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0089_aligned_arranged_appearance_shape.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0089_aligned_arranged_appearance_shape.png",
     "examples": [
       {
         "km": "ស្វាយរៀង?",
@@ -4301,9 +4301,9 @@ window.KHMER_DATA = [
     "khmer": "ស្គម (s-kom.)",
     "pronunciation": "s-kom",
     "note": "depending on the person, sometimes slim & thin can be negative aspects",
-    "img_file": "icone_mot_90.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_90.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_90.png",
+    "img_file": "0090_thin_lean_slim.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0090_thin_lean_slim.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0090_thin_lean_slim.png",
     "examples": [
       {
         "km": "មុនខ្ញុំធាត់ ឥឡូវខ្ញុំស្គម?",
@@ -4349,9 +4349,9 @@ window.KHMER_DATA = [
     "khmer": "chlang ឆ្លង",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_91.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_91.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_91.png",
+    "img_file": "91_to_cross.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/91_to_cross.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/91_to_cross.png",
     "examples": [
       {
         "km": "វាពិបាកឆ្លងផ្លូវ។",
@@ -4392,9 +4392,9 @@ window.KHMER_DATA = [
     "khmer": "Ta  [តា]",
     "pronunciation": "ta",
     "note": "",
-    "img_file": "icone_mot_92.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_92.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_92.png",
+    "img_file": "0092_grandfather_or_a_respected_elderly_man.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0092_grandfather_or_a_respected_elderly_man.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0092_grandfather_or_a_respected_elderly_man.png",
     "examples": [
       {
         "km": "តារស់នៅទីនេះ?",
@@ -4440,9 +4440,9 @@ window.KHMER_DATA = [
     "khmer": "Keo  [កែវ]",
     "pronunciation": "kéo",
     "note": "",
-    "img_file": "icone_mot_93.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_93.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_93.png",
+    "img_file": "0093_glass_crystal_or_figuratively_a_precious.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0093_glass_crystal_or_figuratively_a_precious.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0093_glass_crystal_or_figuratively_a_precious.png",
     "examples": [
       {
         "km": "កែវនេះថ្លៃ?",
@@ -4488,9 +4488,9 @@ window.KHMER_DATA = [
     "khmer": "Yeay   [យាយ]",
     "pronunciation": "Yé-aille",
     "note": "",
-    "img_file": "icone_mot_94.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_94.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_94.png",
+    "img_file": "0094_grand_mother.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0094_grand_mother.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0094_grand_mother.png",
     "examples": [
       {
         "km": "យាយស្រឡាញ់កូន?",
@@ -4536,9 +4536,9 @@ window.KHMER_DATA = [
     "khmer": "Pouk néak",
     "pronunciation": "pou néak",
     "note": "",
-    "img_file": "icone_mot_95.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_95.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_95.png",
+    "img_file": "0095_you_plural_casual.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0095_you_plural_casual.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0095_you_plural_casual.png",
     "examples": [
       {
         "km": "ពួកអ្នកទៅណា?",
@@ -4584,9 +4584,9 @@ window.KHMER_DATA = [
     "khmer": "lok -  louk",
     "pronunciation": "louk",
     "note": "",
-    "img_file": "icone_mot_96.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_96.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_96.png",
+    "img_file": "0096_you_with_respect.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0096_you_with_respect.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0096_you_with_respect.png",
     "examples": [
       {
         "km": "លោកសុខសប្បាយទេ",
@@ -4632,9 +4632,9 @@ window.KHMER_DATA = [
     "khmer": "Lok srey",
     "pronunciation": "louk sréy",
     "note": "",
-    "img_file": "icone_mot_97.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_97.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_97.png",
+    "img_file": "0097_you_plural_women_with_respect.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0097_you_plural_women_with_respect.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0097_you_plural_women_with_respect.png",
     "examples": [
       {
         "km": "លោកស្រីស្រឡាញ់ផ្កា?",
@@ -4680,9 +4680,9 @@ window.KHMER_DATA = [
     "khmer": "lok",
     "pronunciation": "louk",
     "note": "",
-    "img_file": "icone_mot_98.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_98.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_98.png",
+    "img_file": "0098_you_plural_men_with_respect.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0098_you_plural_men_with_respect.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0098_you_plural_men_with_respect.png",
     "examples": [
       {
         "km": "លោកចូលចិត្តទីនេះ?",
@@ -4728,9 +4728,9 @@ window.KHMER_DATA = [
     "khmer": "bong poun",
     "pronunciation": "bong poun",
     "note": "",
-    "img_file": "icone_mot_99.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_99.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_99.png",
+    "img_file": "0099_you_plural_mixed_men_women_with_respect.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0099_you_plural_mixed_men_women_with_respect.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0099_you_plural_mixed_men_women_with_respect.png",
     "examples": [
       {
         "km": "បងប្អូនសុខសប្បាយទេ",
@@ -4776,9 +4776,9 @@ window.KHMER_DATA = [
     "khmer": "vie",
     "pronunciation": "vie",
     "note": "",
-    "img_file": "icone_mot_100.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_100.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_100.png",
+    "img_file": "0100_it.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0100_it.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0100_it.png",
     "examples": [
       {
         "km": "វានៅជិតនេះ?",
@@ -4824,9 +4824,9 @@ window.KHMER_DATA = [
     "khmer": "knong ក្នុង",
     "pronunciation": "knong - klong",
     "note": "",
-    "img_file": "icone_mot_101.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_101.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_101.png",
+    "img_file": "0101_in.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0101_in.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0101_in.png",
     "examples": [
       {
         "km": "ខ្ញុំនៅក្នុងផ្ទះ?",
@@ -4872,9 +4872,9 @@ window.KHMER_DATA = [
     "khmer": "khan knong",
     "pronunciation": "khan knong",
     "note": "",
-    "img_file": "icone_mot_102.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_102.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_102.png",
+    "img_file": "0102_inside.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0102_inside.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0102_inside.png",
     "examples": [
       {
         "km": "នៅខាងក្នុង?",
@@ -4920,9 +4920,9 @@ window.KHMER_DATA = [
     "khmer": "kraou",
     "pronunciation": "kraou",
     "note": "",
-    "img_file": "icone_mot_103.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_103.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_103.png",
+    "img_file": "0103_out.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0103_out.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0103_out.png",
     "examples": [
       {
         "km": "នៅខាងក្រៅ?",
@@ -4968,9 +4968,9 @@ window.KHMER_DATA = [
     "khmer": "lee",
     "pronunciation": "lôu",
     "note": "",
-    "img_file": "icone_mot_104.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_104.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_104.png",
+    "img_file": "0104_on_up_above.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0104_on_up_above.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0104_on_up_above.png",
     "examples": [
       {
         "km": "នៅលើតុ?",
@@ -5016,9 +5016,9 @@ window.KHMER_DATA = [
     "khmer": "khang lee",
     "pronunciation": "khang lôu",
     "note": "",
-    "img_file": "icone_mot_105.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_105.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_105.png",
+    "img_file": "0105_upside.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0105_upside.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0105_upside.png",
     "examples": [
       {
         "km": "នៅខាងលើ?",
@@ -5064,9 +5064,9 @@ window.KHMER_DATA = [
     "khmer": "kraoum",
     "pronunciation": "kraoum",
     "note": "",
-    "img_file": "icone_mot_106.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_106.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_106.png",
+    "img_file": "0106_under.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0106_under.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0106_under.png",
     "examples": [
       {
         "km": "នៅក្រោមតុ?",
@@ -5112,9 +5112,9 @@ window.KHMER_DATA = [
     "khmer": "trong",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_107.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_107.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_107.png",
+    "img_file": "0107_straight_direction.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0107_straight_direction.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0107_straight_direction.png",
     "examples": [
       {
         "km": "ទៅត្រង់?",
@@ -5160,9 +5160,9 @@ window.KHMER_DATA = [
     "khmer": "ថ្ងៃ (khang sdam day - khang sdam)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_108.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_108.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_108.png",
+    "img_file": "0108_right_side.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0108_right_side.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0108_right_side.png",
     "examples": [
       {
         "km": "នៅខាងស្តាំ?",
@@ -5208,9 +5208,9 @@ window.KHMER_DATA = [
     "khmer": "ថ្ងៃ (khang chvieng day - khang chvieng)",
     "pronunciation": "kagn tchwein",
     "note": "",
-    "img_file": "icone_mot_109.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_109.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_109.png",
+    "img_file": "0109_left_side.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0109_left_side.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0109_left_side.png",
     "examples": [
       {
         "km": "នៅខាងឆ្វេង?",
@@ -5256,9 +5256,9 @@ window.KHMER_DATA = [
     "khmer": "khang kraouy",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_110.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_110.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_110.png",
+    "img_file": "0110_behind.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0110_behind.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0110_behind.png",
     "examples": [
       {
         "km": "នៅខាងក្រោយ?",
@@ -5304,9 +5304,9 @@ window.KHMER_DATA = [
     "khmer": "mouk - khang mouk",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_111.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_111.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_111.png",
+    "img_file": "0111_in_front_of.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0111_in_front_of.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0111_in_front_of.png",
     "examples": [
       {
         "km": "នៅខាងមុខ?",
@@ -5352,9 +5352,9 @@ window.KHMER_DATA = [
     "khmer": "prǒ dǎp prœ prǎh sǒm rǎp nyǎm bāy  ប្រដាប់ប្រើប្រាស់សម្រាប់ញ៉ាំបាយ",
     "pronunciation": "",
     "note": "Spoon = slāb prīa ស្លាបព្រា \n\nFork = sǒm សម \n\nKnife = kǎm bǐt កាំបិត",
-    "img_file": "icone_mot_112.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_112.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_112.png",
+    "img_file": "0112_cutelry_spoon_fork_knife.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0112_cutelry_spoon_fork_knife.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0112_cutelry_spoon_fork_knife.png",
     "examples": [
       {
         "km": "ប្រដាប់ប្រើប្រាស់សម្រាប់ញ៉ាំបាយនេះមានស្លាបព្រា សម និងកាំបិត",
@@ -5405,9 +5405,9 @@ window.KHMER_DATA = [
     "khmer": "ប (bot)",
     "pronunciation": "bat",
     "note": "",
-    "img_file": "icone_mot_113.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_113.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_113.png",
+    "img_file": "0113_to_turn.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0113_to_turn.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0113_to_turn.png",
     "examples": [
       {
         "km": "បត់ស្តាំ?",
@@ -5453,9 +5453,9 @@ window.KHMER_DATA = [
     "khmer": "ទៅ (tiw winh)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_114.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_114.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_114.png",
+    "img_file": "0114_go_back.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0114_go_back.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0114_go_back.png",
     "examples": [
       {
         "km": "ទៅវិញ?",
@@ -5501,9 +5501,9 @@ window.KHMER_DATA = [
     "khmer": "មក (mok winh)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_115.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_115.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_115.png",
+    "img_file": "0115_come_back.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0115_come_back.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0115_come_back.png",
     "examples": [
       {
         "km": "មកវិញឆាប់ៗ?",
@@ -5549,9 +5549,9 @@ window.KHMER_DATA = [
     "khmer": "ភ្ញាក់ពីគេង (phniak bikè)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_116.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_116.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_116.png",
+    "img_file": "0116_to_wake_up.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0116_to_wake_up.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0116_to_wake_up.png",
     "examples": [
       {
         "km": "ខ្ញុំភ្ញាក់ពីគេង?",
@@ -5597,9 +5597,9 @@ window.KHMER_DATA = [
     "khmer": "គេង (keng)",
     "pronunciation": "keign à verifier",
     "note": "",
-    "img_file": "icone_mot_117.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_117.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_117.png",
+    "img_file": "0117_to_sleep.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0117_to_sleep.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0117_to_sleep.png",
     "examples": [
       {
         "km": "ខ្ញុំចង់គេង?",
@@ -5645,9 +5645,9 @@ window.KHMER_DATA = [
     "khmer": "daə",
     "pronunciation": "daə ( r )",
     "note": "",
-    "img_file": "icone_mot_118.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_118.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_118.png",
+    "img_file": "0118_to_walk_to.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0118_to_walk_to.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0118_to_walk_to.png",
     "examples": [
       {
         "km": "ខ្ញុំដើរទៅសាលា?",
@@ -5693,9 +5693,9 @@ window.KHMER_DATA = [
     "khmer": "chlaey",
     "pronunciation": "tchlaoui",
     "note": "",
-    "img_file": "icone_mot_119.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_119.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_119.png",
+    "img_file": "0119_to_reply.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0119_to_reply.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0119_to_reply.png",
     "examples": [
       {
         "km": "សូមឆ្លើយសំណួរ?",
@@ -5741,9 +5741,9 @@ window.KHMER_DATA = [
     "khmer": "ruut",
     "pronunciation": "ruôt",
     "note": "",
-    "img_file": "icone_mot_120.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_120.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_120.png",
+    "img_file": "0120_to_run.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0120_to_run.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0120_to_run.png",
     "examples": [
       {
         "km": "ខ្ញុំរត់ហាត់ប្រាណ?",
@@ -5789,9 +5789,9 @@ window.KHMER_DATA = [
     "khmer": "yum",
     "pronunciation": "youm",
     "note": "",
-    "img_file": "icone_mot_121.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_121.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_121.png",
+    "img_file": "0121_to_cry.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0121_to_cry.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0121_to_cry.png",
     "examples": [
       {
         "km": "កុំយំ?",
@@ -5837,9 +5837,9 @@ window.KHMER_DATA = [
     "khmer": "ជួយ (cuey)",
     "pronunciation": "tchuey",
     "note": "",
-    "img_file": "icone_mot_122.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_122.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_122.png",
+    "img_file": "0122_to_help.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0122_to_help.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0122_to_help.png",
     "examples": [
       {
         "km": "ជួយខ្ញុំផង?",
@@ -5885,9 +5885,9 @@ window.KHMER_DATA = [
     "khmer": "ធនាគារ (thor neikei)",
     "pronunciation": "thor nirkir",
     "note": "",
-    "img_file": "icone_mot_123.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_123.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_123.png",
+    "img_file": "0123_bank.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0123_bank.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0123_bank.png",
     "examples": [
       {
         "km": "ធនាគារនៅឯណា?",
@@ -5933,9 +5933,9 @@ window.KHMER_DATA = [
     "khmer": "សណ្ឋាគារ (Santhéak-ankia .)",
     "pronunciation": "san-takia",
     "note": "Santheak = a rest \n\nAnkea = a building",
-    "img_file": "icone_mot_124.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_124.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_124.png",
+    "img_file": "0124_hotel.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0124_hotel.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0124_hotel.png",
     "examples": [
       {
         "km": "ខ្ញុំបានកក់បន្ទប់នៅសណ្ឋាគារ?",
@@ -5981,9 +5981,9 @@ window.KHMER_DATA = [
     "khmer": "ផ្ទះ (pteah som neak)",
     "pronunciation": "ptéah somnak",
     "note": "",
-    "img_file": "icone_mot_125.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_125.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_125.png",
+    "img_file": "0125_guest_house.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0125_guest_house.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0125_guest_house.png",
     "examples": [
       {
         "km": "ផ្ទះសំណាក់នៅជិតនេះ?",
@@ -6029,9 +6029,9 @@ window.KHMER_DATA = [
     "khmer": "មន្ទីរពេទ្យ (moun tii pbêt)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_126.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_126.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_126.png",
+    "img_file": "0126_hospital.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0126_hospital.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0126_hospital.png",
     "examples": [
       {
         "km": "ទៅមន្ទីរពេទ្យ?",
@@ -6077,9 +6077,9 @@ window.KHMER_DATA = [
     "khmer": "reah vihea",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_127.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_127.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_127.png",
+    "img_file": "0127_church.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0127_church.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0127_church.png",
     "examples": [
       {
         "km": "ព្រះវិហារស្អាតណាស់?",
@@ -6125,9 +6125,9 @@ window.KHMER_DATA = [
     "khmer": "kaareeyaa lay",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_128.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_128.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_128.png",
+    "img_file": "0128_office.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0128_office.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0128_office.png",
     "examples": [
       {
         "km": "ខ្ញុំនៅការិយាល័យ?",
@@ -6173,9 +6173,9 @@ window.KHMER_DATA = [
     "khmer": "ទីក្រុង (tiikrong - krong)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_129.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_129.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_129.png",
+    "img_file": "0129_city.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0129_city.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0129_city.png",
     "examples": [
       {
         "km": "ក្រុងភ្នំពេញ?",
@@ -6221,9 +6221,9 @@ window.KHMER_DATA = [
     "khmer": "khaet",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_130.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_130.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_130.png",
+    "img_file": "0130_province.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0130_province.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0130_province.png",
     "examples": [
       {
         "km": "ខេត្តសៀមរាប?",
@@ -6269,9 +6269,9 @@ window.KHMER_DATA = [
     "khmer": "krôm hun",
     "pronunciation": "krôm houn",
     "note": "",
-    "img_file": "icone_mot_131.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_131.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_131.png",
+    "img_file": "0131_company.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0131_company.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0131_company.png",
     "examples": [
       {
         "km": "ក្រុមហ៊ុនខ្ញុំ?",
@@ -6317,9 +6317,9 @@ window.KHMER_DATA = [
     "khmer": "orkaa - ankô",
     "pronunciation": "ankô",
     "note": "",
-    "img_file": "icone_mot_132.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_132.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_132.png",
+    "img_file": "0132_ngo_non_government_organization.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0132_ngo_non_government_organization.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0132_ngo_non_government_organization.png",
     "examples": [
       {
         "km": "ខ្ញុំធ្វើការនៅអង្គការ?",
@@ -6365,9 +6365,9 @@ window.KHMER_DATA = [
     "khmer": "rotha pei baal",
     "pronunciation": "rotha pii baal",
     "note": "",
-    "img_file": "icone_mot_133.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_133.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_133.png",
+    "img_file": "0133_government.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0133_government.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0133_government.png",
     "examples": [
       {
         "km": "គាត់ធ្វើការនៅរដ្ឋាភិបាល?",
@@ -6413,9 +6413,9 @@ window.KHMER_DATA = [
     "khmer": "ប (ban tòp dtoo él pnyíev.)",
     "pronunciation": "",
     "note": "Dtoo-él [ទទួល]: to welcome, to receive \n\n \nPnyíev [ភ្ញៀវ]: guest",
-    "img_file": "icone_mot_134.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_134.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_134.png",
+    "img_file": "0134_living_room.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0134_living_room.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0134_living_room.png",
     "examples": [
       {
         "km": "បន្ទប់ទទួលភ្ញៀវនេះធំ?",
@@ -6461,9 +6461,9 @@ window.KHMER_DATA = [
     "khmer": "saareah mountii",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_135.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_135.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_135.png",
+    "img_file": "0135_museum.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0135_museum.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0135_museum.png",
     "examples": [
       {
         "km": "ខ្ញុំទៅសារមន្ទីរ?",
@@ -6509,9 +6509,9 @@ window.KHMER_DATA = [
     "khmer": "psaa toum loup - psaa toum noup.",
     "pronunciation": "psaa toum loup - psaa toum noup.",
     "note": "Tumnéup [ទំនើប] or toum loup = Modern, sophisticated",
-    "img_file": "icone_mot_136.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_136.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_136.png",
+    "img_file": "0136_supermarket.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0136_supermarket.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0136_supermarket.png",
     "examples": [
       {
         "km": "ខ្ញុំទិញម្ហូបនៅផ្សារទំនើប?",
@@ -6557,9 +6557,9 @@ window.KHMER_DATA = [
     "khmer": "moet tonle",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_137.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_137.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_137.png",
+    "img_file": "0137_riverside.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0137_riverside.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0137_riverside.png",
     "examples": [
       {
         "km": "មាត់ទន្លេស្អាតណាស់?",
@@ -6605,9 +6605,9 @@ window.KHMER_DATA = [
     "khmer": "phoum",
     "pronunciation": "poum",
     "note": "",
-    "img_file": "icone_mot_138.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_138.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_138.png",
+    "img_file": "0138_village.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0138_village.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0138_village.png",
     "examples": [
       {
         "km": "ភូមិនេះមានផ្ទះច្រើន?",
@@ -6653,9 +6653,9 @@ window.KHMER_DATA = [
     "khmer": "neak naa",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_139.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_139.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_139.png",
+    "img_file": "0139_who.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0139_who.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0139_who.png",
     "examples": [
       {
         "km": "តើអ្នកណាម្ក?",
@@ -6701,9 +6701,9 @@ window.KHMER_DATA = [
     "khmer": "qakrac - ah krak អាក្រក់",
     "pronunciation": "akro (k)",
     "note": "",
-    "img_file": "icone_mot_140.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_140.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_140.png",
+    "img_file": "0140_bad.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0140_bad.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0140_bad.png",
     "examples": [
       {
         "km": "ម្ហូបនេះអាក្រក់?",
@@ -6749,9 +6749,9 @@ window.KHMER_DATA = [
     "khmer": "qakrac ciɘȠ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_141.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_141.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_141.png",
+    "img_file": "0141_worse.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0141_worse.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0141_worse.png",
     "examples": [
       {
         "km": "ម្ហូបនេះអាក្រក់?",
@@ -6797,9 +6797,9 @@ window.KHMER_DATA = [
     "khmer": "yit",
     "pronunciation": "yout",
     "note": "",
-    "img_file": "icone_mot_142.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_142.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_142.png",
+    "img_file": "0142_slow_late.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0142_slow_late.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0142_slow_late.png",
     "examples": [
       {
         "km": "ឡានក្រុងយឺតណាស់?",
@@ -6845,9 +6845,9 @@ window.KHMER_DATA = [
     "khmer": "vêeng",
     "pronunciation": "vwéign",
     "note": "",
-    "img_file": "icone_mot_143.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_143.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_143.png",
+    "img_file": "0143_long.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0143_long.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0143_long.png",
     "examples": [
       {
         "km": "តុនេះវែងណាស់?",
@@ -6893,9 +6893,9 @@ window.KHMER_DATA = [
     "khmer": "plov ផ្លូវ - dong plov ង់ផ្លូវ",
     "pronunciation": "plôw",
     "note": "",
-    "img_file": "icone_mot_144.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_144.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_144.png",
+    "img_file": "0144_road_street.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0144_road_street.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0144_road_street.png",
     "examples": [
       {
         "km": "នេះជាផ្លូវវែងជាងគេនៅភ្នំពេញ?",
@@ -6946,9 +6946,9 @@ window.KHMER_DATA = [
     "khmer": "sàk",
     "pronunciation": "sa (k)",
     "note": "",
-    "img_file": "icone_mot_145.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_145.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_145.png",
+    "img_file": "0145_hair.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0145_hair.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0145_hair.png",
     "examples": [
       {
         "km": "សក់ខ្ញុំវែង?",
@@ -6994,9 +6994,9 @@ window.KHMER_DATA = [
     "khmer": "kpueah",
     "pronunciation": "kpoua",
     "note": "",
-    "img_file": "icone_mot_146.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_146.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_146.png",
+    "img_file": "0146_tall_high.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0146_tall_high.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0146_tall_high.png",
     "examples": [
       {
         "km": "បងប្រុសខ្ញុំខ្ពស់ជាងខ្ញុំ?",
@@ -7042,9 +7042,9 @@ window.KHMER_DATA = [
     "khmer": "â kīa",
     "pronunciation": "O-kii-a",
     "note": "",
-    "img_file": "icone_mot_147.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_147.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_147.png",
+    "img_file": "0147_building.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0147_building.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0147_building.png",
     "examples": [
       {
         "km": "អគារនេះខ្ពស់?",
@@ -7090,9 +7090,9 @@ window.KHMER_DATA = [
     "khmer": "មនុស្ស (tieb)",
     "pronunciation": "tiip",
     "note": "",
-    "img_file": "icone_mot_148.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_148.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_148.png",
+    "img_file": "0148_short_person.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0148_short_person.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0148_short_person.png",
     "examples": [
       {
         "km": "គាត់ទាបណាស់?",
@@ -7138,9 +7138,9 @@ window.KHMER_DATA = [
     "khmer": "khlay",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_149.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_149.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_149.png",
+    "img_file": "0149_short_thing.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0149_short_thing.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0149_short_thing.png",
     "examples": [
       {
         "km": "ខោនេះខ្លី?",
@@ -7186,9 +7186,9 @@ window.KHMER_DATA = [
     "khmer": "សោកសៅ (pii baak jet)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_150.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_150.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_150.png",
+    "img_file": "0150_sad.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0150_sad.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0150_sad.png",
     "examples": [
       {
         "km": "ខ្ញុំពិបាកចិត្តណាស់?",
@@ -7234,9 +7234,9 @@ window.KHMER_DATA = [
     "khmer": "sraal",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_151.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_151.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_151.png",
+    "img_file": "0151_light_weight.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0151_light_weight.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0151_light_weight.png",
     "examples": [
       {
         "km": "វ៉ាលីនេះស្រាល?",
@@ -7282,9 +7282,9 @@ window.KHMER_DATA = [
     "khmer": "thngòan",
     "pronunciation": "tgnouan",
     "note": "",
-    "img_file": "icone_mot_152.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_152.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_152.png",
+    "img_file": "0152_heavy_weight.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0152_heavy_weight.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0152_heavy_weight.png",
     "examples": [
       {
         "km": "វ៉ាលីខ្ញុំធ្ងន់ណាស់?",
@@ -7330,9 +7330,9 @@ window.KHMER_DATA = [
     "khmer": "ruɘc haey",
     "pronunciation": "roui (k) haouy",
     "note": "",
-    "img_file": "icone_mot_153.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_153.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_153.png",
+    "img_file": "0153_and_then.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0153_and_then.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0153_and_then.png",
     "examples": [
       {
         "km": "ខ្ញុំញ៉ាំបាយ រួចហើយខ្ញុំផឹកកាហ្វេ?",
@@ -7378,9 +7378,9 @@ window.KHMER_DATA = [
     "khmer": "bântoăp pī nùh - ruɘc pii nuh",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_154.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_154.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_154.png",
+    "img_file": "0154_after_that.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0154_after_that.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0154_after_that.png",
     "examples": [
       {
         "km": "យើងញ៉ាំបាយជាមួយគ្នា បន្ទាប់ពីនោះយើងត្រឡប់ទៅវិញ?",
@@ -7426,9 +7426,9 @@ window.KHMER_DATA = [
     "khmer": "āach sâm-rēak - sâm-rēak  [more used]",
     "pronunciation": "a (ch) somrea (k) - somreak",
     "note": "",
-    "img_file": "icone_mot_155.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_155.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_155.png",
+    "img_file": "0155_to_have_a_rest_a_rest.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0155_to_have_a_rest_a_rest.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0155_to_have_a_rest_a_rest.png",
     "examples": [
       {
         "km": "អ្នកអាចសម្រាកនៅទីនេះ?",
@@ -7474,9 +7474,9 @@ window.KHMER_DATA = [
     "khmer": "rô haut dol - dol",
     "pronunciation": "rô hô daoul",
     "note": "",
-    "img_file": "icone_mot_156.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_156.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_156.png",
+    "img_file": "0156_until.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0156_until.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0156_until.png",
     "examples": [
       {
         "km": "ខ្ញុំធ្វើការដល់យប់?",
@@ -7522,9 +7522,9 @@ window.KHMER_DATA = [
     "khmer": "pii mun ពីមុន.",
     "pronunciation": "",
     "note": "Before doing something = mun pelមុនពេល",
-    "img_file": "icone_mot_157.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_157.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_157.png",
+    "img_file": "0157_before_in_the_past.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0157_before_in_the_past.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0157_before_in_the_past.png",
     "examples": [
       {
         "km": "ពីមុនខ្ញុំរស់នៅស្រុកខ្មែរ?",
@@ -7570,9 +7570,9 @@ window.KHMER_DATA = [
     "khmer": "niyeay aajeag",
     "pronunciation": "nik yei andjang",
     "note": "",
-    "img_file": "icone_mot_158.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_158.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_158.png",
+    "img_file": "0158_by_the_way.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0158_by_the_way.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0158_by_the_way.png",
     "examples": [
       {
         "km": "និយាយអញ្ចឹង តើអ្នកសុខសប្បាយទេ?",
@@ -7618,9 +7618,9 @@ window.KHMER_DATA = [
     "khmer": "leuk laen tae",
     "pronunciation": "leuk laegn tay",
     "note": "",
-    "img_file": "icone_mot_159.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_159.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_159.png",
+    "img_file": "0159_except.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0159_except.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0159_except.png",
     "examples": [
       {
         "km": "ទាំងអស់គ្នាទៅ លើកលែងតែខ្ញុំ?",
@@ -7666,9 +7666,9 @@ window.KHMER_DATA = [
     "khmer": "ខែ (khae)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_160.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_160.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_160.png",
+    "img_file": "0160_month.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0160_month.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0160_month.png",
     "examples": [
       {
         "km": "ខែនេះក្ដៅណាស់?",
@@ -7714,9 +7714,9 @@ window.KHMER_DATA = [
     "khmer": "cie tou tiw",
     "pronunciation": "tchia tou tôw",
     "note": "",
-    "img_file": "icone_mot_161.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_161.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_161.png",
+    "img_file": "0161_generally.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0161_generally.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0161_generally.png",
     "examples": [
       {
         "km": "ជាទូទៅខ្ញុំញ៉ាំបាយនៅផ្ទះ?",
@@ -7762,9 +7762,9 @@ window.KHMER_DATA = [
     "khmer": "kroen tae - krontai … tee",
     "pronunciation": "kroan tai",
     "note": "",
-    "img_file": "icone_mot_162.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_162.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_162.png",
+    "img_file": "0162_just.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0162_just.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0162_just.png",
     "examples": [
       {
         "km": "ខ្ញុំគ្រាន់តែចង់ដឹង?",
@@ -7810,9 +7810,9 @@ window.KHMER_DATA = [
     "khmer": "tae  [តែ] -  ponnoh  [ប៉ុណ្ណោះ]",
     "pronunciation": "tai - pônnôh",
     "note": "",
-    "img_file": "icone_mot_163.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_163.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_163.png",
+    "img_file": "0163_only.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0163_only.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0163_only.png",
     "examples": [
       {
         "km": "ខ្ញុំមានបងស្រីតែម្នាក់ប៉ុណ្ណោះ?",
@@ -7858,9 +7858,9 @@ window.KHMER_DATA = [
     "khmer": "taen tae",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_164.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_164.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_164.png",
+    "img_file": "0164_always.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0164_always.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0164_always.png",
     "examples": [
       {
         "km": "គាត់តែងតែមកយឺត?",
@@ -7906,9 +7906,9 @@ window.KHMER_DATA = [
     "khmer": "niek noep",
     "pronunciation": "nik noap",
     "note": "",
-    "img_file": "icone_mot_165.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_165.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_165.png",
+    "img_file": "0165_often_more_often.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0165_often_more_often.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0165_often_more_often.png",
     "examples": [
       {
         "km": "ខ្ញុំទៅផ្សារញឹកញាប់?",
@@ -7954,9 +7954,9 @@ window.KHMER_DATA = [
     "khmer": "chab chab nih- bantuec tiet",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_166.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_166.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_166.png",
+    "img_file": "0166_soon.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0166_soon.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0166_soon.png",
     "examples": [
       {
         "km": "យើងនឹងជួបគ្នាឆាប់ៗនេះ?",
@@ -8002,9 +8002,9 @@ window.KHMER_DATA = [
     "khmer": "thmay thmay nih",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_167.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_167.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_167.png",
+    "img_file": "0167_recently.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0167_recently.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0167_recently.png",
     "examples": [
       {
         "km": "ថ្មីៗនេះខ្ញុំរៀនខ្មែរ?",
@@ -8050,9 +8050,9 @@ window.KHMER_DATA = [
     "khmer": "kom raa",
     "pronunciation": "kôm rôô",
     "note": "",
-    "img_file": "icone_mot_168.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_168.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_168.png",
+    "img_file": "0168_rarely.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0168_rarely.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0168_rarely.png",
     "examples": [
       {
         "km": "ខ្ញុំកម្រទៅមាត់ទន្លេ?",
@@ -8098,9 +8098,9 @@ window.KHMER_DATA = [
     "khmer": "ពេលវេលា (you you madong)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_169.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_169.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_169.png",
+    "img_file": "0169_ocasionally.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0169_ocasionally.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0169_ocasionally.png",
     "examples": [
       {
         "km": "គាត់មកលេងយូរៗម្ដង?",
@@ -8146,9 +8146,9 @@ window.KHMER_DATA = [
     "khmer": "sab tgnay nih",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_170.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_170.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_170.png",
+    "img_file": "0170_these_days_nowadays.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0170_these_days_nowadays.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0170_these_days_nowadays.png",
     "examples": [
       {
         "km": "សព្វថ្ងៃនេះជីវិតពិបាក?",
@@ -8194,9 +8194,9 @@ window.KHMER_DATA = [
     "khmer": "ឥឡូវ (taɘb taɘ)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_171.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_171.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_171.png",
+    "img_file": "0171_just_now.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0171_just_now.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0171_just_now.png",
     "examples": [
       {
         "km": "គាត់ទើបតែមកដល់?",
@@ -8242,9 +8242,9 @@ window.KHMER_DATA = [
     "khmer": "mei rean",
     "pronunciation": "mei rin",
     "note": "",
-    "img_file": "icone_mot_172.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_172.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_172.png",
+    "img_file": "0172_lesson.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0172_lesson.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0172_lesson.png",
     "examples": [
       {
         "km": "មេរៀននេះសំខាន់?",
@@ -8290,9 +8290,9 @@ window.KHMER_DATA = [
     "khmer": "sik  [សិស្ស]",
     "pronunciation": "seu (k)",
     "note": "",
-    "img_file": "icone_mot_173.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_173.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_173.png",
+    "img_file": "0173_schoolar.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0173_schoolar.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0173_schoolar.png",
     "examples": [
       {
         "km": "សិស្សរៀនភាសាបារាំង?",
@@ -8338,9 +8338,9 @@ window.KHMER_DATA = [
     "khmer": "Niqsat  [និស្សិត] - Sih សិស្ស",
     "pronunciation": "nik seu (t) - seuh  (ni-k- seuh  - seuh)",
     "note": "",
-    "img_file": "icone_mot_174.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_174.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_174.png",
+    "img_file": "0174_student_in_the_university.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0174_student_in_the_university.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0174_student_in_the_university.png",
     "examples": [
       {
         "km": "ខ្ញុំជានិស្សិតនៅសាលានេះ?",
@@ -8386,9 +8386,9 @@ window.KHMER_DATA = [
     "khmer": "pél tgnay",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_175.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_175.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_175.png",
+    "img_file": "0175_noon.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0175_noon.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0175_noon.png",
     "examples": [
       {
         "km": "ខ្ញុំញ៉ាំបាយពេលថ្ងៃ?",
@@ -8434,9 +8434,9 @@ window.KHMER_DATA = [
     "khmer": "ពេលយប់ (pél youb)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_176.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_176.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_176.png",
+    "img_file": "0176_night.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0176_night.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0176_night.png",
     "examples": [
       {
         "km": "ពេលយប់ខ្ញុំសម្រាក?",
@@ -8482,9 +8482,9 @@ window.KHMER_DATA = [
     "khmer": "youb nih - pel youb",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_177.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_177.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_177.png",
+    "img_file": "0177_tonight.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0177_tonight.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0177_tonight.png",
     "examples": [
       {
         "km": "យប់នេះខ្ញុំទំនេរ?",
@@ -8530,9 +8530,9 @@ window.KHMER_DATA = [
     "khmer": "** Monday: ថ្ងៃចន្ទ  [thngai chăn] \n** Tuesday: ថ្ងៃអង្គារ  [thngai ǎng-kea]\n** Wednesday: ថ្ងៃពុធ  [thngai pŭt]\n** Thursday: ថ្ងៃព្រហស្បតិ៍  [thngai prŏh-hĕah]\n** Friday: ថ្ងៃសុក្រ  [thngai sŏk]\n** Saturday: ថ្ងៃសៅរ៍  [thngai săo]\n** Sunday: ថ្ងៃអាទិត្យ  [thngai ādĭt]",
     "pronunciation": "",
     "note": "** Monday: ថ្ងៃចន្ទ  [thngai chăn] \n\n** Tuesday: ថ្ងៃអង្គារ  [thngai ǎng-kea]\n\n** Wednesday: ថ្ងៃពុធ  [thngai pŭt]\n\n** Thursday: ថ្ងៃព្រហស្បតិ៍  [thngai prŏh-hĕah]\n\n** Friday: ថ្ងៃសុក្រ  [thngai sŏk]\n\n** Saturday: ថ្ងៃសៅរ៍  [thngai săo]\n\n** Sunday: ថ្ងៃអាទិត្យ  [thngai ādĭt]",
-    "img_file": "icone_mot_178.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_178.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_178.png",
+    "img_file": "0178_days_of_the_week.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0178_days_of_the_week.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0178_days_of_the_week.png",
     "examples": [
       {
         "km": "ខ្ញុំធ្វើការថ្ងៃចន្ទ ថ្ងៃអង្គារ និងថ្ងៃពុធ។",
@@ -8578,9 +8578,9 @@ window.KHMER_DATA = [
     "khmer": "សប្តាហ៍ (cong qatit)",
     "pronunciation": "djong anteut",
     "note": "",
-    "img_file": "icone_mot_179.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_179.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_179.png",
+    "img_file": "0179_week_end.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0179_week_end.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0179_week_end.png",
     "examples": [
       {
         "km": "ខ្ញុំទៅលេងនៅចុងអាទិត្យ?",
@@ -8621,9 +8621,9 @@ window.KHMER_DATA = [
     "khmer": "សប្តាហ៍ (qatit kraouy)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_180.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_180.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_180.png",
+    "img_file": "0180_next_week.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0180_next_week.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0180_next_week.png",
     "examples": [
       {
         "km": "យើងជួបគ្នាអាទិត្យក្រោយ?",
@@ -8664,9 +8664,9 @@ window.KHMER_DATA = [
     "khmer": "ចុងក្រោយ (qatit mun)",
     "pronunciation": "anteut moun",
     "note": "",
-    "img_file": "icone_mot_181.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_181.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_181.png",
+    "img_file": "0181_last_week.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0181_last_week.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0181_last_week.png",
     "examples": [
       {
         "km": "អាទិត្យមុនខ្ញុំរស់នៅទីនេះ?",
@@ -8707,9 +8707,9 @@ window.KHMER_DATA = [
     "khmer": "knea",
     "pronunciation": "knia",
     "note": "",
-    "img_file": "icone_mot_182.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_182.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_182.png",
+    "img_file": "0182_together.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0182_together.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0182_together.png",
     "examples": [
       {
         "km": "យើងទៅជាមួយគ្នា?",
@@ -8750,9 +8750,9 @@ window.KHMER_DATA = [
     "khmer": "kuey tiev",
     "pronunciation": "kouy tiw",
     "note": "",
-    "img_file": "icone_mot_183.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_183.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_183.png",
+    "img_file": "0183_chinese_noodle.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0183_chinese_noodle.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0183_chinese_noodle.png",
     "examples": [
       {
         "km": "ខ្ញុំចង់ញ៉ាំគុយទាវ?",
@@ -8793,9 +8793,9 @@ window.KHMER_DATA = [
     "khmer": "mii",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_184.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_184.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_184.png",
+    "img_file": "0184_noodle.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0184_noodle.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0184_noodle.png",
     "examples": [
       {
         "km": "ខ្ញុំញ៉ាំមីនៅពេលយប់?",
@@ -8836,9 +8836,9 @@ window.KHMER_DATA = [
     "khmer": "muey naa",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_185.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_185.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_185.png",
+    "img_file": "0185_which.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0185_which.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0185_which.png",
     "examples": [
       {
         "km": "មួយណាជារបស់អ្នក?",
@@ -8879,9 +8879,9 @@ window.KHMER_DATA = [
     "khmer": "somnaq  [formal] - snak  [informal]",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_186.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_186.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_186.png",
+    "img_file": "0186_to_stay.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0186_to_stay.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0186_to_stay.png",
     "examples": [
       {
         "km": "ខ្ញុំសំណាក់នៅសណ្ឋាគារ?",
@@ -8927,9 +8927,9 @@ window.KHMER_DATA = [
     "khmer": "mƐƐn",
     "pronunciation": "mèn",
     "note": "",
-    "img_file": "icone_mot_187.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_187.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_187.png",
+    "img_file": "0187_right_to_be_right.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0187_right_to_be_right.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0187_right_to_be_right.png",
     "examples": [
       {
         "km": "មិនមែនទេ?",
@@ -8975,9 +8975,9 @@ window.KHMER_DATA = [
     "khmer": "tik kôw",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_188.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_188.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_188.png",
+    "img_file": "0188_ice.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0188_ice.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0188_ice.png",
     "examples": [
       {
         "km": "សូមទឹកកកតិចៗ?",
@@ -9018,9 +9018,9 @@ window.KHMER_DATA = [
     "khmer": "cɘn",
     "pronunciation": "djèn",
     "note": "",
-    "img_file": "icone_mot_189.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_189.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_189.png",
+    "img_file": "0189_to_leave.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0189_to_leave.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0189_to_leave.png",
     "examples": [
       {
         "km": "ខ្ញុំចេញទៅផ្សារ?",
@@ -9066,9 +9066,9 @@ window.KHMER_DATA = [
     "khmer": "qankaa - qankal - pél naa  [formal].",
     "pronunciation": "ankô",
     "note": "S+V+O+qankal+? (there is no \"tee\" because qankal is already a question verb.\n\nStructure for the future tense S+V+O+អង្កាល?.",
-    "img_file": "icone_mot_190.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_190.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_190.png",
+    "img_file": "0190_when_for_the_future.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0190_when_for_the_future.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0190_when_for_the_future.png",
     "examples": [
       {
         "km": "ពេលណាអ្នកទៅ?",
@@ -9104,9 +9104,9 @@ window.KHMER_DATA = [
     "khmer": "pii qankaa kāl ṇā កាលណា  [formal] - kaal niw",
     "pronunciation": "pii ankal kaa (l) naa - kal now",
     "note": "",
-    "img_file": "icone_mot_191.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_191.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_191.png",
+    "img_file": "0191_when_in_the_past.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0191_when_in_the_past.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0191_when_in_the_past.png",
     "examples": [
       {
         "km": "ពីអង្កាលអ្នកមកដល់",
@@ -9147,9 +9147,9 @@ window.KHMER_DATA = [
     "khmer": "pel naa",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_192.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_192.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_192.png",
+    "img_file": "0192_when.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0192_when.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0192_when.png",
     "examples": [
       {
         "km": "បងទៅសៀមរាបពេលណា?",
@@ -9190,9 +9190,9 @@ window.KHMER_DATA = [
     "khmer": "cap",
     "pronunciation": "tchap",
     "note": "",
-    "img_file": "icone_mot_193.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_193.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_193.png",
+    "img_file": "0193_to_begin.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0193_to_begin.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0193_to_begin.png",
     "examples": [
       {
         "km": "ខ្ញុំចាប់ធ្វើការ?",
@@ -9233,9 +9233,9 @@ window.KHMER_DATA = [
     "khmer": "cap phadaɘm",
     "pronunciation": "tchap adaoum",
     "note": "",
-    "img_file": "icone_mot_194.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_194.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_194.png",
+    "img_file": "0194_to_start.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0194_to_start.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0194_to_start.png",
     "examples": [
       {
         "km": "ចាប់ផ្ដើមមេរៀនថ្មី?",
@@ -9276,9 +9276,9 @@ window.KHMER_DATA = [
     "khmer": "ចាស់ (cah)",
     "pronunciation": "tcha (h)",
     "note": "",
-    "img_file": "icone_mot_195.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_195.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_195.png",
+    "img_file": "0195_old_things_persons.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0195_old_things_persons.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0195_old_things_persons.png",
     "examples": [
       {
         "km": "ផ្ទះនេះចាស់ណាស់?",
@@ -9319,9 +9319,9 @@ window.KHMER_DATA = [
     "khmer": "ថ្មី (thmey)",
     "pronunciation": "thmay",
     "note": "",
-    "img_file": "icone_mot_196.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_196.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_196.png",
+    "img_file": "0196_new_thing.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0196_new_thing.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0196_new_thing.png",
     "examples": [
       {
         "km": "ឡាននេះថ្មី?",
@@ -9362,9 +9362,9 @@ window.KHMER_DATA = [
     "khmer": "k-mêng ក្មេង",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_197.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_197.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_197.png",
+    "img_file": "0197_young_people.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0197_young_people.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0197_young_people.png",
     "examples": [
       {
         "km": "គាត់នៅក្មេង?",
@@ -9405,9 +9405,9 @@ window.KHMER_DATA = [
     "khmer": "het ey ហេតុអី - mek kaa ម៉េចក៏ - moul laa haet qey - mŭl lĕa hèts ĕy មូលហេតុអ្វី -",
     "pronunciation": "hêt ey - mek kô",
     "note": "",
-    "img_file": "icone_mot_198.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_198.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_198.png",
+    "img_file": "0198_why.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0198_why.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0198_why.png",
     "examples": [
       {
         "km": "ហេតុអីបងឆ្លើយមិនបាន",
@@ -9458,9 +9458,9 @@ window.KHMER_DATA = [
     "khmer": "yaȠ mɘc - mɘc",
     "pronunciation": "yang mék -  mék",
     "note": "",
-    "img_file": "icone_mot_199.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_199.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_199.png",
+    "img_file": "0199_how.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0199_how.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0199_how.png",
     "examples": [
       {
         "km": "ធ្វើយ៉ាងម៉េច?",
@@ -9501,9 +9501,9 @@ window.KHMER_DATA = [
     "khmer": "rabuɘh neak naa របស់នាក់ណា",
     "pronunciation": "robeuh neak naa",
     "note": "",
-    "img_file": "icone_mot_200.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_200.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_200.png",
+    "img_file": "0200_whose.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0200_whose.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0200_whose.png",
     "examples": [
       {
         "km": "នេះជារបស់នរណា?",
@@ -9544,9 +9544,9 @@ window.KHMER_DATA = [
     "khmer": "ពេលវេលា (maoung pram bai dop pram niatii)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_201.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_201.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_201.png",
+    "img_file": "0201_time_hour_08h15mn.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0201_time_hour_08h15mn.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0201_time_hour_08h15mn.png",
     "examples": [
       {
         "km": "ម៉ោងប្រាំបីដប់ប្រាំនាទីហើយ?",
@@ -9587,9 +9587,9 @@ window.KHMER_DATA = [
     "khmer": "mun",
     "pronunciation": "moun",
     "note": "",
-    "img_file": "icone_mot_202.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_202.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_202.png",
+    "img_file": "0202_ago.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0202_ago.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0202_ago.png",
     "examples": [
       {
         "km": "ខ្ញុំបានរៀនបើកម៉ូតូពីឆ្នាំមុន?",
@@ -9630,9 +9630,9 @@ window.KHMER_DATA = [
     "khmer": "ពេលវេលា (dal pey)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_203.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_203.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_203.png",
+    "img_file": "0203_it_s_time_to.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0203_it_s_time_to.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0203_it_s_time_to.png",
     "examples": [
       {
         "km": "ដល់ពេលញ៉ាំបាយហើយ?",
@@ -9673,9 +9673,9 @@ window.KHMER_DATA = [
     "khmer": "haɘy niw",
     "pronunciation": "haey now",
     "note": "",
-    "img_file": "icone_mot_204.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_204.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_204.png",
+    "img_file": "0204_yet.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0204_yet.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0204_yet.png",
     "examples": [
       {
         "km": "បងញ៉ាំបាយហើយនៅ",
@@ -9716,9 +9716,9 @@ window.KHMER_DATA = [
     "khmer": "ot toan … niw laey - niw laey",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_205.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_205.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_205.png",
+    "img_file": "0205_not_yet_still.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0205_not_yet_still.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0205_not_yet_still.png",
     "examples": [
       {
         "km": "ខ្ញុំអត់ទាន់ញ៉ាំបាយទេ?",
@@ -9764,9 +9764,9 @@ window.KHMER_DATA = [
     "khmer": "l-aaou ciɘȠ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_206.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_206.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_206.png",
+    "img_file": "0206_better.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0206_better.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0206_better.png",
     "examples": [
       {
         "km": "នេះល្អជាង?",
@@ -9807,9 +9807,9 @@ window.KHMER_DATA = [
     "khmer": "ជ (ciɘȠ kei)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_207.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_207.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_207.png",
+    "img_file": "0207_the_most.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0207_the_most.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0207_the_most.png",
     "examples": [
       {
         "km": "នេះល្អជាងគេ?",
@@ -9850,9 +9850,9 @@ window.KHMER_DATA = [
     "khmer": "tic",
     "pronunciation": "tèk",
     "note": "",
-    "img_file": "icone_mot_208.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_208.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_208.png",
+    "img_file": "0208_a_little_bit.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0208_a_little_bit.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0208_a_little_bit.png",
     "examples": [
       {
         "km": "រៀនតិចៗ?",
@@ -9893,9 +9893,9 @@ window.KHMER_DATA = [
     "khmer": "craɘn",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_209.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_209.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_209.png",
+    "img_file": "0209_more.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0209_more.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0209_more.png",
     "examples": [
       {
         "km": "អរគុណច្រើន?",
@@ -9936,9 +9936,9 @@ window.KHMER_DATA = [
     "khmer": "chìəng kè ជាងគេ - bâm-phòt បំផុត.",
     "pronunciation": "",
     "note": "bâm-phòt is more intense or extreme",
-    "img_file": "icone_mot_210.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_210.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_210.png",
+    "img_file": "0210_the_most.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0210_the_most.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0210_the_most.png",
     "examples": [
       {
         "km": "គាត់ជាមនុស្សខ្ពស់ជាងគេនៅក្នុងក្រុម",
@@ -9984,9 +9984,9 @@ window.KHMER_DATA = [
     "khmer": "ការងារ (kaaȠia)",
     "pronunciation": "kagnia",
     "note": "",
-    "img_file": "icone_mot_211.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_211.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_211.png",
+    "img_file": "0211_job.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0211_job.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0211_job.png",
     "examples": [
       {
         "km": "នេះគឺជាការងារខ្ញុំ?",
@@ -10027,9 +10027,9 @@ window.KHMER_DATA = [
     "khmer": "tôw   [at the end of the sentence]",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_212.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_212.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_212.png",
+    "img_file": "0212_imperative_form_in_a_sentence.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0212_imperative_form_in_a_sentence.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0212_imperative_form_in_a_sentence.png",
     "examples": [
       {
         "km": "ទៅទៅ?",
@@ -10070,9 +10070,9 @@ window.KHMER_DATA = [
     "khmer": "niȠ   [like the future tense]",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_213.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_213.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_213.png",
+    "img_file": "0213_conditional_form.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0213_conditional_form.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0213_conditional_form.png",
     "examples": [
       {
         "km": "ខ្ញុំនឹងទៅ?",
@@ -10113,9 +10113,9 @@ window.KHMER_DATA = [
     "khmer": "ភោជនីយដ្ឋាន (neak bomrae)",
     "pronunciation": "neak boumrae",
     "note": "",
-    "img_file": "icone_mot_214.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_214.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_214.png",
+    "img_file": "0214_waiter_restaurant.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0214_waiter_restaurant.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0214_waiter_restaurant.png",
     "examples": [
       {
         "km": "អ្នកបម្រើស្អាត?",
@@ -10156,9 +10156,9 @@ window.KHMER_DATA = [
     "khmer": "chae kuh",
     "pronunciation": "tcheu kouh",
     "note": "",
-    "img_file": "icone_mot_215.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_215.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_215.png",
+    "img_file": "0215_matches.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0215_matches.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0215_matches.png",
     "examples": [
       {
         "km": "សូមឈើគូស?",
@@ -10199,9 +10199,9 @@ window.KHMER_DATA = [
     "khmer": "daek keh",
     "pronunciation": "dai kéh",
     "note": "",
-    "img_file": "icone_mot_216.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_216.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_216.png",
+    "img_file": "0216_lighter.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0216_lighter.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0216_lighter.png",
     "examples": [
       {
         "km": "ខ្ញុំមានដែកកេះ?",
@@ -10242,9 +10242,9 @@ window.KHMER_DATA = [
     "khmer": "phlaɘȠ",
     "pronunciation": "ploungh",
     "note": "",
-    "img_file": "icone_mot_217.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_217.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_217.png",
+    "img_file": "0217_light.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0217_light.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0217_light.png",
     "examples": [
       {
         "km": "ភ្លើងស្អាតណាស់?",
@@ -10280,9 +10280,9 @@ window.KHMER_DATA = [
     "khmer": "អំពី (chouk bong winh ?)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_218.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_218.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_218.png",
+    "img_file": "0218_and_how_about_you.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0218_and_how_about_you.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0218_and_how_about_you.png",
     "examples": [
       {
         "km": "ខ្ញុំសុខសប្បាយ ចុះបងវិញ",
@@ -10323,9 +10323,9 @@ window.KHMER_DATA = [
     "khmer": "dal",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_219.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_219.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_219.png",
+    "img_file": "0219_to_arrive.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0219_to_arrive.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0219_to_arrive.png",
     "examples": [
       {
         "km": "ផ្ទះខ្ញុំទើបតែមកដល់?",
@@ -10371,9 +10371,9 @@ window.KHMER_DATA = [
     "khmer": "ដឹង (cɘh)",
     "pronunciation": "tchéh",
     "note": "",
-    "img_file": "icone_mot_220.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_220.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_220.png",
+    "img_file": "0220_to_know_to_do_something.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0220_to_know_to_do_something.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0220_to_know_to_do_something.png",
     "examples": [
       {
         "km": "ខ្ញុំចេះនិយាយខ្មែរ?",
@@ -10419,9 +10419,9 @@ window.KHMER_DATA = [
     "khmer": "ដឹង (skoal)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_221.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_221.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_221.png",
+    "img_file": "0221_to_know_a_person_a_place.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0221_to_know_a_person_a_place.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0221_to_know_a_person_a_place.png",
     "examples": [
       {
         "km": "ខ្ញុំស្គាល់គាត់?",
@@ -10467,9 +10467,9 @@ window.KHMER_DATA = [
     "khmer": "ដឹង (diȠ)",
     "pronunciation": "dègn",
     "note": "",
-    "img_file": "icone_mot_222.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_222.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_222.png",
+    "img_file": "0222_to_know_information.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0222_to_know_information.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0222_to_know_information.png",
     "examples": [
       {
         "km": "ខ្ញុំដឹងមេរៀននេះ?",
@@ -10515,9 +10515,9 @@ window.KHMER_DATA = [
     "khmer": "មិត្តភក្តិ (puah-maak  [informal] - mit [meut]  [formal] -  mit pheak [meut péak]  [formal])",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_223.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_223.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_223.png",
+    "img_file": "0223_friend.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0223_friend.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0223_friend.png",
     "examples": [
       {
         "km": "នេះគឺជាភឿកម៉ាកខ្ញុំ?",
@@ -10563,9 +10563,9 @@ window.KHMER_DATA = [
     "khmer": "min dael - ot dael",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_224.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_224.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_224.png",
+    "img_file": "0224_never.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0224_never.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0224_never.png",
     "examples": [
       {
         "km": "ខ្ញុំមិនដែលទៅទីនេះ?",
@@ -10611,9 +10611,9 @@ window.KHMER_DATA = [
     "khmer": "tiehien",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_225.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_225.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_225.png",
+    "img_file": "0225_soldier.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0225_soldier.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0225_soldier.png",
     "examples": [
       {
         "km": "គាត់ជាទាហាន?",
@@ -10659,9 +10659,9 @@ window.KHMER_DATA = [
     "khmer": "cɘmnuen",
     "pronunciation": "thoumnouan",
     "note": "",
-    "img_file": "icone_mot_226.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_226.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_226.png",
+    "img_file": "0226_trade.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0226_trade.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0226_trade.png",
     "examples": [
       {
         "km": "ជំនួញនេះសំខាន់?",
@@ -10707,9 +10707,9 @@ window.KHMER_DATA = [
     "khmer": "neak cɘmnuen",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_227.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_227.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_227.png",
+    "img_file": "0227_businessman.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0227_businessman.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0227_businessman.png",
     "examples": [
       {
         "km": "គាត់ជាអ្នកជំនួញ?",
@@ -10755,9 +10755,9 @@ window.KHMER_DATA = [
     "khmer": "ciɘ yuu nah mↄↄk haey ពេលវេលា",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_228.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_228.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_228.png",
+    "img_file": "0228_for_a_long_time.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0228_for_a_long_time.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0228_for_a_long_time.png",
     "examples": [
       {
         "km": "ខ្ញុំចង់ឃើញអង្គរវត្តយូរណាស់មកហើយ?",
@@ -10803,9 +10803,9 @@ window.KHMER_DATA = [
     "khmer": "ciɘ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_229.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_229.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_229.png",
+    "img_file": "0229_for.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0229_for.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0229_for.png",
     "examples": [
       {
         "km": "នេះគឺសម្រាប់អ្នក?",
@@ -10851,9 +10851,9 @@ window.KHMER_DATA = [
     "khmer": "daɘl",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_230.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_230.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_230.png",
+    "img_file": "0230_to_have_ever.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0230_to_have_ever.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0230_to_have_ever.png",
     "examples": [
       {
         "km": "ខ្ញុំទៅលេងពីរដង?",
@@ -10899,9 +10899,9 @@ window.KHMER_DATA = [
     "khmer": "daaȠ",
     "pronunciation": "dongn",
     "note": "",
-    "img_file": "icone_mot_231.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_231.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_231.png",
+    "img_file": "0231_occasion_occurrence_time.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0231_occasion_occurrence_time.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0231_occasion_occurrence_time.png",
     "examples": [
       {
         "km": "ខ្ញុំ បាន ជួប គេ ដង មួយ ឆ្ងាយ ឆ្ងាយ ។",
@@ -10947,9 +10947,9 @@ window.KHMER_DATA = [
     "khmer": "yuu haey rɨɨ ?",
     "pronunciation": "you haouy rou",
     "note": "",
-    "img_file": "icone_mot_232.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_232.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_232.png",
+    "img_file": "0232_how_long.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0232_how_long.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0232_how_long.png",
     "examples": [
       {
         "km": "អ្នកនៅទីនេះយូរហើយឬ?",
@@ -10990,9 +10990,9 @@ window.KHMER_DATA = [
     "khmer": "mahoub sakmot",
     "pronunciation": "mahô (p) sa (k)môt",
     "note": "",
-    "img_file": "icone_mot_233.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_233.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_233.png",
+    "img_file": "0233_seafood.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0233_seafood.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0233_seafood.png",
     "examples": [
       {
         "km": "ខ្ញុំចូលចិត្តម្ហូបសមុទ្រ?",
@@ -11038,9 +11038,9 @@ window.KHMER_DATA = [
     "khmer": "bœng",
     "pronunciation": "boung",
     "note": "",
-    "img_file": "icone_mot_234.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_234.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_234.png",
+    "img_file": "0234_lake.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0234_lake.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0234_lake.png",
     "examples": [
       {
         "km": "ទឹកបឹងនេះថ្លានិងត្រជាក់ខ្លាំងណាស់?",
@@ -11086,9 +11086,9 @@ window.KHMER_DATA = [
     "khmer": "sahaq roɘt",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_235.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_235.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_235.png",
+    "img_file": "0235_state_only_for_the_usa.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0235_state_only_for_the_usa.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0235_state_only_for_the_usa.png",
     "examples": [
       {
         "km": "គាត់មកពីសហរដ្ឋ?",
@@ -11134,9 +11134,9 @@ window.KHMER_DATA = [
     "khmer": "ponman",
     "pronunciation": "",
     "note": "mɨn Adj + ponman + tee.មិនសូវ...ប៉ុន្មានទេ. Structure: Not so…",
-    "img_file": "icone_mot_236.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_236.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_236.png",
+    "img_file": "0236_not_so.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0236_not_so.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0236_not_so.png",
     "examples": [
       {
         "km": "មិនឆ្ងាញ់ប៉ុន្មានទេ?",
@@ -11182,9 +11182,9 @@ window.KHMER_DATA = [
     "khmer": "noep  [informal] - loun  [formal] - rↄhah",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_237.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_237.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_237.png",
+    "img_file": "0237_fast.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0237_fast.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0237_fast.png",
     "examples": [
       {
         "km": "ខ្ញុំញ៉ាំយាប់?",
@@ -11225,9 +11225,9 @@ window.KHMER_DATA = [
     "khmer": "ស្តាប់ (sdaap)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_238.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_238.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_238.png",
+    "img_file": "0238_to_listen_to_understand.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0238_to_listen_to_understand.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0238_to_listen_to_understand.png",
     "examples": [
       {
         "km": "សូមស្ដាប់ខ្ញុំ?",
@@ -11273,9 +11273,9 @@ window.KHMER_DATA = [
     "khmer": "ល្អ poukae - prasab [prôsap] -chlat [tchlat].",
     "pronunciation": "",
     "note": "S + poukāe + V + O. S +ពូកែ+ V + O. it the structure for telling \"to be good at\"",
-    "img_file": "icone_mot_239.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_239.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_239.png",
+    "img_file": "0239_to_be_good_at_to_be_skillful_at_ability.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0239_to_be_good_at_to_be_skillful_at_ability.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0239_to_be_good_at_to_be_skillful_at_ability.png",
     "examples": [
       {
         "km": "គាត់ពូកែនិយាយខ្មែរ?",
@@ -11316,9 +11316,9 @@ window.KHMER_DATA = [
     "khmer": "chlat [tchlat] ឆ្លាត",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_240.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_240.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_240.png",
+    "img_file": "0240_clever_smart.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0240_clever_smart.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0240_clever_smart.png",
     "examples": [
       {
         "km": "កូននេះឆ្លាតណាស់?",
@@ -11364,9 +11364,9 @@ window.KHMER_DATA = [
     "khmer": "kaa dae - kaa - phaaȠ",
     "pronunciation": "kôô dai - kôô  - phôgn",
     "note": "",
-    "img_file": "icone_mot_241.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_241.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_241.png",
+    "img_file": "0241_also.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0241_also.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0241_also.png",
     "examples": [
       {
         "km": "ចនក៏និយាយភាសាបារាំងដែរ?",
@@ -11412,9 +11412,9 @@ window.KHMER_DATA = [
     "khmer": "dae",
     "pronunciation": "dai",
     "note": "",
-    "img_file": "icone_mot_242.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_242.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_242.png",
+    "img_file": "0242_too.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0242_too.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0242_too.png",
     "examples": [
       {
         "km": "ខ្ញុំចូលចិត្តនេះដែរ?",
@@ -11460,9 +11460,9 @@ window.KHMER_DATA = [
     "khmer": "ទីក្រុង (kroȠ)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_243.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_243.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_243.png",
+    "img_file": "0243_city.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0243_city.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0243_city.png",
     "examples": [
       {
         "km": "ក្រុងភ្នំពេញ?",
@@ -11508,9 +11508,9 @@ window.KHMER_DATA = [
     "khmer": "kraw pii.",
     "pronunciation": "",
     "note": "kraw pii V + S + V.\n\nក្រៅពី+ V + S + V. \n\nKraw pii = Besides",
-    "img_file": "icone_mot_244.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_244.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_244.png",
+    "img_file": "0244_besides_outside_of.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0244_besides_outside_of.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0244_besides_outside_of.png",
     "examples": [
       {
         "km": "ក្រៅពីនិយាយខ្មែរ គាត់និយាយបារាំង?",
@@ -11551,9 +11551,9 @@ window.KHMER_DATA = [
     "khmer": "ទេសចរណ៍ (teesacaa kromhoun)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_245.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_245.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_245.png",
+    "img_file": "0245_tourism_company.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0245_tourism_company.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0245_tourism_company.png",
     "examples": [
       {
         "km": "ខ្ញុំធ្វើការនៅទីភ្នាក់ងារក្រុមហ៊ុន។",
@@ -11599,9 +11599,9 @@ window.KHMER_DATA = [
     "khmer": "kôm  -  ey  [a softener]   [អី]",
     "pronunciation": "",
     "note": "One often adds \"ey\" to the end of a negative imperative sentence to soften the tone. \nFor example \"Kôm tov\" (don t go) can sound rude while \"Kôm tov ey\" sounds more like a friendly advice",
-    "img_file": "icone_mot_246.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_246.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_246.png",
+    "img_file": "0246_negative_imperative_form.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0246_negative_imperative_form.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0246_negative_imperative_form.png",
     "examples": [
       {
         "km": "កុំភ្លេច!",
@@ -11647,9 +11647,9 @@ window.KHMER_DATA = [
     "khmer": "phlic  [ភ្លេច]",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_247.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_247.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_247.png",
+    "img_file": "0247_to_forget.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0247_to_forget.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0247_to_forget.png",
     "examples": [
       {
         "km": "ខ្ញុំភ្លេចសោ។",
@@ -11695,9 +11695,9 @@ window.KHMER_DATA = [
     "khmer": "kbal",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_248.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_248.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_248.png",
+    "img_file": "0248_classifier_for_animal.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0248_classifier_for_animal.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0248_classifier_for_animal.png",
     "examples": [
       {
         "km": "ឆ្កែមួយក្បាល។?",
@@ -11743,9 +11743,9 @@ window.KHMER_DATA = [
     "khmer": "neak",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_249.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_249.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_249.png",
+    "img_file": "0249_classifier_for_persons.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0249_classifier_for_persons.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0249_classifier_for_persons.png",
     "examples": [
       {
         "km": "មិត្តភក្តិជាច្រើននាក់",
@@ -11786,9 +11786,9 @@ window.KHMER_DATA = [
     "khmer": "ផ្លែឈើ lou",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_250.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_250.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_250.png",
+    "img_file": "0250_classifier_for_fruits_eggs_dozen.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0250_classifier_for_fruits_eggs_dozen.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0250_classifier_for_fruits_eggs_dozen.png",
     "examples": [
       {
         "km": "មួយឡូ។",
@@ -11834,9 +11834,9 @@ window.KHMER_DATA = [
     "khmer": "bac",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_251.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_251.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_251.png",
+    "img_file": "0251_classifier_a_sheaf_of_wheat.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0251_classifier_a_sheaf_of_wheat.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0251_classifier_a_sheaf_of_wheat.png",
     "examples": [
       {
         "km": "ផ្កាមួយបាច់។",
@@ -11882,9 +11882,9 @@ window.KHMER_DATA = [
     "khmer": "daap",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_252.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_252.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_252.png",
+    "img_file": "0252_classifier_of_beer_and_bottle.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0252_classifier_of_beer_and_bottle.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0252_classifier_of_beer_and_bottle.png",
     "examples": [
       {
         "km": "ប៊ីយែរមួយដប។",
@@ -11930,9 +11930,9 @@ window.KHMER_DATA = [
     "khmer": "ស្ករ  dom - skaa muey dom",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_253.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_253.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_253.png",
+    "img_file": "0253_classifier_for_a_lump_of_sugar.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0253_classifier_for_a_lump_of_sugar.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0253_classifier_for_a_lump_of_sugar.png",
     "examples": [
       {
         "km": "ស្ករមួយដុំ។?",
@@ -11978,9 +11978,9 @@ window.KHMER_DATA = [
     "khmer": "snɘt - ceik muey snɘt",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_254.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_254.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_254.png",
+    "img_file": "0254_classifier_for_a_hand_of_bananas.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0254_classifier_for_a_hand_of_bananas.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0254_classifier_for_a_hand_of_bananas.png",
     "examples": [
       {
         "km": "ចេកមួយស្និត។",
@@ -12026,9 +12026,9 @@ window.KHMER_DATA = [
     "khmer": "daɘm",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_255.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_255.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_255.png",
+    "img_file": "0255_classifier_stick_numpa_or_pencil.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0255_classifier_stick_numpa_or_pencil.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0255_classifier_stick_numpa_or_pencil.png",
     "examples": [
       {
         "km": "ខ្មៅដៃមួយដើម។",
@@ -12074,9 +12074,9 @@ window.KHMER_DATA = [
     "khmer": "khlin",
     "pronunciation": "klèn",
     "note": "",
-    "img_file": "icone_mot_256.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_256.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_256.png",
+    "img_file": "0256_smell.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0256_smell.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0256_smell.png",
     "examples": [
       {
         "km": "ក្លិនឆ្ងាញ់ណាស់។?",
@@ -12122,9 +12122,9 @@ window.KHMER_DATA = [
     "khmer": "rosciɘt រសជាតិ",
     "pronunciation": "routchiɘt",
     "note": "",
-    "img_file": "icone_mot_257.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_257.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_257.png",
+    "img_file": "0257_taste.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0257_taste.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0257_taste.png",
     "examples": [
       {
         "km": "រសជាតិឆ្ងាញ់។",
@@ -12170,9 +12170,9 @@ window.KHMER_DATA = [
     "khmer": "រ (phluk)",
     "pronunciation": "plou (k)",
     "note": "",
-    "img_file": "icone_mot_258.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_258.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_258.png",
+    "img_file": "0258_to_taste.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0258_to_taste.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0258_to_taste.png",
     "examples": [
       {
         "km": "សូមភ្លក់នេះ។",
@@ -12218,9 +12218,9 @@ window.KHMER_DATA = [
     "khmer": "mokh  [មុខ]",
     "pronunciation": "mo (kh)",
     "note": "",
-    "img_file": "icone_mot_259.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_259.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_259.png",
+    "img_file": "0259_classifier_kind_of_food.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0259_classifier_kind_of_food.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0259_classifier_kind_of_food.png",
     "examples": [
       {
         "km": "ម្ហូបបីមុខ។",
@@ -12266,9 +12266,9 @@ window.KHMER_DATA = [
     "khmer": "douch",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_260.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_260.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_260.png",
+    "img_file": "0260_as_like.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0260_as_like.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0260_as_like.png",
     "examples": [
       {
         "km": "ភាសាអង់គ្លេសមិនពិបាកដូចភាសាចិនទេ។?",
@@ -12314,9 +12314,9 @@ window.KHMER_DATA = [
     "khmer": "Bət  [បិទ]",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_261.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_261.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_261.png",
+    "img_file": "0261_to_close_a_door_a_shop_etc.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0261_to_close_a_door_a_shop_etc.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0261_to_close_a_door_a_shop_etc.png",
     "examples": [
       {
         "km": "តើអ្នកបិទម៉ោងប៉ុន្មាន?",
@@ -12362,9 +12362,9 @@ window.KHMER_DATA = [
     "khmer": "khmaw day ខ្មៅដៃ  Literally  a pencil is called  black hand   It s a direct reference to the fact that historically  writing with charcoal or graphite would inevitably end up staining and blackening your fingers!",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_262.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_262.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_262.png",
+    "img_file": "0262_pencil.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0262_pencil.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0262_pencil.png",
     "examples": [
       {
         "km": "ខ្ញុំទិញខ្មៅដៃ។",
@@ -12410,9 +12410,9 @@ window.KHMER_DATA = [
     "khmer": "khmaw ខ្មៅ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_263.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_263.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_263.png",
+    "img_file": "0263_black_dark.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0263_black_dark.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0263_black_dark.png",
     "examples": [
       {
         "km": "គាត់ចូលចិត្តពណ៌ខ្មៅ។",
@@ -12458,9 +12458,9 @@ window.KHMER_DATA = [
     "khmer": "day ដៃ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_264.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_264.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_264.png",
+    "img_file": "0264_hand.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0264_hand.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0264_hand.png",
     "examples": [
       {
         "km": "ដៃខ្ញុំឈឺ។",
@@ -12506,9 +12506,9 @@ window.KHMER_DATA = [
     "khmer": "Kanhchap  [កញ្ចប់]",
     "pronunciation": "Kan-tchap",
     "note": "",
-    "img_file": "icone_mot_265.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_265.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_265.png",
+    "img_file": "0265_pack_package_non_rigid_bundle.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0265_pack_package_non_rigid_bundle.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0265_pack_package_non_rigid_bundle.png",
     "examples": [
       {
         "km": "បារីមួយកញ្ចប់។",
@@ -12554,9 +12554,9 @@ window.KHMER_DATA = [
     "khmer": "Chap  [ខ្ចប់]",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_266.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_266.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_266.png",
+    "img_file": "0266_to_pack.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0266_to_pack.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0266_to_pack.png",
     "examples": [
       {
         "km": "ខ្ញុំច្រកអីវ៉ាន់។",
@@ -12602,9 +12602,9 @@ window.KHMER_DATA = [
     "khmer": "prɘqap - Prâ ap  [ប្រអប់]",
     "pronunciation": "Prô (r)-ap",
     "note": "",
-    "img_file": "icone_mot_267.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_267.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_267.png",
+    "img_file": "0267_box_rigid.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0267_box_rigid.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0267_box_rigid.png",
     "examples": [
       {
         "km": "ប្រអប់ដាក់ម្ហូប",
@@ -12650,9 +12650,9 @@ window.KHMER_DATA = [
     "khmer": "តុ (tok)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_268.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_268.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_268.png",
+    "img_file": "0268_table.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0268_table.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0268_table.png",
     "examples": [
       {
         "km": "អីវ៉ាន់នៅលើតុ។",
@@ -12698,9 +12698,9 @@ window.KHMER_DATA = [
     "khmer": "កៅអី (kawqey)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_269.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_269.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_269.png",
+    "img_file": "0269_chair.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0269_chair.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0269_chair.png",
     "examples": [
       {
         "km": "មានកៅអីច្រើន។",
@@ -12746,9 +12746,9 @@ window.KHMER_DATA = [
     "khmer": "tii",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_270.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_270.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_270.png",
+    "img_file": "0270_ordinal_numeral_number.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0270_ordinal_numeral_number.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0270_ordinal_numeral_number.png",
     "examples": [
       {
         "km": "ថ្ងៃទីបី។",
@@ -12794,9 +12794,9 @@ window.KHMER_DATA = [
     "khmer": "Krueang  [គ្រឿង]",
     "pronunciation": "Kreu-eung",
     "note": "",
-    "img_file": "icone_mot_271.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_271.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_271.png",
+    "img_file": "0271_classifier_for_cars_and_all_machines.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0271_classifier_for_cars_and_all_machines.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0271_classifier_for_cars_and_all_machines.png",
     "examples": [
       {
         "km": "ឡានមួយគ្រឿង។",
@@ -12842,9 +12842,9 @@ window.KHMER_DATA = [
     "khmer": "Chaan  [ចាន]",
     "pronunciation": "djaan",
     "note": "",
-    "img_file": "icone_mot_272.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_272.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_272.png",
+    "img_file": "0272_dish_dish (2).png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0272_dish_dish (2).png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0272_dish_dish (2).png",
     "examples": [
       {
         "km": "ចានមួយ។",
@@ -12890,9 +12890,9 @@ window.KHMER_DATA = [
     "khmer": "cham",
     "pronunciation": "djam",
     "note": "",
-    "img_file": "icone_mot_273.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_273.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_273.png",
+    "img_file": "0273_to_remember.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0273_to_remember.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0273_to_remember.png",
     "examples": [
       {
         "km": "ខ្ញុំចាំអ្នក។",
@@ -12938,9 +12938,9 @@ window.KHMER_DATA = [
     "khmer": "ciɘ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_274.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_274.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_274.png",
+    "img_file": "0274_for.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0274_for.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0274_for.png",
     "examples": [
       {
         "km": "សម្រាប់ខ្ញុំជាភ្ញៀវ។",
@@ -12986,9 +12986,9 @@ window.KHMER_DATA = [
     "khmer": "tam pii t tang pii",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_275.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_275.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_275.png",
+    "img_file": "0275_since.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0275_since.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0275_since.png",
     "examples": [
       {
         "km": "តាំងពីឆ្នាំមុន។",
@@ -13034,9 +13034,9 @@ window.KHMER_DATA = [
     "khmer": "ទឹកដោះគោ (tik soday)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_276.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_276.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_276.png",
+    "img_file": "0276_soy_milk.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0276_soy_milk.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0276_soy_milk.png",
     "examples": [
       {
         "km": "ខ្ញុំភ្លក់ទឹកសណ្តែក។",
@@ -13082,9 +13082,9 @@ window.KHMER_DATA = [
     "khmer": "គ្មាន (baat tee - ot tee)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_277.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_277.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_277.png",
+    "img_file": "0277_no.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0277_no.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0277_no.png",
     "examples": [
       {
         "km": "អត់ទេ ខ្ញុំមិនទៅ។",
@@ -13130,9 +13130,9 @@ window.KHMER_DATA = [
     "khmer": "ឃ្លាន (kliɘn)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_278.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_278.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_278.png",
+    "img_file": "0278_hungry.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0278_hungry.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0278_hungry.png",
     "examples": [
       {
         "km": "ខ្ញុំឃ្លានបាយណាស់។?",
@@ -13178,9 +13178,9 @@ window.KHMER_DATA = [
     "khmer": "យក (yↄↄk)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_279.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_279.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_279.png",
+    "img_file": "0279_to_take_to_bring.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0279_to_take_to_bring.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0279_to_take_to_bring.png",
     "examples": [
       {
         "km": "សូមយកនេះទៅ។",
@@ -13226,9 +13226,9 @@ window.KHMER_DATA = [
     "khmer": "taeȠ qah - krueb",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_280.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_280.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_280.png",
+    "img_file": "0280_all.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0280_all.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0280_all.png",
     "examples": [
       {
         "km": "ម្ហូបទាំងអស់។",
@@ -13274,9 +13274,9 @@ window.KHMER_DATA = [
     "khmer": "tumpↄa",
     "pronunciation": "toumpoa",
     "note": "",
-    "img_file": "icone_mot_281.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_281.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_281.png",
+    "img_file": "0281_page.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0281_page.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0281_page.png",
     "examples": [
       {
         "km": "ទំព័រទីប្រាំ។",
@@ -13322,9 +13322,9 @@ window.KHMER_DATA = [
     "khmer": "ព (mun pel)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_282.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_282.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_282.png",
+    "img_file": "0282_before_doing_something.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0282_before_doing_something.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0282_before_doing_something.png",
     "examples": [
       {
         "km": "មុនពេលរៀន។",
@@ -13370,9 +13370,9 @@ window.KHMER_DATA = [
     "khmer": "យក (Ƞuɘt tik)",
     "pronunciation": "nui (t) teu (k)",
     "note": "",
-    "img_file": "icone_mot_283.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_283.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_283.png",
+    "img_file": "0283_to_take_a_shower_to_have_a_bath.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0283_to_take_a_shower_to_have_a_bath.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0283_to_take_a_shower_to_have_a_bath.png",
     "examples": [
       {
         "km": "ខ្ញុំទៅងូតទឹក។",
@@ -13418,9 +13418,9 @@ window.KHMER_DATA = [
     "khmer": "som … mↄↄk",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_284.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_284.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_284.png",
+    "img_file": "0284_please_polite.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0284_please_polite.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0284_please_polite.png",
     "examples": [
       {
         "km": "សូមឆ្លើយមក។",
@@ -13466,9 +13466,9 @@ window.KHMER_DATA = [
     "khmer": "kaa ... dae",
     "pronunciation": "kôô … dae",
     "note": "",
-    "img_file": "icone_mot_285.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_285.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_285.png",
+    "img_file": "0285_also_polite.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0285_also_polite.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0285_also_polite.png",
     "examples": [
       {
         "km": "ខ្ញុំក៏ទៅដែរ។",
@@ -13514,9 +13514,9 @@ window.KHMER_DATA = [
     "khmer": "lemom  [informal] - krob kroan  [formal]",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_286.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_286.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_286.png",
+    "img_file": "0286_enough.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0286_enough.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0286_enough.png",
     "examples": [
       {
         "km": "ល្មមហើយ។",
@@ -13562,9 +13562,9 @@ window.KHMER_DATA = [
     "khmer": "rahout dal",
     "pronunciation": "rahôt dal",
     "note": "",
-    "img_file": "icone_mot_287.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_287.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_287.png",
+    "img_file": "0287_until.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0287_until.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0287_until.png",
     "examples": [
       {
         "km": "តាំងពីម៉ោងមួយរហូតដល់ម៉ោងពីរ។",
@@ -13610,9 +13610,9 @@ window.KHMER_DATA = [
     "khmer": "taȠpii",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_288.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_288.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_288.png",
+    "img_file": "0288_from.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0288_from.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0288_from.png",
     "examples": [
       {
         "km": "តាំងពីម៉ោងមួយរហូតដល់ម៉ោងពីរ",
@@ -13658,9 +13658,9 @@ window.KHMER_DATA = [
     "khmer": "thnak rin",
     "pronunciation": "thnak rin",
     "note": "",
-    "img_file": "icone_mot_289.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_289.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_289.png",
+    "img_file": "0289_classroom.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0289_classroom.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0289_classroom.png",
     "examples": [
       {
         "km": "ខ្ញុំនៅក្នុងថ្នាក់រៀន។",
@@ -13706,9 +13706,9 @@ window.KHMER_DATA = [
     "khmer": "thaa",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_290.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_290.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_290.png",
+    "img_file": "0290_to_say.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0290_to_say.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0290_to_say.png",
     "examples": [
       {
         "km": "សូមថាតាមខ្ញុំ។?",
@@ -13754,9 +13754,9 @@ window.KHMER_DATA = [
     "khmer": "1 - thaa ថា: that  [of communication]  E g: Khnhom kɨt thaa viə l â : I think that it s good  2 - dael ដែល: – The  that   [of Description  -Relative Pronoun]  It always follows the noun it is describing  English Equivalent:  The car that I drive     or  The man who-that lives here     E g: Səuphŏu dael khnhom baan tinh   : the book that I have bought   -   3 -  oy ឱ្យ:  that   [of Intention or Purpose . oy  literally means  to give ] when you want someone to do something  Key Verbs: To want  [châng]  to tell someone to do something  [práp oy]  to order  English Equivalent:  I want that you go   [I want you to go]  Khnhom châng oy neak tǒu : I want you to go E g: Khnhom châng oy neak riən phiesaa khmer : I want that you learn [you to learn] the Khmer language",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_291.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_291.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_291.png",
+    "img_file": "0291_that.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0291_that.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0291_that.png",
     "examples": [
       {
         "km": "ខ្ញុំគិតថាវាល្អ។?",
@@ -13817,9 +13817,9 @@ window.KHMER_DATA = [
     "khmer": "taam",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_292.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_292.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_292.png",
+    "img_file": "0292_to_follow_after.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0292_to_follow_after.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0292_to_follow_after.png",
     "examples": [
       {
         "km": "សូមថាតាមខ្ញុំ?",
@@ -13865,9 +13865,9 @@ window.KHMER_DATA = [
     "khmer": "kit",
     "pronunciation": "keut",
     "note": "",
-    "img_file": "icone_mot_293.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_293.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_293.png",
+    "img_file": "0293_to_think.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0293_to_think.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0293_to_think.png",
     "examples": [
       {
         "km": "អ្នកគិតយ៉ាងម៉េច?",
@@ -13908,9 +13908,9 @@ window.KHMER_DATA = [
     "khmer": "traw",
     "pronunciation": "trôw",
     "note": "",
-    "img_file": "icone_mot_294.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_294.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_294.png",
+    "img_file": "0294_to_be_correct_exact.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0294_to_be_correct_exact.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0294_to_be_correct_exact.png",
     "examples": [
       {
         "km": "នេះគឺជាការបកប្រែត្រូវ។",
@@ -13956,9 +13956,9 @@ window.KHMER_DATA = [
     "khmer": "kniɘ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_295.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_295.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_295.png",
+    "img_file": "0295_together.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0295_together.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0295_together.png",
     "examples": [
       {
         "km": "ញ៉ាំបាយគ្នា។",
@@ -14004,9 +14004,9 @@ window.KHMER_DATA = [
     "khmer": "lɨɨ",
     "pronunciation": "lou",
     "note": "",
-    "img_file": "icone_mot_296.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_296.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_296.png",
+    "img_file": "0296_to_hear.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0296_to_hear.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0296_to_hear.png",
     "examples": [
       {
         "km": "ខ្ញុំឮច្បាស់ណាស់។?",
@@ -14052,9 +14052,9 @@ window.KHMER_DATA = [
     "khmer": "mɘc",
     "pronunciation": "mèk",
     "note": "",
-    "img_file": "icone_mot_297.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_297.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_297.png",
+    "img_file": "0297_how_what.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0297_how_what.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0297_how_what.png",
     "examples": [
       {
         "km": "អ្នកធ្វើយ៉ាងម៉េច?",
@@ -14100,9 +14100,9 @@ window.KHMER_DATA = [
     "khmer": "qah haey",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_298.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_298.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_298.png",
+    "img_file": "0298_that_s_all.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0298_that_s_all.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0298_that_s_all.png",
     "examples": [
       {
         "km": "បាយអស់ហើយ។",
@@ -14148,9 +14148,9 @@ window.KHMER_DATA = [
     "khmer": "តែ (teaȠ nuh)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_299.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_299.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_299.png",
+    "img_file": "0299_these.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0299_these.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0299_these.png",
     "examples": [
       {
         "km": "អីវ៉ាន់ទាំងនោះ។",
@@ -14196,9 +14196,9 @@ window.KHMER_DATA = [
     "khmer": "haw [formal] - tee [informal].",
     "pronunciation": "",
     "note": "to make a phonecall=tee toursasab",
-    "img_file": "icone_mot_300.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_300.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_300.png",
+    "img_file": "0300_to_call.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0300_to_call.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0300_to_call.png",
     "examples": [
       {
         "km": "សូមហៅគាត់មក។",
@@ -14244,9 +14244,9 @@ window.KHMER_DATA = [
     "khmer": "cↄa loup",
     "pronunciation": "tchôa loup",
     "note": "",
-    "img_file": "icone_mot_301.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_301.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_301.png",
+    "img_file": "0301_eraser_to_erase.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0301_eraser_to_erase.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0301_eraser_to_erase.png",
     "examples": [
       {
         "km": "សូមយកជ័រលុបមក។",
@@ -14292,9 +14292,9 @@ window.KHMER_DATA = [
     "khmer": "tik loup",
     "pronunciation": "teuk loup",
     "note": "",
-    "img_file": "icone_mot_302.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_302.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_302.png",
+    "img_file": "0302_correction_pen_corrector_pen.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0302_correction_pen_corrector_pen.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0302_correction_pen_corrector_pen.png",
     "examples": [
       {
         "km": "ខ្ញុំទិញទឹកលុប។",
@@ -14340,9 +14340,9 @@ window.KHMER_DATA = [
     "khmer": "dadael",
     "pronunciation": "dôdail",
     "note": "",
-    "img_file": "icone_mot_303.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_303.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_303.png",
+    "img_file": "0303_the_same.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0303_the_same.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0303_the_same.png",
     "examples": [
       {
         "km": "ខ្ញុំចង់បានប៊ិកដដែល។",
@@ -14388,9 +14388,9 @@ window.KHMER_DATA = [
     "khmer": "bantoɘb",
     "pronunciation": "ban-toap",
     "note": "",
-    "img_file": "icone_mot_304.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_304.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_304.png",
+    "img_file": "0304_next.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0304_next.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0304_next.png",
     "examples": [
       {
         "km": "បន្ទាប់ពីនេះ។",
@@ -14436,9 +14436,9 @@ window.KHMER_DATA = [
     "khmer": "Chhob  [ឈប់]",
     "pronunciation": "tchoup",
     "note": "",
-    "img_file": "icone_mot_305.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_305.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_305.png",
+    "img_file": "0305_to_stop.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0305_to_stop.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0305_to_stop.png",
     "examples": [
       {
         "km": "ឡានឈប់។",
@@ -14484,9 +14484,9 @@ window.KHMER_DATA = [
     "khmer": "praɘ  [informal] -  bok praɘ  [formal]",
     "pronunciation": "praï bô (k) praï",
     "note": "",
-    "img_file": "icone_mot_306.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_306.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_306.png",
+    "img_file": "0306_to_translate.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0306_to_translate.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0306_to_translate.png",
     "examples": [
       {
         "km": "អ្នកអាចបកប្រែឃ្លានេះបានទេ?",
@@ -14532,9 +14532,9 @@ window.KHMER_DATA = [
     "khmer": "Ekka sar  [ឯកសារ]",
     "pronunciation": "(ekka sa (r))",
     "note": "",
-    "img_file": "icone_mot_307.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_307.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_307.png",
+    "img_file": "0307_document.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0307_document.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0307_document.png",
     "examples": [
       {
         "km": "ឯកសារបង្រៀន។",
@@ -14580,9 +14580,9 @@ window.KHMER_DATA = [
     "khmer": "ចម្លើយ (chlaey)",
     "pronunciation": "tchlaoui",
     "note": "",
-    "img_file": "icone_mot_308.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_308.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_308.png",
+    "img_file": "0308_to_answer.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0308_to_answer.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0308_to_answer.png",
     "examples": [
       {
         "km": "សូមឆ្លើយសំណួរ។",
@@ -14628,9 +14628,9 @@ window.KHMER_DATA = [
     "khmer": "qañcɘn អញ្ចឹង[informal] - douch chneh  ដូច្នេះ[formal]",
     "pronunciation": "andjoun - dô (k) tchnah",
     "note": "",
-    "img_file": "icone_mot_309.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_309.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_309.png",
+    "img_file": "0309_then_so_therefore.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0309_then_so_therefore.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0309_then_so_therefore.png",
     "examples": [
       {
         "km": "អ៊ីចឹងអ្នកទៅណា?",
@@ -14676,9 +14676,9 @@ window.KHMER_DATA = [
     "khmer": "Choul  [ចូល]",
     "pronunciation": "tchô (l)",
     "note": "",
-    "img_file": "icone_mot_310.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_310.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_310.png",
+    "img_file": "0310_imperative_form.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0310_imperative_form.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0310_imperative_form.png",
     "examples": [
       {
         "km": "ចូលមក!",
@@ -14724,9 +14724,9 @@ window.KHMER_DATA = [
     "khmer": "មនុស្ស (manuh piibɘy)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_311.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_311.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_311.png",
+    "img_file": "0311_few_people.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0311_few_people.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0311_few_people.png",
     "examples": [
       {
         "km": "មានមនុស្សពីរបី។",
@@ -14772,9 +14772,9 @@ window.KHMER_DATA = [
     "khmer": "មនុស្ស (manuh bɘy buɘn)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_312.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_312.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_312.png",
+    "img_file": "0312_several_people.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0312_several_people.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0312_several_people.png",
     "examples": [
       {
         "km": "មនុស្សបីបួនធ្វើការ។?",
@@ -14820,9 +14820,9 @@ window.KHMER_DATA = [
     "khmer": "qaey cbab",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_313.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_313.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_313.png",
+    "img_file": "0313_clear_clearly.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0313_clear_clearly.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0313_clear_clearly.png",
     "examples": [
       {
         "km": "និយាយឲ្យច្បាស់។",
@@ -14868,9 +14868,9 @@ window.KHMER_DATA = [
     "khmer": "creɘȠ",
     "pronunciation": "tchrin",
     "note": "",
-    "img_file": "icone_mot_314.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_314.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_314.png",
+    "img_file": "0314_to_sing.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0314_to_sing.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0314_to_sing.png",
     "examples": [
       {
         "km": "គាត់ច្រៀងឆ្ងាញ់។",
@@ -14916,9 +14916,9 @@ window.KHMER_DATA = [
     "khmer": "yuɘ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_315.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_315.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_315.png",
+    "img_file": "0315_to_carry_by_hand.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0315_to_carry_by_hand.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0315_to_carry_by_hand.png",
     "examples": [
       {
         "km": "សូមយួរថង់នេះ។",
@@ -14964,9 +14964,9 @@ window.KHMER_DATA = [
     "khmer": "lii",
     "pronunciation": "lii",
     "note": "",
-    "img_file": "icone_mot_316.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_316.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_316.png",
+    "img_file": "0316_to_carry_on_the_back.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0316_to_carry_on_the_back.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0316_to_carry_on_the_back.png",
     "examples": [
       {
         "km": "លីកញ្ចប់នេះ។",
@@ -15012,9 +15012,9 @@ window.KHMER_DATA = [
     "khmer": "raɘk",
     "pronunciation": "rèk",
     "note": "",
-    "img_file": "icone_mot_317.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_317.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_317.png",
+    "img_file": "0317_to_carry_on_the_shoulder.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0317_to_carry_on_the_shoulder.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0317_to_carry_on_the_shoulder.png",
     "examples": [
       {
         "km": "រែកនេះទៅផ្សារ។",
@@ -15060,9 +15060,9 @@ window.KHMER_DATA = [
     "khmer": "bɘy",
     "pronunciation": "bay",
     "note": "",
-    "img_file": "icone_mot_318.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_318.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_318.png",
+    "img_file": "0318_to_carry_and_keep_in_the_hand.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0318_to_carry_and_keep_in_the_hand.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0318_to_carry_and_keep_in_the_hand.png",
     "examples": [
       {
         "km": "គាត់បីថង់។",
@@ -15108,9 +15108,9 @@ window.KHMER_DATA = [
     "khmer": "toul",
     "pronunciation": "toul",
     "note": "",
-    "img_file": "icone_mot_319.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_319.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_319.png",
+    "img_file": "0319_to_carry_on_the_head.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0319_to_carry_on_the_head.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0319_to_carry_on_the_head.png",
     "examples": [
       {
         "km": "ទូលនេះលើក្បាល។",
@@ -15156,9 +15156,9 @@ window.KHMER_DATA = [
     "khmer": "lieng",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_320.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_320.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_320.png",
+    "img_file": "0320_to_wash_one_s_hands.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0320_to_wash_one_s_hands.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0320_to_wash_one_s_hands.png",
     "examples": [
       {
         "km": "សូមលាងដៃ។",
@@ -15204,9 +15204,9 @@ window.KHMER_DATA = [
     "khmer": "ខោអាវ (baouk)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_321.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_321.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_321.png",
+    "img_file": "0321_to_wash_clothes.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0321_to_wash_clothes.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0321_to_wash_clothes.png",
     "examples": [
       {
         "km": "ខ្ញុំបោកខោអាវ។",
@@ -15252,9 +15252,9 @@ window.KHMER_DATA = [
     "khmer": "kak sǎk",
     "pronunciation": "kô (k) sô(k)",
     "note": "",
-    "img_file": "icone_mot_322.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_322.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_322.png",
+    "img_file": "0322_to_wash_one_s_hair.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0322_to_wash_one_s_hair.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0322_to_wash_one_s_hair.png",
     "examples": [
       {
         "km": "ខ្ញុំកក់សក់។",
@@ -15300,9 +15300,9 @@ window.KHMER_DATA = [
     "khmer": "loup",
     "pronunciation": "lou (p)",
     "note": "",
-    "img_file": "icone_mot_323.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_323.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_323.png",
+    "img_file": "0323_to_wash_one_s_face.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0323_to_wash_one_s_face.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0323_to_wash_one_s_face.png",
     "examples": [
       {
         "km": "ខ្ញុំលុបមុខ។",
@@ -15348,9 +15348,9 @@ window.KHMER_DATA = [
     "khmer": "phlas",
     "pronunciation": "phla (s)",
     "note": "",
-    "img_file": "icone_mot_324.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_324.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_324.png",
+    "img_file": "0324_to_move.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0324_to_move.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0324_to_move.png",
     "examples": [
       {
         "km": "ផ្លាស់អីវ៉ាន់។",
@@ -15396,9 +15396,9 @@ window.KHMER_DATA = [
     "khmer": "ruen",
     "pronunciation": "roun",
     "note": "",
-    "img_file": "icone_mot_325.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_325.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_325.png",
+    "img_file": "0325_to_push.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0325_to_push.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0325_to_push.png",
     "examples": [
       {
         "km": "រុញឡាននេះ។",
@@ -15444,9 +15444,9 @@ window.KHMER_DATA = [
     "khmer": "laek  - leak qeywan",
     "pronunciation": "leuk",
     "note": "",
-    "img_file": "icone_mot_326.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_326.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_326.png",
+    "img_file": "0326_to_lift.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0326_to_lift.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0326_to_lift.png",
     "examples": [
       {
         "km": "លើកម្ហូបនេះ។",
@@ -15492,9 +15492,9 @@ window.KHMER_DATA = [
     "khmer": "somran",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_327.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_327.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_327.png",
+    "img_file": "0327_trash.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0327_trash.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0327_trash.png",
     "examples": [
       {
         "km": "យកសម្រាមទៅចោល។",
@@ -15540,9 +15540,9 @@ window.KHMER_DATA = [
     "khmer": "naa tee",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_328.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_328.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_328.png",
+    "img_file": "0328_any.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0328_any.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0328_any.png",
     "examples": [
       {
         "km": "មិនមានណាទេ។?",
@@ -15588,9 +15588,9 @@ window.KHMER_DATA = [
     "khmer": "tik thlak",
     "pronunciation": "teuk thléa (k)",
     "note": "",
-    "img_file": "icone_mot_329.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_329.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_329.png",
+    "img_file": "0329_waterfall.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0329_waterfall.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0329_waterfall.png",
     "examples": [
       {
         "km": "ទៅលេងទឹកធ្លាក់។",
@@ -15636,9 +15636,9 @@ window.KHMER_DATA = [
     "khmer": "daɘl",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_330.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_330.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_330.png",
+    "img_file": "0330_where.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0330_where.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0330_where.png",
     "examples": [
       {
         "km": "នៅកន្លែងដែ",
@@ -15684,9 +15684,9 @@ window.KHMER_DATA = [
     "khmer": "dam",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_331.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_331.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_331.png",
+    "img_file": "0331_to_plant_to_grow_plant.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0331_to_plant_to_grow_plant.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0331_to_plant_to_grow_plant.png",
     "examples": [
       {
         "km": "ដាំផ្កា។",
@@ -15732,9 +15732,9 @@ window.KHMER_DATA = [
     "khmer": "they min baan  [why not] - nin haey - meɘn qey ប្រាកដជា",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_332.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_332.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_332.png",
+    "img_file": "0332_of_course.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0332_of_course.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0332_of_course.png",
     "examples": [
       {
         "km": "ហេតុអ្វីមិនបានធ្វើ?",
@@ -15780,9 +15780,9 @@ window.KHMER_DATA = [
     "khmer": "chqae",
     "pronunciation": "tchaou",
     "note": "",
-    "img_file": "icone_mot_333.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_333.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_333.png",
+    "img_file": "0333_roasted.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0333_roasted.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0333_roasted.png",
     "examples": [
       {
         "km": "ម្ហូបឆ្អើរ។",
@@ -15828,9 +15828,9 @@ window.KHMER_DATA = [
     "khmer": "ស (coat)",
     "pronunciation": "tchôat",
     "note": "",
-    "img_file": "icone_mot_334.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_334.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_334.png",
+    "img_file": "0334_to_park.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0334_to_park.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0334_to_park.png",
     "examples": [
       {
         "km": "ចតឡាននៅទីនេះ។",
@@ -15876,9 +15876,9 @@ window.KHMER_DATA = [
     "khmer": "comnot",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_335.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_335.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_335.png",
+    "img_file": "0335_a_place_of_parking.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0335_a_place_of_parking.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0335_a_place_of_parking.png",
     "examples": [
       {
         "km": "នៅចំណតឡាន។",
@@ -15924,9 +15924,9 @@ window.KHMER_DATA = [
     "khmer": "ឡាន (comnot laan)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_336.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_336.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_336.png",
+    "img_file": "0336_car_parking.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0336_car_parking.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0336_car_parking.png",
     "examples": [
       {
         "km": "ទៅចំណតឡាន។",
@@ -15972,9 +15972,9 @@ window.KHMER_DATA = [
     "khmer": "comȠay",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_337.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_337.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_337.png",
+    "img_file": "0337_distance.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0337_distance.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0337_distance.png",
     "examples": [
       {
         "km": "ចម្ងាយប៉ុន្មាន?",
@@ -16020,9 +16020,9 @@ window.KHMER_DATA = [
     "khmer": "min sɘw+Adjective",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_338.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_338.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_338.png",
+    "img_file": "0338_not_so_adjective.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0338_not_so_adjective.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0338_not_so_adjective.png",
     "examples": [
       {
         "km": "មិនសូវឆ្ងាញ់។",
@@ -16068,9 +16068,9 @@ window.KHMER_DATA = [
     "khmer": "sou - somleiȠ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_339.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_339.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_339.png",
+    "img_file": "0339_sound_voice.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0339_sound_voice.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0339_sound_voice.png",
     "examples": [
       {
         "km": "ឮសូរ។",
@@ -16116,9 +16116,9 @@ window.KHMER_DATA = [
     "khmer": "klaȠ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_340.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_340.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_340.png",
+    "img_file": "0340_strong.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0340_strong.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0340_strong.png",
     "examples": [
       {
         "km": "និយាយខ្លាំង។",
@@ -16164,9 +16164,9 @@ window.KHMER_DATA = [
     "khmer": "kaal niw pii touc",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_341.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_341.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_341.png",
+    "img_file": "0341_when_i_was_young.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0341_when_i_was_young.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0341_when_i_was_young.png",
     "examples": [
       {
         "km": "កាលនៅពីតូច ខ្ញុំរៀន។",
@@ -16212,9 +16212,9 @@ window.KHMER_DATA = [
     "khmer": "ស (sȠuɘt)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_342.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_342.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_342.png",
+    "img_file": "0342_to_be_dry.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0342_to_be_dry.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0342_to_be_dry.png",
     "examples": [
       {
         "km": "ខោអាវស្ងួតហើយ។",
@@ -16260,9 +16260,9 @@ window.KHMER_DATA = [
     "khmer": "saɘm",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_343.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_343.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_343.png",
+    "img_file": "0343_to_be_wet.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0343_to_be_wet.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0343_to_be_wet.png",
     "examples": [
       {
         "km": "អាវខ្ញុំសើម។",
@@ -16308,9 +16308,9 @@ window.KHMER_DATA = [
     "khmer": "taqtik",
     "pronunciation": "tôteuk",
     "note": "",
-    "img_file": "icone_mot_344.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_344.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_344.png",
+    "img_file": "0344_to_be_soaked_to_be_drenched.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0344_to_be_soaked_to_be_drenched.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0344_to_be_soaked_to_be_drenched.png",
     "examples": [
       {
         "km": "ខ្ញុំទទឹកទឹកភ្លៀង!",
@@ -16356,9 +16356,9 @@ window.KHMER_DATA = [
     "khmer": "douc cie",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_345.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_345.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_345.png",
+    "img_file": "0345_to_seem.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0345_to_seem.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0345_to_seem.png",
     "examples": [
       {
         "km": "អូ ទឹកនេះដូចជាជ្រៅណាស់!",
@@ -16404,9 +16404,9 @@ window.KHMER_DATA = [
     "khmer": "ជួយ (cuɘy)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_346.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_346.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_346.png",
+    "img_file": "0346_to_help.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0346_to_help.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0346_to_help.png",
     "examples": [
       {
         "km": "ជួយឪពុកម្តាយ។",
@@ -16452,9 +16452,9 @@ window.KHMER_DATA = [
     "khmer": "ឪ (qawpuk mday)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_347.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_347.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_347.png",
+    "img_file": "0347_parents.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0347_parents.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0347_parents.png",
     "examples": [
       {
         "km": "ខ្ញុំស្រឡាញ់ឪពុកម្តាយ។",
@@ -16500,9 +16500,9 @@ window.KHMER_DATA = [
     "khmer": "baaȠ pqom",
     "pronunciation": "bogn phôm",
     "note": "",
-    "img_file": "icone_mot_348.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_348.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_348.png",
+    "img_file": "0348_siblings.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0348_siblings.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0348_siblings.png",
     "examples": [
       {
         "km": "ខ្ញុំមានបងប្អូនបីនាក់។",
@@ -16548,9 +16548,9 @@ window.KHMER_DATA = [
     "khmer": "luɘk",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_349.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_349.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_349.png",
+    "img_file": "0349_to_sell.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0349_to_sell.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0349_to_sell.png",
     "examples": [
       {
         "km": "លក់អីវ៉ាន់។",
@@ -16596,9 +16596,9 @@ window.KHMER_DATA = [
     "khmer": "qah praqk អស់ប្រាក់",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_350.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_350.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_350.png",
+    "img_file": "0350_not_to_have_money_to_be_broke_to_run_out.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0350_not_to_have_money_to_be_broke_to_run_out.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0350_not_to_have_money_to_be_broke_to_run_out.png",
     "examples": [
       {
         "km": "ខ្ញុំអស់ប្រាក់ហើយ។",
@@ -16644,9 +16644,9 @@ window.KHMER_DATA = [
     "khmer": "Ah komlang អស់កម្លាំង",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_351.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_351.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_351.png",
+    "img_file": "0351_to_be_tired_run_out_of_energy.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0351_to_be_tired_run_out_of_energy.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0351_to_be_tired_run_out_of_energy.png",
     "examples": [
       {
         "km": "ខ្ញុំអស់កម្លាំងណាស់។?",
@@ -16692,9 +16692,9 @@ window.KHMER_DATA = [
     "khmer": "cuɘl - qaoy cuel",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_352.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_352.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_352.png",
+    "img_file": "0352_to_rent.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0352_to_rent.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0352_to_rent.png",
     "examples": [
       {
         "km": "ខ្ញុំជួលផ្ទះនេះ",
@@ -16740,9 +16740,9 @@ window.KHMER_DATA = [
     "khmer": "kcɘy",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_353.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_353.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_353.png",
+    "img_file": "0353_to_borrow.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0353_to_borrow.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0353_to_borrow.png",
     "examples": [
       {
         "km": "ខ្ញុំសូមខ្ចីលុយ",
@@ -16788,9 +16788,9 @@ window.KHMER_DATA = [
     "khmer": "លុយ (prak  [formal] - leuy  [informal])",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_354.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_354.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_354.png",
+    "img_file": "0354_money.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0354_money.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0354_money.png",
     "examples": [
       {
         "km": "ខ្ញុំសុំអនុញ្ញាតខ្ចីប្រាក់",
@@ -16836,9 +16836,9 @@ window.KHMER_DATA = [
     "khmer": "ឡាន (cueh-cuel  [formal] - twee ban lan  [informal])",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_355.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_355.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_355.png",
+    "img_file": "0355_to_repair_a_car_have_succeed_to_repair_t.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0355_to_repair_a_car_have_succeed_to_repair_t.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0355_to_repair_a_car_have_succeed_to_repair_t.png",
     "examples": [
       {
         "km": "គាត់ចង់ជួសជុលឡាន",
@@ -16884,9 +16884,9 @@ window.KHMER_DATA = [
     "khmer": "ទូក (tuuk)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_356.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_356.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_356.png",
+    "img_file": "0356_boat.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0356_boat.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0356_boat.png",
     "examples": [
       {
         "km": "ជិះទូកលេង",
@@ -16932,9 +16932,9 @@ window.KHMER_DATA = [
     "khmer": "muk taɘ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_357.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_357.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_357.png",
+    "img_file": "0357_probably.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0357_probably.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0357_probably.png",
     "examples": [
       {
         "km": "គាត់មុខជានិយាយខ្មែរបានច្បាស់។?",
@@ -16975,9 +16975,9 @@ window.KHMER_DATA = [
     "khmer": "ភ្លៀង (heak plieȠ)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_358.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_358.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_358.png",
+    "img_file": "0358_to_fall_rain.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0358_to_fall_rain.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0358_to_fall_rain.png",
     "examples": [
       {
         "km": "ហេតុភ្លៀង ខ្ញុំមិនទៅទេ?",
@@ -17023,9 +17023,9 @@ window.KHMER_DATA = [
     "khmer": "បោះបង់  [baôh bâng] - ក្អួត  [k’uŏt]",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_359.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_359.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_359.png",
+    "img_file": "0359_to_vomit.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0359_to_vomit.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0359_to_vomit.png",
     "examples": [
       {
         "km": "គាត់ចង់រអួត",
@@ -17071,9 +17071,9 @@ window.KHMER_DATA = [
     "khmer": "kasaet",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_360.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_360.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_360.png",
+    "img_file": "0360_newspaper.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0360_newspaper.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0360_newspaper.png",
     "examples": [
       {
         "km": "អានកាសែត",
@@ -17119,9 +17119,9 @@ window.KHMER_DATA = [
     "khmer": "ស (sliɘk peak)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_361.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_361.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_361.png",
+    "img_file": "0361_to_get_dressed.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0361_to_get_dressed.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0361_to_get_dressed.png",
     "examples": [
       {
         "km": "ស្លៀកពាក់ខោអាវ",
@@ -17167,9 +17167,9 @@ window.KHMER_DATA = [
     "khmer": "sɘt sak",
     "pronunciation": "seut sô (k)",
     "note": "",
-    "img_file": "icone_mot_362.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_362.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_362.png",
+    "img_file": "0362_to_comb_one_s_hair.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0362_to_comb_one_s_hair.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0362_to_comb_one_s_hair.png",
     "examples": [
       {
         "km": "ខ្ញុំសិតសក់",
@@ -17215,9 +17215,9 @@ window.KHMER_DATA = [
     "khmer": "krah sit sak",
     "pronunciation": "khrah seut sô (k)",
     "note": "",
-    "img_file": "icone_mot_363.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_363.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_363.png",
+    "img_file": "0363_a_comb.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0363_a_comb.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0363_a_comb.png",
     "examples": [
       {
         "km": "នេះគឺជាក្រាសសិតសក់",
@@ -17263,9 +17263,9 @@ window.KHMER_DATA = [
     "khmer": "dɘy",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_364.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_364.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_364.png",
+    "img_file": "0364_ground_soil.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0364_ground_soil.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0364_ground_soil.png",
     "examples": [
       {
         "km": "ដីខ្មែរ",
@@ -17311,9 +17311,9 @@ window.KHMER_DATA = [
     "khmer": "tiet rii ?",
     "pronunciation": "tiet rou ?",
     "note": "",
-    "img_file": "icone_mot_365.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_365.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_365.png",
+    "img_file": "0365_or_not.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0365_or_not.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0365_or_not.png",
     "examples": [
       {
         "km": "យកអ្វីទៀតឬ?",
@@ -17359,9 +17359,9 @@ window.KHMER_DATA = [
     "khmer": "cit dael haey",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_366.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_366.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_366.png",
+    "img_file": "0366_nearly_arrived.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0366_nearly_arrived.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0366_nearly_arrived.png",
     "examples": [
       {
         "km": "ធ្វើការជិតដាច់ហើយ",
@@ -17407,9 +17407,9 @@ window.KHMER_DATA = [
     "khmer": "sah",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_367.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_367.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_367.png",
+    "img_file": "0367_at_all.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0367_at_all.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0367_at_all.png",
     "examples": [
       {
         "km": "មិនដឹងសោះ",
@@ -17455,9 +17455,9 @@ window.KHMER_DATA = [
     "khmer": "ធំ (kanout - kapal)",
     "pronunciation": "kanout - kôpal",
     "note": "",
-    "img_file": "icone_mot_368.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_368.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_368.png",
+    "img_file": "0368_big_ship.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0368_big_ship.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0368_big_ship.png",
     "examples": [
       {
         "km": "ខ្ញុំឃើញកាណូត",
@@ -17503,9 +17503,9 @@ window.KHMER_DATA = [
     "khmer": "taam moɘt tunlee",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_369.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_369.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_369.png",
+    "img_file": "0369_by_the_riverside.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0369_by_the_riverside.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0369_by_the_riverside.png",
     "examples": [
       {
         "km": "ដើរតាមមាត់ទន្លេ",
@@ -17551,9 +17551,9 @@ window.KHMER_DATA = [
     "khmer": "neak dɘmnaɘ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_370.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_370.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_370.png",
+    "img_file": "0370_passenger_traveler.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0370_passenger_traveler.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0370_passenger_traveler.png",
     "examples": [
       {
         "km": "មានអ្នកដំណើរច្រើន",
@@ -17599,9 +17599,9 @@ window.KHMER_DATA = [
     "khmer": "យន្តហោះ (yun hah - kɘpal hah)",
     "pronunciation": "youn hôh - kopal hôh",
     "note": "",
-    "img_file": "icone_mot_371.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_371.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_371.png",
+    "img_file": "0371_airplane.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0371_airplane.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0371_airplane.png",
     "examples": [
       {
         "km": "ជិះយន្តហោះ",
@@ -17647,9 +17647,9 @@ window.KHMER_DATA = [
     "khmer": "បាយ (baay mouey chnaȠ)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_372.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_372.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_372.png",
+    "img_file": "0372_pot_of_rice.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0372_pot_of_rice.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0372_pot_of_rice.png",
     "examples": [
       {
         "km": "ញ៉ាំបាយមួយឆ្ងាញ់",
@@ -17695,9 +17695,9 @@ window.KHMER_DATA = [
     "khmer": "ល្បែង (leeȠ lbɘȠ)",
     "pronunciation": "léign lbaigne",
     "note": "",
-    "img_file": "icone_mot_373.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_373.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_373.png",
+    "img_file": "0373_to_play_game.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0373_to_play_game.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0373_to_play_game.png",
     "examples": [
       {
         "km": "ក្មេងៗលេងល្បែង",
@@ -17743,9 +17743,9 @@ window.KHMER_DATA = [
     "khmer": "lbɘȠ praa cie priy  ល្បែងប្រជាប្រិយ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_374.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_374.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_374.png",
+    "img_file": "0374_popular_game.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0374_popular_game.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0374_popular_game.png",
     "examples": [
       {
         "km": "ជួបគ្នានៅបុណ្យចូលឆ្នាំ យើងលេងល្បែងប្រជាប្រិយ។",
@@ -17791,9 +17791,9 @@ window.KHMER_DATA = [
     "khmer": "យក (cuum -or- noem  [formal])",
     "pronunciation": "tchoum",
     "note": "",
-    "img_file": "icone_mot_375.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_375.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_375.png",
+    "img_file": "0375_to_take_someone_to_go_somewhere_to_pick.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0375_to_take_someone_to_go_somewhere_to_pick.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0375_to_take_someone_to_go_somewhere_to_pick.png",
     "examples": [
       {
         "km": "ជួយជូនខ្ញុំទៅ?",
@@ -17839,9 +17839,9 @@ window.KHMER_DATA = [
     "khmer": "kue qaey coȠ+V",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_376.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_376.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_376.png",
+    "img_file": "0376_to_make_someone_do_something.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0376_to_make_someone_do_something.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0376_to_make_someone_do_something.png",
     "examples": [
       {
         "km": "ម្ហូបនេះធ្វើឱ្យខ្ញុំចង់ញ៉ាំទៀតណាស់។?",
@@ -17887,9 +17887,9 @@ window.KHMER_DATA = [
     "khmer": "sarakmontii cɨɘt សារមន្ទីរជាតិ",
     "pronunciation": "sara (k)monti tchit",
     "note": "",
-    "img_file": "icone_mot_377.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_377.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_377.png",
+    "img_file": "0377_national_museum.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0377_national_museum.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0377_national_museum.png",
     "examples": [
       {
         "km": "ទៅលេងសារមន្ទីរជាតិ",
@@ -17935,9 +17935,9 @@ window.KHMER_DATA = [
     "khmer": "cɨɘt",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_378.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_378.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_378.png",
+    "img_file": "0378_nation.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0378_nation.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0378_nation.png",
     "examples": [
       {
         "km": "បុណ្យជាតិ",
@@ -17983,9 +17983,9 @@ window.KHMER_DATA = [
     "khmer": "douc cie … cie daem",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_379.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_379.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_379.png",
+    "img_file": "0379_such_as_to_enumerate_several_things.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0379_such_as_to_enumerate_several_things.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0379_such_as_to_enumerate_several_things.png",
     "examples": [
       {
         "km": "មានផ្លែឈើដូចជា ស្វាយ ចេក ជាដើ",
@@ -18031,9 +18031,9 @@ window.KHMER_DATA = [
     "khmer": "ចាស់ (psaa cah)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_380.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_380.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_380.png",
+    "img_file": "0380_old_market.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0380_old_market.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0380_old_market.png",
     "examples": [
       {
         "km": "ទៅផ្សារចាស់",
@@ -18079,9 +18079,9 @@ window.KHMER_DATA = [
     "khmer": "ចុងក្រោយ (kraouy baȠqah)",
     "pronunciation": "kraouy beun-ah",
     "note": "",
-    "img_file": "icone_mot_381.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_381.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_381.png",
+    "img_file": "0381_the_last_of_all.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0381_the_last_of_all.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0381_the_last_of_all.png",
     "examples": [
       {
         "km": "ជួរក្រោយបង្អស់",
@@ -18127,9 +18127,9 @@ window.KHMER_DATA = [
     "khmer": "មុនបង្អស់ (mun baȠqah)",
     "pronunciation": "moun ben-ah",
     "note": "",
-    "img_file": "icone_mot_382.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_382.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_382.png",
+    "img_file": "0382_the_first_of_all.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0382_the_first_of_all.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0382_the_first_of_all.png",
     "examples": [
       {
         "km": "ទៅមុនបង្អស់",
@@ -18175,9 +18175,9 @@ window.KHMER_DATA = [
     "khmer": "អាវ (qaaw)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_383.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_383.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_383.png",
+    "img_file": "0383_shirt.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0383_shirt.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0383_shirt.png",
     "examples": [
       {
         "km": "ស្លៀកអាវ",
@@ -18223,9 +18223,9 @@ window.KHMER_DATA = [
     "khmer": "អាវយឺត (qaaw yit)",
     "pronunciation": "aw yout",
     "note": "",
-    "img_file": "icone_mot_384.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_384.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_384.png",
+    "img_file": "0384_t_shirt.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0384_t_shirt.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0384_t_shirt.png",
     "examples": [
       {
         "km": "ខ្ញុំទិញអាវយឺត",
@@ -18271,9 +18271,9 @@ window.KHMER_DATA = [
     "khmer": "yit",
     "pronunciation": "yout",
     "note": "",
-    "img_file": "icone_mot_385.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_385.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_385.png",
+    "img_file": "0385_slow_late.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0385_slow_late.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0385_slow_late.png",
     "examples": [
       {
         "km": "យឺតណាស់?",
@@ -18319,9 +18319,9 @@ window.KHMER_DATA = [
     "khmer": "yum",
     "pronunciation": "youm",
     "note": "",
-    "img_file": "icone_mot_386.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_386.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_386.png",
+    "img_file": "0386_to_cry.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0386_to_cry.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0386_to_cry.png",
     "examples": [
       {
         "km": "កុំយំ",
@@ -18367,9 +18367,9 @@ window.KHMER_DATA = [
     "khmer": "dael",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_387.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_387.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_387.png",
+    "img_file": "0387_that_which.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0387_that_which.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0387_that_which.png",
     "examples": [
       {
         "km": "សៀវភៅដែលខ្ញុំទិញ",
@@ -18415,9 +18415,9 @@ window.KHMER_DATA = [
     "khmer": "khpueh",
     "pronunciation": "khpouah",
     "note": "",
-    "img_file": "icone_mot_388.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_388.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_388.png",
+    "img_file": "0388_tall.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0388_tall.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0388_tall.png",
     "examples": [
       {
         "km": "ភ្នំខ្ពស់",
@@ -18463,9 +18463,9 @@ window.KHMER_DATA = [
     "khmer": "cbab",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_389.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_389.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_389.png",
+    "img_file": "0389_law_rule.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0389_law_rule.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0389_law_rule.png",
     "examples": [
       {
         "km": "គោរពច្បាប់",
@@ -18511,9 +18511,9 @@ window.KHMER_DATA = [
     "khmer": "qaknunaat",
     "pronunciation": "a-nougnat",
     "note": "",
-    "img_file": "icone_mot_390.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_390.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_390.png",
+    "img_file": "0390_to_permit_to_allow.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0390_to_permit_to_allow.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0390_to_permit_to_allow.png",
     "examples": [
       {
         "km": "សុំច្បាប់អនុញ្ញាត",
@@ -18559,9 +18559,9 @@ window.KHMER_DATA = [
     "khmer": "caaraca",
     "pronunciation": "tchôratchô",
     "note": "",
-    "img_file": "icone_mot_391.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_391.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_391.png",
+    "img_file": "0391_traffic_cars.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0391_traffic_cars.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0391_traffic_cars.png",
     "examples": [
       {
         "km": "ស្ទះចរាចរណ៍",
@@ -18607,9 +18607,9 @@ window.KHMER_DATA = [
     "khmer": "cbab caaraca",
     "pronunciation": "tchbap tchôratchô",
     "note": "",
-    "img_file": "icone_mot_392.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_392.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_392.png",
+    "img_file": "0392_traffic_rules.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0392_traffic_rules.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0392_traffic_rules.png",
     "examples": [
       {
         "km": "យល់ដឹងពីច្បាប់ចរាចរណ៍",
@@ -18655,9 +18655,9 @@ window.KHMER_DATA = [
     "khmer": "steah plov   [informal] - steah caaraca   [formal]",
     "pronunciation": "stéah plôw - stéah tchôratchô",
     "note": "",
-    "img_file": "icone_mot_393.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_393.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_393.png",
+    "img_file": "0393_traffic_jam.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0393_traffic_jam.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0393_traffic_jam.png",
     "examples": [
       {
         "km": "ថ្ងៃនេះស្ទះផ្លូវណាស់?",
@@ -18703,9 +18703,9 @@ window.KHMER_DATA = [
     "khmer": "steah",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_394.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_394.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_394.png",
+    "img_file": "0394_blocked_clogged_stuck.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0394_blocked_clogged_stuck.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0394_blocked_clogged_stuck.png",
     "examples": [
       {
         "km": "ផ្លូវស្ទះខ្លាំងណាស់?",
@@ -18751,9 +18751,9 @@ window.KHMER_DATA = [
     "khmer": "luɘk dou លក់ដូរ",
     "pronunciation": "lou ək dôou",
     "note": "",
-    "img_file": "icone_mot_395.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_395.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_395.png",
+    "img_file": "0395_to_do_business.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0395_to_do_business.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0395_to_do_business.png",
     "examples": [
       {
         "km": "គាត់ធ្វើការលក់ដូរនៅផ្សារ។",
@@ -18799,9 +18799,9 @@ window.KHMER_DATA = [
     "khmer": "bŏn-tŏan បន្ទាន់",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_396.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_396.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_396.png",
+    "img_file": "0396_urgent.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0396_urgent.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0396_urgent.png",
     "examples": [
       {
         "km": "ការងារនេះមានភាពបន្ទាន់ខ្លាំងណាស់?",
@@ -18847,9 +18847,9 @@ window.KHMER_DATA = [
     "khmer": "dăch  [ដាច់]",
     "pronunciation": "da (t)",
     "note": "1. In Business: Selling We'll or sold out - \n\n2. physical or technical: broken or cut \n\n3. Time: The End of \n\n4. Financial-Living Condition: Broke or Starving (cut of from resources)",
-    "img_file": "icone_mot_397.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_397.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_397.png",
+    "img_file": "0397_break_disconnection_completion_1_in_busi.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0397_break_disconnection_completion_1_in_busi.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0397_break_disconnection_completion_1_in_busi.png",
     "examples": [
       {
         "km": "ដាច់ណាស លក់ដាច់ណាស់?",
@@ -18900,9 +18900,9 @@ window.KHMER_DATA = [
     "khmer": "Soum + Subject + soum + cbab aanugnaat + Verb + Object        - Cbab  [ច្បាប់] = Law - Rule        - Aanugnaat  [អនុញ្ញាត] = To permit - authorize",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_398.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_398.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_398.png",
+    "img_file": "0398_to_ask_for_permission_to_do_something_ve.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0398_to_ask_for_permission_to_do_something_ve.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0398_to_ask_for_permission_to_do_something_ve.png",
     "examples": [
       {
         "km": "ចូលក្នុងនេះ",
@@ -18948,9 +18948,9 @@ window.KHMER_DATA = [
     "khmer": "ពេលយប់ (psaa riɘtrɘy)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_399.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_399.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_399.png",
+    "img_file": "0399_night_market.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0399_night_market.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0399_night_market.png",
     "examples": [
       {
         "km": "ញុំចង់ទៅផ្សាររាត្រីដើម្បីទិញអាវយឺតថ្ម?",
@@ -18996,9 +18996,9 @@ window.KHMER_DATA = [
     "khmer": "rɔɔk  [រក]",
     "pronunciation": "r-aw-k",
     "note": "",
-    "img_file": "icone_mot_400.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_400.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_400.png",
+    "img_file": "0400_to_find_to_look_for.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0400_to_find_to_look_for.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0400_to_find_to_look_for.png",
     "examples": [
       {
         "km": "ខ្ញុំកំពុងរកសោរបស់ខ្ញុំ។",
@@ -19044,9 +19044,9 @@ window.KHMER_DATA = [
     "khmer": "robōh របស់.",
     "pronunciation": "rôbeuh",
     "note": "",
-    "img_file": "icone_mot_401.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_401.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_401.png",
+    "img_file": "0401_of_possessive_article.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0401_of_possessive_article.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0401_of_possessive_article.png",
     "examples": [
       {
         "km": "សោររបស់ខ្ញុំ?",
@@ -19092,9 +19092,9 @@ window.KHMER_DATA = [
     "khmer": "ទៅលេង (tɨw leeȠ)",
     "pronunciation": "tôw léign",
     "note": "",
-    "img_file": "icone_mot_402.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_402.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_402.png",
+    "img_file": "0402_to_visit_a_place_a_person.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0402_to_visit_a_place_a_person.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0402_to_visit_a_place_a_person.png",
     "examples": [
       {
         "km": "ខ្ញុំចង់ទៅដើរលេងនៅផ្សាររាត្រី?",
@@ -19140,9 +19140,9 @@ window.KHMER_DATA = [
     "khmer": "ធ្វើការ (hat braan)",
     "pronunciation": "hât praan",
     "note": "",
-    "img_file": "icone_mot_403.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_403.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_403.png",
+    "img_file": "0403_to_exercice_to_work_out.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0403_to_exercice_to_work_out.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0403_to_exercice_to_work_out.png",
     "examples": [
       {
         "km": "ខ្ញុំចូលចិត្តហាត់ប្រា?",
@@ -19188,9 +19188,9 @@ window.KHMER_DATA = [
     "khmer": "ប្រាណ  [Pran] - The Poetic or Formal Body  - ខ្លួន  [Kluen] - The Everyday Body",
     "pronunciation": "praan - klouan",
     "note": "",
-    "img_file": "icone_mot_404.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_404.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_404.png",
+    "img_file": "0404_body.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0404_body.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0404_body.png",
     "examples": [
       {
         "km": "ខ្ញុំឈឺខ្លួន។",
@@ -19236,9 +19236,9 @@ window.KHMER_DATA = [
     "khmer": "មួក (hat)",
     "pronunciation": "hât",
     "note": "",
-    "img_file": "icone_mot_405.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_405.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_405.png",
+    "img_file": "0405_to_practice.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0405_to_practice.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0405_to_practice.png",
     "examples": [
       {
         "km": "ខ្ញុំហាត់និយាយភាសាខ្មែ?",
@@ -19284,9 +19284,9 @@ window.KHMER_DATA = [
     "khmer": "pheak rↄↄy",
     "pronunciation": "pii rôy",
     "note": "",
-    "img_file": "icone_mot_406.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_406.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_406.png",
+    "img_file": "0406_percent_percentage.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0406_percent_percentage.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0406_percent_percentage.png",
     "examples": [
       {
         "km": "មួយរយ",
@@ -19332,9 +19332,9 @@ window.KHMER_DATA = [
     "khmer": "kuɘ - kuɘ taɘ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_407.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_407.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_407.png",
+    "img_file": "0407_should.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0407_should.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0407_should.png",
     "examples": [
       {
         "km": "អ្នកគួរតែទៅហាត់ប្រា?",
@@ -19380,9 +19380,9 @@ window.KHMER_DATA = [
     "khmer": "mɨn bac មិនបាច់  Structure : Mìn bāch + Verb + tē",
     "pronunciation": "meun ba (k)",
     "note": "",
-    "img_file": "icone_mot_408.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_408.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_408.png",
+    "img_file": "0408_not_necessary_no_need.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0408_not_necessary_no_need.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0408_not_necessary_no_need.png",
     "examples": [
       {
         "km": "មិនបាច់ទៅទេ។?",
@@ -19428,9 +19428,9 @@ window.KHMER_DATA = [
     "khmer": "អំពី (bā lǒm - barôm)",
     "pronunciation": "",
     "note": "\"Bā lǒm + Pī\": \nIn Khmer when you are worried about something, you almost always use the preposition \"pī ពី\" Which literally means \"from\" or \"of\"",
-    "img_file": "icone_mot_409.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_409.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_409.png",
+    "img_file": "0409_to_worry_about.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0409_to_worry_about.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0409_to_worry_about.png",
     "examples": [
       {
         "km": "កុំបារម្ភអី ខ្ញុំនឹងជួយអ្នក។",
@@ -19476,9 +19476,9 @@ window.KHMER_DATA = [
     "khmer": "tǒu ទៅ  Verb +tǒu",
     "pronunciation": "tiw - tah",
     "note": "",
-    "img_file": "icone_mot_410.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_410.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_410.png",
+    "img_file": "0410_let_s_verb.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0410_let_s_verb.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0410_let_s_verb.png",
     "examples": [
       {
         "km": "ញ៉ាំបាយទៅ!",
@@ -19524,9 +19524,9 @@ window.KHMER_DATA = [
     "khmer": "tômnēe pēel thngāy tráng",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_411.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_411.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_411.png",
+    "img_file": "0411_to_be_free_at_noon.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0411_to_be_free_at_noon.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0411_to_be_free_at_noon.png",
     "examples": [
       {
         "km": "តើអ្នកទំនេរពេលថ្ងៃត្រង់ទេ?",
@@ -19572,9 +19572,9 @@ window.KHMER_DATA = [
     "khmer": "ទំនេរពេញមួយថ្ងៃ Tùmnē pēnh mūoy thgnāy",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_412.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_412.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_412.png",
+    "img_file": "0412_to_be_free_all_day_long.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0412_to_be_free_all_day_long.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0412_to_be_free_all_day_long.png",
     "examples": [
       {
         "km": "ថ្ងៃនេះខ្ញុំទំនេរពេញមួយថ្ងៃ។",
@@ -19620,9 +19620,9 @@ window.KHMER_DATA = [
     "khmer": "Prákât  ប្រាកដ - cbah ច្បាស់",
     "pronunciation": "pra-ka (t)",
     "note": "",
-    "img_file": "icone_mot_413.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_413.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_413.png",
+    "img_file": "0413_for_sure_sure.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0413_for_sure_sure.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0413_for_sure_sure.png",
     "examples": [
       {
         "km": "ខ្ញុំដឹងប្រាកដ។",
@@ -19673,9 +19673,9 @@ window.KHMER_DATA = [
     "khmer": "Tūom  [ទុំ]",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_414.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_414.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_414.png",
+    "img_file": "0414_ripe_fruit.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0414_ripe_fruit.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0414_ripe_fruit.png",
     "examples": [
       {
         "km": "ផ្លែចេកទុំ",
@@ -19721,9 +19721,9 @@ window.KHMER_DATA = [
     "khmer": "Khchĕy  [ខ្ចី]",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_415.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_415.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_415.png",
+    "img_file": "0415_unripe_fruit.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0415_unripe_fruit.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0415_unripe_fruit.png",
     "examples": [
       {
         "km": "ខ្ញុំចូលចិត្តញ៉ាំល្ហុងខ្ចី។",
@@ -19769,9 +19769,9 @@ window.KHMER_DATA = [
     "khmer": "Boroh បុរស - Pū-rōh",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_416.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_416.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_416.png",
+    "img_file": "0416_man_official_description_in_the_administ.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0416_man_official_description_in_the_administ.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0416_man_official_description_in_the_administ.png",
     "examples": [
       {
         "km": "បុរសនោះខ្ពស?",
@@ -19817,9 +19817,9 @@ window.KHMER_DATA = [
     "khmer": "Mǒh  មនុស្ស",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_417.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_417.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_417.png",
+    "img_file": "0417_man.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0417_man.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0417_man.png",
     "examples": [
       {
         "km": "ខ្ញុំមិនស្គាល់មនុស្សនោះទ?",
@@ -19865,9 +19865,9 @@ window.KHMER_DATA = [
     "khmer": "Chɨə - chā គឺជា",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_418.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_418.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_418.png",
+    "img_file": "0418_to_be_identity_role.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0418_to_be_identity_role.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0418_to_be_identity_role.png",
     "examples": [
       {
         "km": "នោះគឺជាផ្ទះខ្ញុ?",
@@ -19913,9 +19913,9 @@ window.KHMER_DATA = [
     "khmer": "Sotrĕy ស្ត្រី -Formal--Sɨtrĕy - Srey ស្រី",
     "pronunciation": "",
     "note": "Səh = student",
-    "img_file": "icone_mot_419.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_419.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_419.png",
+    "img_file": "0419_woman.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0419_woman.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0419_woman.png",
     "examples": [
       {
         "km": "គាត់គឺជាស្ត្រីខ្លាំងម្នាក់។",
@@ -19961,9 +19961,9 @@ window.KHMER_DATA = [
     "khmer": "បុរស komluh - komleuh",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_420.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_420.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_420.png",
+    "img_file": "0420_single_man_unmarried_bachelor.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0420_single_man_unmarried_bachelor.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0420_single_man_unmarried_bachelor.png",
     "examples": [
       {
         "km": "គាត់នៅកំលោះទេ។?",
@@ -20009,9 +20009,9 @@ window.KHMER_DATA = [
     "khmer": "ន (nǒv taɘ - nɨw taɘ)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_421.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_421.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_421.png",
+    "img_file": "0421_still.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0421_still.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0421_still.png",
     "examples": [
       {
         "km": "គាត់នៅតែស្រឡាញ់អ្នក។",
@@ -20057,9 +20057,9 @@ window.KHMER_DATA = [
     "khmer": "som …  mok",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_422.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_422.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_422.png",
+    "img_file": "0422_please_could.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0422_please_could.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0422_please_could.png",
     "examples": [
       {
         "km": "សុំលេខទូរស័ព្ទមក។",
@@ -20105,9 +20105,9 @@ window.KHMER_DATA = [
     "khmer": "qom srɘy",
     "pronunciation": "ôm srey",
     "note": "",
-    "img_file": "icone_mot_423.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_423.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_423.png",
+    "img_file": "0423_older_aunt.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0423_older_aunt.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0423_older_aunt.png",
     "examples": [
       {
         "km": "គាត់គឺជាអ៊ុំស្រីរបស់ខ្ញុ?",
@@ -20153,9 +20153,9 @@ window.KHMER_DATA = [
     "khmer": "miȠ",
     "pronunciation": "min",
     "note": "",
-    "img_file": "icone_mot_424.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_424.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_424.png",
+    "img_file": "0424_younger_aunt.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0424_younger_aunt.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0424_younger_aunt.png",
     "examples": [
       {
         "km": "មីងមកលេងផ្ទ?",
@@ -20201,9 +20201,9 @@ window.KHMER_DATA = [
     "khmer": "qom bros",
     "pronunciation": "ôm pro",
     "note": "",
-    "img_file": "icone_mot_425.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_425.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_425.png",
+    "img_file": "0425_older_uncle.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0425_older_uncle.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0425_older_uncle.png",
     "examples": [
       {
         "km": "អ៊ុំប្រុសមានឡា?",
@@ -20249,9 +20249,9 @@ window.KHMER_DATA = [
     "khmer": "pou",
     "pronunciation": "pou",
     "note": "",
-    "img_file": "icone_mot_426.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_426.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_426.png",
+    "img_file": "0426_younger_uncle.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0426_younger_uncle.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0426_younger_uncle.png",
     "examples": [
       {
         "km": "ពូបើកបរយន្តហោ?",
@@ -20297,9 +20297,9 @@ window.KHMER_DATA = [
     "khmer": "ប្អូនស្រី (p oun srey)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_427.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_427.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_427.png",
+    "img_file": "0427_younger_sister.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0427_younger_sister.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0427_younger_sister.png",
     "examples": [
       {
         "km": "ប្អូនស្រីរៀនភាសាខ្មែ?",
@@ -20345,9 +20345,9 @@ window.KHMER_DATA = [
     "khmer": "ប្អូនប្រុស (p oun bros)",
     "pronunciation": "p-oun pro",
     "note": "",
-    "img_file": "icone_mot_428.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_428.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_428.png",
+    "img_file": "0428_younger_brother.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0428_younger_brother.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0428_younger_brother.png",
     "examples": [
       {
         "km": "ប្អូនប្រុសលេងល្បែ?",
@@ -20393,9 +20393,9 @@ window.KHMER_DATA = [
     "khmer": "យក (thaɘ roɘk saa  - meel thaɘ)",
     "pronunciation": "taï rék saa",
     "note": "",
-    "img_file": "icone_mot_429.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_429.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_429.png",
+    "img_file": "0429_to_take_care_of.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0429_to_take_care_of.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0429_to_take_care_of.png",
     "examples": [
       {
         "km": "សូមថែរក្សាសុខភាពផង។",
@@ -20436,9 +20436,9 @@ window.KHMER_DATA = [
     "khmer": "កូនប្រុស (kon bros)",
     "pronunciation": "kôn prô",
     "note": "",
-    "img_file": "icone_mot_430.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_430.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_430.png",
+    "img_file": "0430_son.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0430_son.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0430_son.png",
     "examples": [
       {
         "km": "គាត់មានកូនប្រុសពីរនាក?",
@@ -20484,9 +20484,9 @@ window.KHMER_DATA = [
     "khmer": "កូនស្រី (kon srey)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_431.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_431.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_431.png",
+    "img_file": "0431_daughter.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0431_daughter.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0431_daughter.png",
     "examples": [
       {
         "km": "កូនស្រីស្លៀកពាក់ស្អា?",
@@ -20532,9 +20532,9 @@ window.KHMER_DATA = [
     "khmer": "qayouk",
     "pronunciation": "ayou (k)",
     "note": "",
-    "img_file": "icone_mot_432.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_432.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_432.png",
+    "img_file": "0432_age.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0432_age.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0432_age.png",
     "examples": [
       {
         "km": "អាយុច្រើនណាស?",
@@ -20580,9 +20580,9 @@ window.KHMER_DATA = [
     "khmer": "គ្រួសារ (kruɘsaa)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_433.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_433.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_433.png",
+    "img_file": "0433_family.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0433_family.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0433_family.png",
     "examples": [
       {
         "km": "ខ្ញុំស្រឡាញ់គ្រួសា?",
@@ -20628,9 +20628,9 @@ window.KHMER_DATA = [
     "khmer": "មុនបង្អស់ (muɘy phlaɘt    [muɘy phlaɘt  comes sometimes with  sɨn  meaning  first])",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_434.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_434.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_434.png",
+    "img_file": "0434_a_moment_a_little_while.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0434_a_moment_a_little_while.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0434_a_moment_a_little_while.png",
     "examples": [
       {
         "km": "ចាំមួយភ្លែតសិន។",
@@ -20676,9 +20676,9 @@ window.KHMER_DATA = [
     "khmer": "bong phoun cii duɘn muɘy បងប្អូនជីដូនមួយ",
     "pronunciation": "Bòng p ōun chí dōn mūoy",
     "note": "",
-    "img_file": "icone_mot_435.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_435.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_435.png",
+    "img_file": "0435_cousin_in_general.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0435_cousin_in_general.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0435_cousin_in_general.png",
     "examples": [
       {
         "km": "គាត់គឺជាបងប្អូនជីដូនមួយខ្ញុ?",
@@ -20724,9 +20724,9 @@ window.KHMER_DATA = [
     "khmer": "Bòng p ōun prōh chí dōn mūoy  បងប្អូនប្រុសជីដូនមួយ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_436.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_436.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_436.png",
+    "img_file": "0436_male_cousin.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0436_male_cousin.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0436_male_cousin.png",
     "examples": [
       {
         "km": "គាត់គឺជាបងប្អូនប្រុសជីដូនមួយរបស់ខ្ញុំ។",
@@ -20772,9 +20772,9 @@ window.KHMER_DATA = [
     "khmer": "Bòng p ōun srəy chí dōn mūoy   បងប្អូនស្រីជីដូនមួយ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_437.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_437.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_437.png",
+    "img_file": "0437_female_cousin.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0437_female_cousin.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0437_female_cousin.png",
     "examples": [
       {
         "km": "ខ្ញុំទៅជួបបងប្អូនស្រីជីដូនមួយមួយភ្លែតសិន។",
@@ -20820,9 +20820,9 @@ window.KHMER_DATA = [
     "khmer": "Bòng chí dōn mūoy  [បងជីដូនមួយ]",
     "pronunciation": "Bòng chí dōn mūoy",
     "note": "",
-    "img_file": "icone_mot_438.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_438.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_438.png",
+    "img_file": "0438_older_male_cousin.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0438_older_male_cousin.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0438_older_male_cousin.png",
     "examples": [
       {
         "km": "ខ្ញុំសួរបងជីដូនមួ?",
@@ -20868,9 +20868,9 @@ window.KHMER_DATA = [
     "khmer": "bòun-pròuh cie-dòun-mouy  ប្អូនប្រុសជីដូនមួយ",
     "pronunciation": "P ōun pro chí dōn mūoy",
     "note": "",
-    "img_file": "icone_mot_439.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_439.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_439.png",
+    "img_file": "0439_younger_male_cousin.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0439_younger_male_cousin.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0439_younger_male_cousin.png",
     "examples": [
       {
         "km": "ប្អូនប្រុសជីដូនមួយរបស់ខ្ញុំរៀនសូត្រនៅសាលារៀនបឋម។?",
@@ -20916,9 +20916,9 @@ window.KHMER_DATA = [
     "khmer": "k-muoy - kmūəy - ក្មួយ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_440.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_440.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_440.png",
+    "img_file": "0440_niece_or_nephew.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0440_niece_or_nephew.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0440_niece_or_nephew.png",
     "examples": [
       {
         "km": "គាត់ស្រឡាញ់ក្មួ?",
@@ -20964,9 +20964,9 @@ window.KHMER_DATA = [
     "khmer": "រៀបការ (riebkaa)",
     "pronunciation": "ripkaa",
     "note": "",
-    "img_file": "icone_mot_441.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_441.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_441.png",
+    "img_file": "0441_to_be_married.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0441_to_be_married.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0441_to_be_married.png",
     "examples": [
       {
         "km": "ខ្ញុំមិនទាន់រៀបការទេ។?",
@@ -21012,9 +21012,9 @@ window.KHMER_DATA = [
     "khmer": "men thoan -   min thoan",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_442.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_442.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_442.png",
+    "img_file": "0442_not_yet.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0442_not_yet.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0442_not_yet.png",
     "examples": [
       {
         "km": "ខ្ញុំមិនទាន់រៀបការទេ។ មិនទាន់រួចរាល់ទ?",
@@ -21060,9 +21060,9 @@ window.KHMER_DATA = [
     "khmer": "Bòng p ōun chí dōn pī បងប្អូនជីដូនពីរ",
     "pronunciation": "",
     "note": "Chí dōn = grandmother \n\nPēnh věy = adult",
-    "img_file": "icone_mot_443.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_443.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_443.png",
+    "img_file": "0443_second_cousin_distant_cousin.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0443_second_cousin_distant_cousin.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0443_second_cousin_distant_cousin.png",
     "examples": [
       {
         "km": "គាត់មិនទាន់ជាបុរសពេញវ័យទេ។?",
@@ -21108,9 +21108,9 @@ window.KHMER_DATA = [
     "khmer": "look taa",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_444.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_444.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_444.png",
+    "img_file": "0444_grandfather.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0444_grandfather.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0444_grandfather.png",
     "examples": [
       {
         "km": "លោកតាអានកាសែ?",
@@ -21156,9 +21156,9 @@ window.KHMER_DATA = [
     "khmer": "look yaey [formel] - yaey",
     "pronunciation": "look yey",
     "note": "",
-    "img_file": "icone_mot_445.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_445.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_445.png",
+    "img_file": "0445_grandmother.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0445_grandmother.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0445_grandmother.png",
     "examples": [
       {
         "km": "លោកតាអានកាសែ?",
@@ -21204,9 +21204,9 @@ window.KHMER_DATA = [
     "khmer": "ba ma - Ovpuk m’day  [ឪពុកម្តាយ]",
     "pronunciation": "pa ma - Ŏwpouk m’dāy",
     "note": "",
-    "img_file": "icone_mot_446.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_446.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_446.png",
+    "img_file": "0446_parents.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0446_parents.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0446_parents.png",
     "examples": [
       {
         "km": "នេះគឺជាឪពុកម្តាយខ្ញុ?",
@@ -21252,9 +21252,9 @@ window.KHMER_DATA = [
     "khmer": "daɘm bɘy",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_447.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_447.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_447.png",
+    "img_file": "0447_in_order_to.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0447_in_order_to.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0447_in_order_to.png",
     "examples": [
       {
         "km": "គាត់ធ្វើការច្រើន ដើម្បីជួយឪពុកម្តាយ។",
@@ -21295,9 +21295,9 @@ window.KHMER_DATA = [
     "khmer": "Sliek Peak  [ស្លៀកពាក់]",
     "pronunciation": "",
     "note": "aôy lʉən = quickl",
-    "img_file": "icone_mot_448.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_448.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_448.png",
+    "img_file": "0448_to_get_dressed.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0448_to_get_dressed.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0448_to_get_dressed.png",
     "examples": [
       {
         "km": "ខ្ញុំត្រូវស្លៀកពាក់ឲ្យលឿន។",
@@ -21343,9 +21343,9 @@ window.KHMER_DATA = [
     "khmer": "aôy lʉən",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_449.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_449.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_449.png",
+    "img_file": "0449_quickly.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0449_quickly.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0449_quickly.png",
     "examples": [
       {
         "km": "ដើរឱ្យលឿនបន្តិចមក។",
@@ -21391,9 +21391,9 @@ window.KHMER_DATA = [
     "khmer": "kraouk pii keegn",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_450.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_450.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_450.png",
+    "img_file": "0450_to_get_up.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0450_to_get_up.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0450_to_get_up.png",
     "examples": [
       {
         "km": "ខ្ញុំក្រោកពីគេងម៉ោង?",
@@ -21439,9 +21439,9 @@ window.KHMER_DATA = [
     "khmer": "គ្រែ (pniak bike)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_451.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_451.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_451.png",
+    "img_file": "0451_to_wake_up_without_getting_out_of_bed.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0451_to_wake_up_without_getting_out_of_bed.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0451_to_wake_up_without_getting_out_of_bed.png",
     "examples": [
       {
         "km": "ខ្ញុំភ្ញាក់ពីគេងហើ?",
@@ -21487,9 +21487,9 @@ window.KHMER_DATA = [
     "khmer": "roumpheab រំភើប",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_452.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_452.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_452.png",
+    "img_file": "0452_to_be_excited.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0452_to_be_excited.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0452_to_be_excited.png",
     "examples": [
       {
         "km": "ខ្ញុំរំភើបណាស?",
@@ -21535,9 +21535,9 @@ window.KHMER_DATA = [
     "khmer": "mɨn sruɘl",
     "pronunciation": "",
     "note": "Aa-rôm អារម្មណ៍In = Feeling, emotion or mood",
-    "img_file": "icone_mot_453.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_453.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_453.png",
+    "img_file": "0453_uncomfortable.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0453_uncomfortable.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0453_uncomfortable.png",
     "examples": [
       {
         "km": "កៅអីនេះមិនស្រួលទេ។?",
@@ -21578,9 +21578,9 @@ window.KHMER_DATA = [
     "khmer": "qarôm  [អារម្មណ៍]",
     "pronunciation": "arôm",
     "note": "",
-    "img_file": "icone_mot_454.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_454.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_454.png",
+    "img_file": "0454_feeling_emotion_mood.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0454_feeling_emotion_mood.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0454_feeling_emotion_mood.png",
     "examples": [
       {
         "km": "ខ្ញុំមានអារម្មណ៍ល្អណាស់។?",
@@ -21621,9 +21621,9 @@ window.KHMER_DATA = [
     "khmer": "khlaɘ ciɘ  [ក្លាយជា]",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_455.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_455.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_455.png",
+    "img_file": "0455_to_become.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0455_to_become.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0455_to_become.png",
     "examples": [
       {
         "km": "គាត់បានក្លាយជាមិត្តភក្តិរបស់ខ្ញុំ។",
@@ -21669,9 +21669,9 @@ window.KHMER_DATA = [
     "khmer": "Khlaé tǒu  [ក្លាយទៅ] is a directional verbal phrase used to describe a transition or a shift from one state to another",
     "pronunciation": "",
     "note": "Khlaé [ក្លាយ] = To transform or to change \n\nTǒu [ទៅ] = To go away from the current state",
-    "img_file": "icone_mot_456.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_456.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_456.png",
+    "img_file": "0456_to_turn_into_to_transform_into_to_go_on.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0456_to_turn_into_to_transform_into_to_go_on.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0456_to_turn_into_to_transform_into_to_go_on.png",
     "examples": [
       {
         "km": "ទឹកក្លាយទៅជាទឹកកក។",
@@ -21712,9 +21712,9 @@ window.KHMER_DATA = [
     "khmer": "qah",
     "pronunciation": "ah  (អស់)",
     "note": "",
-    "img_file": "icone_mot_457.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_457.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_457.png",
+    "img_file": "0457_without.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0457_without.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0457_without.png",
     "examples": [
       {
         "km": "អស់កម្លាំង",
@@ -21760,9 +21760,9 @@ window.KHMER_DATA = [
     "khmer": "parik yaa kah - boriyakah  [បរិយាកាស]",
     "pronunciation": "",
     "note": "Bori- [បរិ]: Around, Environnant \n\nyakah [យាកាស]: Espace, air, sky",
-    "img_file": "icone_mot_458.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_458.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_458.png",
+    "img_file": "0458_atmosphere_ambiance.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0458_atmosphere_ambiance.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0458_atmosphere_ambiance.png",
     "examples": [
       {
         "km": "បរិយាកាសនៅទីនេះល្អណាស់។?",
@@ -21808,9 +21808,9 @@ window.KHMER_DATA = [
     "khmer": "Boristan  [បរិស្ថាន]  - pak rik than.",
     "pronunciation": "",
     "note": "Bori- [បរិ]: Around, Surrounding \n\nStan [ស្ថាន]: Place or Situation or Status",
-    "img_file": "icone_mot_459.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_459.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_459.png",
+    "img_file": "0459_environment_in_a_broad_ecological_and_ge.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0459_environment_in_a_broad_ecological_and_ge.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0459_environment_in_a_broad_ecological_and_ge.png",
     "examples": [
       {
         "km": "គាត់ធ្វើការនៅក្រសួងបរិស្ថាន។",
@@ -21856,9 +21856,9 @@ window.KHMER_DATA = [
     "khmer": "bon tor  [បន្ត]",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_460.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_460.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_460.png",
+    "img_file": "0460_to_continue_to_proceed_to_carry_on.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0460_to_continue_to_proceed_to_carry_on.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0460_to_continue_to_proceed_to_carry_on.png",
     "examples": [
       {
         "km": "យើងត្រូវបន្តដំណើរ។",
@@ -21904,9 +21904,9 @@ window.KHMER_DATA = [
     "khmer": "saka ma pheap  [សកម្មភាព]",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_461.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_461.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_461.png",
+    "img_file": "0461_activity.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0461_activity.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0461_activity.png",
     "examples": [
       {
         "km": "សកម្មភាពថ្ងៃនេះ",
@@ -21952,9 +21952,9 @@ window.KHMER_DATA = [
     "khmer": "kru pét  [គ្រូពេទ្យ]",
     "pronunciation": "kroup pét",
     "note": "chuobជួប= to meet, to see",
-    "img_file": "icone_mot_462.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_462.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_462.png",
+    "img_file": "0462_doctor_physician_medical_professional.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0462_doctor_physician_medical_professional.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0462_doctor_physician_medical_professional.png",
     "examples": [
       {
         "km": "អូយ ខ្ញុំត្រូវទៅជួបគ្រូពេទ្យ។ ជួប!",
@@ -22000,9 +22000,9 @@ window.KHMER_DATA = [
     "khmer": "cheap pek ses  [ជាពិសេស]",
     "pronunciation": "tchiap peu-k- sé (s)",
     "note": "",
-    "img_file": "icone_mot_463.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_463.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_463.png",
+    "img_file": "0463_especially_particularly.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0463_especially_particularly.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0463_especially_particularly.png",
     "examples": [
       {
         "km": "ខ្ញុំចូលចិត្តផ្លែឈើ ជាពិសេសស្វាយ។",
@@ -22048,9 +22048,9 @@ window.KHMER_DATA = [
     "khmer": "a ka sa thiet  [អាកាសធាតុ]",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_464.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_464.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_464.png",
+    "img_file": "0464_weather.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0464_weather.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0464_weather.png",
     "examples": [
       {
         "km": "ខ្ញុំចូលចិត្តអាកាសធាតុត្រជាក់។",
@@ -22091,9 +22091,9 @@ window.KHMER_DATA = [
     "khmer": "a sray leu  [អាស្រ័យលើ]",
     "pronunciation": "a sray leu",
     "note": "",
-    "img_file": "icone_mot_465.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_465.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_465.png",
+    "img_file": "0465_to_depend_on_based_on.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0465_to_depend_on_based_on.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0465_to_depend_on_based_on.png",
     "examples": [
       {
         "km": "អាស្រ័យលើអាកាសធាតុ។",
@@ -22139,9 +22139,9 @@ window.KHMER_DATA = [
     "khmer": "tum hum  [ទំហំ]",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_466.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_466.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_466.png",
+    "img_file": "0466_size_volume_dimension.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0466_size_volume_dimension.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0466_size_volume_dimension.png",
     "examples": [
       {
         "km": "ខ្ញុំចង់បានទំហំធំ។",
@@ -22187,9 +22187,9 @@ window.KHMER_DATA = [
     "khmer": "sros  [ស្រស់]",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_467.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_467.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_467.png",
+    "img_file": "0467_fresh_bright_radiant.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0467_fresh_bright_radiant.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0467_fresh_bright_radiant.png",
     "examples": [
       {
         "km": "ផ្លែឈើនេះស្រស់ណាស់។?",
@@ -22235,9 +22235,9 @@ window.KHMER_DATA = [
     "khmer": "Tho mo cheat  [ធម្មជាតិ]",
     "pronunciation": "thô ma tchiet",
     "note": "",
-    "img_file": "icone_mot_468.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_468.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_468.png",
+    "img_file": "0468_nature_natural.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0468_nature_natural.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0468_nature_natural.png",
     "examples": [
       {
         "km": "ខ្ញុំចូលចិត្តធម្មជាតិ។",
@@ -22283,9 +22283,9 @@ window.KHMER_DATA = [
     "khmer": "Domlay  [តម្លៃ]",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_469.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_469.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_469.png",
+    "img_file": "0469_price_value_cost.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0469_price_value_cost.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0469_price_value_cost.png",
     "examples": [
       {
         "km": "តម្លៃប៉ុណ្ណា?",
@@ -22331,9 +22331,9 @@ window.KHMER_DATA = [
     "khmer": "domrey",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_470.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_470.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_470.png",
+    "img_file": "0470_elephant.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0470_elephant.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0470_elephant.png",
     "examples": [
       {
         "km": "ខ្ញុំចង់ជិះដំរ?",
@@ -22379,9 +22379,9 @@ window.KHMER_DATA = [
     "khmer": "rouk kha cheat  [រុក្ខជាតិ]",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_471.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_471.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_471.png",
+    "img_file": "0471_plant_vegetation_flora.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0471_plant_vegetation_flora.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0471_plant_vegetation_flora.png",
     "examples": [
       {
         "km": "រុក្ខជាតិធម្មជាតិ",
@@ -22427,9 +22427,9 @@ window.KHMER_DATA = [
     "khmer": "Daem chheu  [ដើមឈើ]",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_472.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_472.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_472.png",
+    "img_file": "0472_tree.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0472_tree.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0472_tree.png",
     "examples": [
       {
         "km": "ដើមឈើធម្មជាតិ",
@@ -22475,9 +22475,9 @@ window.KHMER_DATA = [
     "khmer": "cham kar  [ចំការ]",
     "pronunciation": "tcham ka",
     "note": "",
-    "img_file": "icone_mot_473.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_473.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_473.png",
+    "img_file": "0473_plantation_farm_all_plantation_except_ri.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0473_plantation_farm_all_plantation_except_ri.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0473_plantation_farm_all_plantation_except_ri.png",
     "examples": [
       {
         "km": "ចំការធម្មជាតិ",
@@ -22518,9 +22518,9 @@ window.KHMER_DATA = [
     "khmer": "daem  [ដើម].",
     "pronunciation": "",
     "note": "daem is an extremely versatile classifier for objects that are long cylindrical rigid or anything that possesses a trunk or stem : \n\n1. Plants [Trees and Stem-based Plants] \n\n2. Long and Thin Objects [Office & Writing] Pencil Pen Joss stick - Incense stick \n\n3. Cylindrical Consumer Goods Cigarette Candle \n4. Musical Instruments [Wind or Long Instruments] Daem-khloy [ដើមខ្លុយ]: Flute",
-    "img_file": "icone_mot_474.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_474.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_474.png",
+    "img_file": "0474_classifier_for_trunk_tree_stem.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0474_classifier_for_trunk_tree_stem.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0474_classifier_for_trunk_tree_stem.png",
     "examples": [
       {
         "km": "ខ្ញុំទិញស្វាយ។",
@@ -22561,9 +22561,9 @@ window.KHMER_DATA = [
     "khmer": "Trâ baek  [ត្របែក]",
     "pronunciation": "trô baek",
     "note": "",
-    "img_file": "icone_mot_475.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_475.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_475.png",
+    "img_file": "0475_guava.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0475_guava.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0475_guava.png",
     "examples": [
       {
         "km": "ខ្ញុំចូលចិត្តញ៉ាំត្របែ?",
@@ -22609,9 +22609,9 @@ window.KHMER_DATA = [
     "khmer": "ka rem  [ការ៉េម]",
     "pronunciation": "ka rèm",
     "note": "",
-    "img_file": "icone_mot_476.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_476.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_476.png",
+    "img_file": "0476_ice_cream.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0476_ice_cream.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0476_ice_cream.png",
     "examples": [
       {
         "km": "ការ៉េមស្វាយស្រស់ ការ៉េមធម្មជាតិ",
@@ -22652,9 +22652,9 @@ window.KHMER_DATA = [
     "khmer": "domnab",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_477.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_477.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_477.png",
+    "img_file": "0477_jam.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0477_jam.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0477_jam.png",
     "examples": [
       {
         "km": "ខ្ញុំញ៉ាំនំបុ័ងជាមួយដំណាប?",
@@ -22700,9 +22700,9 @@ window.KHMER_DATA = [
     "khmer": "Teuk krolok  [ទឹកក្រឡុក]",
     "pronunciation": "teuk krô lok",
     "note": "",
-    "img_file": "icone_mot_478.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_478.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_478.png",
+    "img_file": "0478_smoothie.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0478_smoothie.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0478_smoothie.png",
     "examples": [
       {
         "km": "ខ្ញុំចង់បានទឹកក្រឡុកត្របែក។",
@@ -22743,9 +22743,9 @@ window.KHMER_DATA = [
     "khmer": "Krolok  [ក្រឡុក]",
     "pronunciation": "krôlok",
     "note": "dakដាក់= to put,  to add, to place",
-    "img_file": "icone_mot_479.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_479.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_479.png",
+    "img_file": "0479_to_shake_to_mix_to_stir.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0479_to_shake_to_mix_to_stir.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0479_to_shake_to_mix_to_stir.png",
     "examples": [
       {
         "km": "សកម្មភាពក្រឡុក",
@@ -22791,9 +22791,9 @@ window.KHMER_DATA = [
     "khmer": "dak  [ដាក់]",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_480.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_480.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_480.png",
+    "img_file": "0480_to_put_to_add_to_place.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0480_to_put_to_add_to_place.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0480_to_put_to_add_to_place.png",
     "examples": [
       {
         "km": "ដាក់ទឹកកក",
@@ -22839,9 +22839,9 @@ window.KHMER_DATA = [
     "khmer": "ke bae  [ក្បែរ]  Object+ke-bae+place",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_481.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_481.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_481.png",
+    "img_file": "0481_next_to_beside.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0481_next_to_beside.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0481_next_to_beside.png",
     "examples": [
       {
         "km": "ក្បែរដើមឈើ",
@@ -22887,9 +22887,9 @@ window.KHMER_DATA = [
     "khmer": "kom dav  [កំដៅ]",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_482.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_482.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_482.png",
+    "img_file": "0482_heat_to_heat.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0482_heat_to_heat.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0482_heat_to_heat.png",
     "examples": [
       {
         "km": "តើអ្នកអាចកំដៅសាច់គោនេះបានទេ?",
@@ -22935,9 +22935,9 @@ window.KHMER_DATA = [
     "khmer": "Phaen dey  [ផែនដី]",
     "pronunciation": "pèn deï",
     "note": "",
-    "img_file": "icone_mot_483.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_483.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_483.png",
+    "img_file": "0483_earth.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0483_earth.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0483_earth.png",
     "examples": [
       {
         "km": "ផែនដីនេះធំណាស់។?",
@@ -22983,9 +22983,9 @@ window.KHMER_DATA = [
     "khmer": "kar loeung ការឡើង - kaa laɘȠ.",
     "pronunciation": "ka  leugn",
     "note": "To decrease = Kar Kayការកាត់",
-    "img_file": "icone_mot_484.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_484.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_484.png",
+    "img_file": "0484_to_increase_an_increase.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0484_to_increase_an_increase.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0484_to_increase_an_increase.png",
     "examples": [
       {
         "km": "តម្លៃ ការឡើង។",
@@ -23031,9 +23031,9 @@ window.KHMER_DATA = [
     "khmer": "kar kay  [ការកាត់] - kat bontoy.",
     "pronunciation": "kaa kay - kat bontoy",
     "note": "To increase = kar loeungការឡើង(Phonetics: [ka [r ] leugn])",
-    "img_file": "icone_mot_485.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_485.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_485.png",
+    "img_file": "0485_to_decrease_to_cut_down_the_cut_the_decr.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0485_to_decrease_to_cut_down_the_cut_the_decr.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0485_to_decrease_to_cut_down_the_cut_the_decr.png",
     "examples": [
       {
         "km": "ការកាត់ស្ករ",
@@ -23079,9 +23079,9 @@ window.KHMER_DATA = [
     "khmer": "bam phlan  [បំផ្លាញ]",
     "pronunciation": "bôm phlan",
     "note": "",
-    "img_file": "icone_mot_486.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_486.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_486.png",
+    "img_file": "0486_to_destroy_to_ruin_to_damage_to_waste.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0486_to_destroy_to_ruin_to_damage_to_waste.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0486_to_destroy_to_ruin_to_damage_to_waste.png",
     "examples": [
       {
         "km": "បំផ្លាញដើមឈើ",
@@ -23127,9 +23127,9 @@ window.KHMER_DATA = [
     "khmer": "teak teanh  [ទាក់ទាញ]",
     "pronunciation": "téak teanh",
     "note": "Teak [ទាក់]: To catch, to trap or to connect (like a hook)\n\nTeanh [ទាញ]: To pull or to drag (like pulling a rope)",
-    "img_file": "icone_mot_487.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_487.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_487.png",
+    "img_file": "0487_to_attract_to_appeal_to_physical_marketi.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0487_to_attract_to_appeal_to_physical_marketi.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0487_to_attract_to_appeal_to_physical_marketi.png",
     "examples": [
       {
         "km": "ទាក់ទាញភ្ញៀវ",
@@ -23175,9 +23175,9 @@ window.KHMER_DATA = [
     "khmer": "pniev teachsaacaa ciet",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_488.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_488.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_488.png",
+    "img_file": "0488_national_tourist.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0488_national_tourist.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0488_national_tourist.png",
     "examples": [
       {
         "km": "មានភ្ញៀវទេសចរជាតិច្រើ?",
@@ -23223,9 +23223,9 @@ window.KHMER_DATA = [
     "khmer": "pniev",
     "pronunciation": "pniew",
     "note": "",
-    "img_file": "icone_mot_489.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_489.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_489.png",
+    "img_file": "0489_tourist_guest.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0489_tourist_guest.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0489_tourist_guest.png",
     "examples": [
       {
         "km": "ភ្ញៀវមកដល់ហើ?",
@@ -23271,9 +23271,9 @@ window.KHMER_DATA = [
     "khmer": "an to reak cheat  [អន្តរជាតិ]",
     "pronunciation": "an tara tchiet",
     "note": "An-to [អន្តរ]: A prefix meaning between or among (equivalent to the English prefix inter- ) \n\nReak-cheat [ជាតិ]: This comes from the word \"Cheat\" which means Nation Race or Nationality \n\n\"An-to-reak-cheat\" literally means: Between nations",
-    "img_file": "icone_mot_490.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_490.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_490.png",
+    "img_file": "0490_international.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0490_international.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0490_international.png",
     "examples": [
       {
         "km": "ពាណិជ្ជកម្មអន្តរជាតិ",
@@ -23329,9 +23329,9 @@ window.KHMER_DATA = [
     "khmer": "masin thot roob  [ម៉ាស៊ីនថតរូប]",
     "pronunciation": "massin thôh-Rou (p)",
     "note": "Thot [ថត]: This is the verb meaning to film, to photograph or to record \n\nRoob [រូប]: This means image, picture or photo.\nIt can also mean shape or figure \n\nMa-sin thot-roob literally means: The machine that records images",
-    "img_file": "icone_mot_491.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_491.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_491.png",
+    "img_file": "0491_camera.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0491_camera.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0491_camera.png",
     "examples": [
       {
         "km": "ម៉ាស៊ីនថតរូបនេះថ្ល?",
@@ -23377,9 +23377,9 @@ window.KHMER_DATA = [
     "khmer": "leay លាប",
     "pronunciation": "ley",
     "note": "",
-    "img_file": "icone_mot_492.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_492.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_492.png",
+    "img_file": "0492_to_paint_to_rub_on_to_apply_paint_to_coa.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0492_to_paint_to_rub_on_to_apply_paint_to_coa.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0492_to_paint_to_rub_on_to_apply_paint_to_coa.png",
     "examples": [
       {
         "km": "លាបពណ៌",
@@ -23425,9 +23425,9 @@ window.KHMER_DATA = [
     "khmer": "thnam  [ថ្នាំ]",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_493.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_493.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_493.png",
+    "img_file": "0493_medicine.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0493_medicine.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0493_medicine.png",
     "examples": [
       {
         "km": "ញ៉ាំថ្នាំនេ?",
@@ -23473,9 +23473,9 @@ window.KHMER_DATA = [
     "khmer": "teak sa pheap  [ទេសភាព]",
     "pronunciation": "téy (k) sa Piip",
     "note": "",
-    "img_file": "icone_mot_494.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_494.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_494.png",
+    "img_file": "0494_view.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0494_view.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0494_view.png",
     "examples": [
       {
         "km": "ទេសភាពស្រស់ស្អាត។",
@@ -23521,9 +23521,9 @@ window.KHMER_DATA = [
     "khmer": "Sang  [សាំង] :",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_495.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_495.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_495.png",
+    "img_file": "0495_gasoline_petrol.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0495_gasoline_petrol.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0495_gasoline_petrol.png",
     "examples": [
       {
         "km": "ចាក់សាំងឡា?",
@@ -23569,9 +23569,9 @@ window.KHMER_DATA = [
     "khmer": "Masout  [ម៉ាស៊ូត] :",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_496.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_496.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_496.png",
+    "img_file": "0496_diesel_gazole.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0496_diesel_gazole.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0496_diesel_gazole.png",
     "examples": [
       {
         "km": "ឡាននេះប្រើម៉ាស៊ូ?",
@@ -23617,9 +23617,9 @@ window.KHMER_DATA = [
     "khmer": "Kŏn-lâeŋ chàk săng កន្លែងចាក់សាំង - Kà-ràs săng ការ៉ាសសាំង - Sthă-nìy prèang ĭn-thŏn-nĕa ស្ថានីយប្រេងឥន្ធនៈ",
     "pronunciation": "",
     "note": "Sthă-nìy (station) + prèang (oil) + ĭn-thŏn-nĕa (fuel)",
-    "img_file": "icone_mot_497.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_497.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_497.png",
+    "img_file": "0497_petrol_station.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0497_petrol_station.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0497_petrol_station.png",
     "examples": [
       {
         "km": "ស្ថានីយប្រេងឥន្ធនៈនេះមានសេវាកម្មល្អ?",
@@ -23665,9 +23665,9 @@ window.KHMER_DATA = [
     "khmer": "sâmbot  [សំបុត្រ]",
     "pronunciation": "sômbôt",
     "note": "",
-    "img_file": "icone_mot_498.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_498.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_498.png",
+    "img_file": "0498_ticket_certificate.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0498_ticket_certificate.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0498_ticket_certificate.png",
     "examples": [
       {
         "km": "សំបុត្រចូលមើល",
@@ -23713,9 +23713,9 @@ window.KHMER_DATA = [
     "khmer": "arom sabbay chett  [អារម្មណ៍សប្បាយចិត្ត]",
     "pronunciation": "",
     "note": "Arom [អារម្មណ៍]:  means feeling, emotion or mood \n\nSabbay [សប្បាយ]:  means happy, fun or enjoyable \n\nChett [ចិត្ត]: means heart or mind.\n\nIn Khmer emotions are often linked to the \"chett Arom-sabbay-chett\" literally means: A feeling of a happy heart-mind",
-    "img_file": "icone_mot_499.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_499.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_499.png",
+    "img_file": "0499_to_feel_happy_to_be_jooyful_to_be_in_a_g.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0499_to_feel_happy_to_be_jooyful_to_be_in_a_g.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0499_to_feel_happy_to_be_jooyful_to_be_in_a_g.png",
     "examples": [
       {
         "km": "ទេសភាពនេះធ្វើឱ្យខ្ញុំអារម្មណ៍សប្បាយចិត្ត។",
@@ -23761,9 +23761,9 @@ window.KHMER_DATA = [
     "khmer": "krae  [គ្រែ]",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_500.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_500.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_500.png",
+    "img_file": "0500_bed.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0500_bed.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0500_bed.png",
     "examples": [
       {
         "km": "គេងលើគ្រែ",
@@ -23809,9 +23809,9 @@ window.KHMER_DATA = [
     "khmer": "añjung haey  [អញ្ចឹងហើយ]",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_501.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_501.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_501.png",
+    "img_file": "0501_that_s_why.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0501_that_s_why.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0501_that_s_why.png",
     "examples": [
       {
         "km": "មេឃក្ដៅណាស់ អញ្ចឹងហើយខ្ញុំត្រូវការទឹក។?",
@@ -23857,9 +23857,9 @@ window.KHMER_DATA = [
     "khmer": "añjung អញ្ចឹង - doch chné ដូច្នេះ",
     "pronunciation": "andjoun dô (k) tchné",
     "note": "",
-    "img_file": "icone_mot_502.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_502.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_502.png",
+    "img_file": "0502_therefore_so.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0502_therefore_so.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0502_therefore_so.png",
     "examples": [
       {
         "km": "គាត់មិនស្រួលខ្លួន ដូច្នេះគាត់សម្រាកនៅផ្ទះ។",
@@ -23910,9 +23910,9 @@ window.KHMER_DATA = [
     "khmer": "sab thgnay nih",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_503.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_503.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_503.png",
+    "img_file": "0503_these_days_nowadays.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0503_these_days_nowadays.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0503_these_days_nowadays.png",
     "examples": [
       {
         "km": "សព្វថ្ងៃនេះ ខ្ញុំរវល់ណាស?",
@@ -23958,9 +23958,9 @@ window.KHMER_DATA = [
     "khmer": "pét thmen  [ពេទ្យធ្មេញ].",
     "pronunciation": "pé (t) thmèn",
     "note": "pét = doctor \n\nThmen [ធ្មេញ]=Tooth",
-    "img_file": "icone_mot_504.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_504.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_504.png",
+    "img_file": "0504_dentist.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0504_dentist.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0504_dentist.png",
     "examples": [
       {
         "km": "ខ្ញុំទៅជួបពេទ្យធ្មេញ។",
@@ -24001,9 +24001,9 @@ window.KHMER_DATA = [
     "khmer": "pen chett  [ពេញចិត្ត]",
     "pronunciation": "",
     "note": "Pen [ពេញ]: Full - Complete \n\nChett [ចិត្ត]: heart,  Mind. \n\nPen-chett means literally \"full heart\" (To be satisfied)\n\n nuvនូវ is a grammatical particle in Khmer. In English it doesn t have a single direct translation but it functions like a connector or a preposition. Example:  \"Khnum penh-chett nuv kar-tveu-ka (I am satisfied with my work)",
-    "img_file": "icone_mot_505.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_505.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_505.png",
+    "img_file": "0505_to_be_satisfied.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0505_to_be_satisfied.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0505_to_be_satisfied.png",
     "examples": [
       {
         "km": "ភ្ញៀវពេញចិត្តណាស់។?",
@@ -24049,9 +24049,9 @@ window.KHMER_DATA = [
     "khmer": "kar pen chett  [ការពេញចិត្ត]",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_506.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_506.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_506.png",
+    "img_file": "0506_satisfaction.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0506_satisfaction.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0506_satisfaction.png",
     "examples": [
       {
         "km": "ការពេញចិត្តរបស់ភ្ញៀវ។",
@@ -24092,9 +24092,9 @@ window.KHMER_DATA = [
     "khmer": "sthi ti",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_507.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_507.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_507.png",
+    "img_file": "0507_statistics_data.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0507_statistics_data.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0507_statistics_data.png",
     "examples": [
       {
         "km": "ខ្ញុំធ្វើការលើស្ថិតិ។?",
@@ -24135,9 +24135,9 @@ window.KHMER_DATA = [
     "khmer": "prak kae  [ប្រាក់ខែ]",
     "pronunciation": "prô (k) kéi",
     "note": "Prak [ប្រាក់]:  means money or cash.  Historically it also refers to the silver metal. \n\nIn Khmer almost every word related to finance or payments starts with \"Prak\". \n\nExample: prak Kae [ខែ]  means salary (monthly salary)",
-    "img_file": "icone_mot_508.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_508.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_508.png",
+    "img_file": "0508_salary.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0508_salary.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0508_salary.png",
     "examples": [
       {
         "km": "ខ្ញុំចង់បានប្រាក់ខែការឡើង។",
@@ -24178,9 +24178,9 @@ window.KHMER_DATA = [
     "khmer": "chenh chem  ចិញ្ចឹម.",
     "pronunciation": "tchègne tchèm",
     "note": "kom-trooគាំទ្រ= to support a project, a person, a team, or an idea.",
-    "img_file": "icone_mot_509.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_509.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_509.png",
+    "img_file": "0509_to_feed_raise_provide_for_for_example_ra.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0509_to_feed_raise_provide_for_for_example_ra.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0509_to_feed_raise_provide_for_for_example_ra.png",
     "examples": [
       {
         "km": "ខ្ញុំចិញ្ចឹមគ្រួសារ។?",
@@ -24226,9 +24226,9 @@ window.KHMER_DATA = [
     "khmer": "loum hae  [លំហែ]",
     "pronunciation": "loum haï",
     "note": "",
-    "img_file": "icone_mot_510.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_510.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_510.png",
+    "img_file": "0510_to_relax.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0510_to_relax.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0510_to_relax.png",
     "examples": [
       {
         "km": "ខ្ញុំទៅលំហែ។",
@@ -24274,9 +24274,9 @@ window.KHMER_DATA = [
     "khmer": "ka bob  [កាបូប]",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_511.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_511.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_511.png",
+    "img_file": "0511_handbag.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0511_handbag.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0511_handbag.png",
     "examples": [
       {
         "km": "កាបូបលុយ",
@@ -24322,9 +24322,9 @@ window.KHMER_DATA = [
     "khmer": "anu savary  [អនុស្សាវរីយ៍]",
     "pronunciation": "ah-nouh sawary",
     "note": "",
-    "img_file": "icone_mot_512.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_512.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_512.png",
+    "img_file": "0512_souvenir_experience_memory.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0512_souvenir_experience_memory.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0512_souvenir_experience_memory.png",
     "examples": [
       {
         "km": "នេះជាអនុស្សាវរីយ៍ល្អ។?",
@@ -24365,9 +24365,9 @@ window.KHMER_DATA = [
     "khmer": "kom san  [កម្សាន្ត]",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_513.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_513.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_513.png",
+    "img_file": "0513_to_entertain_to_enjoy.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0513_to_entertain_to_enjoy.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0513_to_entertain_to_enjoy.png",
     "examples": [
       {
         "km": "ខ្ញុំទៅកម្សាន្ត។",
@@ -24413,9 +24413,9 @@ window.KHMER_DATA = [
     "khmer": "kar kŏm săan - ការកម្សាន្ត",
     "pronunciation": "",
     "note": "kar-kŏm-săan = hobby  (very formal use). \n\nIn everyday life- to have fun = kŏm-săanកម្សាន្ត.\n\nExample: I like to have fun = khnhŏm chŏul-chĭt kŏm-săanខ្ញុំចូលចិត្តកម្សាន្ត\n\nan entertainment venue -a park- an arcade- etc.- = kŏn-laeng-kŏm-săanកន្លែងកម្សាន្ត",
-    "img_file": "icone_mot_514.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_514.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_514.png",
+    "img_file": "0514_entertainment_note_kar_ko_m_sa_an_is_ver.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0514_entertainment_note_kar_ko_m_sa_an_is_ver.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0514_entertainment_note_kar_ko_m_sa_an_is_ver.png",
     "examples": [
       {
         "km": "ទីក្រុងនេះមានការកម្សាន្តច្រើ?",
@@ -24461,9 +24461,9 @@ window.KHMER_DATA = [
     "khmer": "kam cruec",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_515.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_515.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_515.png",
+    "img_file": "0515_firework.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0515_firework.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0515_firework.png",
     "examples": [
       {
         "km": "គេបាញ់កាំជ្រួចនៅមាត់ទន្ល?",
@@ -24509,9 +24509,9 @@ window.KHMER_DATA = [
     "khmer": "Chaul Chnam Thmey  [ចូលឆ្នាំថ្មី]",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_516.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_516.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_516.png",
+    "img_file": "0516_khmer_new_year.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0516_khmer_new_year.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0516_khmer_new_year.png",
     "examples": [
       {
         "km": "សួស្តីឆ្នាំថ្មី!",
@@ -24552,9 +24552,9 @@ window.KHMER_DATA = [
     "khmer": "Bon Chaul Chnam Thmey  [បុណ្យចូលឆ្នាំថ្មី]",
     "pronunciation": "",
     "note": "Bon [បុណ្យ] means two main meanings:\n- Merit: Spiritual or moral merit earned through good deeds, generosity, and offerings.\n\n- Festival, Ceremony: A celebration or ceremony",
-    "img_file": "icone_mot_517.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_517.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_517.png",
+    "img_file": "0517_khmer_new_year_khmer_new_year_festival_c.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0517_khmer_new_year_khmer_new_year_festival_c.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0517_khmer_new_year_khmer_new_year_festival_c.png",
     "examples": [
       {
         "km": "ជួបគ្នានៅបុណ្យចូលឆ្នាំថ្ម?",
@@ -24600,9 +24600,9 @@ window.KHMER_DATA = [
     "khmer": "san tha nea  [សន្ទនា]",
     "pronunciation": "san tha nia",
     "note": "",
-    "img_file": "icone_mot_518.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_518.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_518.png",
+    "img_file": "0518_conversation.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0518_conversation.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0518_conversation.png",
     "examples": [
       {
         "km": "ការសន្ទនាល្អ។?",
@@ -24648,9 +24648,9 @@ window.KHMER_DATA = [
     "khmer": "raavoul",
     "pronunciation": "rôwoul",
     "note": "",
-    "img_file": "icone_mot_519.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_519.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_519.png",
+    "img_file": "0519_to_be_busy.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0519_to_be_busy.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0519_to_be_busy.png",
     "examples": [
       {
         "km": "ថ្ងៃនេះខ្ញុំរវល់ណាស?",
@@ -24696,9 +24696,9 @@ window.KHMER_DATA = [
     "khmer": "sbek choeung  [ស្បែកជើង]",
     "pronunciation": "",
     "note": "S-bek [ស្បែក]: means leather or skin \n\nChoeung [ជើង]: means foot or leg \n\n\"S-bek-choeung\" literally translates to \" Foot-leather\" or \"Foot-skin\"",
-    "img_file": "icone_mot_520.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_520.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_520.png",
+    "img_file": "0520_shoes_footwear.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0520_shoes_footwear.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0520_shoes_footwear.png",
     "examples": [
       {
         "km": "សូមដោះស្បែកជើង។",
@@ -24744,9 +24744,9 @@ window.KHMER_DATA = [
     "khmer": "Yaou  [យ៉ាអួ]   - teuk dos ko chhou  [ទឹកដោះគោជូរ]",
     "pronunciation": "yaou - teuk da kô tchou",
     "note": "Chhou [ជូរ] = Sour, acidic",
-    "img_file": "icone_mot_521.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_521.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_521.png",
+    "img_file": "0521_yoghurt.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0521_yoghurt.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0521_yoghurt.png",
     "examples": [
       {
         "km": "យ៉ាអួធម្មជាត យ៉ាអួអត់ផ្អែម?",
@@ -24792,9 +24792,9 @@ window.KHMER_DATA = [
     "khmer": "kroeung psom  [គ្រឿងផ្សំ] -   kroeung-tich  [គ្រឿងតិច]   [little or few ingredients]",
     "pronunciation": "",
     "note": "Psom [ផ្សំ] means to mix, to combine or to blend",
-    "img_file": "icone_mot_522.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_522.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_522.png",
+    "img_file": "0522_ingredients.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0522_ingredients.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0522_ingredients.png",
     "examples": [
       {
         "km": "មានគ្រឿងផ្សំអីខ្លះ?",
@@ -24840,9 +24840,9 @@ window.KHMER_DATA = [
     "khmer": "Sngao  [ស្ងោរ] = Clear- healthy Soup  - Som lor  [សម្ល] = Rich- Traditional Soup",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_523.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_523.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_523.png",
+    "img_file": "0523_soup.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0523_soup.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0523_soup.png",
     "examples": [
       {
         "km": "ខ្ញុំចង់បានស្ងោរម្រះ។",
@@ -24888,9 +24888,9 @@ window.KHMER_DATA = [
     "khmer": "neak luek",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_524.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_524.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_524.png",
+    "img_file": "0524_seller.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0524_seller.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0524_seller.png",
     "examples": [
       {
         "km": "គាត់គឺជាអ្នកលក?",
@@ -24936,9 +24936,9 @@ window.KHMER_DATA = [
     "khmer": "អំពី (coh … vinh ?)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_525.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_525.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_525.png",
+    "img_file": "0525_what_about_you.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0525_what_about_you.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0525_what_about_you.png",
     "examples": [
       {
         "km": "ចុះអ្នកវិញ?",
@@ -24979,9 +24979,9 @@ window.KHMER_DATA = [
     "khmer": "bom penh sangបំពេញសាំង -",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_526.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_526.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_526.png",
+    "img_file": "0526_to_fill_up_to_fill_the_tank_to_refuel_to.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0526_to_fill_up_to_fill_the_tank_to_refuel_to.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0526_to_fill_up_to_fill_the_tank_to_refuel_to.png",
     "examples": [
       {
         "km": "ខ្ញុំត្រូវបំពេញសាំងឡាន។?",
@@ -25027,9 +25027,9 @@ window.KHMER_DATA = [
     "khmer": "vitciealay  [វិទ្យាល័យ]",
     "pronunciation": "vi (k) tchi lay",
     "note": "",
-    "img_file": "icone_mot_527.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_527.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_527.png",
+    "img_file": "0527_highschool.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0527_highschool.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0527_highschool.png",
     "examples": [
       {
         "km": "សិស្សវិទ្យាល័យ",
@@ -25075,9 +25075,9 @@ window.KHMER_DATA = [
     "khmer": "vityea  [វិជ្ជា]",
     "pronunciation": "vi cia",
     "note": "",
-    "img_file": "icone_mot_528.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_528.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_528.png",
+    "img_file": "0528_subject_at_school.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0528_subject_at_school.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0528_subject_at_school.png",
     "examples": [
       {
         "km": "វិទ្យាសាស្ត្រ",
@@ -25123,9 +25123,9 @@ window.KHMER_DATA = [
     "khmer": "Ganit",
     "pronunciation": "kô nit",
     "note": "",
-    "img_file": "icone_mot_529.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_529.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_529.png",
+    "img_file": "0529_mathematics.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0529_mathematics.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0529_mathematics.png",
     "examples": [
       {
         "km": "ខ្ញុំរៀនគណិតវិទ្យ?",
@@ -25171,9 +25171,9 @@ window.KHMER_DATA = [
     "khmer": "rueb vik cie",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_530.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_530.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_530.png",
+    "img_file": "0530_physics.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0530_physics.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0530_physics.png",
     "examples": [
       {
         "km": "វិទ្យាសាស្ត្ររូបវិទ្យ?",
@@ -25219,9 +25219,9 @@ window.KHMER_DATA = [
     "khmer": "Bon tor bon toap",
     "pronunciation": "bontô bon toap",
     "note": "",
-    "img_file": "icone_mot_531.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_531.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_531.png",
+    "img_file": "0531_continuously.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0531_continuously.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0531_continuously.png",
     "examples": [
       {
         "km": "សូមនិយាយបន្ត។",
@@ -25267,9 +25267,9 @@ window.KHMER_DATA = [
     "khmer": "ពេលវេលា (dal maoung)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_532.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_532.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_532.png",
+    "img_file": "0532_it_s_time_to.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0532_it_s_time_to.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0532_it_s_time_to.png",
     "examples": [
       {
         "km": "ដល់ម៉ោងឈប់សម្រាកហើយ។",
@@ -25315,9 +25315,9 @@ window.KHMER_DATA = [
     "khmer": "khan  ខាន",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_533.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_533.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_533.png",
+    "img_file": "0533_to_miss_something_to_miss_to_do_somethin.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0533_to_miss_something_to_miss_to_do_somethin.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0533_to_miss_something_to_miss_to_do_somethin.png",
     "examples": [
       {
         "km": "ខ្ញុំខានទិញគ្រឿងផ្សំ។",
@@ -25363,9 +25363,9 @@ window.KHMER_DATA = [
     "khmer": "neuk … soss - neuk - nik",
     "pronunciation": "",
     "note": "Sossសោះ= really",
-    "img_file": "icone_mot_534.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_534.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_534.png",
+    "img_file": "0534_to_miss_emotional_sentimental.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0534_to_miss_emotional_sentimental.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0534_to_miss_emotional_sentimental.png",
     "examples": [
       {
         "km": "ខ្ញុំនឹកម៉ាក់ណាស់។?",
@@ -25411,9 +25411,9 @@ window.KHMER_DATA = [
     "khmer": "Soss សោះ  - pit-chea ពិតជា",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_535.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_535.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_535.png",
+    "img_file": "0535_really.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0535_really.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0535_really.png",
     "examples": [
       {
         "km": "ខ្ញុំអត់ដឹងសោះ។",
@@ -25474,9 +25474,9 @@ window.KHMER_DATA = [
     "khmer": "សៀវភៅ (siephiw poum)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_536.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_536.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_536.png",
+    "img_file": "0536_text_book.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0536_text_book.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0536_text_book.png",
     "examples": [
       {
         "km": "ខ្ញុំអានសៀវភៅពុម្?",
@@ -25522,9 +25522,9 @@ window.KHMER_DATA = [
     "khmer": "khlac",
     "pronunciation": "kla (ch)",
     "note": "",
-    "img_file": "icone_mot_537.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_537.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_537.png",
+    "img_file": "0537_to_be_afraid_of_to_fear.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0537_to_be_afraid_of_to_fear.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0537_to_be_afraid_of_to_fear.png",
     "examples": [
       {
         "km": "កុំខ្លាចនិយាយភាសាបារាំង។",
@@ -25570,9 +25570,9 @@ window.KHMER_DATA = [
     "khmer": "phiy ភ័យ",
     "pronunciation": "pheuy",
     "note": "",
-    "img_file": "icone_mot_538.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_538.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_538.png",
+    "img_file": "0538_nervous.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0538_nervous.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0538_nervous.png",
     "examples": [
       {
         "km": "សិស្សភ័យខ្លាំង។",
@@ -25618,9 +25618,9 @@ window.KHMER_DATA = [
     "khmer": "khaouc",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_539.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_539.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_539.png",
+    "img_file": "0539_ghost.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0539_ghost.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0539_ghost.png",
     "examples": [
       {
         "km": "ខ្លាចខ្មោច គាត់ខ្លាចខ្មោ?",
@@ -25666,9 +25666,9 @@ window.KHMER_DATA = [
     "khmer": "pralorng  [ប្រឡង]",
     "pronunciation": "prolong",
     "note": "",
-    "img_file": "icone_mot_540.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_540.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_540.png",
+    "img_file": "0540_exam.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0540_exam.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0540_exam.png",
     "examples": [
       {
         "km": "សិស្សធ្វើប្រឡងហើយ។",
@@ -25714,9 +25714,9 @@ window.KHMER_DATA = [
     "khmer": "cab qarom",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_541.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_541.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_541.png",
+    "img_file": "0541_to_be_interested_in.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0541_to_be_interested_in.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0541_to_be_interested_in.png",
     "examples": [
       {
         "km": "ខ្ញុំចាប់អារម្មណ៍រៀនខ្មែ?",
@@ -25762,9 +25762,9 @@ window.KHMER_DATA = [
     "khmer": "tok slot",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_542.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_542.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_542.png",
+    "img_file": "0542_to_be_shocked.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0542_to_be_shocked.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0542_to_be_shocked.png",
     "examples": [
       {
         "km": "ខ្ញុំតក់ស្លុតណាស?",
@@ -25810,9 +25810,9 @@ window.KHMER_DATA = [
     "khmer": "bal toet បាល់ទាត់ - băl bœ̆h បាល់បឺស",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_543.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_543.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_543.png",
+    "img_file": "0543_football_soccer.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0543_football_soccer.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0543_football_soccer.png",
     "examples": [
       {
         "km": "ខ្ញុំលេងបាល់ទាត?",
@@ -25868,9 +25868,9 @@ window.KHMER_DATA = [
     "khmer": "toet",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_544.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_544.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_544.png",
+    "img_file": "0544_to_kick.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0544_to_kick.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0544_to_kick.png",
     "examples": [
       {
         "km": "ទាត់បាល?",
@@ -25916,9 +25916,9 @@ window.KHMER_DATA = [
     "khmer": "yit yit",
     "pronunciation": "yout yout",
     "note": "",
-    "img_file": "icone_mot_545.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_545.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_545.png",
+    "img_file": "0545_slowly.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0545_slowly.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0545_slowly.png",
     "examples": [
       {
         "km": "ដើរយឺត?",
@@ -25964,9 +25964,9 @@ window.KHMER_DATA = [
     "khmer": "Poar  [ពណ៌]",
     "pronunciation": "pôa",
     "note": "",
-    "img_file": "icone_mot_546.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_546.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_546.png",
+    "img_file": "0546_color_blue_red_black_white.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0546_color_blue_red_black_white.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0546_color_blue_red_black_white.png",
     "examples": [
       {
         "km": "ខ្ញុំស្រឡាញ់ពណ៌នេះ។",
@@ -26012,9 +26012,9 @@ window.KHMER_DATA = [
     "khmer": "Poar  [ពណ៌]",
     "pronunciation": "pôa",
     "note": "",
-    "img_file": "icone_mot_547.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_547.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_547.png",
+    "img_file": "0547_color_yellow_golden_green_orange.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0547_color_yellow_golden_green_orange.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0547_color_yellow_golden_green_orange.png",
     "examples": [
       {
         "km": "ពណ៌បៃត?",
@@ -26060,9 +26060,9 @@ window.KHMER_DATA = [
     "khmer": "Poar  [ពណ៌]",
     "pronunciation": "pôa",
     "note": "",
-    "img_file": "icone_mot_548.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_548.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_548.png",
+    "img_file": "0548_color_purple_pink_brown_grey_silver.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0548_color_purple_pink_brown_grey_silver.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0548_color_purple_pink_brown_grey_silver.png",
     "examples": [
       {
         "km": "ពណ៌ទឹកប្រាក?",
@@ -26118,9 +26118,9 @@ window.KHMER_DATA = [
     "khmer": "Konseng  [កន្សែង]",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_549.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_549.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_549.png",
+    "img_file": "0549_towel.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0549_towel.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0549_towel.png",
     "examples": [
       {
         "km": "យកកន្សែងម?",
@@ -26166,9 +26166,9 @@ window.KHMER_DATA = [
     "khmer": "Konseng chut khluon  កន្សែងជូតខ្លួន",
     "pronunciation": "",
     "note": "khluen = body \n\nChut [ជូត] = to wipe, to clean, to rub",
-    "img_file": "icone_mot_550.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_550.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_550.png",
+    "img_file": "0550_bath_towel.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0550_bath_towel.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0550_bath_towel.png",
     "examples": [
       {
         "km": "ប្រើកន្សែងជូតខ្លួ?",
@@ -26214,9 +26214,9 @@ window.KHMER_DATA = [
     "khmer": "Konseng chut mukh  ន្សែងជូតមុខ",
     "pronunciation": "",
     "note": "mukh [កន្សែងជូតមុខ] = face",
-    "img_file": "icone_mot_551.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_551.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_551.png",
+    "img_file": "0551_face_towel.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0551_face_towel.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0551_face_towel.png",
     "examples": [
       {
         "km": "នេះគឺជាកន្សែងជូតមុ?",
@@ -26262,9 +26262,9 @@ window.KHMER_DATA = [
     "khmer": "Konseng bong ko  កន្សែងបង់ក",
     "pronunciation": "",
     "note": "bong-ko [កន្សែងបង់ក] means around the neck",
-    "img_file": "icone_mot_552.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_552.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_552.png",
+    "img_file": "0552_scarf.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0552_scarf.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0552_scarf.png",
     "examples": [
       {
         "km": "រុំកន្សែងបង់?",
@@ -26310,9 +26310,9 @@ window.KHMER_DATA = [
     "khmer": "hib ហឹប",
     "pronunciation": "hip",
     "note": "",
-    "img_file": "icone_mot_553.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_553.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_553.png",
+    "img_file": "0553_trunk_chest.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0553_trunk_chest.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0553_trunk_chest.png",
     "examples": [
       {
         "km": "ដាក់ក្នុងហិ?",
@@ -26358,9 +26358,9 @@ window.KHMER_DATA = [
     "khmer": "Ka pau កាបូប",
     "pronunciation": "ka pôw",
     "note": "",
-    "img_file": "icone_mot_554.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_554.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_554.png",
+    "img_file": "0554_bag_when_it_is_a_little_bit_big.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0554_bag_when_it_is_a_little_bit_big.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0554_bag_when_it_is_a_little_bit_big.png",
     "examples": [
       {
         "km": "ខ្ញុំមានកាបូ?",
@@ -26406,9 +26406,9 @@ window.KHMER_DATA = [
     "khmer": "hib qey van  [ហឹបអីវ៉ាន់]",
     "pronunciation": "",
     "note": "Qey van [អីវ៉ាន់]: This is the universal Khmer word for stuff goods belongings or merchandise",
-    "img_file": "icone_mot_555.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_555.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_555.png",
+    "img_file": "0555_luggage_travel_bag.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0555_luggage_travel_bag.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0555_luggage_travel_bag.png",
     "examples": [
       {
         "km": "រៀបចំហិបអីវ៉ាន?",
@@ -26454,9 +26454,9 @@ window.KHMER_DATA = [
     "khmer": "Beab bot  [របៀបរបប]",
     "pronunciation": "Baeub Bot",
     "note": "",
-    "img_file": "icone_mot_556.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_556.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_556.png",
+    "img_file": "0556_procedure_protocol.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0556_procedure_protocol.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0556_procedure_protocol.png",
     "examples": [
       {
         "km": "ក្រុមហ៊ុននេះមានបែបបទការងារច្បាស់លាស់ណាស់។?",
@@ -26502,9 +26502,9 @@ window.KHMER_DATA = [
     "khmer": "Thmor  [ថ្ម] - thmaa",
     "pronunciation": "thmô",
     "note": "",
-    "img_file": "icone_mot_557.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_557.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_557.png",
+    "img_file": "0557_rock_stone.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0557_rock_stone.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0557_rock_stone.png",
     "examples": [
       {
         "km": "ផ្ទះធ្វើពីថ្?",
@@ -26550,9 +26550,9 @@ window.KHMER_DATA = [
     "khmer": "Kadeer  [កាត់ដេរ]",
     "pronunciation": "kaadé",
     "note": "",
-    "img_file": "icone_mot_558.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_558.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_558.png",
+    "img_file": "0558_to_sew.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0558_to_sew.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0558_to_sew.png",
     "examples": [
       {
         "km": "ខ្ញុំចង់កាត់ដេរអា?",
@@ -26598,9 +26598,9 @@ window.KHMER_DATA = [
     "khmer": "kok mong",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_559.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_559.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_559.png",
+    "img_file": "0559_to_order.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0559_to_order.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0559_to_order.png",
     "examples": [
       {
         "km": "ខ្ញុំចង់កក់ម៉ង់ម្ហូ?",
@@ -26646,9 +26646,9 @@ window.KHMER_DATA = [
     "khmer": "Tam  [តាម]",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_560.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_560.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_560.png",
+    "img_file": "0560_from_according_to_by.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0560_from_according_to_by.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0560_from_according_to_by.png",
     "examples": [
       {
         "km": "ខ្ញុំស្ដាប់មានការតាម ខ្ញុំអត់ចូលចិត្តរៀនតាមអនឡា?",
@@ -26694,9 +26694,9 @@ window.KHMER_DATA = [
     "khmer": "Neak deuk chun choun  [អ្នកដឹកជញ្ជូន]",
     "pronunciation": "",
     "note": "Neak [អ្នក]: Person (A respectful way)\n\nDeuk [ដឹក]: To lead,  transport or drive (usually a vehicle)\n\nChun-choun [ជញ្ជូន]: To move or carry items from one place to another",
-    "img_file": "icone_mot_561.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_561.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_561.png",
+    "img_file": "0561_delivery_person.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0561_delivery_person.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0561_delivery_person.png",
     "examples": [
       {
         "km": "អ្នកដឹកជញ្ជូនមកដល់ហើ?",
@@ -26742,9 +26742,9 @@ window.KHMER_DATA = [
     "khmer": "satch krôk",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_562.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_562.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_562.png",
+    "img_file": "0562_sausage.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0562_sausage.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0562_sausage.png",
     "examples": [
       {
         "km": "ខ្ញុំចូលចិត្តញ៉ាំសាច់ក្រ?",
@@ -26790,9 +26790,9 @@ window.KHMER_DATA = [
     "khmer": "chut tom  [ឈុតធំ]",
     "pronunciation": "tchout tôm",
     "note": "",
-    "img_file": "icone_mot_563.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_563.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_563.png",
+    "img_file": "0563_big_set_food_etc.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0563_big_set_food_etc.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0563_big_set_food_etc.png",
     "examples": [
       {
         "km": "ខ្ញុំសុំកម្ម៉ង់ឈុតធំមួយ។",
@@ -26838,9 +26838,9 @@ window.KHMER_DATA = [
     "khmer": "luek dach លក់ដាច់",
     "pronunciation": "louək da (t)",
     "note": "",
-    "img_file": "icone_mot_564.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_564.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_564.png",
+    "img_file": "0564_out_of_stock_to_sell_out_to_sell_like_ho.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0564_out_of_stock_to_sell_out_to_sell_like_ho.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0564_out_of_stock_to_sell_out_to_sell_like_ho.png",
     "examples": [
       {
         "km": "ខ្ញុំសុំទោស ឥវ៉ាន់នេះលក់ដាច់អស់ហើយ?",
@@ -26886,9 +26886,9 @@ window.KHMER_DATA = [
     "khmer": "phnae  [ផ្ញើ] -  bach  [បាញ់]  [money via bank  etc]",
     "pronunciation": "phniaw",
     "note": "",
-    "img_file": "icone_mot_565.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_565.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_565.png",
+    "img_file": "0565_to_send.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0565_to_send.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0565_to_send.png",
     "examples": [
       {
         "km": "ខ្ញុំនឹងផ្ញើសារទៅអ្នក។",
@@ -26934,9 +26934,9 @@ window.KHMER_DATA = [
     "khmer": "ti tang  [ទីតាំង]",
     "pronunciation": "",
     "note": "Tèuតើ: marking that a question is starting it s like a bracket with the tee at the end of the question",
-    "img_file": "icone_mot_566.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_566.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_566.png",
+    "img_file": "0566_location.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0566_location.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0566_location.png",
     "examples": [
       {
         "km": "ខ្ញុំនឹងផ្ញើទីតាំងឲ្យអ្នក។",
@@ -26982,9 +26982,9 @@ window.KHMER_DATA = [
     "khmer": "té tu rĕa săp  [តេឡេហ្វូន] -  té",
     "pronunciation": "tee tourasab  - té",
     "note": "",
-    "img_file": "icone_mot_567.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_567.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_567.png",
+    "img_file": "0567_to_phone_call.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0567_to_phone_call.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0567_to_phone_call.png",
     "examples": [
       {
         "km": "ខ្ញុំកំពុងតេទូរស័ព្ទទៅគាត់។",
@@ -27025,9 +27025,9 @@ window.KHMER_DATA = [
     "khmer": "bót  [បត់]",
     "pronunciation": "bôt",
     "note": "Tèuតើ: marking that a question is starting it s like a bracket with the tee at the end of the question",
-    "img_file": "icone_mot_568.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_568.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_568.png",
+    "img_file": "0568_to_turn.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0568_to_turn.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0568_to_turn.png",
     "examples": [
       {
         "km": "សូមបត់ស្តាំនៅមុខ។",
@@ -27073,9 +27073,9 @@ window.KHMER_DATA = [
     "khmer": "plov kaeng  [ផ្លូវកែង]",
     "pronunciation": "plôw kang",
     "note": "Plov [ផ្លូវ] = Road, street\n\nKaeng [កែង] = Corner, elbow",
-    "img_file": "icone_mot_569.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_569.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_569.png",
+    "img_file": "0569_road_corner.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0569_road_corner.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0569_road_corner.png",
     "examples": [
       {
         "km": "សូមឈប់នៅផ្លូវកែងខាងមុខ។",
@@ -27121,9 +27121,9 @@ window.KHMER_DATA = [
     "khmer": "ket teang  [គិតទាំង] - taeng.",
     "pronunciation": "Ket Teang",
     "note": "Ket [គិត] = To think, to calculate, to count\n\nTeang [ទាំង] = Both,  all, Including\n\n\nTèuតើ: marking that a question is starting it's like a bracket with the \"tee\" at the end of the question",
-    "img_file": "icone_mot_570.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_570.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_570.png",
+    "img_file": "0570_including.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0570_including.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0570_including.png",
     "examples": [
       {
         "km": "តើថ្លៃនេះគិតទាំងសេវាផ្ញើទេ តើ?",
@@ -27169,9 +27169,9 @@ window.KHMER_DATA = [
     "khmer": "se va duk  [សេវាដឹក] - se va kam duk choun  [សេវាកម្មដឹកជញ្ជូន]",
     "pronunciation": "sé wa deuk",
     "note": "",
-    "img_file": "icone_mot_571.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_571.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_571.png",
+    "img_file": "0571_transportation_delivery.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0571_transportation_delivery.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0571_transportation_delivery.png",
     "examples": [
       {
         "km": "តើមានសេវាដឹកទេ តើ?",
@@ -27217,9 +27217,9 @@ window.KHMER_DATA = [
     "khmer": "bănh luy  [បាញ់លុយ]  - bong luy  [បង់លុយ]  [by cash]  - oy luy  [ឲ្យលុយ]  [by cash] - kĭt luy គិតលុយ",
     "pronunciation": "ban luy",
     "note": "",
-    "img_file": "icone_mot_572.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_572.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_572.png",
+    "img_file": "0572_to_pay.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0572_to_pay.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0572_to_pay.png",
     "examples": [
       {
         "km": "តើខ្ញុំអាចបាញ់លុយបានទេ?",
@@ -27265,9 +27265,9 @@ window.KHMER_DATA = [
     "khmer": "Ach  [អាច]:",
     "pronunciation": "aaa (ch)",
     "note": "",
-    "img_file": "icone_mot_573.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_573.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_573.png",
+    "img_file": "0573_to_be_able_to_to_be_possible.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0573_to_be_able_to_to_be_possible.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0573_to_be_able_to_to_be_possible.png",
     "examples": [
       {
         "km": "តើអ្នកអាចជួយខ្ញុំបានទេ?",
@@ -27313,9 +27313,9 @@ window.KHMER_DATA = [
     "khmer": "tŏ tŭŏl  [ទទួល]",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_574.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_574.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_574.png",
+    "img_file": "0574_to_receive.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0574_to_receive.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0574_to_receive.png",
     "examples": [
       {
         "km": "តើអ្នកបានទទួលអីវ៉ាន់ហើយឬនៅ?",
@@ -27361,9 +27361,9 @@ window.KHMER_DATA = [
     "khmer": "sva kom  [ស្វាគមន៍]",
     "pronunciation": "sva koum",
     "note": "",
-    "img_file": "icone_mot_575.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_575.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_575.png",
+    "img_file": "0575_to_welcome_welcome.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0575_to_welcome_welcome.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0575_to_welcome_welcome.png",
     "examples": [
       {
         "km": "ស្វាគមន៍មកកាន់កម្ពុជា!",
@@ -27409,9 +27409,9 @@ window.KHMER_DATA = [
     "khmer": "ទៅ (col keegn)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_576.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_576.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_576.png",
+    "img_file": "0576_to_go_to_sleep.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0576_to_go_to_sleep.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0576_to_go_to_sleep.png",
     "examples": [
       {
         "km": "ដល់ពេលចូលគេងហើ?",
@@ -27457,9 +27457,9 @@ window.KHMER_DATA = [
     "khmer": "rŏ hôt … dól  [រហូតដល់]",
     "pronunciation": "",
     "note": "Rŏ-hôt [រហូត] = \"Continually\" or \"All the way\" or \"Forever\" \n\nDól [ដល់] = To reach,  to arrive, until",
-    "img_file": "icone_mot_577.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_577.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_577.png",
+    "img_file": "0577_from_to_from_until.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0577_from_to_from_until.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0577_from_to_from_until.png",
     "examples": [
       {
         "km": "សូមបើកត្រង់រហូតដល់ផ្លូវកែង។",
@@ -27505,9 +27505,9 @@ window.KHMER_DATA = [
     "khmer": "bŏng kŭon  [បង្គន់]",
     "pronunciation": "bong kuon",
     "note": "",
-    "img_file": "icone_mot_578.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_578.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_578.png",
+    "img_file": "0578_toilet.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0578_toilet.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0578_toilet.png",
     "examples": [
       {
         "km": "តើបង្គន់នៅឯណា?",
@@ -27553,9 +27553,9 @@ window.KHMER_DATA = [
     "khmer": "laaȠ taxi",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_579.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_579.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_579.png",
+    "img_file": "0579_taxi.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0579_taxi.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0579_taxi.png",
     "examples": [
       {
         "km": "ខ្ញុំជិះឡានតាក់ស៊?",
@@ -27601,9 +27601,9 @@ window.KHMER_DATA = [
     "khmer": "saamsɘp",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_580.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_580.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_580.png",
+    "img_file": "0580_30.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0580_30.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0580_30.png",
     "examples": [
       {
         "km": "ខ្ញុំមានសាមសិបរៀ?",
@@ -27649,9 +27649,9 @@ window.KHMER_DATA = [
     "khmer": "saɘsɘp",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_581.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_581.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_581.png",
+    "img_file": "0581_40.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0581_40.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0581_40.png",
     "examples": [
       {
         "km": "សៀវភៅនេះមានសែសិបទំព័?",
@@ -27697,9 +27697,9 @@ window.KHMER_DATA = [
     "khmer": "haasɘp",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_582.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_582.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_582.png",
+    "img_file": "0582_50.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0582_50.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0582_50.png",
     "examples": [
       {
         "km": "វាមានតម្លៃហាសិបដុល្លា?",
@@ -27745,9 +27745,9 @@ window.KHMER_DATA = [
     "khmer": "hoksɘp",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_583.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_583.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_583.png",
+    "img_file": "0583_60.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0583_60.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0583_60.png",
     "examples": [
       {
         "km": "គាត់មានអាយុហុកសិបឆ្នា?",
@@ -27793,9 +27793,9 @@ window.KHMER_DATA = [
     "khmer": "cɘtsɘp",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_584.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_584.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_584.png",
+    "img_file": "0584_70.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0584_70.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0584_70.png",
     "examples": [
       {
         "km": "ផ្ទះនេះមានលេខចិតសិ?",
@@ -27841,9 +27841,9 @@ window.KHMER_DATA = [
     "khmer": "paetsɘp",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_585.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_585.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_585.png",
+    "img_file": "0585_80.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0585_80.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0585_80.png",
     "examples": [
       {
         "km": "ឡានបើកល្បឿនប៉ែតសិ?",
@@ -27889,9 +27889,9 @@ window.KHMER_DATA = [
     "khmer": "kawsɘp",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_586.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_586.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_586.png",
+    "img_file": "0586_90.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0586_90.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0586_90.png",
     "examples": [
       {
         "km": "គាត់ប្រលងបានកៅសិបពិន្ទ?",
@@ -27937,9 +27937,9 @@ window.KHMER_DATA = [
     "khmer": "muɘy rↄↄy",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_587.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_587.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_587.png",
+    "img_file": "0587_100.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0587_100.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0587_100.png",
     "examples": [
       {
         "km": "ខ្ញុំទិញរបស់នេះតម្លៃមួយរ?",
@@ -27985,9 +27985,9 @@ window.KHMER_DATA = [
     "khmer": "muɘy sɘn",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_588.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_588.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_588.png",
+    "img_file": "0588_100_000.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0588_100_000.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0588_100_000.png",
     "examples": [
       {
         "km": "ខ្ញុំមានមួយសែនរៀ?",
@@ -28033,9 +28033,9 @@ window.KHMER_DATA = [
     "khmer": "muɘy liɘn",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_589.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_589.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_589.png",
+    "img_file": "0589_1_000_000.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0589_1_000_000.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0589_1_000_000.png",
     "examples": [
       {
         "km": "ប្រជាជនមួយលាននាក?",
@@ -28081,9 +28081,9 @@ window.KHMER_DATA = [
     "khmer": "mƐƐn haey",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_590.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_590.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_590.png",
+    "img_file": "0590_i_agree_that_is_it.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0590_i_agree_that_is_it.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0590_i_agree_that_is_it.png",
     "examples": [
       {
         "km": "មែនហើយ ខ្ញុំយល់ស្រ?",
@@ -28129,9 +28129,9 @@ window.KHMER_DATA = [
     "khmer": "sahaq roɘt  [សហរដ្ឋ]",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_591.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_591.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_591.png",
+    "img_file": "0591_the_united_states_the_usa.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0591_the_united_states_the_usa.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0591_the_united_states_the_usa.png",
     "examples": [
       {
         "km": "គាត់មានគ្រួសារនៅសហរដ្ឋ?",
@@ -28177,9 +28177,9 @@ window.KHMER_DATA = [
     "khmer": "caȠ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_592.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_592.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_592.png",
+    "img_file": "0592_to_wish.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0592_to_wish.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0592_to_wish.png",
     "examples": [
       {
         "km": "ខ្ញុំចង់រៀនភាសាខ្មែរឱ្យបានជ្រៅជ្រ",
@@ -28225,9 +28225,9 @@ window.KHMER_DATA = [
     "khmer": "anak អ្នក",
     "pronunciation": "ahnouhk  or  anak",
     "note": "",
-    "img_file": "icone_mot_593.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_593.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_593.png",
+    "img_file": "0593_you_polite_person_people.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0593_you_polite_person_people.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0593_you_polite_person_people.png",
     "examples": [
       {
         "km": "តើអ្នកសុខសប្បាយទេ?",
@@ -28273,9 +28273,9 @@ window.KHMER_DATA = [
     "khmer": "fĕt kda khien  [ហ្វឺតក្តារខៀន]",
     "pronunciation": "feut kha khiene",
     "note": "",
-    "img_file": "icone_mot_594.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_594.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_594.png",
+    "img_file": "0594_marker_whiteboard_marker.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0594_marker_whiteboard_marker.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0594_marker_whiteboard_marker.png",
     "examples": [
       {
         "km": "ហ្វឺតក្ដារខៀននេះអស់ទឹកខ្មៅហើ?",
@@ -28321,9 +28321,9 @@ window.KHMER_DATA = [
     "khmer": "puen yuel  ពន្យល់",
     "pronunciation": "Pun-yol  -  P ôun youl",
     "note": "",
-    "img_file": "icone_mot_595.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_595.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_595.png",
+    "img_file": "0595_to_explain.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0595_to_explain.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0595_to_explain.png",
     "examples": [
       {
         "km": "ខ្ញុំចង់ពន្យល់ភាសាបារាំ សូមពន្យល់នេះឱ្យខ្ញុំបានអត់?",
@@ -28369,9 +28369,9 @@ window.KHMER_DATA = [
     "khmer": "អាហារ (chqae)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_596.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_596.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_596.png",
+    "img_file": "0596_smoked_roasted_food.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0596_smoked_roasted_food.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0596_smoked_roasted_food.png",
     "examples": [
       {
         "km": "ខ្ញុំចូលចិត្តត្រីឆ្អើ?",
@@ -28417,9 +28417,9 @@ window.KHMER_DATA = [
     "khmer": "trasaqk",
     "pronunciation": "trôssok",
     "note": "",
-    "img_file": "icone_mot_597.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_597.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_597.png",
+    "img_file": "0597_cucumber.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0597_cucumber.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0597_cucumber.png",
     "examples": [
       {
         "km": "ញ៉ាំបាយជាមួយត្រសក?",
@@ -28465,9 +28465,9 @@ window.KHMER_DATA = [
     "khmer": "caat ចត",
     "pronunciation": "tchôt",
     "note": "",
-    "img_file": "icone_mot_598.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_598.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_598.png",
+    "img_file": "0598_to_park_a_car.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0598_to_park_a_car.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0598_to_park_a_car.png",
     "examples": [
       {
         "km": "សូមចតនៅនេះ។",
@@ -28513,9 +28513,9 @@ window.KHMER_DATA = [
     "khmer": "hăm  [ហាម]",
     "pronunciation": "ham",
     "note": "",
-    "img_file": "icone_mot_599.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_599.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_599.png",
+    "img_file": "0599_to_forbid_to_prohibit_to_ban.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0599_to_forbid_to_prohibit_to_ban.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0599_to_forbid_to_prohibit_to_ban.png",
     "examples": [
       {
         "km": "ហាមជក់បារី",
@@ -28556,9 +28556,9 @@ window.KHMER_DATA = [
     "khmer": "mlup",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_600.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_600.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_600.png",
+    "img_file": "0600_shade_shadow.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0600_shade_shadow.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0600_shade_shadow.png",
     "examples": [
       {
         "km": "ខ្ញុំអង្គុយក្នុងម្លប?",
@@ -28604,9 +28604,9 @@ window.KHMER_DATA = [
     "khmer": "hō  [ហូរ]",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_601.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_601.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_601.png",
+    "img_file": "0601_to_flow_water.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0601_to_flow_water.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0601_to_flow_water.png",
     "examples": [
       {
         "km": "ឈប់ឱ្យទឹកហូ?",
@@ -28652,9 +28652,9 @@ window.KHMER_DATA = [
     "khmer": "sou - so សូរ",
     "pronunciation": "sô (h)",
     "note": "",
-    "img_file": "icone_mot_602.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_602.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_602.png",
+    "img_file": "0602_to_make_a_noise_to_sound.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0602_to_make_a_noise_to_sound.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0602_to_make_a_noise_to_sound.png",
     "examples": [
       {
         "km": "ខ្ញុំឮសូរខ្លាំងណាស់?",
@@ -28700,9 +28700,9 @@ window.KHMER_DATA = [
     "khmer": "chriov  [ជ្រៅ] - crɨw",
     "pronunciation": "tchrôw",
     "note": "",
-    "img_file": "icone_mot_603.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_603.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_603.png",
+    "img_file": "0603_deep_water.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0603_deep_water.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0603_deep_water.png",
     "examples": [
       {
         "km": "ទឹកនៅនេះជ្រៅណាស់?",
@@ -28748,9 +28748,9 @@ window.KHMER_DATA = [
     "khmer": "reɘk",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_604.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_604.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_604.png",
+    "img_file": "0604_to_be_shallow.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0604_to_be_shallow.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0604_to_be_shallow.png",
     "examples": [
       {
         "km": "ទឹកនៅនេះរាក់",
@@ -28796,9 +28796,9 @@ window.KHMER_DATA = [
     "khmer": "luɘȠ teuk - leung teuk - loeng teuk  លង់ទឹក",
     "pronunciation": "lougn teuk",
     "note": "phong is a politeness particle \n\nJouy! = help! \n\n\"Jouy phong!\" = help me please!, Please assist!, Urgent Please!",
-    "img_file": "icone_mot_605.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_605.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_605.png",
+    "img_file": "0605_to_sink_to_drown_for_a_person_figurative.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0605_to_sink_to_drown_for_a_person_figurative.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0605_to_sink_to_drown_for_a_person_figurative.png",
     "examples": [
       {
         "km": "ក្មេងៗលង់ទឹកនៅទន្លេ!",
@@ -28844,9 +28844,9 @@ window.KHMER_DATA = [
     "khmer": "sraɘk - sraik  [ស្រែក]",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_606.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_606.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_606.png",
+    "img_file": "0606_to_shout_to_scream.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0606_to_shout_to_scream.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0606_to_shout_to_scream.png",
     "examples": [
       {
         "km": "សូមកុំស្រែកនៅក្នុងថ្នាក់",
@@ -28892,9 +28892,9 @@ window.KHMER_DATA = [
     "khmer": "noɘm kniɘ -   noam knia  [នាំគ្នា]",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_607.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_607.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_607.png",
+    "img_file": "0607_to_do_altogether_to_cooperate.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0607_to_do_altogether_to_cooperate.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0607_to_do_altogether_to_cooperate.png",
     "examples": [
       {
         "km": "នាំគ្នាទៅជាមួយខ្ញុំ តោះនាំគ្នាមកនេះ នាំគ្នាមើលរូបភាពនេះ?",
@@ -28940,9 +28940,9 @@ window.KHMER_DATA = [
     "khmer": "គ្មាន (noɘm)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_608.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_608.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_608.png",
+    "img_file": "0608_to_guide_to_lead.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0608_to_guide_to_lead.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0608_to_guide_to_lead.png",
     "examples": [
       {
         "km": "ខ្ញុំនឹងនាំអ្នកទៅទីនោ?",
@@ -28988,9 +28988,9 @@ window.KHMER_DATA = [
     "khmer": "pranaȠ - pɘnaȠ  ប្រណាំង",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_609.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_609.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_609.png",
+    "img_file": "0609_to_compete_to_race.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0609_to_compete_to_race.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0609_to_compete_to_race.png",
     "examples": [
       {
         "km": "ពួកយើងចូលចិត្តរត់ប្រណាំងនៅសួនច្បារ។ រត់ ប្រណាំង បើក ហែល?",
@@ -29036,9 +29036,9 @@ window.KHMER_DATA = [
     "khmer": "កង់  [kâng]",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_610.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_610.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_610.png",
+    "img_file": "0610_bicycle.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0610_bicycle.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0610_bicycle.png",
     "examples": [
       {
         "km": "តើនេះជាកង់របស់អ្នកមែនទេ?",
@@ -29084,9 +29084,9 @@ window.KHMER_DATA = [
     "khmer": "ស្ងួត snguot -   sȠuɘt",
     "pronunciation": "sgnuo (t)",
     "note": "",
-    "img_file": "icone_mot_611.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_611.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_611.png",
+    "img_file": "0611_to_be_dry.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0611_to_be_dry.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0611_to_be_dry.png",
     "examples": [
       {
         "km": "ខោអាវនេះស្ងួតហើយ។",
@@ -29132,9 +29132,9 @@ window.KHMER_DATA = [
     "khmer": "កម្លាំង kâmlăng - kamlaȠ   [think at qah-kâmlăng meaning  tired  = without strength]",
     "pronunciation": "kômlagn",
     "note": "",
-    "img_file": "icone_mot_612.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_612.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_612.png",
+    "img_file": "0612_strong_to_strengthen_power_powerful.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0612_strong_to_strengthen_power_powerful.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0612_strong_to_strengthen_power_powerful.png",
     "examples": [
       {
         "km": "គាត់មានកម្លាំងខ្លាំងណាស់។?",
@@ -29180,9 +29180,9 @@ window.KHMER_DATA = [
     "khmer": "ហឹរ hĕr - hɘl",
     "pronunciation": "haïl",
     "note": "",
-    "img_file": "icone_mot_613.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_613.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_613.png",
+    "img_file": "0613_spicy.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0613_spicy.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0613_spicy.png",
     "examples": [
       {
         "km": "ម្ហូបនេះហឹរណាស់។?",
@@ -29228,9 +29228,9 @@ window.KHMER_DATA = [
     "khmer": "Phat Rueb[ផាត់ រៀប  - ហឺរ heu [slang]",
     "pronunciation": "heu",
     "note": "",
-    "img_file": "icone_mot_614.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_614.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_614.png",
+    "img_file": "0614_elegant_stylish.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0614_elegant_stylish.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0614_elegant_stylish.png",
     "examples": [
       {
         "km": "គាត់ស្លៀកពាក់ហឺណាស?",
@@ -29276,9 +29276,9 @@ window.KHMER_DATA = [
     "khmer": "ម្ទេស mtés",
     "pronunciation": "mté (s)",
     "note": "",
-    "img_file": "icone_mot_615.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_615.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_615.png",
+    "img_file": "0615_chili.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0615_chili.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0615_chili.png",
     "examples": [
       {
         "km": "ខ្ញុំមិនញ៉ាំម្ទេសទេ។?",
@@ -29324,9 +29324,9 @@ window.KHMER_DATA = [
     "khmer": "wɘɘy",
     "pronunciation": "weuy",
     "note": "",
-    "img_file": "icone_mot_616.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_616.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_616.png",
+    "img_file": "0616_interjection_for_exclamation_at_the_end.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0616_interjection_for_exclamation_at_the_end.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0616_interjection_for_exclamation_at_the_end.png",
     "examples": [
       {
         "km": "ទៅហើយវើយ?",
@@ -29372,9 +29372,9 @@ window.KHMER_DATA = [
     "khmer": "រងា rôgnéa",
     "pronunciation": "rôgnia",
     "note": "",
-    "img_file": "icone_mot_617.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_617.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_617.png",
+    "img_file": "0617_cold.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0617_cold.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0617_cold.png",
     "examples": [
       {
         "km": "កុំនៅខាងក្រៅ ខ្លាចរងា។",
@@ -29420,9 +29420,9 @@ window.KHMER_DATA = [
     "khmer": "អង្គុយ ângkuy",
     "pronunciation": "angkouy",
     "note": "",
-    "img_file": "icone_mot_618.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_618.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_618.png",
+    "img_file": "0618_to_sit.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0618_to_sit.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0618_to_sit.png",
     "examples": [
       {
         "km": "សូមអង្គុយ!",
@@ -29468,9 +29468,9 @@ window.KHMER_DATA = [
     "khmer": "ឈរ chor - tchôw",
     "pronunciation": "tchôw",
     "note": "",
-    "img_file": "icone_mot_619.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_619.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_619.png",
+    "img_file": "0619_to_stand.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0619_to_stand.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0619_to_stand.png",
     "examples": [
       {
         "km": "ខ្ញុំឈរនៅមុខផ្ទះ។",
@@ -29516,9 +29516,9 @@ window.KHMER_DATA = [
     "khmer": "tuɘh yaaȠ naa ka daoy ទោះយ៉ាងណាក៏ដោយ",
     "pronunciation": "tou yeu na ka daouy",
     "note": "even though = Tuoh-bei-chea... kor-doy -ទោះបីជា...ក៏ដោយ",
-    "img_file": "icone_mot_620.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_620.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_620.png",
+    "img_file": "0620_nevertheless.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0620_nevertheless.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0620_nevertheless.png",
     "examples": [
       {
         "km": "មេឃភ្លៀង ជះយ៉ាងណាក៏ដោយ ខ្ញុំនៅតែទៅសាលា។?",
@@ -29564,9 +29564,9 @@ window.KHMER_DATA = [
     "khmer": "ជាង chéang",
     "pronunciation": "",
     "note": "chéang (ជាង)  functions as a comparative, meaning \"more than\".  \n\nTo say I prefer we use the structure: A+choul-chett+chéang+B (I prefer A to B)\n\nA+ ចូលចិត្ត(choul-chett + ជាង(chéang) + B",
-    "img_file": "icone_mot_621.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_621.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_621.png",
+    "img_file": "0621_to_prefer.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0621_to_prefer.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0621_to_prefer.png",
     "examples": [
       {
         "km": "ខ្ញុំចូលចិត្តអង្គុយជាងឈរ។",
@@ -29612,9 +29612,9 @@ window.KHMER_DATA = [
     "khmer": "វត្តព្រះកែវមរកត Wat Preah Kaev Morokot -    Wat Preah Kaev",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_622.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_622.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_622.png",
+    "img_file": "0622_silver_pagoda.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0622_silver_pagoda.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0622_silver_pagoda.png",
     "examples": [
       {
         "km": "វត្តព្រះកែវមរកតនៅជិតព្រះបរមរាជវាំង។",
@@ -29660,9 +29660,9 @@ window.KHMER_DATA = [
     "khmer": "ប្រាក់ prak",
     "pronunciation": "prôk",
     "note": "",
-    "img_file": "icone_mot_623.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_623.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_623.png",
+    "img_file": "0623_silver_the_metal.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0623_silver_the_metal.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0623_silver_the_metal.png",
     "examples": [
       {
         "km": "កម្រាលឥដ្ឋនេះធ្វើពីប្រាក់។",
@@ -29708,9 +29708,9 @@ window.KHMER_DATA = [
     "khmer": "កែវ kaev",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_624.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_624.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_624.png",
+    "img_file": "0624_glass_crystal_precious_stones.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0624_glass_crystal_precious_stones.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0624_glass_crystal_precious_stones.png",
     "examples": [
       {
         "km": "ខ្ញុំចូលចិត្តដើរទៅសាល?",
@@ -29756,9 +29756,9 @@ window.KHMER_DATA = [
     "khmer": "ប្រគេន prâkéan",
     "pronunciation": "prôkeign",
     "note": "To give / to offer something to a normal person: ផ្តល់ (qaoy)",
-    "img_file": "icone_mot_625.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_625.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_625.png",
+    "img_file": "0625_to_offer_to_monks_to_give_to_monks.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0625_to_offer_to_monks_to_give_to_monks.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0625_to_offer_to_monks_to_give_to_monks.png",
     "examples": [
       {
         "km": "ខ្ញុំប្រគេនចង្ហាន់ដល់ព្រះសង្ឃ។",
@@ -29804,9 +29804,9 @@ window.KHMER_DATA = [
     "khmer": "ថ្វាយ thvay -   twaay",
     "pronunciation": "twaay",
     "note": "",
-    "img_file": "icone_mot_626.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_626.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_626.png",
+    "img_file": "0626_to_give_or_to_offer_presents_to_the_king.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0626_to_give_or_to_offer_presents_to_the_king.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0626_to_give_or_to_offer_presents_to_the_king.png",
     "examples": [
       {
         "km": "ខ្ញុំថ្វាយផ្កាដល់ព្រះមហាក្សត្រ។",
@@ -29852,9 +29852,9 @@ window.KHMER_DATA = [
     "khmer": "ផ្តល់ (qaoy)",
     "pronunciation": "",
     "note": "To offer to monks - to give to monks : ប្រគេន prâkéan",
-    "img_file": "icone_mot_627.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_627.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_627.png",
+    "img_file": "0627_to_give_or_to_offer_to_normal_persons.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0627_to_give_or_to_offer_to_normal_persons.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0627_to_give_or_to_offer_to_normal_persons.png",
     "examples": [
       {
         "km": "ខ្ញុំឱ្យសៀវភៅទៅគាត?",
@@ -29900,9 +29900,9 @@ window.KHMER_DATA = [
     "khmer": "បង្គំ bâng kum",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_628.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_628.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_628.png",
+    "img_file": "0628_to_venerate_to_greet_with_respect_to_wor.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0628_to_venerate_to_greet_with_respect_to_wor.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0628_to_venerate_to_greet_with_respect_to_wor.png",
     "examples": [
       {
         "km": "ខ្ញុំថ្វាយបង្គំព្រះសង្ឃ។",
@@ -29948,9 +29948,9 @@ window.KHMER_DATA = [
     "khmer": "ថ្វាយបង្គំ thvay bâng kum",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_629.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_629.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_629.png",
+    "img_file": "0629_respects_to_the_buddha_to_pay_respect_to.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0629_respects_to_the_buddha_to_pay_respect_to.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0629_respects_to_the_buddha_to_pay_respect_to.png",
     "examples": [
       {
         "km": "តើអ្នកចង់ថ្វាយបង្គំព្រះទេ?",
@@ -29996,9 +29996,9 @@ window.KHMER_DATA = [
     "khmer": "tii konlenȠ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_630.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_630.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_630.png",
+    "img_file": "0630_building_establishment.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0630_building_establishment.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0630_building_establishment.png",
     "examples": [
       {
         "km": "តើទីកន្លែងនេះឈ្មោះអ្វី?",
@@ -30044,9 +30044,9 @@ window.KHMER_DATA = [
     "khmer": "preah baromriecceweaȠ  - weaȠ  [informal]",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_631.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_631.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_631.png",
+    "img_file": "0631_royal_palace.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0631_royal_palace.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0631_royal_palace.png",
     "examples": [
       {
         "km": "ខ្ញុំទៅលេងព្រះបរមរាជវាំ?",
@@ -30092,9 +30092,9 @@ window.KHMER_DATA = [
     "khmer": "stech ស្តេច.",
     "pronunciation": "sté(k )",
     "note": "Pronunciation: sté[k]",
-    "img_file": "icone_mot_632.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_632.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_632.png",
+    "img_file": "0632_king.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0632_king.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0632_king.png",
     "examples": [
       {
         "km": "ស្តេចគង់នៅក្នុងវាំ?",
@@ -30140,9 +30140,9 @@ window.KHMER_DATA = [
     "khmer": "គង់ kóng - kuɘȠ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_633.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_633.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_633.png",
+    "img_file": "0633_to_sit_to_stay_to_reside_for_royal_famil.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0633_to_sit_to_stay_to_reside_for_royal_famil.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0633_to_sit_to_stay_to_reside_for_royal_famil.png",
     "examples": [
       {
         "km": "តើព្រះសង្ឃគង់នៅវត្តណា?",
@@ -30188,9 +30188,9 @@ window.KHMER_DATA = [
     "khmer": "dɘmnak  - tɘmnak  ដំណាក់  [dâm-nak]",
     "pronunciation": "damnak",
     "note": "",
-    "img_file": "icone_mot_634.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_634.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_634.png",
+    "img_file": "0634_royal_residence.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0634_royal_residence.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0634_royal_residence.png",
     "examples": [
       {
         "km": "នេះគឺជាដំណាក់របស់ព្រះអង្?",
@@ -30236,9 +30236,9 @@ window.KHMER_DATA = [
     "khmer": "kot",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_635.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_635.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_635.png",
+    "img_file": "0635_monastery_quarter_of_monks.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0635_monastery_quarter_of_monks.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0635_monastery_quarter_of_monks.png",
     "examples": [
       {
         "km": "លោកសង្ឃគង់នៅក្នុងកុដ?",
@@ -30284,9 +30284,9 @@ window.KHMER_DATA = [
     "khmer": "look saȠ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_636.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_636.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_636.png",
+    "img_file": "0636_monk_priest.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0636_monk_priest.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0636_monk_priest.png",
     "examples": [
       {
         "km": "ខ្ញុំប្រគេនចង្ហាន់ដល់លោកសង្?",
@@ -30332,9 +30332,9 @@ window.KHMER_DATA = [
     "khmer": "caetdey",
     "pronunciation": "tcheud-day",
     "note": "",
-    "img_file": "icone_mot_637.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_637.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_637.png",
+    "img_file": "0637_stupa.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0637_stupa.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0637_stupa.png",
     "examples": [
       {
         "km": "ចេតិយនេះខ្ពស់ណាស?",
@@ -30380,9 +30380,9 @@ window.KHMER_DATA = [
     "khmer": "pachaa",
     "pronunciation": "pôtchaa",
     "note": "",
-    "img_file": "icone_mot_638.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_638.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_638.png",
+    "img_file": "0638_crematorium.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0638_crematorium.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0638_crematorium.png",
     "examples": [
       {
         "km": "ពិធីបុណ្យនៅប៉ាឆ?",
@@ -30428,9 +30428,9 @@ window.KHMER_DATA = [
     "khmer": "bamphot បំផុត -bâm phot",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_639.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_639.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_639.png",
+    "img_file": "0639_the_most.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0639_the_most.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0639_the_most.png",
     "examples": [
       {
         "km": "វត្តព្រះកែវមរកតស្អាតបំផុត។",
@@ -30476,9 +30476,9 @@ window.KHMER_DATA = [
     "khmer": "raccanaa",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_640.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_640.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_640.png",
+    "img_file": "0640_fine_arts_handicraft_to_decorate.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0640_fine_arts_handicraft_to_decorate.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0640_fine_arts_handicraft_to_decorate.png",
     "examples": [
       {
         "km": "គាត់ចូលចិត្តផ្នែករចន?",
@@ -30524,9 +30524,9 @@ window.KHMER_DATA = [
     "khmer": "salaa raccanaa",
     "pronunciation": "",
     "note": "Cambodian people also call the national museum \"salaa raccanaa\"",
-    "img_file": "icone_mot_641.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_641.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_641.png",
+    "img_file": "0641_royal_university_of_fine_arts_also_the_n.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0641_royal_university_of_fine_arts_also_the_n.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0641_royal_university_of_fine_arts_also_the_n.png",
     "examples": [
       {
         "km": "ខ្ញុំទៅសាលារចន?",
@@ -30572,9 +30572,9 @@ window.KHMER_DATA = [
     "khmer": "taȠ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_642.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_642.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_642.png",
+    "img_file": "0642_to_set_up_to_display.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0642_to_set_up_to_display.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0642_to_set_up_to_display.png",
     "examples": [
       {
         "km": "គេតាំងពិព័រណ៍រូបភា?",
@@ -30620,9 +30620,9 @@ window.KHMER_DATA = [
     "khmer": "woetthok",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_643.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_643.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_643.png",
+    "img_file": "0643_artifacts_articles.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0643_artifacts_articles.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0643_artifacts_articles.png",
     "examples": [
       {
         "km": "មើលវត្ថុបុរា?",
@@ -30668,9 +30668,9 @@ window.KHMER_DATA = [
     "khmer": "bouraan - boraan",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_644.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_644.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_644.png",
+    "img_file": "0644_ancient_former.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0644_ancient_former.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0644_ancient_former.png",
     "examples": [
       {
         "km": "ប្រាសាទបុរា?",
@@ -30716,9 +30716,9 @@ window.KHMER_DATA = [
     "khmer": "ចាស់ (woetthok bouraan)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_645.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_645.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_645.png",
+    "img_file": "0645_ancient_artifacts_old_artifacts.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0645_ancient_artifacts_old_artifacts.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0645_ancient_artifacts_old_artifacts.png",
     "examples": [
       {
         "km": "មើលវត្ថុបុរា?",
@@ -30764,9 +30764,9 @@ window.KHMER_DATA = [
     "khmer": "kbac (ក្បាច់)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_646.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_646.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_646.png",
+    "img_file": "0646_ornament_motif_traditional_artistic_styl.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0646_ornament_motif_traditional_artistic_styl.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0646_ornament_motif_traditional_artistic_styl.png",
     "examples": [
       {
         "km": "អាវនេះមានក្បាច់ស្អា?",
@@ -30812,9 +30812,9 @@ window.KHMER_DATA = [
     "khmer": "kbac camlak",
     "pronunciation": "kba (k) tchômla (k)",
     "note": "",
-    "img_file": "icone_mot_647.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_647.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_647.png",
+    "img_file": "0647_carving_sculpture.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0647_carving_sculpture.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0647_carving_sculpture.png",
     "examples": [
       {
         "km": "ក្បាច់ចម្លាក់លើថ្?",
@@ -30860,9 +30860,9 @@ window.KHMER_DATA = [
     "khmer": "miɘh",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_648.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_648.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_648.png",
+    "img_file": "0648_gold.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0648_gold.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0648_gold.png",
     "examples": [
       {
         "km": "ខ្ញុំទិញមា?",
@@ -30908,9 +30908,9 @@ window.KHMER_DATA = [
     "khmer": "pik",
     "pronunciation": "pék",
     "note": "",
-    "img_file": "icone_mot_649.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_649.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_649.png",
+    "img_file": "0649_diamond.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0649_diamond.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0649_diamond.png",
     "examples": [
       {
         "km": "គាត់មានចិញ្ចៀនពេជ្?",
@@ -30956,9 +30956,9 @@ window.KHMER_DATA = [
     "khmer": "kriɘȠ miɘh pic",
     "pronunciation": "kroun mia pék",
     "note": "",
-    "img_file": "icone_mot_650.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_650.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_650.png",
+    "img_file": "0650_precious_stone.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0650_precious_stone.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0650_precious_stone.png",
     "examples": [
       {
         "km": "លក់គ្រឿងមាសពេជ្?",
@@ -31004,9 +31004,9 @@ window.KHMER_DATA = [
     "khmer": "kriɘȠ preah riɘccɘtroɘp",
     "pronunciation": "kroun préa (h) ritchatroup",
     "note": "",
-    "img_file": "icone_mot_651.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_651.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_651.png",
+    "img_file": "0651_jewelry.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0651_jewelry.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0651_jewelry.png",
     "examples": [
       {
         "km": "ទិញគ្រឿងព្រះរាជទ្រព្?",
@@ -31052,9 +31052,9 @@ window.KHMER_DATA = [
     "khmer": "ciɘ daɘm",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_652.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_652.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_652.png",
+    "img_file": "0652_as_example_and_so_forth_et_cetera_etc.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0652_as_example_and_so_forth_et_cetera_etc.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0652_as_example_and_so_forth_et_cetera_etc.png",
     "examples": [
       {
         "km": "ផ្លែឈើដូចជា ស្វាយ ចេក ជាដើ?",
@@ -31100,9 +31100,9 @@ window.KHMER_DATA = [
     "khmer": "robueh - qeywan",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_653.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_653.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_653.png",
+    "img_file": "0653_thing.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0653_thing.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0653_thing.png",
     "examples": [
       {
         "km": "ទិញអីវ៉ាន់នៅផ្សា?",
@@ -31148,9 +31148,9 @@ window.KHMER_DATA = [
     "khmer": "ច្រើន (craen yaaȠ - craen braaphiɘt)",
     "pronunciation": "tchran yaagn - tchran prôp-hét",
     "note": "",
-    "img_file": "icone_mot_654.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_654.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_654.png",
+    "img_file": "0654_many_kinds_of_things.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0654_many_kinds_of_things.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0654_many_kinds_of_things.png",
     "examples": [
       {
         "km": "មានផ្លែឈើច្រើនយ៉ា?",
@@ -31196,9 +31196,9 @@ window.KHMER_DATA = [
     "khmer": "ផ្លែឈើ (lmut ciɘ)",
     "pronunciation": "lmout tchia",
     "note": "",
-    "img_file": "icone_mot_655.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_655.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_655.png",
+    "img_file": "0655_sapodilla_a_fruit.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0655_sapodilla_a_fruit.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0655_sapodilla_a_fruit.png",
     "examples": [
       {
         "km": "ខ្ញុំចូលចិត្តល្មុ?",
@@ -31244,9 +31244,9 @@ window.KHMER_DATA = [
     "khmer": "ផ្លែឈើ (muk)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_656.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_656.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_656.png",
+    "img_file": "0656_kind_type_of_fruit_or_food.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0656_kind_type_of_fruit_or_food.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0656_kind_type_of_fruit_or_food.png",
     "examples": [
       {
         "km": "ម្ហូបច្រើនមុ?",
@@ -31287,9 +31287,9 @@ window.KHMER_DATA = [
     "khmer": "កូន (khmeiȠ)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_657.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_657.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_657.png",
+    "img_file": "0657_kid_child.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0657_kid_child.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0657_kid_child.png",
     "examples": [
       {
         "km": "ក្មេងលេងល្បែ?",
@@ -31335,9 +31335,9 @@ window.KHMER_DATA = [
     "khmer": "ខោអាវ (qaaw cah)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_658.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_658.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_658.png",
+    "img_file": "0658_clothes_for_adult.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0658_clothes_for_adult.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0658_clothes_for_adult.png",
     "examples": [
       {
         "km": "ទិញអាវចាស?",
@@ -31383,9 +31383,9 @@ window.KHMER_DATA = [
     "khmer": "krup kɘnlaɘȠ គ្រប់កន្លែង",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_659.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_659.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_659.png",
+    "img_file": "0659_everywhere.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0659_everywhere.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0659_everywhere.png",
     "examples": [
       {
         "km": "ស្វែងរកគ្រប់កន្លែ?",
@@ -31431,9 +31431,9 @@ window.KHMER_DATA = [
     "khmer": "ថ (daɘl)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_660.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_660.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_660.png",
+    "img_file": "0660_that.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0660_that.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0660_that.png",
     "examples": [
       {
         "km": "មនុស្សដែលខ្ញុំស្គាល?",
@@ -31479,9 +31479,9 @@ window.KHMER_DATA = [
     "khmer": "piphup look",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_661.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_661.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_661.png",
+    "img_file": "0661_the_world.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0661_the_world.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0661_the_world.png",
     "examples": [
       {
         "km": "ដើរលេងជុំវិញពិភពលោ?",
@@ -31527,9 +31527,9 @@ window.KHMER_DATA = [
     "khmer": "krɔ súəng",
     "pronunciation": "krôsougn",
     "note": "",
-    "img_file": "icone_mot_662.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_662.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_662.png",
+    "img_file": "0662_ministry.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0662_ministry.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0662_ministry.png",
     "examples": [
       {
         "km": "ក្រសួងបរិស្ថាន",
@@ -31585,9 +31585,9 @@ window.KHMER_DATA = [
     "khmer": "cuən kaal",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_663.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_663.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_663.png",
+    "img_file": "0663_sometimes.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0663_sometimes.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0663_sometimes.png",
     "examples": [
       {
         "km": "ជួនកាលខ្ញុំទៅដើរលេ?",
@@ -31633,9 +31633,9 @@ window.KHMER_DATA = [
     "khmer": "ច្រើន (craən dong)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_664.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_664.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_664.png",
+    "img_file": "0664_many_times.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0664_many_times.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0664_many_times.png",
     "examples": [
       {
         "km": "ខ្ញុំទៅសៀមរាបច្រើនដ?",
@@ -31681,9 +31681,9 @@ window.KHMER_DATA = [
     "khmer": "ព (pii thii reab kaa)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_665.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_665.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_665.png",
+    "img_file": "0665_wedding.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0665_wedding.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0665_wedding.png",
     "examples": [
       {
         "km": "ខ្ញុំទៅពិធីរៀបកា?",
@@ -31729,9 +31729,9 @@ window.KHMER_DATA = [
     "khmer": "bong qaem",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_666.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_666.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_666.png",
+    "img_file": "0666_dessert.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0666_dessert.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0666_dessert.png",
     "examples": [
       {
         "km": "ខ្ញុំចូលចិត្តញ៉ាំបង្អែ?",
@@ -31777,9 +31777,9 @@ window.KHMER_DATA = [
     "khmer": "ចម្រៀង (comreang)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_667.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_667.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_667.png",
+    "img_file": "0667_song.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0667_song.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0667_song.png",
     "examples": [
       {
         "km": "ស្ដាប់ចម្រៀ?",
@@ -31825,9 +31825,9 @@ window.KHMER_DATA = [
     "khmer": "coul ream",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_668.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_668.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_668.png",
+    "img_file": "0668_to_join.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0668_to_join.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0668_to_join.png",
     "examples": [
       {
         "km": "ចូលរួមពិធីរៀបកា?",
@@ -31873,9 +31873,9 @@ window.KHMER_DATA = [
     "khmer": "មាន់ (moen qang)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_669.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_669.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_669.png",
+    "img_file": "0669_grilled_chicken.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0669_grilled_chicken.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0669_grilled_chicken.png",
     "examples": [
       {
         "km": "ញ៉ាំមាន់អាំ?",
@@ -31921,9 +31921,9 @@ window.KHMER_DATA = [
     "khmer": "neak comreang",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_670.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_670.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_670.png",
+    "img_file": "0670_singer.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0670_singer.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0670_singer.png",
     "examples": [
       {
         "km": "គាត់គឺជាអ្នកចម្រៀ?",
@@ -31969,9 +31969,9 @@ window.KHMER_DATA = [
     "khmer": "creaȠ",
     "pronunciation": "tchrinng",
     "note": "",
-    "img_file": "icone_mot_671.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_671.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_671.png",
+    "img_file": "0671_to_sing.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0671_to_sing.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0671_to_sing.png",
     "examples": [
       {
         "km": "គាត់ច្រៀងពិរោះណាស?",
@@ -32017,9 +32017,9 @@ window.KHMER_DATA = [
     "khmer": "ច្រើន (ot sɨw crean tee)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_672.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_672.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_672.png",
+    "img_file": "0672_not_so_many.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0672_not_so_many.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0672_not_so_many.png",
     "examples": [
       {
         "km": "មានមនុស្សអត់សូវច្រើនទ?",
@@ -32065,9 +32065,9 @@ window.KHMER_DATA = [
     "khmer": "នាឡិកា (nie lik kaa)",
     "pronunciation": "ni léi (k) kaa",
     "note": "",
-    "img_file": "icone_mot_673.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_673.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_673.png",
+    "img_file": "0673_a_watch.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0673_a_watch.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0673_a_watch.png",
     "examples": [
       {
         "km": "នេះគឺជានាឡិក?",
@@ -32113,9 +32113,9 @@ window.KHMER_DATA = [
     "khmer": "pit rii - pit cie ពិតជា",
     "pronunciation": "peut rou",
     "note": "",
-    "img_file": "icone_mot_674.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_674.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_674.png",
+    "img_file": "0674_really_really_very.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0674_really_really_very.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0674_really_really_very.png",
     "examples": [
       {
         "km": "តើពិតឬ?",
@@ -32161,9 +32161,9 @@ window.KHMER_DATA = [
     "khmer": "qob qaa saa taa",
     "pronunciation": "ôp ôô saat tôô",
     "note": "",
-    "img_file": "icone_mot_675.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_675.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_675.png",
+    "img_file": "0675_congratulations.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0675_congratulations.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0675_congratulations.png",
     "examples": [
       {
         "km": "អបអរសាទរប្អូនប្រុស?",
@@ -32209,9 +32209,9 @@ window.KHMER_DATA = [
     "khmer": "qaen caen",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_676.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_676.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_676.png",
+    "img_file": "0676_to_invite.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0676_to_invite.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0676_to_invite.png",
     "examples": [
       {
         "km": "អញ្ជើញភ្ញៀ?",
@@ -32257,9 +32257,9 @@ window.KHMER_DATA = [
     "khmer": "ផ (phka sla)",
     "pronunciation": "ph ka slaa",
     "note": "",
-    "img_file": "icone_mot_677.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_677.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_677.png",
+    "img_file": "0677_flowers_for_wedding.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0677_flowers_for_wedding.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0677_flowers_for_wedding.png",
     "examples": [
       {
         "km": "គាត់ទិញផ្កាស្ល?",
@@ -32305,9 +32305,9 @@ window.KHMER_DATA = [
     "khmer": "pik thii reab kaa  ពិធីរៀបការ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_678.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_678.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_678.png",
+    "img_file": "0678_wedding.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0678_wedding.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0678_wedding.png",
     "examples": [
       {
         "km": "ខ្ញុំត្រូវបានអញ្ជើញឱ្យចូលរួមពិធីរៀបការ។?",
@@ -32353,9 +32353,9 @@ window.KHMER_DATA = [
     "khmer": "Kone krah mom  កូនក្រមុំ",
     "pronunciation": "koun krah mom",
     "note": "",
-    "img_file": "icone_mot_679.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_679.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_679.png",
+    "img_file": "0679_bride.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0679_bride.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0679_bride.png",
     "examples": [
       {
         "km": "កូនក្រមុំស្លៀកពាក់ស្អាតណាស?",
@@ -32401,9 +32401,9 @@ window.KHMER_DATA = [
     "khmer": "Kon kom loh  កូនកំលោះ",
     "pronunciation": "koun kom lôh",
     "note": "",
-    "img_file": "icone_mot_680.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_680.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_680.png",
+    "img_file": "0680_groom.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0680_groom.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0680_groom.png",
     "examples": [
       {
         "km": "កូនកំលោះខ្ពស់ណាស?",
@@ -32449,9 +32449,9 @@ window.KHMER_DATA = [
     "khmer": "phka sla  ផ្កាស្លា",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_681.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_681.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_681.png",
+    "img_file": "0681_flowers_for_wedding.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0681_flowers_for_wedding.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0681_flowers_for_wedding.png",
     "examples": [
       {
         "km": "កូនកំលោះកាន់ផ្កាស្លាចូលក្នុងពិធី។",
@@ -32497,9 +32497,9 @@ window.KHMER_DATA = [
     "khmer": "neak roam",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_682.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_682.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_682.png",
+    "img_file": "0682_dancer.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0682_dancer.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0682_dancer.png",
     "examples": [
       {
         "km": "អ្នករាំរាំស្អាតណាស?",
@@ -32545,9 +32545,9 @@ window.KHMER_DATA = [
     "khmer": "តន្ត្រី (don trey)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_683.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_683.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_683.png",
+    "img_file": "0683_music.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0683_music.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0683_music.png",
     "examples": [
       {
         "km": "ខ្ញុំចូលចិត្តតន្ត្រីខ្មែ?",
@@ -32593,9 +32593,9 @@ window.KHMER_DATA = [
     "khmer": "kom daa",
     "pronunciation": "kom dôô",
     "note": "",
-    "img_file": "icone_mot_684.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_684.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_684.png",
+    "img_file": "0684_to_accompany.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0684_to_accompany.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0684_to_accompany.png",
     "examples": [
       {
         "km": "ខ្ញុំកំដរអ្នកទៅផ្សា?",
@@ -32641,9 +32641,9 @@ window.KHMER_DATA = [
     "khmer": "ម្ភៃ mphěi",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_685.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_685.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_685.png",
+    "img_file": "0685_twenty_20.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0685_twenty_20.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0685_twenty_20.png",
     "examples": [
       {
         "km": "ខ្ញុំអាយុម្ភៃឆ្នា?",
@@ -32689,9 +32689,9 @@ window.KHMER_DATA = [
     "khmer": "សាមសិប sām sĕp",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_686.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_686.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_686.png",
+    "img_file": "0686_thirty_30.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0686_thirty_30.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0686_thirty_30.png",
     "examples": [
       {
         "km": "លេខសាមសិ?",
@@ -32737,9 +32737,9 @@ window.KHMER_DATA = [
     "khmer": "សែសិប sāe sĕp",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_687.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_687.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_687.png",
+    "img_file": "0687_fourty_40.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0687_fourty_40.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0687_fourty_40.png",
     "examples": [
       {
         "km": "ថ្លៃសែសិបដុល្លា?",
@@ -32785,9 +32785,9 @@ window.KHMER_DATA = [
     "khmer": "ហាសិប hā sĕp",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_688.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_688.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_688.png",
+    "img_file": "0688_fifty_50.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0688_fifty_50.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0688_fifty_50.png",
     "examples": [
       {
         "km": "ខ្ញុំមានហាសិបដុល្លា?",
@@ -32833,9 +32833,9 @@ window.KHMER_DATA = [
     "khmer": "ហុកសិប hŏk sĕp",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_689.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_689.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_689.png",
+    "img_file": "0689_sixty_60.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0689_sixty_60.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0689_sixty_60.png",
     "examples": [
       {
         "km": "អាយុហុកសិបឆ្នា?",
@@ -32881,9 +32881,9 @@ window.KHMER_DATA = [
     "khmer": "ចិតសិប chĕt sĕp",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_690.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_690.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_690.png",
+    "img_file": "0690_seventy_70.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0690_seventy_70.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0690_seventy_70.png",
     "examples": [
       {
         "km": "លេខចិតសិ?",
@@ -32929,9 +32929,9 @@ window.KHMER_DATA = [
     "khmer": "ប៉ែតសិប pāet sĕp",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_691.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_691.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_691.png",
+    "img_file": "0691_eighty_80.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0691_eighty_80.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0691_eighty_80.png",
     "examples": [
       {
         "km": "ផ្ទះលេខប៉ែតសិ?",
@@ -32977,9 +32977,9 @@ window.KHMER_DATA = [
     "khmer": "កៅសិប kǎo sĕp",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_692.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_692.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_692.png",
+    "img_file": "0692_ninety_90.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0692_ninety_90.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0692_ninety_90.png",
     "examples": [
       {
         "km": "កៅសិបភាគរ?",
@@ -33025,9 +33025,9 @@ window.KHMER_DATA = [
     "khmer": "ថ្ងៃច័ន្ទ Thngǎi Chǎn",
     "pronunciation": "",
     "note": "Monday = ថ្ងៃច័ន្ទ Thngǎi Chǎn\n\nTuesday = ថ្ងៃអង្គារ Thngǎi Ăngkīə\n\nWednesday = ថ្ងៃពុធ Thngǎi Pŭth\n\nThursday = ថ្ងៃព្រហស្បតិ៍ Thngǎi Prô hǒas păt\n\nFriday = ថ្ងៃសុក្រ Thngǎi Sŏk\n\nSaturday = ថ្ងៃសៅរ៍ Thngǎi Sǎu\n\nSunday = ថ្ងៃអាទិត្យ Thngǎi Ātĭt",
-    "img_file": "icone_mot_693.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_693.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_693.png",
+    "img_file": "0693_monday.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0693_monday.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0693_monday.png",
     "examples": [
       {
         "km": "ថ្ងៃច័ន្ទខ្ញុំទៅរៀ?",
@@ -33073,9 +33073,9 @@ window.KHMER_DATA = [
     "khmer": "ថ្ងៃអង្គារ Thngǎi Ăngkīə",
     "pronunciation": "",
     "note": "Monday = ថ្ងៃច័ន្ទ Thngǎi Chǎn\n\nTuesday = ថ្ងៃអង្គារ Thngǎi Ăngkīə\n\nWednesday = ថ្ងៃពុធ Thngǎi Pŭth\n\nThursday = ថ្ងៃព្រហស្បតិ៍ Thngǎi Prô hǒas păt\n\nFriday = ថ្ងៃសុក្រ Thngǎi Sŏk\n\nSaturday = ថ្ងៃសៅរ៍ Thngǎi Sǎu\n\nSunday = ថ្ងៃអាទិត្យ Thngǎi Ātĭt",
-    "img_file": "icone_mot_694.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_694.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_694.png",
+    "img_file": "0694_tuesday.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0694_tuesday.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0694_tuesday.png",
     "examples": [
       {
         "km": "ខ្ញុំទៅហាត់ប្រាណនៅថ្ងៃអង្គា?",
@@ -33121,9 +33121,9 @@ window.KHMER_DATA = [
     "khmer": "ថ្ងៃពុធ Thngǎi Pŭth",
     "pronunciation": "",
     "note": "Monday = ថ្ងៃច័ន្ទ Thngǎi Chǎn\n\nTuesday = ថ្ងៃអង្គារ Thngǎi Ăngkīə\n\nWednesday = ថ្ងៃពុធ Thngǎi Pŭth\n\nThursday = ថ្ងៃព្រហស្បតិ៍ Thngǎi Prô hǒas păt\n\nFriday = ថ្ងៃសុក្រ Thngǎi Sŏk\n\nSaturday = ថ្ងៃសៅរ៍ Thngǎi Sǎu\n\nSunday = ថ្ងៃអាទិត្យ Thngǎi Ātĭt",
-    "img_file": "icone_mot_695.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_695.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_695.png",
+    "img_file": "0695_wednesday.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0695_wednesday.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0695_wednesday.png",
     "examples": [
       {
         "km": "ថ្ងៃពុធទិញកាសែ?",
@@ -33169,9 +33169,9 @@ window.KHMER_DATA = [
     "khmer": "ថ្ងៃព្រហស្បតិ៍ Thngǎi Prô hǒas păt",
     "pronunciation": "",
     "note": "Monday = ថ្ងៃច័ន្ទ Thngǎi Chǎn\n\nTuesday = ថ្ងៃអង្គារ Thngǎi Ăngkīə\n\nWednesday = ថ្ងៃពុធ Thngǎi Pŭth\n\nThursday = ថ្ងៃព្រហស្បតិ៍ Thngǎi Prô hǒas păt\n\nFriday = ថ្ងៃសុក្រ Thngǎi Sŏk\n\nSaturday = ថ្ងៃសៅរ៍ Thngǎi Sǎu\n\nSunday = ថ្ងៃអាទិត្យ Thngǎi Ātĭt",
-    "img_file": "icone_mot_696.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_696.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_696.png",
+    "img_file": "0696_thursday.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0696_thursday.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0696_thursday.png",
     "examples": [
       {
         "km": "ថ្ងៃព្រហស្បតិ៍រៀនភាសាខ្មែ?",
@@ -33217,9 +33217,9 @@ window.KHMER_DATA = [
     "khmer": "ថ្ងៃសុក្រ Thngǎi Sŏk",
     "pronunciation": "",
     "note": "Monday = ថ្ងៃច័ន្ទ Thngǎi Chǎn\n\nTuesday = ថ្ងៃអង្គារ Thngǎi Ăngkīə\n\nWednesday = ថ្ងៃពុធ Thngǎi Pŭth\n\nThursday = ថ្ងៃព្រហស្បតិ៍ Thngǎi Prô hǒas păt\n\nFriday = ថ្ងៃសុក្រ Thngǎi Sŏk\n\nSaturday = ថ្ងៃសៅរ៍ Thngǎi Sǎu\n\nSunday = ថ្ងៃអាទិត្យ Thngǎi Ātĭt",
-    "img_file": "icone_mot_697.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_697.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_697.png",
+    "img_file": "0697_friday.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0697_friday.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0697_friday.png",
     "examples": [
       {
         "km": "ទៅផ្សាររាត្រីនៅថ្ងៃសុក្?",
@@ -33265,9 +33265,9 @@ window.KHMER_DATA = [
     "khmer": "ថ្ងៃសៅរ៍ Thngǎi Sǎu",
     "pronunciation": "",
     "note": "Monday = ថ្ងៃច័ន្ទ Thngǎi Chǎn\n\nTuesday = ថ្ងៃអង្គារ Thngǎi Ăngkīə\n\nWednesday = ថ្ងៃពុធ Thngǎi Pŭth\n\nThursday = ថ្ងៃព្រហស្បតិ៍ Thngǎi Prô hǒas păt\n\nFriday = ថ្ងៃសុក្រ Thngǎi Sŏk\n\nSaturday = ថ្ងៃសៅរ៍ Thngǎi Sǎu\n\nSunday = ថ្ងៃអាទិត្យ Thngǎi Ātĭt",
-    "img_file": "icone_mot_698.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_698.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_698.png",
+    "img_file": "0698_saturday.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0698_saturday.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0698_saturday.png",
     "examples": [
       {
         "km": "ថ្ងៃសៅរ៍ទៅដើ លេ?",
@@ -33313,9 +33313,9 @@ window.KHMER_DATA = [
     "khmer": "ថ្ងៃអាទិត្យ Thngǎi Ātĭt",
     "pronunciation": "",
     "note": "Monday = ថ្ងៃច័ន្ទ Thngǎi Chǎn\n\nTuesday = ថ្ងៃអង្គារ Thngǎi Ăngkīə\n\nWednesday = ថ្ងៃពុធ Thngǎi Pŭth\n\nThursday = ថ្ងៃព្រហស្បតិ៍ Thngǎi Prô hǒas păt\n\nFriday = ថ្ងៃសុក្រ Thngǎi Sŏk\n\nSaturday = ថ្ងៃសៅរ៍ Thngǎi Sǎu\n\nSunday = ថ្ងៃអាទិត្យ Thngǎi Ātĭt",
-    "img_file": "icone_mot_699.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_699.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_699.png",
+    "img_file": "0699_sunday.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0699_sunday.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0699_sunday.png",
     "examples": [
       {
         "km": "ថ្ងៃអាទិត្យទៅដើរលេ?",
@@ -33361,9 +33361,9 @@ window.KHMER_DATA = [
     "khmer": "ខែមករា Khāe Măkărā",
     "pronunciation": "",
     "note": "January = ខែមករា Khāe Măkărā\n\nFebruary = ខែកុម្ភៈ Khāe Kŏm pheă\n\nMarch = ខែមីនា Khāe Mī nā\n\nApril = ខែមេសា Khāe Mē sā\n\nMay = ខែឧសភា Khāe Ŏk să phīə\n\nJune = ខែមិថុនា Khāe Mĭ thŏ nā\n\nJuly = ខែកក្កដា Khāe Kă kă dā \n\nAugust = ខែសីហា Khāe Sĕi hā\n\nSeptember =  ខែកញ្ញា Khāe Kǎ nyā\n\nOctober = ខែតុលា Khāe Tŏ lā\n\nNovember = ខែវិច្ឆិកា Khāe Vĭchhĕ kā \n\nDecember = ខែធ្នូ khae thnu",
-    "img_file": "icone_mot_700.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_700.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_700.png",
+    "img_file": "0700_january.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0700_january.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0700_january.png",
     "examples": [
       {
         "km": "ខែមករាត្រជាក់ណាស?",
@@ -33409,9 +33409,9 @@ window.KHMER_DATA = [
     "khmer": "ខែកុម្ភៈ Khāe Kŏm pheă",
     "pronunciation": "",
     "note": "January = ខែមករា Khāe Măkărā\n\nFebruary = ខែកុម្ភៈ Khāe Kŏm pheă\n\nMarch = ខែមីនា Khāe Mī nā\n\nApril = ខែមេសា Khāe Mē sā\n\nMay = ខែឧសភា Khāe Ŏk să phīə\n\nJune = ខែមិថុនា Khāe Mĭ thŏ nā\n\nJuly = ខែកក្កដា Khāe Kă kă dā \n\nAugust = ខែសីហា Khāe Sĕi hā\n\nSeptember =  ខែកញ្ញា Khāe Kǎ nyā\n\nOctober = ខែតុលា Khāe Tŏ lā\n\nNovember = ខែវិច្ឆិកា Khāe Vĭchhĕ kā \n\nDecember = ខែធ្នូ khae thnu",
-    "img_file": "icone_mot_701.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_701.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_701.png",
+    "img_file": "0701_february.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0701_february.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0701_february.png",
     "examples": [
       {
         "km": "ខែកុម្ភៈមានពិធីរៀបកា?",
@@ -33457,9 +33457,9 @@ window.KHMER_DATA = [
     "khmer": "ខែមីនា Khāe Mī nā",
     "pronunciation": "",
     "note": "January = ខែមករា Khāe Măkărā\n\nFebruary = ខែកុម្ភៈ Khāe Kŏm pheă\n\nMarch = ខែមីនា Khāe Mī nā\n\nApril = ខែមេសា Khāe Mē sā\n\nMay = ខែឧសភា Khāe Ŏk să phīə\n\nJune = ខែមិថុនា Khāe Mĭ thŏ nā\n\nJuly = ខែកក្កដា Khāe Kă kă dā \n\nAugust = ខែសីហា Khāe Sĕi hā\n\nSeptember =  ខែកញ្ញា Khāe Kǎ nyā\n\nOctober = ខែតុលា Khāe Tŏ lā\n\nNovember = ខែវិច្ឆិកា Khāe Vĭchhĕ kā \n\nDecember = ខែធ្នូ khae thnu",
-    "img_file": "icone_mot_702.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_702.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_702.png",
+    "img_file": "0702_march.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0702_march.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0702_march.png",
     "examples": [
       {
         "km": "ខ្ញុំទៅសាលានៅខែមីន?",
@@ -33505,9 +33505,9 @@ window.KHMER_DATA = [
     "khmer": "ខែមេសា Khāe Mē sā",
     "pronunciation": "",
     "note": "January = ខែមករា Khāe Măkărā\n\nFebruary = ខែកុម្ភៈ Khāe Kŏm pheă\n\nMarch = ខែមីនា Khāe Mī nā\n\nApril = ខែមេសា Khāe Mē sā\n\nMay = ខែឧសភា Khāe Ŏk să phīə\n\nJune = ខែមិថុនា Khāe Mĭ thŏ nā\n\nJuly = ខែកក្កដា Khāe Kă kă dā \n\nAugust = ខែសីហា Khāe Sĕi hā\n\nSeptember =  ខែកញ្ញា Khāe Kǎ nyā\n\nOctober = ខែតុលា Khāe Tŏ lā\n\nNovember = ខែវិច្ឆិកា Khāe Vĭchhĕ kā \n\nDecember = ខែធ្នូ khae thnu",
-    "img_file": "icone_mot_703.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_703.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_703.png",
+    "img_file": "0703_april.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0703_april.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0703_april.png",
     "examples": [
       {
         "km": "ខែមេសាមានបុណ្យចូលឆ្នា?",
@@ -33553,9 +33553,9 @@ window.KHMER_DATA = [
     "khmer": "ខែឧសភា Khāe Ŏk să phīə",
     "pronunciation": "",
     "note": "January = ខែមករា Khāe Măkărā\n\nFebruary = ខែកុម្ភៈ Khāe Kŏm pheă\n\nMarch = ខែមីនា Khāe Mī nā\n\nApril = ខែមេសា Khāe Mē sā\n\nMay = ខែឧសភា Khāe Ŏk să phīə\n\nJune = ខែមិថុនា Khāe Mĭ thŏ nā\n\nJuly = ខែកក្កដា Khāe Kă kă dā \n\nAugust = ខែសីហា Khāe Sĕi hā\n\nSeptember =  ខែកញ្ញា Khāe Kǎ nyā\n\nOctober = ខែតុលា Khāe Tŏ lā\n\nNovember = ខែវិច្ឆិកា Khāe Vĭchhĕ kā \n\nDecember = ខែធ្នូ khae thnu",
-    "img_file": "icone_mot_704.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_704.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_704.png",
+    "img_file": "0704_may.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0704_may.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0704_may.png",
     "examples": [
       {
         "km": "ខែឧសភាមានភ្លៀងច្រើ?",
@@ -33601,9 +33601,9 @@ window.KHMER_DATA = [
     "khmer": "ខែមិថុនា Khāe Mĭ thŏ nā",
     "pronunciation": "",
     "note": "January = ខែមករា Khāe Măkărā\n\nFebruary = ខែកុម្ភៈ Khāe Kŏm pheă\n\nMarch = ខែមីនា Khāe Mī nā\n\nApril = ខែមេសា Khāe Mē sā\n\nMay = ខែឧសភា Khāe Ŏk să phīə\n\nJune = ខែមិថុនា Khāe Mĭ thŏ nā\n\nJuly = ខែកក្កដា Khāe Kă kă dā \n\nAugust = ខែសីហា Khāe Sĕi hā\n\nSeptember =  ខែកញ្ញា Khāe Kǎ nyā\n\nOctober = ខែតុលា Khāe Tŏ lā\n\nNovember = ខែវិច្ឆិកា Khāe Vĭchhĕ kā \n\nDecember = ខែធ្នូ khae thnu",
-    "img_file": "icone_mot_705.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_705.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_705.png",
+    "img_file": "0705_june.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0705_june.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0705_june.png",
     "examples": [
       {
         "km": "ជួបគ្នានៅខែមិថុន?",
@@ -33649,9 +33649,9 @@ window.KHMER_DATA = [
     "khmer": "ខែកក្កដា Khāe Kă kă dā",
     "pronunciation": "",
     "note": "January = ខែមករា Khāe Măkărā\n\nFebruary = ខែកុម្ភៈ Khāe Kŏm pheă\n\nMarch = ខែមីនា Khāe Mī nā\n\nApril = ខែមេសា Khāe Mē sā\n\nMay = ខែឧសភា Khāe Ŏk să phīə\n\nJune = ខែមិថុនា Khāe Mĭ thŏ nā\n\nJuly = ខែកក្កដា Khāe Kă kă dā \n\nAugust = ខែសីហា Khāe Sĕi hā\n\nSeptember =  ខែកញ្ញា Khāe Kǎ nyā\n\nOctober = ខែតុលា Khāe Tŏ lā\n\nNovember = ខែវិច្ឆិកា Khāe Vĭchhĕ kā \n\nDecember = ខែធ្នូ khae thnu",
-    "img_file": "icone_mot_706.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_706.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_706.png",
+    "img_file": "0706_july.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0706_july.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0706_july.png",
     "examples": [
       {
         "km": "ខែកក្កដាក្ដៅណាស?",
@@ -33697,9 +33697,9 @@ window.KHMER_DATA = [
     "khmer": "ខែសីហា Khāe Sĕi hā",
     "pronunciation": "",
     "note": "January = ខែមករា Khāe Măkărā\n\nFebruary = ខែកុម្ភៈ Khāe Kŏm pheă\n\nMarch = ខែមីនា Khāe Mī nā\n\nApril = ខែមេសា Khāe Mē sā\n\nMay = ខែឧសភា Khāe Ŏk să phīə\n\nJune = ខែមិថុនា Khāe Mĭ thŏ nā\n\nJuly = ខែកក្កដា Khāe Kă kă dā \n\nAugust = ខែសីហា Khāe Sĕi hā\n\nSeptember =  ខែកញ្ញា Khāe Kǎ nyā\n\nOctober = ខែតុលា Khāe Tŏ lā\n\nNovember = ខែវិច្ឆិកា Khāe Vĭchhĕ kā \n\nDecember = ខែធ្នូ khae thnu",
-    "img_file": "icone_mot_707.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_707.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_707.png",
+    "img_file": "0707_august.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0707_august.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0707_august.png",
     "examples": [
       {
         "km": "ខែសីហាមានភ្លៀ?",
@@ -33745,9 +33745,9 @@ window.KHMER_DATA = [
     "khmer": "ខែកញ្ញា Khāe Kǎ nyā",
     "pronunciation": "",
     "note": "January = ខែមករា Khāe Măkărā\n\nFebruary = ខែកុម្ភៈ Khāe Kŏm pheă\n\nMarch = ខែមីនា Khāe Mī nā\n\nApril = ខែមេសា Khāe Mē sā\n\nMay = ខែឧសភា Khāe Ŏk să phīə\n\nJune = ខែមិថុនា Khāe Mĭ thŏ nā\n\nJuly = ខែកក្កដា Khāe Kă kă dā \n\nAugust = ខែសីហា Khāe Sĕi hā\n\nSeptember =  ខែកញ្ញា Khāe Kǎ nyā\n\nOctober = ខែតុលា Khāe Tŏ lā\n\nNovember = ខែវិច្ឆិកា Khāe Vĭchhĕ kā \n\nDecember = ខែធ្នូ khae thnu",
-    "img_file": "icone_mot_708.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_708.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_708.png",
+    "img_file": "0708_september.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0708_september.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0708_september.png",
     "examples": [
       {
         "km": "ខែកញ្ញាស្អាតណាស?",
@@ -33793,9 +33793,9 @@ window.KHMER_DATA = [
     "khmer": "ខែតុលា Khāe Tŏ lā",
     "pronunciation": "",
     "note": "January = ខែមករា Khāe Măkărā\n\nFebruary = ខែកុម្ភៈ Khāe Kŏm pheă\n\nMarch = ខែមីនា Khāe Mī nā\n\nApril = ខែមេសា Khāe Mē sā\n\nMay = ខែឧសភា Khāe Ŏk să phīə\n\nJune = ខែមិថុនា Khāe Mĭ thŏ nā\n\nJuly = ខែកក្កដា Khāe Kă kă dā \n\nAugust = ខែសីហា Khāe Sĕi hā\n\nSeptember =  ខែកញ្ញា Khāe Kǎ nyā\n\nOctober = ខែតុលា Khāe Tŏ lā\n\nNovember = ខែវិច្ឆិកា Khāe Vĭchhĕ kā \n\nDecember = ខែធ្នូ khae thnu",
-    "img_file": "icone_mot_709.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_709.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_709.png",
+    "img_file": "0709_october.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0709_october.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0709_october.png",
     "examples": [
       {
         "km": "គាត់មកដល់នៅខែតុល?",
@@ -33841,9 +33841,9 @@ window.KHMER_DATA = [
     "khmer": "ខែវិច្ឆិកា Khāe Vĭchhĕ kā",
     "pronunciation": "",
     "note": "January = ខែមករា Khāe Măkărā\n\nFebruary = ខែកុម្ភៈ Khāe Kŏm pheă\n\nMarch = ខែមីនា Khāe Mī nā\n\nApril = ខែមេសា Khāe Mē sā\n\nMay = ខែឧសភា Khāe Ŏk să phīə\n\nJune = ខែមិថុនា Khāe Mĭ thŏ nā\n\nJuly = ខែកក្កដា Khāe Kă kă dā \n\nAugust = ខែសីហា Khāe Sĕi hā\n\nSeptember =  ខែកញ្ញា Khāe Kǎ nyā\n\nOctober = ខែតុលា Khāe Tŏ lā\n\nNovember = ខែវិច្ឆិកា Khāe Vĭchhĕ kā \n\nDecember = ខែធ្នូ khae thnu",
-    "img_file": "icone_mot_710.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_710.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_710.png",
+    "img_file": "0710_november.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0710_november.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0710_november.png",
     "examples": [
       {
         "km": "ខែវិច្ឆិកាមានបុណ្យអុំទូ?",
@@ -33889,9 +33889,9 @@ window.KHMER_DATA = [
     "khmer": "khgney ខ្ញី",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_711.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_711.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_711.png",
+    "img_file": "0711_ginger.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0711_ginger.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0711_ginger.png",
     "examples": [
       {
         "km": "ខ្ញុំទិញខ្ញីនៅផ្សារ។",
@@ -33937,9 +33937,9 @@ window.KHMER_DATA = [
     "khmer": "phlaɘȠ caracaa ភ្លើងចរាចរណ៍",
     "pronunciation": "pleung tchôratchô",
     "note": "",
-    "img_file": "icone_mot_712.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_712.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_712.png",
+    "img_file": "0712_traffic_light.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0712_traffic_light.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0712_traffic_light.png",
     "examples": [
       {
         "km": "ភ្លើងចរាចរណ៍ប្តូរទៅពណ៌ក្រហម?",
@@ -33985,9 +33985,9 @@ window.KHMER_DATA = [
     "khmer": "mean qey mean tee មានអីមែនទេ? -  mean kaa qey mean tee ? មានការអីមីនទី？",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_713.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_713.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_713.png",
+    "img_file": "0713_is_there_a_problem_what_s_the_problem_do.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0713_is_there_a_problem_what_s_the_problem_do.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0713_is_there_a_problem_what_s_the_problem_do.png",
     "examples": [
       {
         "km": "តើអ្នកមើលទៅដូចជាមិនសប្បាយចិត្តសោះ មានអីមែនទេ?",
@@ -34038,9 +34038,9 @@ window.KHMER_DATA = [
     "khmer": "mean rɨɨ ? មែនឬ?",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_714.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_714.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_714.png",
+    "img_file": "0714_really.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0714_really.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0714_really.png",
     "examples": [
       {
         "km": "អ្នកពិតជានិយាយភាសាខ្មែរបានល្អណាស់ មែនឬ?",
@@ -34086,9 +34086,9 @@ window.KHMER_DATA = [
     "khmer": "roum maa ney yaa than រមណីយដ្ឋាន",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_715.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_715.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_715.png",
+    "img_file": "0715_resort.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0715_resort.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0715_resort.png",
     "examples": [
       {
         "km": "ពួកយើងនឹងទៅសម្រាកនៅរមណីយដ្ឋានមាត់សមុទ្រ។",
@@ -34134,9 +34134,9 @@ window.KHMER_DATA = [
     "khmer": "voap pa thor - voap pa tↄↄ វប្បធម៌",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_716.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_716.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_716.png",
+    "img_file": "0716_culture.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0716_culture.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0716_culture.png",
     "examples": [
       {
         "km": "ខ្ញុំចង់រៀនអំពីវប្បធម៌ខ្មែរ។",
@@ -34182,9 +34182,9 @@ window.KHMER_DATA = [
     "khmer": "krasuong voap pathor niȠ vicheat selpak ក្រសួងវប្បធម៌ និងវិចិត្រសិល្ប",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_717.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_717.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_717.png",
+    "img_file": "0717_ministry_of_culture_and_fine_arts.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0717_ministry_of_culture_and_fine_arts.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0717_ministry_of_culture_and_fine_arts.png",
     "examples": [
       {
         "km": "គាត់ធ្វើការនៅក្រសួងវប្បធម៌ និងវិចិត្រសិល្បៈ។",
@@ -34225,9 +34225,9 @@ window.KHMER_DATA = [
     "khmer": "braroub ប្រារព្ធ",
     "pronunciation": "prarôb",
     "note": "",
-    "img_file": "icone_mot_718.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_718.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_718.png",
+    "img_file": "0718_to_celebrate.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0718_to_celebrate.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0718_to_celebrate.png",
     "examples": [
       {
         "km": "យើងនឹងប្រារព្ធពិធីបុណ្យខួបកំណើតនៅយប់នេះ។",
@@ -34273,9 +34273,9 @@ window.KHMER_DATA = [
     "khmer": "tevada ទេវតា",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_719.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_719.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_719.png",
+    "img_file": "0719_hinduist_and_buddhist_angel_divinity.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0719_hinduist_and_buddhist_angel_divinity.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0719_hinduist_and_buddhist_angel_divinity.png",
     "examples": [
       {
         "km": "មនុស្សជាច្រើនជឿថាទេវតាតែងតែតាមថែរក្សាពួកគេ។",
@@ -34321,9 +34321,9 @@ window.KHMER_DATA = [
     "khmer": "caȠ haan ចង្ហាន់",
     "pronunciation": "chang han",
     "note": "",
-    "img_file": "icone_mot_720.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_720.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_720.png",
+    "img_file": "0720_food_for_monks.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0720_food_for_monks.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0720_food_for_monks.png",
     "examples": [
       {
         "km": "ពុទ្ធបរិស័ទនាំគ្នាប្រគេនចង្ហាន់ដល់ព្រះសង្ឃនៅវត្ត។",
@@ -34369,9 +34369,9 @@ window.KHMER_DATA = [
     "khmer": "bonlae chay thav បន្លែឆៃថាវ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_721.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_721.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_721.png",
+    "img_file": "0721_raddish.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0721_raddish.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0721_raddish.png",
     "examples": [
       {
         "km": "ខ្ញុំទិញបន្លែឆៃថាវយកមកធ្វើស៊ុប។",
@@ -34417,9 +34417,9 @@ window.KHMER_DATA = [
     "khmer": "kam vik thii កម្មវិធី",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_722.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_722.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_722.png",
+    "img_file": "0722_event.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0722_event.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0722_event.png",
     "examples": [
       {
         "km": "តើកម្មវិធីនឹងចាប់ផ្តើមនៅម៉ោងប៉ុន្មាន?",
@@ -34465,9 +34465,9 @@ window.KHMER_DATA = [
     "khmer": "toen pel ទាន់ពេល",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_723.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_723.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_723.png",
+    "img_file": "0723_on_time_not_late.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0723_on_time_not_late.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0723_on_time_not_late.png",
     "examples": [
       {
         "km": "ខ្ញុំត្រូវទៅដល់ការិយាល័យឱ្យបានទាន់ពេល។",
@@ -34513,9 +34513,9 @@ window.KHMER_DATA = [
     "khmer": "bon បុណ្យ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_724.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_724.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_724.png",
+    "img_file": "0724_ceremony.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0724_ceremony.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0724_ceremony.png",
     "examples": [
       {
         "km": "គ្រួសារយើងនឹងរៀបចំបុណ្យបច្ច័យបួននៅខែក្រោយ។",
@@ -34561,9 +34561,9 @@ window.KHMER_DATA = [
     "khmer": "suɘn cbaa សួនច្បារ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_725.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_725.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_725.png",
+    "img_file": "0725_park.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0725_park.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0725_park.png",
     "examples": [
       {
         "km": "ខ្ញុំចូលចិត្តទៅហាត់ប្រាណនៅសួនច្បាររៀងរាល់ព្រឹក។",
@@ -34609,9 +34609,9 @@ window.KHMER_DATA = [
     "khmer": "douc chnech ដូច្នេះ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_726.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_726.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_726.png",
+    "img_file": "0726_so_therefore.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0726_so_therefore.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0726_so_therefore.png",
     "examples": [
       {
         "km": "មេឃកំពុងភ្លៀង ដូច្នេះខ្ញុំមិនអាចទៅក្រៅបានទេ។",
@@ -34657,9 +34657,9 @@ window.KHMER_DATA = [
     "khmer": "song khim - song kheum សង្ឃឹម",
     "pronunciation": "song kheum",
     "note": "",
-    "img_file": "icone_mot_727.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_727.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_727.png",
+    "img_file": "0727_to_hope.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0727_to_hope.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0727_to_hope.png",
     "examples": [
       {
         "km": "ខ្ញុំសង្ឃឹមថាអ្នកសុខសប្បាយ។",
@@ -34705,9 +34705,9 @@ window.KHMER_DATA = [
     "khmer": "roum pheab  [cit] រំភើប",
     "pronunciation": "roum mapip",
     "note": "",
-    "img_file": "icone_mot_728.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_728.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_728.png",
+    "img_file": "0728_excited_emotionally_moved.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0728_excited_emotionally_moved.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0728_excited_emotionally_moved.png",
     "examples": [
       {
         "km": "ខ្ញុំមានអារម្មណ៍រំភើបណាស់ដែលបានជួបអ្នក។?",
@@ -34753,9 +34753,9 @@ window.KHMER_DATA = [
     "khmer": "laek លើក",
     "pronunciation": "louk",
     "note": "",
-    "img_file": "icone_mot_729.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_729.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_729.png",
+    "img_file": "0729_to_mention.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0729_to_mention.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0729_to_mention.png",
     "examples": [
       {
         "km": "គាត់បានលើកយកបញ្ហានេះមកពិភាក្សាក្នុងអង្គប្រជុំ។",
@@ -34801,9 +34801,9 @@ window.KHMER_DATA = [
     "khmer": "raa bieb របៀប",
     "pronunciation": "rô pip",
     "note": "",
-    "img_file": "icone_mot_730.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_730.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_730.png",
+    "img_file": "0730_well_organized_clean.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0730_well_organized_clean.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0730_well_organized_clean.png",
     "examples": [
       {
         "km": "ផ្ទះរបស់នាងមើលទៅមានរបៀបរៀបរយណាស់។?",
@@ -34849,9 +34849,9 @@ window.KHMER_DATA = [
     "khmer": "raa nie raa niy រញ៉េរញ៉ៃ",
     "pronunciation": "rô nié rô niay",
     "note": "",
-    "img_file": "icone_mot_731.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_731.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_731.png",
+    "img_file": "0731_messy.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0731_messy.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0731_messy.png",
     "examples": [
       {
         "km": "បន្ទប់របស់គាត់មើលទៅរញ៉េរញ៉ៃខ្លាំងណាស់។?",
@@ -34897,9 +34897,9 @@ window.KHMER_DATA = [
     "khmer": "quh raa yeak pel រយៈពេល",
     "pronunciation": "ôh rô ya (k) pel",
     "note": "",
-    "img_file": "icone_mot_732.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_732.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_732.png",
+    "img_file": "0732_a_period_of_time.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0732_a_period_of_time.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0732_a_period_of_time.png",
     "examples": [
       {
         "km": "ខ្ញុំបានរស់នៅទីនេះក្នុងរយៈពេលប្រាំឆ្នាំហើយ។",
@@ -34945,9 +34945,9 @@ window.KHMER_DATA = [
     "khmer": "qac អាច - ban",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_733.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_733.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_733.png",
+    "img_file": "0733_can.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0733_can.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0733_can.png",
     "examples": [
       {
         "km": "តើអ្នកអាចនិយាយភាសាខ្មែរបានទេ?",
@@ -34993,9 +34993,9 @@ window.KHMER_DATA = [
     "khmer": "qom long pel អំឡុងពេល",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_734.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_734.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_734.png",
+    "img_file": "0734_during.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0734_during.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0734_during.png",
     "examples": [
       {
         "km": "ខ្ញុំបានទៅលេងសៀមរាបក្នុងអំឡុងពេលបុណ្យចូលឆ្នាំ។",
@@ -35041,9 +35041,9 @@ window.KHMER_DATA = [
     "khmer": "sgnat ស្ងាត់",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_735.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_735.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_735.png",
+    "img_file": "0735_silent_quiet.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0735_silent_quiet.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0735_silent_quiet.png",
     "examples": [
       {
         "km": "បណ្ណាល័យគឺជាកន្លែងដែលស្ងាត់ល្អណាស់។?",
@@ -35089,9 +35089,9 @@ window.KHMER_DATA = [
     "khmer": "khmun ឃ្មុំ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_736.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_736.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_736.png",
+    "img_file": "0736_bee.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0736_bee.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0736_bee.png",
     "examples": [
       {
         "km": "ឃ្មុំកំពុងក្រេបលំអងផ្កានៅក្នុងសួន។",
@@ -35137,9 +35137,9 @@ window.KHMER_DATA = [
     "khmer": "tɨk khmun ទឹកឃ្មុំ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_737.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_737.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_737.png",
+    "img_file": "0737_honey.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0737_honey.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0737_honey.png",
     "examples": [
       {
         "km": "ទឹកឃ្មុំនេះផ្អែម និងមានគុណភាពល្អណាស់។?",
@@ -35185,9 +35185,9 @@ window.KHMER_DATA = [
     "khmer": "vik swak kaa វិស្វករ",
     "pronunciation": "wi (k) swa (k kô",
     "note": "",
-    "img_file": "icone_mot_738.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_738.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_738.png",
+    "img_file": "0738_engineer.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0738_engineer.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0738_engineer.png",
     "examples": [
       {
         "km": "បងប្រុសរបស់ខ្ញុំគឺជាវិស្វករសំណង់ស៊ីវិល។",
@@ -35233,9 +35233,9 @@ window.KHMER_DATA = [
     "khmer": "khmiɘn គ្មាន - ot mɘan អត់មាន",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_739.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_739.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_739.png",
+    "img_file": "0739_not_to_have.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0739_not_to_have.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0739_not_to_have.png",
     "examples": [
       {
         "km": "ខ្ញុំអត់មានលុយជាប់ខ្លួនទេថ្ងៃនេះ។",
@@ -35281,9 +35281,9 @@ window.KHMER_DATA = [
     "khmer": "sva koum mok kan ស្វាគមន៍មកកាន់",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_740.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_740.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_740.png",
+    "img_file": "0740_welcome_in_welcome_to.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0740_welcome_in_welcome_to.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0740_welcome_in_welcome_to.png",
     "examples": [
       {
         "km": "ស្វាគមន៍មកកាន់ស្រុកខ្មែរ?",
@@ -35329,9 +35329,9 @@ window.KHMER_DATA = [
     "khmer": "sva koum ស្វាគមន៍",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_741.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_741.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_741.png",
+    "img_file": "0741_welcome.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0741_welcome.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0741_welcome.png",
     "examples": [
       {
         "km": "សូមស្វាគមន៍ រីករាយដែលបានជួបអ្នក។!",
@@ -35377,9 +35377,9 @@ window.KHMER_DATA = [
     "khmer": "phaek saa ceak ភេសជ្ជៈ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_742.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_742.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_742.png",
+    "img_file": "0742_drink_beverage.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0742_drink_beverage.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0742_drink_beverage.png",
     "examples": [
       {
         "km": "តើអ្នកចង់ញ៉ាំភេសជ្ជៈអ្វីដែរ?",
@@ -35425,9 +35425,9 @@ window.KHMER_DATA = [
     "khmer": "comnoul cɨt ចំនូលចិត្ត",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_743.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_743.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_743.png",
+    "img_file": "0743_favourite.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0743_favourite.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0743_favourite.png",
     "examples": [
       {
         "km": "តើអ្វីជាចំនូលចិត្តរបស់អ្នក?",
@@ -35473,9 +35473,9 @@ window.KHMER_DATA = [
     "khmer": "domruev kaa តម្រូវការ",
     "pronunciation": "domrôw kaa",
     "note": "",
-    "img_file": "icone_mot_744.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_744.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_744.png",
+    "img_file": "0744_requirement_to_require.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0744_requirement_to_require.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0744_requirement_to_require.png",
     "examples": [
       {
         "km": "ការយល់ដឹងពីភាសាខ្មែរគឺជាតម្រូវការចាំបាច់។",
@@ -35521,9 +35521,9 @@ window.KHMER_DATA = [
     "khmer": "taɘ kruch chmaa ដើមក្រូចឆ្មា",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_745.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_745.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_745.png",
+    "img_file": "0745_lemon_tree.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0745_lemon_tree.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0745_lemon_tree.png",
     "examples": [
       {
         "km": "ខ្ញុំបានដាំដើមក្រូចឆ្មាមួយនៅក្រោយផ្ទះ។",
@@ -35569,9 +35569,9 @@ window.KHMER_DATA = [
     "khmer": "pak rik yaa kah បរិយាកាស",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_746.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_746.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_746.png",
+    "img_file": "0746_ambiance_atmosphere.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0746_ambiance_atmosphere.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0746_ambiance_atmosphere.png",
     "examples": [
       {
         "km": "ភោជនីយដ្ឋាននេះមានបរិយាកាសល្អណាស់។?",
@@ -35617,9 +35617,9 @@ window.KHMER_DATA = [
     "khmer": "khcal ខ្យល់",
     "pronunciation": "khtchal",
     "note": "",
-    "img_file": "icone_mot_747.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_747.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_747.png",
+    "img_file": "0747_air_wind.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0747_air_wind.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0747_air_wind.png",
     "examples": [
       {
         "km": "ថ្ងៃនេះមានខ្យល់បក់មកត្រជាក់ស្រួលណាស់។?",
@@ -35665,9 +35665,9 @@ window.KHMER_DATA = [
     "khmer": "phka sroh ផ្កាស្រស់",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_748.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_748.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_748.png",
+    "img_file": "0748_fresh_flowers.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0748_fresh_flowers.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0748_fresh_flowers.png",
     "examples": [
       {
         "km": "ខ្ញុំទិញផ្កាស្រស់យកមកដាក់ក្នុងថូ។",
@@ -35713,9 +35713,9 @@ window.KHMER_DATA = [
     "khmer": "kok កក់",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_749.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_749.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_749.png",
+    "img_file": "0749_to_book.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0749_to_book.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0749_to_book.png",
     "examples": [
       {
         "km": "ខ្ញុំចង់កក់បន្ទប់សណ្ឋាគារសម្រាប់យប់នេះ។",
@@ -35761,9 +35761,9 @@ window.KHMER_DATA = [
     "khmer": "sie vaa kam សេវាកម្ម",
     "pronunciation": "siwva kam",
     "note": "",
-    "img_file": "icone_mot_750.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_750.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_750.png",
+    "img_file": "0750_service.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0750_service.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0750_service.png",
     "examples": [
       {
         "km": "ភោជនីយដ្ឋាននេះមានសេវាកម្មល្អណាស់។?",
@@ -35809,9 +35809,9 @@ window.KHMER_DATA = [
     "khmer": "mɨn … sah មិន...សោះ",
     "pronunciation": "meun ... sôh",
     "note": "",
-    "img_file": "icone_mot_751.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_751.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_751.png",
+    "img_file": "0751_not_at_all.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0751_not_at_all.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0751_not_at_all.png",
     "examples": [
       {
         "km": "ម្ហូបនេះមិនហឹរសោះ។",
@@ -35857,9 +35857,9 @@ window.KHMER_DATA = [
     "khmer": "sabou សាប៊ូ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_752.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_752.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_752.png",
+    "img_file": "0752_soap.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0752_soap.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0752_soap.png",
     "examples": [
       {
         "km": "ខ្ញុំត្រូវទៅទិញសាប៊ូនៅផ្សារ។",
@@ -35905,9 +35905,9 @@ window.KHMER_DATA = [
     "khmer": "kou គូរ.",
     "pronunciation": "kou",
     "note": "",
-    "img_file": "icone_mot_753.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_753.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_753.png",
+    "img_file": "0753_to_draw_to_make_a_painting_to_paint.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0753_to_draw_to_make_a_painting_to_paint.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0753_to_draw_to_make_a_painting_to_paint.png",
     "examples": [
       {
         "km": "ខ្ញុំចូលចិត្តគូររូបភាពនៅពេលទំនេរ។",
@@ -35953,9 +35953,9 @@ window.KHMER_DATA = [
     "khmer": "roup - ruek រូប - ruɘb pheap.",
     "pronunciation": "",
     "note": "Photo = ruɘb thoat",
-    "img_file": "icone_mot_754.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_754.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_754.png",
+    "img_file": "0754_picture.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0754_picture.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0754_picture.png",
     "examples": [
       {
         "km": "រូបថតនេះស្អាតណាស់។?",
@@ -36001,9 +36001,9 @@ window.KHMER_DATA = [
     "khmer": "pañ qahaa បញ្ហា",
     "pronunciation": "pagn ahaa",
     "note": "",
-    "img_file": "icone_mot_755.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_755.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_755.png",
+    "img_file": "0755_troubles_problems_difficulties.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0755_troubles_problems_difficulties.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0755_troubles_problems_difficulties.png",
     "examples": [
       {
         "km": "ខ្ញុំមានបញ្ហាមួយចង់សួរអ្នក។",
@@ -36049,9 +36049,9 @@ window.KHMER_DATA = [
     "khmer": "coul ruem ចូលរួម",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_756.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_756.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_756.png",
+    "img_file": "0756_to_attend.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0756_to_attend.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0756_to_attend.png",
     "examples": [
       {
         "km": "ខ្ញុំចង់ចូលរួមក្នុងពិធីមង្គលការរបស់អ្នក។",
@@ -36097,9 +36097,9 @@ window.KHMER_DATA = [
     "khmer": "neak twɘɘ kaa អ្នកធ្វើការ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_757.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_757.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_757.png",
+    "img_file": "0757_worker_labour.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0757_worker_labour.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0757_worker_labour.png",
     "examples": [
       {
         "km": "គាត់គឺជាអ្នកធ្វើការម្នាក់ដែលឧស្សាហ៍ព្យាយាម។",
@@ -36145,9 +36145,9 @@ window.KHMER_DATA = [
     "khmer": "qaa phien - kar phnoal ការភ្នាល់",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_758.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_758.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_758.png",
+    "img_file": "0758_to_bet_a_bet.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0758_to_bet_a_bet.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0758_to_bet_a_bet.png",
     "examples": [
       {
         "km": "ការភ្នាល់បាល់ទាត់ជារឿងខុសច្បាប់។?",
@@ -36193,9 +36193,9 @@ window.KHMER_DATA = [
     "khmer": "braa voet ta rueb ប្រវត្តិរូប - bòt pì sŏ dâo បទពិសោធន៍ - bôt pik saout",
     "pronunciation": "prô wouat ta roup",
     "note": "",
-    "img_file": "icone_mot_759.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_759.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_759.png",
+    "img_file": "0759_background_curriculum_cv_experience_life.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0759_background_curriculum_cv_experience_life.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0759_background_curriculum_cv_experience_life.png",
     "examples": [
       {
         "km": "ខ្ញុំកំពុងសរសេរប្រវត្តិរូបសង្ខេបរបស់ខ្ញុំ។",
@@ -36246,9 +36246,9 @@ window.KHMER_DATA = [
     "khmer": "chon boroteh ជនបរទេស",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_760.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_760.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_760.png",
+    "img_file": "0760_foreigner.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0760_foreigner.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0760_foreigner.png",
     "examples": [
       {
         "km": "មានជនបរទេសច្រើនដើរលេងនៅមាត់ទន្លេ។",
@@ -36294,9 +36294,9 @@ window.KHMER_DATA = [
     "khmer": "pheap ksaouy ភាពខ្សោយ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_761.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_761.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_761.png",
+    "img_file": "0761_weak_weakness.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0761_weak_weakness.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0761_weak_weakness.png",
     "examples": [
       {
         "km": "គាត់មានភាពខ្សោយខាងភាសាអង់គ្លេស។",
@@ -36342,9 +36342,9 @@ window.KHMER_DATA = [
     "khmer": "pheap khlang ភាពខ្លាំង",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_762.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_762.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_762.png",
+    "img_file": "0762_strength_strong.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0762_strength_strong.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0762_strength_strong.png",
     "examples": [
       {
         "km": "ភាពខ្លាំងរបស់គាត់គឺការអត់ធ្មត់។",
@@ -36390,9 +36390,9 @@ window.KHMER_DATA = [
     "khmer": "ot thmut អត់ធ្មត់",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_763.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_763.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_763.png",
+    "img_file": "0763_to_be_patient.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0763_to_be_patient.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0763_to_be_patient.png",
     "examples": [
       {
         "km": "អ្នកត្រូវតែអត់ធ្មត់រង់ចាំឡានក្រុង។",
@@ -36438,9 +36438,9 @@ window.KHMER_DATA = [
     "khmer": "kroub kroȠ គ្រប់គ្រង",
     "pronunciation": "kroup krong",
     "note": "",
-    "img_file": "icone_mot_764.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_764.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_764.png",
+    "img_file": "0764_to_manage_to_control.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0764_to_manage_to_control.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0764_to_manage_to_control.png",
     "examples": [
       {
         "km": "គាត់ចេះគ្រប់គ្រងបុគ្គលិកបានល្អ។?",
@@ -36486,9 +36486,9 @@ window.KHMER_DATA = [
     "khmer": "pel vie lie ពេលវេលា",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_765.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_765.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_765.png",
+    "img_file": "0765_time.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0765_time.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0765_time.png",
     "examples": [
       {
         "km": "ពេលវេលាគឺជាមាសប្រាក់។",
@@ -36534,9 +36534,9 @@ window.KHMER_DATA = [
     "khmer": "kroub kroȠ pel vie lie  គ្រប់គ្រងពេលវេលា",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_766.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_766.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_766.png",
+    "img_file": "0766_to_manage_time.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0766_to_manage_time.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0766_to_manage_time.png",
     "examples": [
       {
         "km": "ការគ្រប់គ្រងពេលវេលាល្អជួយកាត់បន្ថយភាពតានតឹង។",
@@ -36582,9 +36582,9 @@ window.KHMER_DATA = [
     "khmer": "toum neak toum noung ទំនាក់ទំនង",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_767.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_767.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_767.png",
+    "img_file": "0767_to_communicate.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0767_to_communicate.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0767_to_communicate.png",
     "examples": [
       {
         "km": "យើងមានទំនាក់ទំនងល្អជាមួយគ្នា។",
@@ -36630,9 +36630,9 @@ window.KHMER_DATA = [
     "khmer": "comnuɘn ចំនួន",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_768.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_768.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_768.png",
+    "img_file": "0768_number_amount_quantity.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0768_number_amount_quantity.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0768_number_amount_quantity.png",
     "examples": [
       {
         "km": "ចំនួនមនុស្សនៅទីនេះមានច្រើនណាស់។?",
@@ -36678,9 +36678,9 @@ window.KHMER_DATA = [
     "khmer": "tuɘniɘtii តួនាទី",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_769.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_769.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_769.png",
+    "img_file": "0769_position_role_in_a_company.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0769_position_role_in_a_company.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0769_position_role_in_a_company.png",
     "examples": [
       {
         "km": "តើគាត់មានតួនាទីអ្វីនៅក្នុងក្រុមហ៊ុន?",
@@ -36726,9 +36726,9 @@ window.KHMER_DATA = [
     "khmer": "paa cey ពរជ័យ",
     "pronunciation": "pô tchéy",
     "note": "",
-    "img_file": "icone_mot_770.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_770.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_770.png",
+    "img_file": "0770_blessing.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0770_blessing.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0770_blessing.png",
     "examples": [
       {
         "km": "ខ្ញុំសូមជូនពរជ័យដល់អ្នកនិងគ្រួសារ។",
@@ -36774,9 +36774,9 @@ window.KHMER_DATA = [
     "khmer": "cueb coum ជួបជុំ",
     "pronunciation": "",
     "note": "a business meeting = pro-chumប្រជុំ",
-    "img_file": "icone_mot_771.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_771.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_771.png",
+    "img_file": "0771_to_meet_refers_to_a_gathering_of_people.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0771_to_meet_refers_to_a_gathering_of_people.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0771_to_meet_refers_to_a_gathering_of_people.png",
     "examples": [
       {
         "km": "គ្រួសារយើងនឹងមានការជួបជុំគ្នានៅចុងសប្តាហ៍។",
@@ -36822,9 +36822,9 @@ window.KHMER_DATA = [
     "khmer": "saac niet សាច់ញាតិ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_772.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_772.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_772.png",
+    "img_file": "0772_relatives_family.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0772_relatives_family.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0772_relatives_family.png",
     "examples": [
       {
         "km": "ខ្ញុំមានសាច់ញាតិច្រើនរស់នៅខេត្ត។",
@@ -36870,9 +36870,9 @@ window.KHMER_DATA = [
     "khmer": "srok kom naet ស្រុកកំណើត",
     "pronunciation": "srô (k) kôm naaou",
     "note": "",
-    "img_file": "icone_mot_773.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_773.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_773.png",
+    "img_file": "0773_homeland.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0773_homeland.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0773_homeland.png",
     "examples": [
       {
         "km": "ខ្ញុំនឹកស្រុកកំណើតរបស់ខ្ញុំណាស់។?",
@@ -36918,9 +36918,9 @@ window.KHMER_DATA = [
     "khmer": "pik pheak saa  ពិភាក្សា - kaa pik pheak saa การពិភាក្សា",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_774.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_774.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_774.png",
+    "img_file": "0774_discussion_to_discuss.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0774_discussion_to_discuss.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0774_discussion_to_discuss.png",
     "examples": [
       {
         "km": "យើងត្រូវពិភាក្សាគ្នាអំពីគម្រោងថ្មីនេះ។",
@@ -36966,9 +36966,9 @@ window.KHMER_DATA = [
     "khmer": "break com noul ប្រាក់ចំណូល",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_775.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_775.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_775.png",
+    "img_file": "0775_income_revenue.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0775_income_revenue.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0775_income_revenue.png",
     "examples": [
       {
         "km": "គាត់មានប្រាក់ចំណូលខ្ពស់ពីការងារ។",
@@ -37014,9 +37014,9 @@ window.KHMER_DATA = [
     "khmer": "coum nuey kaa  ជំនួយការ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_776.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_776.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_776.png",
+    "img_file": "0776_assistant.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0776_assistant.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0776_assistant.png",
     "examples": [
       {
         "km": "គាត់ធ្វើការជាជំនួយការផ្ទាល់របស់នាយក។",
@@ -37062,9 +37062,9 @@ window.KHMER_DATA = [
     "khmer": "pik nit  ពិនិត្យ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_777.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_777.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_777.png",
+    "img_file": "0777_to_check.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0777_to_check.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0777_to_check.png",
     "examples": [
       {
         "km": "ខ្ញុំត្រូវពិនិត្យមើលឯកសារនេះម្តងទៀត។",
@@ -37110,9 +37110,9 @@ window.KHMER_DATA = [
     "khmer": "qaek cuen ឯកជន",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_778.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_778.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_778.png",
+    "img_file": "0778_private.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0778_private.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0778_private.png",
     "examples": [
       {
         "km": "គាត់ធ្វើការនៅក្នុងក្រុមហ៊ុនឯកជនមួយ។",
@@ -37158,9 +37158,9 @@ window.KHMER_DATA = [
     "khmer": "khaou khaa bouy  ខោខូវប៊យ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_779.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_779.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_779.png",
+    "img_file": "0779_jeans.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0779_jeans.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0779_jeans.png",
     "examples": [
       {
         "km": "ខ្ញុំចូលចិត្តស្លៀកខោខូវប៊យជាមួយអាវយឺត។",
@@ -37206,9 +37206,9 @@ window.KHMER_DATA = [
     "khmer": "khaou vaeȠ  ខោវែង",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_780.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_780.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_780.png",
+    "img_file": "0780_trousers.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0780_trousers.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0780_trousers.png",
     "examples": [
       {
         "km": "បុគ្គលិកប្រុសត្រូវស្លៀកខោវែងពណ៌ខ្មៅ។",
@@ -37254,9 +37254,9 @@ window.KHMER_DATA = [
     "khmer": "tɨc ciəŋ kèe តិចជាងគេ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_781.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_781.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_781.png",
+    "img_file": "0781_the_least.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0781_the_least.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0781_the_least.png",
     "examples": [
       {
         "km": "ខ្ញុំចូលចិត្តញ៉ាំសាច់គោតិចជាងគេ។",
@@ -37302,9 +37302,9 @@ window.KHMER_DATA = [
     "khmer": "kheugn  ខឹង",
     "pronunciation": "kögn",
     "note": "",
-    "img_file": "icone_mot_782.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_782.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_782.png",
+    "img_file": "0782_to_be_angry.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0782_to_be_angry.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0782_to_be_angry.png",
     "examples": [
       {
         "km": "ខ្ញុំ ខឹង នឹង គាត?",
@@ -37355,9 +37355,9 @@ window.KHMER_DATA = [
     "khmer": "tang",
     "pronunciation": "tang",
     "note": "",
-    "img_file": "icone_mot_783.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_783.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_783.png",
+    "img_file": "0783_to_show_to_display.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0783_to_show_to_display.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0783_to_show_to_display.png",
     "examples": [
       {
         "km": "គាត់តាំងរូបភាពនៅលើជញ្ជាំង",
@@ -37403,9 +37403,9 @@ window.KHMER_DATA = [
     "khmer": "kraouȠ raɘc",
     "pronunciation": "krong rie-k- kroung rie-k-",
     "note": "",
-    "img_file": "icone_mot_784.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_784.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_784.png",
+    "img_file": "0784_to_reign.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0784_to_reign.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0784_to_reign.png",
     "examples": [
       {
         "km": "ព្រះមហាក្សត្រគ្រងរាជ្យបានយូរ",
@@ -37451,9 +37451,9 @@ window.KHMER_DATA = [
     "khmer": "qakarak",
     "pronunciation": "akara-k-",
     "note": "",
-    "img_file": "icone_mot_785.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_785.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_785.png",
+    "img_file": "0785_symptom.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0785_symptom.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0785_symptom.png",
     "examples": [
       {
         "km": "រោគសញ្ញានេះគឺធ្ងន់ធ្ងរណាស់?",
@@ -37499,9 +37499,9 @@ window.KHMER_DATA = [
     "khmer": "vil mok",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_786.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_786.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_786.png",
+    "img_file": "0786_dizzy.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0786_dizzy.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0786_dizzy.png",
     "examples": [
       {
         "km": "ខ្ញុំវិលមុខណាស់?",
@@ -37547,9 +37547,9 @@ window.KHMER_DATA = [
     "khmer": "kdaw kluen",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_787.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_787.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_787.png",
+    "img_file": "0787_fever_flu.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0787_fever_flu.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0787_fever_flu.png",
     "examples": [
       {
         "km": "ខ្ញុំក្តៅខ្លួនណាស់?",
@@ -37595,9 +37595,9 @@ window.KHMER_DATA = [
     "khmer": "ប្រេង (braeȠ)",
     "pronunciation": "préign",
     "note": "",
-    "img_file": "icone_mot_788.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_788.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_788.png",
+    "img_file": "0788_cooking_oil.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0788_cooking_oil.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0788_cooking_oil.png",
     "examples": [
       {
         "km": "ខ្ញុំធ្វើបាយដោយប្រេង",
@@ -37643,9 +37643,9 @@ window.KHMER_DATA = [
     "khmer": "ប្រេង (braeȠ chaa)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_789.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_789.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_789.png",
+    "img_file": "0789_frying_oil.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0789_frying_oil.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0789_frying_oil.png",
     "examples": [
       {
         "km": "ខ្ញុំធ្វើបាយដោយប្រេងឆា",
@@ -37691,9 +37691,9 @@ window.KHMER_DATA = [
     "khmer": "tiɘȠ toɘt",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_790.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_790.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_790.png",
+    "img_file": "0790_regular_regularly.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0790_regular_regularly.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0790_regular_regularly.png",
     "examples": [
       {
         "km": "ខ្ញុំនិយាយទៀងទាត់",
@@ -37739,9 +37739,9 @@ window.KHMER_DATA = [
     "khmer": "laeb.",
     "pronunciation": "lép",
     "note": "to take medicine = Laeb thnam",
-    "img_file": "icone_mot_791.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_791.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_791.png",
+    "img_file": "0791_to_swallow.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0791_to_swallow.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0791_to_swallow.png",
     "examples": [
       {
         "km": "ខ្ញុំលេបថ្នាំ",
@@ -37787,9 +37787,9 @@ window.KHMER_DATA = [
     "khmer": "neak raɘk kaa",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_792.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_792.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_792.png",
+    "img_file": "0792_government_servant.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0792_government_servant.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0792_government_servant.png",
     "examples": [
       {
         "km": "ខ្ញុំជាអ្នករាជការ",
@@ -37835,9 +37835,9 @@ window.KHMER_DATA = [
     "khmer": "rotha piibal",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_793.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_793.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_793.png",
+    "img_file": "0793_government.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0793_government.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0793_government.png",
     "examples": [
       {
         "km": "រដ្ឋាភិបាលធ្វើការនៅការិយាល័យ",
@@ -37883,9 +37883,9 @@ window.KHMER_DATA = [
     "khmer": "chɨɨ",
     "pronunciation": "tchou",
     "note": "",
-    "img_file": "icone_mot_794.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_794.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_794.png",
+    "img_file": "0794_sick_to_be_sick.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0794_sick_to_be_sick.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0794_sick_to_be_sick.png",
     "examples": [
       {
         "km": "ខ្ញុំឈឺណាស់?",
@@ -37931,9 +37931,9 @@ window.KHMER_DATA = [
     "khmer": "koum raoung គម្រោង.",
     "pronunciation": "",
     "note": "phaen-kaaផែនការ = plan, proposition",
-    "img_file": "icone_mot_795.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_795.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_795.png",
+    "img_file": "0795_plan.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0795_plan.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0795_plan.png",
     "examples": [
       {
         "km": "ខ្ញុំមានគម្រោងថ្មី",
@@ -37994,9 +37994,9 @@ window.KHMER_DATA = [
     "khmer": "kroub braa phɨɘt",
     "pronunciation": "krou-p- prô pét",
     "note": "",
-    "img_file": "icone_mot_796.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_796.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_796.png",
+    "img_file": "0796_kind_type_variety.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0796_kind_type_variety.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0796_kind_type_variety.png",
     "examples": [
       {
         "km": "ខ្ញុំមានថ្នាំគ្រប់ប្រភេទ",
@@ -38042,9 +38042,9 @@ window.KHMER_DATA = [
     "khmer": "laek tik cet",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_797.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_797.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_797.png",
+    "img_file": "0797_motivation.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0797_motivation.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0797_motivation.png",
     "examples": [
       {
         "km": "ខ្ញុំធ្វើការដោយលើកទឹកចិត្ត",
@@ -38090,9 +38090,9 @@ window.KHMER_DATA = [
     "khmer": "qaoub roum អប់រំ.",
     "pronunciation": "",
     "note": "education = kaa qaoub roum การអប់រំ",
-    "img_file": "icone_mot_798.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_798.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_798.png",
+    "img_file": "0798_to_educate.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0798_to_educate.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0798_to_educate.png",
     "examples": [
       {
         "km": "ខ្ញុំធ្វើការនៅគរុកោសល្យ",
@@ -38143,9 +38143,9 @@ window.KHMER_DATA = [
     "khmer": "komnab",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_799.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_799.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_799.png",
+    "img_file": "0799_poem_poetry.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0799_poem_poetry.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0799_poem_poetry.png",
     "examples": [
       {
         "km": "ខ្ញុំធ្វើកំណាព្យថ្មី?",
@@ -38191,9 +38191,9 @@ window.KHMER_DATA = [
     "khmer": "tuech saa nak vik cie",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_800.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_800.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_800.png",
+    "img_file": "0800_philosophy.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0800_philosophy.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0800_philosophy.png",
     "examples": [
       {
         "km": "ខ្ញុំរៀនទស្សនវិជ្ជា",
@@ -38239,9 +38239,9 @@ window.KHMER_DATA = [
     "khmer": "reang",
     "pronunciation": "roung",
     "note": "",
-    "img_file": "icone_mot_801.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_801.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_801.png",
+    "img_file": "0801_story.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0801_story.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0801_story.png",
     "examples": [
       {
         "km": "ខ្ញុំធ្វើរឿងថ្មី",
@@ -38287,9 +38287,9 @@ window.KHMER_DATA = [
     "khmer": "ruɘb thoat",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_802.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_802.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_802.png",
+    "img_file": "0802_photo.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0802_photo.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0802_photo.png",
     "examples": [
       {
         "km": "ខ្ញុំថតរូបថតថ្មី",
@@ -38335,9 +38335,9 @@ window.KHMER_DATA = [
     "khmer": "qak saa អក្សរ.",
     "pronunciation": "ah sô",
     "note": "a letter, a written or printed message addressed to a person or organization and usually sent by mail = Sŏm-bŏt សំបុត្រ",
-    "img_file": "icone_mot_803.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_803.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_803.png",
+    "img_file": "0803_character_a_letter_refers_to_a_symbol_or.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0803_character_a_letter_refers_to_a_symbol_or.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0803_character_a_letter_refers_to_a_symbol_or.png",
     "examples": [
       {
         "km": "គាត់ចេះសរសេរ អក្សរ ស្អាត។",
@@ -38388,9 +38388,9 @@ window.KHMER_DATA = [
     "khmer": "raeng រាំង",
     "pronunciation": "Rèng",
     "note": "Raeng = to block, to obstruct or to hinder\n\nUse ch-hŏp ឈប់ if you want to tell a person or a car to stop moving. \n\nUse răng រាំង if you are talking about an object that is obstructing or blocking something else.",
-    "img_file": "icone_mot_804.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_804.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_804.png",
+    "img_file": "0804_to_block_to_obstruct_or_to_hinder_to_sto.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0804_to_block_to_obstruct_or_to_hinder_to_sto.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0804_to_block_to_obstruct_or_to_hinder_to_sto.png",
     "examples": [
       {
         "km": "ដើមឈើនោះរាំងពន្លឺថ្ងៃ?",
@@ -38436,9 +38436,9 @@ window.KHMER_DATA = [
     "khmer": "taɘk taȠ",
     "pronunciation": "tè-k- togn",
     "note": "",
-    "img_file": "icone_mot_805.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_805.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_805.png",
+    "img_file": "0805_to_contact.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0805_to_contact.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0805_to_contact.png",
     "examples": [
       {
         "km": "អ្នកគ្រូតឹងតែងណាស់?",
@@ -38484,9 +38484,9 @@ window.KHMER_DATA = [
     "khmer": "taɘb taɘ",
     "pronunciation": "teu-b- tai",
     "note": "",
-    "img_file": "icone_mot_806.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_806.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_806.png",
+    "img_file": "0806_just_only_merely.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0806_just_only_merely.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0806_just_only_merely.png",
     "examples": [
       {
         "km": "ខ្ញុំទើបតែធ្វើការសាច់",
@@ -38532,9 +38532,9 @@ window.KHMER_DATA = [
     "khmer": "ចាន (caan)",
     "pronunciation": "tchan",
     "note": "",
-    "img_file": "icone_mot_807.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_807.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_807.png",
+    "img_file": "0807_plate.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0807_plate.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0807_plate.png",
     "examples": [
       {
         "km": "ចាននេះប្រៃណាស់?",
@@ -38580,9 +38580,9 @@ window.KHMER_DATA = [
     "khmer": "អំពី (qom pii)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_808.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_808.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_808.png",
+    "img_file": "0808_about.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0808_about.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0808_about.png",
     "examples": [
       {
         "km": "ខ្ញុំនិយាយអំពីគម្រោង",
@@ -38628,9 +38628,9 @@ window.KHMER_DATA = [
     "khmer": "lie ឡេ",
     "pronunciation": "léy",
     "note": "",
-    "img_file": "icone_mot_809.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_809.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_809.png",
+    "img_file": "0809_lotion.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0809_lotion.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0809_lotion.png",
     "examples": [
       {
         "km": "ខ្ញុំផ្តល់ឡេឱ្យខ្ញុំ",
@@ -38676,9 +38676,9 @@ window.KHMER_DATA = [
     "khmer": "thnam doc thmen ថ្នាំដុសធ្មេញ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_810.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_810.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_810.png",
+    "img_file": "0810_tooth_paste.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0810_tooth_paste.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0810_tooth_paste.png",
     "examples": [
       {
         "km": "ខ្ញុំធ្វើការតាមថ្នាំដុសធ្មេញ",
@@ -38724,9 +38724,9 @@ window.KHMER_DATA = [
     "khmer": "crah doh thmen  ច្រាសដុសធ្មេញ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_811.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_811.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_811.png",
+    "img_file": "0811_toothbrush.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0811_toothbrush.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0811_toothbrush.png",
     "examples": [
       {
         "km": "ខ្ញុំមានច្រាសដុសធ្មេញថ្មី",
@@ -38772,9 +38772,9 @@ window.KHMER_DATA = [
     "khmer": "kaa koh",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_812.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_812.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_812.png",
+    "img_file": "0812_reservation_booking.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0812_reservation_booking.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0812_reservation_booking.png",
     "examples": [
       {
         "km": "ខ្ញុំធ្វើដំណើរនៅកោះ",
@@ -38820,9 +38820,9 @@ window.KHMER_DATA = [
     "khmer": "tou laey",
     "pronunciation": "tou liéy",
     "note": "",
-    "img_file": "icone_mot_813.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_813.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_813.png",
+    "img_file": "0813_spacious.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0813_spacious.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0813_spacious.png",
     "examples": [
       {
         "km": "សាលារដ្ឋនេះទូលាយណាស់?",
@@ -38868,9 +38868,9 @@ window.KHMER_DATA = [
     "khmer": "braa lim",
     "pronunciation": "prô leum",
     "note": "",
-    "img_file": "icone_mot_814.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_814.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_814.png",
+    "img_file": "0814_early.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0814_early.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0814_early.png",
     "examples": [
       {
         "km": "ខ្ញុំ មក ដល់ ព្រលឹម ឆ្នា?",
@@ -38916,9 +38916,9 @@ window.KHMER_DATA = [
     "khmer": "bay thgnay trong",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_815.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_815.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_815.png",
+    "img_file": "0815_lunch.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0815_lunch.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0815_lunch.png",
     "examples": [
       {
         "km": "ខ្ញុំញាំបាយថ្ងៃត្រង់នៅសាលារដ្ឋ",
@@ -38964,9 +38964,9 @@ window.KHMER_DATA = [
     "khmer": "qahaa pel prik",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_816.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_816.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_816.png",
+    "img_file": "0816_breakfast.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0816_breakfast.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0816_breakfast.png",
     "examples": [
       {
         "km": "ខ្ញុំញាំអាហារពេលព្រឹកនៅភ្នំពេញ",
@@ -39012,9 +39012,9 @@ window.KHMER_DATA = [
     "khmer": "ប (cen thlay)",
     "pronunciation": "tchèn thlay",
     "note": "",
-    "img_file": "icone_mot_817.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_817.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_817.png",
+    "img_file": "0817_to_pay.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0817_to_pay.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0817_to_pay.png",
     "examples": [
       {
         "km": "ទីតាំងរដ្ឋនេះសេនថ្លៃណាស់?",
@@ -39060,9 +39060,9 @@ window.KHMER_DATA = [
     "khmer": "bom raɘ sie vaa kam phniev.",
     "pronunciation": "",
     "note": "bom-rae = to serve. \n\nsé vaa kam = service",
-    "img_file": "icone_mot_818.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_818.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_818.png",
+    "img_file": "0818_customer_service.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0818_customer_service.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0818_customer_service.png",
     "examples": [
       {
         "km": "ខ្ញុំធ្វើការនៅបណ្ណសារកម្មភ្ញៀវ",
@@ -39108,9 +39108,9 @@ window.KHMER_DATA = [
     "khmer": "សាច់ (prohot cien)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_819.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_819.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_819.png",
+    "img_file": "0819_meat_ball.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0819_meat_ball.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0819_meat_ball.png",
     "examples": [
       {
         "km": "ខ្ញុំញាំប្រហុកចៀននៅបាយថ្ងៃត្រង់",
@@ -39156,9 +39156,9 @@ window.KHMER_DATA = [
     "khmer": "noam banh cok",
     "pronunciation": "Num ban cho-k-",
     "note": "",
-    "img_file": "icone_mot_820.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_820.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_820.png",
+    "img_file": "0820_khmer_noodle.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0820_khmer_noodle.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0820_khmer_noodle.png",
     "examples": [
       {
         "km": "ខ្ញុំញាំនំបញ្ចុកអាហារពេលព្រឹក",
@@ -39204,9 +39204,9 @@ window.KHMER_DATA = [
     "khmer": "ល្ហុង (bok lahong)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_821.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_821.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_821.png",
+    "img_file": "0821_papaya_salad.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0821_papaya_salad.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0821_papaya_salad.png",
     "examples": [
       {
         "km": "ខ្ញុំញាំបុកល្ហុងនៅកោះ",
@@ -39252,9 +39252,9 @@ window.KHMER_DATA = [
     "khmer": "sal",
     "pronunciation": "sô (l)",
     "note": "",
-    "img_file": "icone_mot_822.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_822.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_822.png",
+    "img_file": "0822_remaining_the_rest_leftover_to_remain.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0822_remaining_the_rest_leftover_to_remain.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0822_remaining_the_rest_leftover_to_remain.png",
     "examples": [
       {
         "km": "ខ្ញុំមានបាយថ្ងៃត្រង់សល់នៅសាល",
@@ -39300,9 +39300,9 @@ window.KHMER_DATA = [
     "khmer": "roum khan",
     "pronunciation": "roum khan",
     "note": "",
-    "img_file": "icone_mot_823.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_823.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_823.png",
+    "img_file": "0823_to_disturb_to_interact.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0823_to_disturb_to_interact.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0823_to_disturb_to_interact.png",
     "examples": [
       {
         "km": "ខ្ញុំមិនស្រឡាញ់អ្នកធ្វើឱ្យខ្ញុំរំខាន",
@@ -39348,9 +39348,9 @@ window.KHMER_DATA = [
     "khmer": "niw taɘ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_824.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_824.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_824.png",
+    "img_file": "0824_still_to_remain.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0824_still_to_remain.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0824_still_to_remain.png",
     "examples": [
       {
         "km": "ខ្ញុំនៅតែសំអាតផ្ទះ",
@@ -39396,9 +39396,9 @@ window.KHMER_DATA = [
     "khmer": "គំនិត (koum nit)",
     "pronunciation": "koum neut",
     "note": "",
-    "img_file": "icone_mot_825.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_825.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_825.png",
+    "img_file": "0825_idea_opinion.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0825_idea_opinion.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0825_idea_opinion.png",
     "examples": [
       {
         "km": "ខ្ញុំមានគំនិតថ្មី",
@@ -39444,9 +39444,9 @@ window.KHMER_DATA = [
     "khmer": "ការងារ (dak peak)",
     "pronunciation": "da-k- pia-k-",
     "note": "",
-    "img_file": "icone_mot_826.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_826.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_826.png",
+    "img_file": "0826_to_apply_for_a_job.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0826_to_apply_for_a_job.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0826_to_apply_for_a_job.png",
     "examples": [
       {
         "km": "ខ្ញុំដាក់ពាក្យធ្វើការ",
@@ -39492,9 +39492,9 @@ window.KHMER_DATA = [
     "khmer": "tael",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_827.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_827.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_827.png",
+    "img_file": "0827_formal_particle_for_interrogative_form_a.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0827_formal_particle_for_interrogative_form_a.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0827_formal_particle_for_interrogative_form_a.png",
     "examples": [
       {
         "km": "តើអ្នកធ្វើការទៀងទាត់?",
@@ -39540,9 +39540,9 @@ window.KHMER_DATA = [
     "khmer": "សាលារៀន (sala roat)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_828.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_828.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_828.png",
+    "img_file": "0828_public_school.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0828_public_school.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0828_public_school.png",
     "examples": [
       {
         "km": "ខ្ញុំរៀននៅសាលារដ្ឋ",
@@ -39588,9 +39588,9 @@ window.KHMER_DATA = [
     "khmer": "ឯ (qaak kaajun)",
     "pronunciation": "aï katchoun",
     "note": "",
-    "img_file": "icone_mot_829.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_829.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_829.png",
+    "img_file": "0829_private.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0829_private.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0829_private.png",
     "examples": [
       {
         "km": "ខ្ញុំធ្វើការនៅឯកជន",
@@ -39636,9 +39636,9 @@ window.KHMER_DATA = [
     "khmer": "roat",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_830.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_830.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_830.png",
+    "img_file": "0830_public_adjective.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0830_public_adjective.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0830_public_adjective.png",
     "examples": [
       {
         "km": "ខ្ញុំធ្វើការនៅទីតាំងរដ្ឋ",
@@ -39684,9 +39684,9 @@ window.KHMER_DATA = [
     "khmer": "muh",
     "pronunciation": "mou-h-",
     "note": "",
-    "img_file": "icone_mot_831.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_831.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_831.png",
+    "img_file": "0831_mosquito.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0831_mosquito.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0831_mosquito.png",
     "examples": [
       {
         "km": "ខ្ញុំឃើញមូសនៅទីតាំងរដ្ឋ",
@@ -39732,9 +39732,9 @@ window.KHMER_DATA = [
     "khmer": "praɘ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_832.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_832.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_832.png",
+    "img_file": "0832_salty.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0832_salty.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0832_salty.png",
     "examples": [
       {
         "km": "ទឹកនេះប្រៃណាស់?",
@@ -39780,9 +39780,9 @@ window.KHMER_DATA = [
     "khmer": "sab",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_833.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_833.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_833.png",
+    "img_file": "0833_bland_tasteless_flavorless.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0833_bland_tasteless_flavorless.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0833_bland_tasteless_flavorless.png",
     "examples": [
       {
         "km": "ខ្ញុំអត់ស្រឡាញ់ញាំម្ហូបសាប",
@@ -39828,9 +39828,9 @@ window.KHMER_DATA = [
     "khmer": "marek",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_834.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_834.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_834.png",
+    "img_file": "0834_pepper.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0834_pepper.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0834_pepper.png",
     "examples": [
       {
         "km": "ខ្ញុំធ្វើការនៅទីតាំងរដ្ឋដោយមានម្រេច",
@@ -39876,9 +39876,9 @@ window.KHMER_DATA = [
     "khmer": "ថ្ងៃ (masel maniy)",
     "pronunciation": "maseul magnay",
     "note": "",
-    "img_file": "icone_mot_835.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_835.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_835.png",
+    "img_file": "0835_two_days_ago_the_day_before_yesterday.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0835_two_days_ago_the_day_before_yesterday.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0835_two_days_ago_the_day_before_yesterday.png",
     "examples": [
       {
         "km": "ខ្ញុំធ្វើការនៅសាលារដ្ឋម្សិលមិញ",
@@ -39924,9 +39924,9 @@ window.KHMER_DATA = [
     "khmer": "braa coum. ប្រជុំ .",
     "pronunciation": "brô tchoum",
     "note": "a persons gathering, a crowd = cueb coumជួបជុំ",
-    "img_file": "icone_mot_836.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_836.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_836.png",
+    "img_file": "0836_professional_meeting_business_meeting.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0836_professional_meeting_business_meeting.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0836_professional_meeting_business_meeting.png",
     "examples": [
       {
         "km": "ខ្ញុំធ្វើប្រជុំនៅសាលម្សិលមិញ",
@@ -39972,9 +39972,9 @@ window.KHMER_DATA = [
     "khmer": "cong qiet",
     "pronunciation": "jong -q-iet",
     "note": "",
-    "img_file": "icone_mot_837.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_837.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_837.png",
+    "img_file": "0837_narrow.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0837_narrow.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0837_narrow.png",
     "examples": [
       {
         "km": "សាលារដ្ឋនេះចង្អៀតណាស់?",
@@ -40020,9 +40020,9 @@ window.KHMER_DATA = [
     "khmer": "naɘ noem",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_838.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_838.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_838.png",
+    "img_file": "0838_to_recommand.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0838_to_recommand.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0838_to_recommand.png",
     "examples": [
       {
         "km": "អ្នកគ្រូណែនាំឱ្យខ្ញុំធ្វើការល្អ",
@@ -40068,9 +40068,9 @@ window.KHMER_DATA = [
     "khmer": "vik kaa yaa bat",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_839.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_839.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_839.png",
+    "img_file": "0839_invoice_receipt.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0839_invoice_receipt.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0839_invoice_receipt.png",
     "examples": [
       {
         "km": "ខ្ញុំធ្វើវិក្កយបត្រថ្មី",
@@ -40116,9 +40116,9 @@ window.KHMER_DATA = [
     "khmer": "ហាង (som phaout)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_840.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_840.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_840.png",
+    "img_file": "0840_grand_opening_of_a_shop_for_example.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0840_grand_opening_of_a_shop_for_example.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0840_grand_opening_of_a_shop_for_example.png",
     "examples": [
       {
         "km": "គាត់ធ្វើគម្រោងសម្ពោធថ្មី",
@@ -40164,9 +40164,9 @@ window.KHMER_DATA = [
     "khmer": "somdaeng",
     "pronunciation": "somdaing",
     "note": "",
-    "img_file": "icone_mot_841.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_841.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_841.png",
+    "img_file": "0841_to_perform.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0841_to_perform.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0841_to_perform.png",
     "examples": [
       {
         "km": "ពួកគេនឹងសម្តែងរឿងល្ខោននៅថ្ងៃស្អែក។?",
@@ -40207,9 +40207,9 @@ window.KHMER_DATA = [
     "khmer": "kaa somdaeng",
     "pronunciation": "kaa somdaing",
     "note": "",
-    "img_file": "icone_mot_842.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_842.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_842.png",
+    "img_file": "0842_performance.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0842_performance.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0842_performance.png",
     "examples": [
       {
         "km": "ខ្ញុំសម្តែងរបាំ",
@@ -40255,9 +40255,9 @@ window.KHMER_DATA = [
     "khmer": "khluon-aeng ខ្លួនឯង",
     "pronunciation": "",
     "note": "\"khluôn-aéng\" is used to emphasize that an action is done by the person themselves or to indicate \"own\"",
-    "img_file": "icone_mot_843.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_843.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_843.png",
+    "img_file": "0843_myself_yourself_himself_herself_themselv.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0843_myself_yourself_himself_herself_themselv.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0843_myself_yourself_himself_herself_themselv.png",
     "examples": [
       {
         "km": "គិតខ្លួនឯង",
@@ -40303,9 +40303,9 @@ window.KHMER_DATA = [
     "khmer": "tii psar",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_844.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_844.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_844.png",
+    "img_file": "0844_marketing.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0844_marketing.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0844_marketing.png",
     "examples": [
       {
         "km": "ខ្ញុំរៀនទីផ្សារ",
@@ -40351,9 +40351,9 @@ window.KHMER_DATA = [
     "khmer": "cit vie cie",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_845.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_845.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_845.png",
+    "img_file": "0845_psychology.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0845_psychology.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0845_psychology.png",
     "examples": [
       {
         "km": "ខ្ញុំរៀនចិត្តវិទ្យា",
@@ -40399,9 +40399,9 @@ window.KHMER_DATA = [
     "khmer": "thaem",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_846.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_846.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_846.png",
+    "img_file": "0846_to_add_additional.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0846_to_add_additional.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0846_to_add_additional.png",
     "examples": [
       {
         "km": "ខ្ញុំសុំថែម",
@@ -40447,9 +40447,9 @@ window.KHMER_DATA = [
     "khmer": "vie yaa kaa",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_847.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_847.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_847.png",
+    "img_file": "0847_grammar.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0847_grammar.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0847_grammar.png",
     "examples": [
       {
         "km": "ខ្ញុំរៀនវេយ្យាករណ៍",
@@ -40495,9 +40495,9 @@ window.KHMER_DATA = [
     "khmer": "muoy meun មួយម៉ឺន",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_848.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_848.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_848.png",
+    "img_file": "0848_10_000_ten_thousands.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0848_10_000_ten_thousands.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0848_10_000_ten_thousands.png",
     "examples": [
       {
         "km": "ខ្ញុំមានលុយមួយម៉ឺនរៀល។",
@@ -40538,9 +40538,9 @@ window.KHMER_DATA = [
     "khmer": "muoy poan មួយពាន់",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_849.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_849.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_849.png",
+    "img_file": "0849_1_000_one_thousand.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0849_1_000_one_thousand.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0849_1_000_one_thousand.png",
     "examples": [
       {
         "km": "ខ្ញុំមានលុយប្រាំពីរពាន់ប្រាំរយរៀលនៅក្នុងកាបូប។",
@@ -40581,9 +40581,9 @@ window.KHMER_DATA = [
     "khmer": "Muoy roay lean មួយរយលាន",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_850.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_850.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_850.png",
+    "img_file": "0850_100_000_000_one_hundred_millions.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0850_100_000_000_one_hundred_millions.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0850_100_000_000_one_hundred_millions.png",
     "examples": [
       {
         "km": "មួយរយលាន?",
@@ -40619,9 +40619,9 @@ window.KHMER_DATA = [
     "khmer": "Muoy poan lean- មួយពាន់លាន",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_851.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_851.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_851.png",
+    "img_file": "0851_1_000_000_000_one_billion.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0851_1_000_000_000_one_billion.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0851_1_000_000_000_one_billion.png",
     "examples": [
       {
         "km": "មួយពាន់លាន?",
@@ -40657,9 +40657,9 @@ window.KHMER_DATA = [
     "khmer": "Muoy meun lean-មួយម៉ឺនលាន",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_852.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_852.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_852.png",
+    "img_file": "0852_10_000_000_000_ten_billions.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0852_10_000_000_000_ten_billions.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0852_10_000_000_000_ten_billions.png",
     "examples": [
       {
         "km": "មួយម៉ឺនលាន?",
@@ -40695,9 +40695,9 @@ window.KHMER_DATA = [
     "khmer": "āng-kór អង្ករ",
     "pronunciation": "ang kôô",
     "note": "",
-    "img_file": "icone_mot_853.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_853.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_853.png",
+    "img_file": "0853_rice_for_sale_in_markets.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0853_rice_for_sale_in_markets.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0853_rice_for_sale_in_markets.png",
     "examples": [
       {
         "km": "ខ្ញុំទៅផ្សារដើម្បីទិញអង្ករ។",
@@ -40743,9 +40743,9 @@ window.KHMER_DATA = [
     "khmer": "srāa-mǎuc ស្រមោច",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_854.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_854.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_854.png",
+    "img_file": "0854_ant.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0854_ant.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0854_ant.png",
     "examples": [
       {
         "km": "ខ្ញុំឃើញស្រមោចនៅលើដី។",
@@ -40791,9 +40791,9 @@ window.KHMER_DATA = [
     "khmer": "phǎat rūup ផាត់រូប",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_855.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_855.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_855.png",
+    "img_file": "0855_painting_to_paint.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0855_painting_to_paint.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0855_painting_to_paint.png",
     "examples": [
       {
         "km": "ខ្ញុំកំពុងផាត់រូបនៅក្នុងសៀវភៅ។",
@@ -40839,9 +40839,9 @@ window.KHMER_DATA = [
     "khmer": "dēe ដេរ.",
     "pronunciation": "",
     "note": "sewing =ការដេរKāa dēe",
-    "img_file": "icone_mot_856.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_856.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_856.png",
+    "img_file": "0856_to_sew.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0856_to_sew.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0856_to_sew.png",
     "examples": [
       {
         "km": "ខ្ញុំកំពុងដេរខោអាវ។",
@@ -40887,9 +40887,9 @@ window.KHMER_DATA = [
     "khmer": "stūuc trēi ស្ទូចត្រី",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_857.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_857.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_857.png",
+    "img_file": "0857_to_fish_fishing.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0857_to_fish_fishing.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0857_to_fish_fishing.png",
     "examples": [
       {
         "km": "ខ្ញុំចូលចិត្តទៅស្ទូចត្រីនៅថ្ងៃអាទិត្យ។",
@@ -40935,9 +40935,9 @@ window.KHMER_DATA = [
     "khmer": "pii mun ពីមុន.",
     "pronunciation": "",
     "note": "Before doing something = mun pelមុនពេល",
-    "img_file": "icone_mot_858.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_858.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_858.png",
+    "img_file": "0858_before_doing_something.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0858_before_doing_something.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0858_before_doing_something.png",
     "examples": [
       {
         "km": "មុនពេលញ៉ាំបាយ ខ្ញុំលាងដៃ។",
@@ -40983,9 +40983,9 @@ window.KHMER_DATA = [
     "khmer": "phǎ lǐt phǒl ផលិតផល",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_859.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_859.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_859.png",
+    "img_file": "0859_product.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0859_product.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0859_product.png",
     "examples": [
       {
         "km": "ផលិតផលនេះមានគុណភាពខ្ពស់។",
@@ -41031,9 +41031,9 @@ window.KHMER_DATA = [
     "khmer": "ă fù sù អផ្សុក - thun throɘn - thun (informal)",
     "pronunciation": "thuïn",
     "note": "",
-    "img_file": "icone_mot_860.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_860.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_860.png",
+    "img_file": "0860_to_be_bored.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0860_to_be_bored.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0860_to_be_bored.png",
     "examples": [
       {
         "km": "តើអ្នកអផ្សុកមែនទេ?",
@@ -41079,9 +41079,9 @@ window.KHMER_DATA = [
     "khmer": "tu tŭk kŏr ទូទឹកកក.",
     "pronunciation": "",
     "note": "The word \"tu ទូ\" means cabinet or wardrobe or cupboard.",
-    "img_file": "icone_mot_861.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_861.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_861.png",
+    "img_file": "0861_fridge_refrigerator.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0861_fridge_refrigerator.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0861_fridge_refrigerator.png",
     "examples": [
       {
         "km": "ទឹកត្រជាក់គឺ ទឹកត្រជាក់យើងឌីម៉ាសទូបសេនឃ្យាល",
@@ -41127,9 +41127,9 @@ window.KHMER_DATA = [
     "khmer": "pheak craɘn ភាគច្រើន - phĭak crăĕn",
     "pronunciation": "phĭak crăĕn",
     "note": "",
-    "img_file": "icone_mot_862.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_862.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_862.png",
+    "img_file": "0862_mostly.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0862_mostly.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0862_mostly.png",
     "examples": [
       {
         "km": "ខ្ញុំភាគច្រើនធ្វើការនៅពេលថ្ងៃ",
@@ -41175,9 +41175,9 @@ window.KHMER_DATA = [
     "khmer": "cong rit ចង្រិត",
     "pronunciation": "jong reut",
     "note": "",
-    "img_file": "icone_mot_863.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_863.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_863.png",
+    "img_file": "0863_cricket.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0863_cricket.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0863_cricket.png",
     "examples": [
       {
         "km": "ខ្ញុំចិញ្ចឹមចង្រិតនៅក្នុងកន្ត្រក",
@@ -41223,9 +41223,9 @@ window.KHMER_DATA = [
     "khmer": "khlac ខ្លាច",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_864.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_864.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_864.png",
+    "img_file": "0864_to_be_scared.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0864_to_be_scared.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0864_to_be_scared.png",
     "examples": [
       {
         "km": "ខ្ញុំខ្លាចសត្វចិញ្ចឹម",
@@ -41271,9 +41271,9 @@ window.KHMER_DATA = [
     "khmer": "sroc crâu ស្រុកក្រៅ - srok kraw",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_865.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_865.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_865.png",
+    "img_file": "0865_abroad.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0865_abroad.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0865_abroad.png",
     "examples": [
       {
         "km": "ខ្ញុំមានបំណងទៅស្រុកក្រៅ",
@@ -41319,9 +41319,9 @@ window.KHMER_DATA = [
     "khmer": "ŏa naa măy អនាម័យ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_866.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_866.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_866.png",
+    "img_file": "0866_hygienic_cleanliness_clean_hygiene.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0866_hygienic_cleanliness_clean_hygiene.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0866_hygienic_cleanliness_clean_hygiene.png",
     "examples": [
       {
         "km": "ខ្ញុំទៅសាលាបាយឌីមានអាហារស្អាតអនាម័យ",
@@ -41367,9 +41367,9 @@ window.KHMER_DATA = [
     "khmer": "rŭech răey រាក់ទាក់",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_867.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_867.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_867.png",
+    "img_file": "0867_friendly.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0867_friendly.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0867_friendly.png",
     "examples": [
       {
         "km": "ខ្ញុំមានមិត្តជាមួយអ្នកស្រុកស្រីរាក់ទាក់",
@@ -41415,9 +41415,9 @@ window.KHMER_DATA = [
     "khmer": "cab qarom ចាប់អារម្មណ៍",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_868.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_868.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_868.png",
+    "img_file": "0868_interesting.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0868_interesting.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0868_interesting.png",
     "examples": [
       {
         "km": "ខ្ញុំមានជិនតនាជាមួយអ្នកនេះចាប់អារម្មណ៍",
@@ -41463,9 +41463,9 @@ window.KHMER_DATA = [
     "khmer": "cŏum năen ជំនាញ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_869.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_869.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_869.png",
+    "img_file": "0869_major_at_the_university_skill.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0869_major_at_the_university_skill.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0869_major_at_the_university_skill.png",
     "examples": [
       {
         "km": "ខ្ញុំចូលចិត្តមុខវិជ្ជាជំនាញនៅមហាវិទ្យាល័យភ្នំពេញ",
@@ -41511,9 +41511,9 @@ window.KHMER_DATA = [
     "khmer": "cŏm nŏch ding ចំណេះដឹង - comneh ding",
     "pronunciation": "tchoumnéh deng",
     "note": "",
-    "img_file": "icone_mot_870.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_870.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_870.png",
+    "img_file": "0870_knowledge.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0870_knowledge.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0870_knowledge.png",
     "examples": [
       {
         "km": "ខ្ញុំសម្រេចចំណេះដឹងជាមួយគ្រូនៅមហាវិទ្យាល័យ",
@@ -41559,9 +41559,9 @@ window.KHMER_DATA = [
     "khmer": "cun poo ជូនពរ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_871.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_871.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_871.png",
+    "img_file": "0871_to_wish_something_to_someone.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0871_to_wish_something_to_someone.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0871_to_wish_something_to_someone.png",
     "examples": [
       {
         "km": "ខ្ញុំជូនពរអតិថិជនឌីស្ម័គ្រមានសុមង្គលនៅថ្ងៃកំណើត",
@@ -41607,9 +41607,9 @@ window.KHMER_DATA = [
     "khmer": "sŏ văt taa phéap សុវត្ថិភាព",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_872.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_872.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_872.png",
+    "img_file": "0872_safe_safety.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0872_safe_safety.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0872_safe_safety.png",
     "examples": [
       {
         "km": "ខ្ញុំមានសុវត្ថិភាពក្នុងថ្ងៃកំណើតជាមួយអ្នកដំណាំអាហារ?",
@@ -41655,9 +41655,9 @@ window.KHMER_DATA = [
     "khmer": "smôh trong  ស្មោះត្រង់",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_873.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_873.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_873.png",
+    "img_file": "0873_honest_to_be_honest.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0873_honest_to_be_honest.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0873_honest_to_be_honest.png",
     "examples": [
       {
         "km": "ខ្ញុំចូលចិត្តចរិតអ្នកនេះស្មោះត្រង់",
@@ -41698,9 +41698,9 @@ window.KHMER_DATA = [
     "khmer": "samphot សំពត់.",
     "pronunciation": "",
     "note": "wearing a skirt = sliek samphot",
-    "img_file": "icone_mot_874.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_874.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_874.png",
+    "img_file": "0874_skirt.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0874_skirt.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0874_skirt.png",
     "examples": [
       {
         "km": "ខ្ញុំចូលចិត្តសំពត់ឌីមានបន្ទុកព័ណ៌ព៌",
@@ -41746,9 +41746,9 @@ window.KHMER_DATA = [
     "khmer": "wenta វ៉ែនតា",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_875.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_875.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_875.png",
+    "img_file": "0875_glasses_eyewear.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0875_glasses_eyewear.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0875_glasses_eyewear.png",
     "examples": [
       {
         "km": "ខ្ញុំមានវ៉ែនតាថ្មីឌីអ្នកស្រុកស្រីជូនចំពោះអតិថិជនចូលចិត្ត",
@@ -41789,9 +41789,9 @@ window.KHMER_DATA = [
     "khmer": "cĭt l qâou ចិត្តល្អ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_876.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_876.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_876.png",
+    "img_file": "0876_kind_to_be_kind.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0876_kind_to_be_kind.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0876_kind_to_be_kind.png",
     "examples": [
       {
         "km": "ខ្ញុំចូលចិត្តអ្នកស្រុកស្រីឌីមានចិត្តល្អជូនចំពោះអតិថិជន",
@@ -41837,9 +41837,9 @@ window.KHMER_DATA = [
     "khmer": "boh comruen បោះជំរុំ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_877.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_877.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_877.png",
+    "img_file": "0877_a_camping_to_go_camping.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0877_a_camping_to_go_camping.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0877_a_camping_to_go_camping.png",
     "examples": [
       {
         "km": "អ្នកដំណើរនិយាយភាគច្រើនតែភាសាខ្មែរពេលបោះជំរុំនៅភ្នំពេញ",
@@ -41885,9 +41885,9 @@ window.KHMER_DATA = [
     "khmer": "pôt ពោត",
     "pronunciation": "pô",
     "note": "",
-    "img_file": "icone_mot_878.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_878.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_878.png",
+    "img_file": "0878_corn.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0878_corn.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0878_corn.png",
     "examples": [
       {
         "km": "ខ្ញុំចូលចិត្តញាំពោតនៅពេលព្រឹក",
@@ -41933,9 +41933,9 @@ window.KHMER_DATA = [
     "khmer": "tèa mĕa nè èang តែម្នាក់ឯង",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_879.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_879.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_879.png",
+    "img_file": "0879_alone.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0879_alone.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0879_alone.png",
     "examples": [
       {
         "km": "ខ្ញុំនៅនឹងមានអារម្មណ៍ក្រៀមក្រំតែម្នាក់ឯងពេលមិនក្នុងគេហដ្ឋានខ្ញុំ",
@@ -41971,9 +41971,9 @@ window.KHMER_DATA = [
     "khmer": "pkapĕh pŏm  ខ្ទឹមបារាំង",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_880.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_880.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_880.png",
+    "img_file": "0880_onion.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0880_onion.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0880_onion.png",
     "examples": [
       {
         "km": "ខ្ញុំចូលចិត្តដាំខ្ទឹមបារាំងច្រើននៅភ្នំពេញ",
@@ -42009,9 +42009,9 @@ window.KHMER_DATA = [
     "khmer": "slăk kbŏk krŏen  ផ្កាខាត់ណាខៀវ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_881.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_881.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_881.png",
+    "img_file": "0881_broccoli.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0881_broccoli.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0881_broccoli.png",
     "examples": [
       {
         "km": "ខ្ញុំចូលចិត្តដាំផ្កាខាត់ណាខៀវច្រើនកន្លែង?",
@@ -42052,9 +42052,9 @@ window.KHMER_DATA = [
     "khmer": "Boun na sah បុណ្យណាស់",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_882.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_882.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_882.png",
+    "img_file": "0882_expressing_one_is_lucky_great_blessing_g.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0882_expressing_one_is_lucky_great_blessing_g.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0882_expressing_one_is_lucky_great_blessing_g.png",
     "examples": [
       {
         "km": "បុណ្យណាស់ មិនឈឺ។?",
@@ -42105,9 +42105,9 @@ window.KHMER_DATA = [
     "khmer": "phnhœr - phnae  ផ្ញើ.",
     "pronunciation": "",
     "note": "phnae  ផ្ញើ : This verb means also \"to send\"",
-    "img_file": "png_360/0883_to_entrust_someone_with_something_to_ent.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/0883_to_entrust_someone_with_something_to_ent.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/0883_to_entrust_someone_with_something_to_ent.png",
+    "img_file": "0883_to_entrust_someone_with_something_to_ent.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0883_to_entrust_someone_with_something_to_ent.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0883_to_entrust_someone_with_something_to_ent.png",
     "examples": [
       {
         "km": "តើខ្ញុំអាចផ្ញើម៉ូតូនៅទីនេះបានទេ?",
@@ -42148,9 +42148,9 @@ window.KHMER_DATA = [
     "khmer": "ខោអាវ (plach kaw qaw)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_884.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_884.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_884.png",
+    "img_file": "0884_to_change_one_s_clothes.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0884_to_change_one_s_clothes.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0884_to_change_one_s_clothes.png",
     "examples": [
       {
         "km": "ខ្ញុំទើបតែផ្លាស់ខោអាវ។",
@@ -42186,9 +42186,9 @@ window.KHMER_DATA = [
     "khmer": "krùoh thnàk",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_885.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_885.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_885.png",
+    "img_file": "0885_dangerous.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0885_dangerous.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0885_dangerous.png",
     "examples": [
       {
         "km": "កុំទៅទីនោះ គ្រោះថ្នាក់ណាស់!",
@@ -42224,9 +42224,9 @@ window.KHMER_DATA = [
     "khmer": "baouc បោស",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_886.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_886.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_886.png",
+    "img_file": "0886_to_sweep.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0886_to_sweep.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0886_to_sweep.png",
     "examples": [
       {
         "km": "ខ្ញុំចេះបោសផ្ទះ",
@@ -42267,9 +42267,9 @@ window.KHMER_DATA = [
     "khmer": "pòul kà nòut ពុលកណ្ដុរ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_887.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_887.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_887.png",
+    "img_file": "0887_to_have_seasickness.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0887_to_have_seasickness.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0887_to_have_seasickness.png",
     "examples": [
       {
         "km": "ខ្ញុំពុលកណ្ដុរ",
@@ -42310,9 +42310,9 @@ window.KHMER_DATA = [
     "khmer": "pòul-klùon ពុលខ្លួន",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_888.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_888.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_888.png",
+    "img_file": "0888_motion_sickness_transportation_sickness.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0888_motion_sickness_transportation_sickness.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0888_motion_sickness_transportation_sickness.png",
     "examples": [
       {
         "km": "ខ្ញុំពុលខ្លួនពេលធ្វើដំណើរ",
@@ -42348,9 +42348,9 @@ window.KHMER_DATA = [
     "khmer": "pòul-kà-ròt ពុលការថ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_889.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_889.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_889.png",
+    "img_file": "0889_car_sickness.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0889_car_sickness.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0889_car_sickness.png",
     "examples": [
       {
         "km": "ខ្ញុំតែងតែពុលការថ",
@@ -42386,9 +42386,9 @@ window.KHMER_DATA = [
     "khmer": "krǎeng tòk tòʊ  គ្រឿងតុទូ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_890.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_890.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_890.png",
+    "img_file": "0890_furnitures.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0890_furnitures.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0890_furnitures.png",
     "examples": [
       {
         "km": "មានគ្រឿងតុទូច្រើនណាស់នៅក្នុងផ្ទះ?",
@@ -42424,9 +42424,9 @@ window.KHMER_DATA = [
     "khmer": "hǔec sǎ bù ហួចសាប៊ូ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_891.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_891.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_891.png",
+    "img_file": "0891_to_put_soap_on_something.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0891_to_put_soap_on_something.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0891_to_put_soap_on_something.png",
     "examples": [
       {
         "km": "ខ្ញុំហួចសាប៊ូនឹងទឹកដី",
@@ -42467,9 +42467,9 @@ window.KHMER_DATA = [
     "khmer": "màn ម៉ាក",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_892.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_892.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_892.png",
+    "img_file": "0892_brand.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0892_brand.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0892_brand.png",
     "examples": [
       {
         "km": "ខ្ញុំចង់ទិញម៉ាកនេះ",
@@ -42505,9 +42505,9 @@ window.KHMER_DATA = [
     "khmer": "pòul ពុល",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_893.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_893.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_893.png",
+    "img_file": "0893_to_be_poisoned.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0893_to_be_poisoned.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0893_to_be_poisoned.png",
     "examples": [
       {
         "km": "ខ្ញុំពុលម្ហូប",
@@ -42548,9 +42548,9 @@ window.KHMER_DATA = [
     "khmer": "kǎ-sœk-kǎm កសិកម្ម",
     "pronunciation": "ka sé kam",
     "note": "",
-    "img_file": "icone_mot_894.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_894.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_894.png",
+    "img_file": "0894_agriculture.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0894_agriculture.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0894_agriculture.png",
     "examples": [
       {
         "km": "កសិកម្មជារើសនាវដ្ធខ្មែរ",
@@ -42591,9 +42591,9 @@ window.KHMER_DATA = [
     "khmer": "kǎ sœk kàa",
     "pronunciation": "ka sé kôô",
     "note": "",
-    "img_file": "icone_mot_895.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_895.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_895.png",
+    "img_file": "0895_farming.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0895_farming.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0895_farming.png",
     "examples": [
       {
         "km": "កសិកម្មជារៀងរាល់ថ្ងៃ",
@@ -42634,9 +42634,9 @@ window.KHMER_DATA = [
     "khmer": "thgnǎy qǎh nǎ kòt ថ្ងៃអនាគត",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_896.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_896.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_896.png",
+    "img_file": "0896_future_in_the_future.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0896_future_in_the_future.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0896_future_in_the_future.png",
     "examples": [
       {
         "km": "ថ្ងៃអនាគតខ្ញុំចង់ត្រុវការណា?",
@@ -42677,9 +42677,9 @@ window.KHMER_DATA = [
     "khmer": "cɨn cɨm cìi vìt ចិញ្ចឹមជីវិត",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_897.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_897.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_897.png",
+    "img_file": "0897_to_support_life_life_supporting.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0897_to_support_life_life_supporting.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0897_to_support_life_life_supporting.png",
     "examples": [
       {
         "km": "ខ្ញុំជញ្ចឹមជីវិតដោយសច្ចកម្ម",
@@ -42720,9 +42720,9 @@ window.KHMER_DATA = [
     "khmer": "ròʊ bèy kàa របាយការណ៍",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_898.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_898.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_898.png",
+    "img_file": "0898_a_project.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0898_a_project.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0898_a_project.png",
     "examples": [
       {
         "km": "ខ្ញុំមានរបាយការណ៍ថ្មី",
@@ -42763,9 +42763,9 @@ window.KHMER_DATA = [
     "khmer": "srav criev ស្រាវជ្រាវ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_899.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_899.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_899.png",
+    "img_file": "0899_research.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0899_research.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0899_research.png",
     "examples": [
       {
         "km": "ខ្ញុំទៅស្រាវជ្រាវពីរិសនា",
@@ -42806,9 +42806,9 @@ window.KHMER_DATA = [
     "khmer": "song kaet សង្កេត",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_900.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_900.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_900.png",
+    "img_file": "0900_to_observe.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0900_to_observe.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0900_to_observe.png",
     "examples": [
       {
         "km": "ការសង្កេតជាការចាំបាច់ដូពីត",
@@ -42849,9 +42849,9 @@ window.KHMER_DATA = [
     "khmer": "phnaek ផ្នែក - phnaek pteak ផ្នែកជាក់",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_901.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_901.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_901.png",
+    "img_file": "0901_part_of_something.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0901_part_of_something.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0901_part_of_something.png",
     "examples": [
       {
         "km": "ខ្ញុំចាប់អារម្មណ៍ផ្នែកជាក់នៃរិយាការ",
@@ -42892,9 +42892,9 @@ window.KHMER_DATA = [
     "khmer": "phol lom bak ផលលំបាក",
     "pronunciation": "phô loum ba",
     "note": "",
-    "img_file": "icone_mot_902.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_902.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_902.png",
+    "img_file": "0902_a_challenge.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0902_a_challenge.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0902_a_challenge.png",
     "examples": [
       {
         "km": "ខ្ញុំទប់ទល់ប្រឈមនឹងផលលំបាក",
@@ -42935,9 +42935,9 @@ window.KHMER_DATA = [
     "khmer": "song koum - sŏng-kŏʊm សង្គម",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_903.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_903.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_903.png",
+    "img_file": "0903_society.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0903_society.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0903_society.png",
     "examples": [
       {
         "km": "សង្គមកម្ពុជាកំពុងអភិវឌ្ឍ",
@@ -42978,9 +42978,9 @@ window.KHMER_DATA = [
     "khmer": "tèak-tòʊng ទាក់ទង",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_904.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_904.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_904.png",
+    "img_file": "0904_related_to.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0904_related_to.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0904_related_to.png",
     "examples": [
       {
         "km": "ខ្ញុំទំនាក់ទំនងទាក់ទងនឹងវិជ្ជាករិយា",
@@ -43021,9 +43021,9 @@ window.KHMER_DATA = [
     "khmer": "qat taa raen ប្រធានបទ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_905.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_905.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_905.png",
+    "img_file": "0905_topic.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0905_topic.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0905_topic.png",
     "examples": [
       {
         "km": "ខ្ញុំជជែកអធិប្បាយអំពីកត្តរេននេះ",
@@ -43064,9 +43064,9 @@ window.KHMER_DATA = [
     "khmer": "rik com raen រីកចម្រើន - aphivoath អភិវឌ្ឍ.",
     "pronunciation": "",
     "note": "development = Kar rik-chmrœnការរីកចម្រើន: It is a noun meaning progress, growth, or development (the abstract concept or result of progressing).\n\nA-phi-vĭt អភិវឌ្ឍ: A more formal verb meaning to develop (typically used in institutional, governmental, or technical contexts, such as developing a country, economy, or official project).",
-    "img_file": "icone_mot_906.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_906.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_906.png",
+    "img_file": "0906_to_develop.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0906_to_develop.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0906_to_develop.png",
     "examples": [
       {
         "km": "ខ្ញុំចង់អភិវឌ្ឍបទពិសោធន៍អោយរីកចម្រើន",
@@ -43122,9 +43122,9 @@ window.KHMER_DATA = [
     "khmer": "seeh taa kee សេដ្ឋកិច្ច",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_907.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_907.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_907.png",
+    "img_file": "0907_economy.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0907_economy.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0907_economy.png",
     "examples": [
       {
         "km": "សេដ្ឋកិច្ចកម្ពុជាកំពុងយឹងកើនឡើង",
@@ -43165,9 +43165,9 @@ window.KHMER_DATA = [
     "khmer": "dòm naə kà ដំណើរការ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_908.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_908.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_908.png",
+    "img_file": "0908_process.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0908_process.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0908_process.png",
     "examples": [
       {
         "km": "ដំណើរការនេះទៅដល់ការចប់",
@@ -43208,9 +43208,9 @@ window.KHMER_DATA = [
     "khmer": "lǒot ločh - lut loch លូតលាស់",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_909.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_909.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_909.png",
+    "img_file": "0909_to_grow.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0909_to_grow.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0909_to_grow.png",
     "examples": [
       {
         "km": "ខ្ញុំចង់អោយកូនលូតលាស់",
@@ -43251,9 +43251,9 @@ window.KHMER_DATA = [
     "khmer": "srɨw - srəv ស្រូវ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_910.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_910.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_910.png",
+    "img_file": "0910_paddy.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0910_paddy.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0910_paddy.png",
     "examples": [
       {
         "km": "ស្រូវនេះមានគុណភាពល្អ",
@@ -43294,9 +43294,9 @@ window.KHMER_DATA = [
     "khmer": "dòm năm ដំណាំ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_911.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_911.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_911.png",
+    "img_file": "0911_a_plant_crop.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0911_a_plant_crop.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0911_a_plant_crop.png",
     "examples": [
       {
         "km": "កសិករដាំដំណាំនេះអោយទៅរីកចម្រើន?",
@@ -43337,9 +43337,9 @@ window.KHMER_DATA = [
     "khmer": "naem cenn - nɨm-cènh នាំចេញ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_912.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_912.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_912.png",
+    "img_file": "0912_to_export.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0912_to_export.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0912_to_export.png",
     "examples": [
       {
         "km": "ភោគធុករួចនាំចេញដំណាំ?",
@@ -43380,9 +43380,9 @@ window.KHMER_DATA = [
     "khmer": "noem col - nɨm-còolនាំចូល",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_913.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_913.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_913.png",
+    "img_file": "0913_to_import.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0913_to_import.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0913_to_import.png",
     "examples": [
       {
         "km": "កម្ពុជានាំចូលទឹកដីពីបរទេស",
@@ -43423,9 +43423,9 @@ window.KHMER_DATA = [
     "khmer": "mòk-nì នាទី",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_914.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_914.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_914.png",
+    "img_file": "0914_function.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0914_function.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0914_function.png",
     "examples": [
       {
         "km": "នេះមាននាទីទៅកិច្ចការ",
@@ -43466,9 +43466,9 @@ window.KHMER_DATA = [
     "khmer": "nèak nìe sàat អ្នកនេសាទ -",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_915.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_915.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_915.png",
+    "img_file": "0915_fisherman.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0915_fisherman.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0915_fisherman.png",
     "examples": [
       {
         "km": "អ្នកនេសាទមានរូថូពិសេសក្នុងការបង់ត្រី",
@@ -43509,9 +43509,9 @@ window.KHMER_DATA = [
     "khmer": "à-phì-rì-kàh អភិរក្ស",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_916.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_916.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_916.png",
+    "img_file": "0916_to_conserve.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0916_to_conserve.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0916_to_conserve.png",
     "examples": [
       {
         "km": "ក្រុមហ៊ុនគណៈកម្មការអភិរក្សផលិតផលដោយការជូនជើង",
@@ -43547,9 +43547,9 @@ window.KHMER_DATA = [
     "khmer": "tou dak khaou av ទូដាក់ខោអាវ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_917.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_917.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_917.png",
+    "img_file": "0917_wardrobe_cabinet_for_clothes.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0917_wardrobe_cabinet_for_clothes.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0917_wardrobe_cabinet_for_clothes.png",
     "examples": [
       {
         "km": "ខ្ញុំទិញទូដាក់ខោអាវថ្មីមួយសម្រាប់បន្ទប់គេងរបស់ខ្ញុំ។",
@@ -43590,9 +43590,9 @@ window.KHMER_DATA = [
     "khmer": "pro-dal ប្រដាល់",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_918.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_918.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_918.png",
+    "img_file": "0918_boxing_boxer.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0918_boxing_boxer.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0918_boxing_boxer.png",
     "examples": [
       {
         "km": "គាត់ជាអ្នកប្រដាល់ដ៏ល្បីល្បាញម្នាក់នៅកម្ពុជា។",
@@ -43633,9 +43633,9 @@ window.KHMER_DATA = [
     "khmer": "yul ding - youl diȠ យល់ដឹង",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_919.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_919.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_919.png",
+    "img_file": "0919_to_be_aware_awareness.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0919_to_be_aware_awareness.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0919_to_be_aware_awareness.png",
     "examples": [
       {
         "km": "យល់ដឹងពីបញ្ហានេះគឺជារឿងសំខាន់ណាស់សម្រាប់ពួកយើង។?",
@@ -43676,9 +43676,9 @@ window.KHMER_DATA = [
     "khmer": "taek toung ning ទាក់ទង",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_920.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_920.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_920.png",
+    "img_file": "0920_related_to_to_connect.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0920_related_to_to_connect.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0920_related_to_to_connect.png",
     "examples": [
       {
         "km": "ទាក់ទងគ្នារវាងបញ្ហាទាំងពីរនេះគឺមានភាពស៊ីជម្រៅណាស់។?",
@@ -43719,9 +43719,9 @@ window.KHMER_DATA = [
     "khmer": "som andjun សូមអញ្ជើញ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_921.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_921.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_921.png",
+    "img_file": "0921_go_ahead.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0921_go_ahead.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0921_go_ahead.png",
     "examples": [
       {
         "km": "អញ្ជើញចុះ",
@@ -43757,9 +43757,9 @@ window.KHMER_DATA = [
     "khmer": "raabiebរបៀប - vik thii វិធី - \nMa chaou baay ម្យ៉ាងទៀត",
     "pronunciation": "rôbip - wi tii",
     "note": "",
-    "img_file": "icone_mot_922.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_922.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_922.png",
+    "img_file": "0922_a_way_to_do_something_a_manner_to_do_som.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0922_a_way_to_do_something_a_manner_to_do_som.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0922_a_way_to_do_something_a_manner_to_do_som.png",
     "examples": [
       {
         "km": "គាត់តែងតែធ្វើការងារដោយមានរបៀបរៀបរយល្អ។",
@@ -43805,9 +43805,9 @@ window.KHMER_DATA = [
     "khmer": "krub pél គ្រប់ពេល",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_923.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_923.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_923.png",
+    "img_file": "0923_everytime.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0923_everytime.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0923_everytime.png",
     "examples": [
       {
         "km": "គាត់មកទីនេះគ្រប់ពេលដើម្បីជួយការងារយើង។",
@@ -43848,9 +43848,9 @@ window.KHMER_DATA = [
     "khmer": "com laɘy ចម្លើយ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_924.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_924.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_924.png",
+    "img_file": "0924_an_answer.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0924_an_answer.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0924_an_answer.png",
     "examples": [
       {
         "km": "ខ្ញុំកំពុងរង់ចាំចម្លើយពីអ្នក។",
@@ -43891,9 +43891,9 @@ window.KHMER_DATA = [
     "khmer": "kak taa កត្តា",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_925.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_925.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_925.png",
+    "img_file": "0925_cause_factor.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0925_cause_factor.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0925_cause_factor.png",
     "examples": [
       {
         "km": "កត្តា សំខាន់ បំផុត គឺ ការ ខិតខំ ប្រឹងប្រែង ផ្ទាល់ខ្លួន។",
@@ -43934,9 +43934,9 @@ window.KHMER_DATA = [
     "khmer": "rut yun រថយន្ត",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_926.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_926.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_926.png",
+    "img_file": "0926_vehicle.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0926_vehicle.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0926_vehicle.png",
     "examples": [
       {
         "km": "គាត់ទើបតែទិញរថយន្តថ្មីមួយគ្រឿងកាលពីខែមុន។",
@@ -43972,9 +43972,9 @@ window.KHMER_DATA = [
     "khmer": "manuh mouy coum nuen មនុស្សមួយចំនួន",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_927.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_927.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_927.png",
+    "img_file": "0927_many_people.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0927_many_people.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0927_many_people.png",
     "examples": [
       {
         "km": "មានមនុស្សមួយចំនួនគាំទ្រគម្រោងថ្មីនេះ។",
@@ -44015,9 +44015,9 @@ window.KHMER_DATA = [
     "khmer": "daouy min ban kit ដោយមិនបានគិត",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_928.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_928.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_928.png",
+    "img_file": "0928_without_thinking_without_consideration_o.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0928_without_thinking_without_consideration_o.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0928_without_thinking_without_consideration_o.png",
     "examples": [
       {
         "km": "នាងបានសម្រេចចិត្តធ្វើរឿងនេះដោយមិនបានគិតឱ្យបានហ្មត់ចត់។",
@@ -44058,9 +44058,9 @@ window.KHMER_DATA = [
     "khmer": "sma ra dey ស្មារតី",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_929.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_929.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_929.png",
+    "img_file": "0929_attention_focus_spirit_mindfulness.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0929_attention_focus_spirit_mindfulness.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0929_attention_focus_spirit_mindfulness.png",
     "examples": [
       {
         "km": "ការបាត់បង់ស្មារតីអាចកើតឡើងប្រសិនបើអ្នកសម្រាកមិនបានគ្រប់គ្រាន់។",
@@ -44101,9 +44101,9 @@ window.KHMER_DATA = [
     "khmer": "voung  vaeng វង្វេង",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_930.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_930.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_930.png",
+    "img_file": "0930_to_be_lost_to_be_confused.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0930_to_be_lost_to_be_confused.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0930_to_be_lost_to_be_confused.png",
     "examples": [
       {
         "km": "ក្មេងប្រុសនោះបានវង្វេងពីឪពុកម្តាយនៅក្នុងផ្សារទំនើប។",
@@ -44149,9 +44149,9 @@ window.KHMER_DATA = [
     "khmer": "kaet laeng កើតឡើង",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_931.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_931.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_931.png",
+    "img_file": "0931_to_happen.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0931_to_happen.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0931_to_happen.png",
     "examples": [
       {
         "km": "គ្រោះថ្នាក់ចរាចរណ៍អាចកើតឡើងប្រសិនបើអ្នកមិនប្រុងប្រយ័ត្ន។!",
@@ -44192,9 +44192,9 @@ window.KHMER_DATA = [
     "khmer": "phliem phliem ភ្លាមៗ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_932.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_932.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_932.png",
+    "img_file": "0932_suddenly_immediatly.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0932_suddenly_immediatly.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0932_suddenly_immediatly.png",
     "examples": [
       {
         "km": "មេឃបានភ្លៀងធ្លាក់យ៉ាងខ្លាំងភ្លាមៗនៅពេលរសៀល។",
@@ -44235,9 +44235,9 @@ window.KHMER_DATA = [
     "khmer": "daouy qaouy puek kei ដោយឱ្យពួកគេ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_933.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_933.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_933.png",
+    "img_file": "0933_to_make_them_do_something.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0933_to_make_them_do_something.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0933_to_make_them_do_something.png",
     "examples": [
       {
         "km": "គ្រូបង្រៀនបានពន្យល់លំហាត់នេះដោយឱ្យពួកគេធ្វើដោយខ្លួនឯង។",
@@ -44278,9 +44278,9 @@ window.KHMER_DATA = [
     "khmer": "kruech thnak គ្រោះថ្នាក់",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_934.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_934.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_934.png",
+    "img_file": "0934_accident.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0934_accident.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0934_accident.png",
     "examples": [
       {
         "km": "គ្រោះថ្នាក់ចរាចរណ៍ កើតឡើងដោយសារការមិនប្រុងប្រយ័ត្ន។!",
@@ -44321,9 +44321,9 @@ window.KHMER_DATA = [
     "khmer": "praa piy nɘy ប្រភ័យន័យ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_935.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_935.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_935.png",
+    "img_file": "0935_tradition.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0935_tradition.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0935_tradition.png",
     "examples": [
       {
         "km": "កងសមត្ថកិច្ចកំពុងស៊ើបអង្កេតពីមូលហេតុនៃប្រភ័យន័យនេះ។",
@@ -44364,9 +44364,9 @@ window.KHMER_DATA = [
     "khmer": "ptéah somnak ផ្ទះសំណាក់",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_936.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_936.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_936.png",
+    "img_file": "0936_guesthouse.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0936_guesthouse.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0936_guesthouse.png",
     "examples": [
       {
         "km": "ខ្ញុំ បាន ស្នាក់ នៅ ផ្ទះសំណាក់ មួយ យប់?",
@@ -44407,9 +44407,9 @@ window.KHMER_DATA = [
     "khmer": "hang bay [informal] ហាងបាយ -phocenie yeutan [formal] ភោជនីយដ្ឋាន",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_937.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_937.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_937.png",
+    "img_file": "0937_restaurant.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0937_restaurant.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0937_restaurant.png",
     "examples": [
       {
         "km": "ថ្ងៃត្រង់ នៅ ហាងបាយ ជាមួយ មិត្តភក្តិ។",
@@ -44455,9 +44455,9 @@ window.KHMER_DATA = [
     "khmer": "spian ស្ពាន",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_938.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_938.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_938.png",
+    "img_file": "0938_bridge.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0938_bridge.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0938_bridge.png",
     "examples": [
       {
         "km": "ស្ពាន នេះ ត្រូវ បាន សាងសង់ ឡើង កាលពី ឆ្នាំ មុន។",
@@ -44498,9 +44498,9 @@ window.KHMER_DATA = [
     "khmer": "kariyalay prasneuy ការិយាល័យប្រៃសណីយ៍",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_939.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_939.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_939.png",
+    "img_file": "0939_post_office.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0939_post_office.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0939_post_office.png",
     "examples": [
       {
         "km": "ខ្ញុំ ត្រូវ ផ្ញើ សំបុត្រ ទៅ បរទេស តាម ការិយាល័យប្រៃសណីយ៍។",
@@ -44541,9 +44541,9 @@ window.KHMER_DATA = [
     "khmer": "Vimean Ekareach  វិមានឯករាជ្យ.",
     "pronunciation": "",
     "note": "vimeanវិមាន= palace, monumental building or memorial. \n\nekareachឯករាជ្យ= independence.",
-    "img_file": "icone_mot_940.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_940.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_940.png",
+    "img_file": "0940_independance_monument.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0940_independance_monument.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0940_independance_monument.png",
     "examples": [
       {
         "km": "វិមានឯករាជ្យ មាន ទីតាំង នៅ ចំ កណ្តាល ទីក្រុង។",
@@ -44584,9 +44584,9 @@ window.KHMER_DATA = [
     "khmer": "staani polis ស្ថានីយប៉ូលិស",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_941.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_941.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_941.png",
+    "img_file": "0941_police_station.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0941_police_station.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0941_police_station.png",
     "examples": [
       {
         "km": "តើ ស្ថានីយប៉ូលិស នៅ ជិត ទីនេះ ដែរ ឬ ទេ?",
@@ -44627,9 +44627,9 @@ window.KHMER_DATA = [
     "khmer": "roteh pleung រថភ្លើង - ay smay yan អយស្ម័យយាន",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_942.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_942.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_942.png",
+    "img_file": "0942_train.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0942_train.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0942_train.png",
     "examples": [
       {
         "km": "រថភ្លើង កំពុង ធ្វើ ដំណើរ ទៅ ខេត្តបាត់ដំបង។",
@@ -44680,9 +44680,9 @@ window.KHMER_DATA = [
     "khmer": "staani roteh pleung ស្ថានីយរថភ្លើង",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_943.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_943.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_943.png",
+    "img_file": "0943_railway_station.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0943_railway_station.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0943_railway_station.png",
     "examples": [
       {
         "km": "ខ្ញុំ កំពុង រង់ចាំ មិត្តភក្តិ របស់ ខ្ញុំ នៅ ស្ថានីយរថភ្លើង។",
@@ -44723,9 +44723,9 @@ window.KHMER_DATA = [
     "khmer": "bantueb keegn បន្ទប់គេង",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_944.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_944.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_944.png",
+    "img_file": "0944_bedroom.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0944_bedroom.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0944_bedroom.png",
     "examples": [
       {
         "km": "ខ្ញុំ ចូលចិត្ត គេង ក្នុង បន្ទប់ ផ្ទាល់ខ្លួន ព្រោះ វា ស្ងប់ស្ងាត់។",
@@ -44761,9 +44761,9 @@ window.KHMER_DATA = [
     "khmer": "bantueb bay បន្ទប់បាយ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_945.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_945.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_945.png",
+    "img_file": "0945_kitchen.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0945_kitchen.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0945_kitchen.png",
     "examples": [
       {
         "km": "ម្ហូប ឆ្ងាញ់ៗ ត្រូវ បាន ធ្វើ ឡើង នៅ ក្នុង បន្ទប់បាយ នេះ។",
@@ -44804,9 +44804,9 @@ window.KHMER_DATA = [
     "khmer": "ban tòp dtoo él pnyíev បន្ទប់ទទួលភ្ញៀវ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_946.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_946.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_946.png",
+    "img_file": "0946_living_room.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0946_living_room.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0946_living_room.png",
     "examples": [
       {
         "km": "យើង បាន រៀបចំ សាឡុង ថ្មី មួយ សម្រាប់ ទទួល ភ្ញៀវ នៅ បន្ទប់ទទួលភ្ញៀវ។",
@@ -44847,9 +44847,9 @@ window.KHMER_DATA = [
     "khmer": "ba បារ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_947.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_947.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_947.png",
+    "img_file": "0947_bar.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0947_bar.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0947_bar.png",
     "examples": [
       {
         "km": "តើ មាន បារ ល្អៗ ណា ខ្លះ នៅ ក្បែរ នេះ?",
@@ -44890,9 +44890,9 @@ window.KHMER_DATA = [
     "khmer": "kar ras ការាស់",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_948.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_948.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_948.png",
+    "img_file": "0948_garage_car_repairing_workshop.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0948_garage_car_repairing_workshop.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0948_garage_car_repairing_workshop.png",
     "examples": [
       {
         "km": "ជាង កំពុង ជួសជុល ឡាន នៅ ក្នុង ការាស់។",
@@ -44933,9 +44933,9 @@ window.KHMER_DATA = [
     "khmer": "Proleanh yonhoh ព្រលានយន្តហោះ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_949.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_949.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_949.png",
+    "img_file": "0949_airport.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0949_airport.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0949_airport.png",
     "examples": [
       {
         "km": "គាត់ ត្រូវ ទៅ ព្រលានយន្តហោះ ឥឡូវ នេះ ។",
@@ -44976,9 +44976,9 @@ window.KHMER_DATA = [
     "khmer": "bantueb hat pran បន្ទប់ហាត់ប្រាណ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_950.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_950.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_950.png",
+    "img_file": "0950_fitness_center_gym.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0950_fitness_center_gym.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0950_fitness_center_gym.png",
     "examples": [
       {
         "km": "ឧបករណ៍ ទាំងអស់ នៅ ក្នុង បន្ទប់ហាត់ប្រាណ នេះ មាន ភាព ទំនើប។",
@@ -45019,9 +45019,9 @@ window.KHMER_DATA = [
     "khmer": "sthan tout ស្ថានទូត",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_951.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_951.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_951.png",
+    "img_file": "0951_embassy.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0951_embassy.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0951_embassy.png",
     "examples": [
       {
         "km": "អគារ របស់ ស្ថានទូត ថ្មី មាន ទីតាំង នៅ កណ្តាល រាជធានី។",
@@ -45062,9 +45062,9 @@ window.KHMER_DATA = [
     "khmer": "teli ទូរទស្សន៍",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_952.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_952.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_952.png",
+    "img_file": "0952_remote_control.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0952_remote_control.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0952_remote_control.png",
     "examples": [
       {
         "km": "សូម យក មក ឱ្យ ខ្ញុំ បន្តិច មក ខ្ញុំ ចង់ ប្ដូរ ប៉ុស្តិ៍ មើល ព័ត៌មាន។",
@@ -45105,9 +45105,9 @@ window.KHMER_DATA = [
     "khmer": "path muk តុបតែងមុខ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_953.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_953.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_953.png",
+    "img_file": "0953_to_make_up_to_put_makeup.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0953_to_make_up_to_put_makeup.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0953_to_make_up_to_put_makeup.png",
     "examples": [
       {
         "km": "នាង ចំណាយ ពេល យូរ ក្នុង ការ តុបតែងមុខ មុន ពេល ចេញ ក្រៅ?",
@@ -45148,9 +45148,9 @@ window.KHMER_DATA = [
     "khmer": "coen ជាន់",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_954.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_954.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_954.png",
+    "img_file": "0954_floor_floor_level.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0954_floor_floor_level.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0954_floor_floor_level.png",
     "examples": [
       {
         "km": "ការិយាល័យ របស់ ខ្ញុំ ស្ថិត នៅ ជាន់ ទី បី នៃ អគារ នេះ?",
@@ -45191,9 +45191,9 @@ window.KHMER_DATA = [
     "khmer": "kanob loey កាបូបលុយ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_955.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_955.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_955.png",
+    "img_file": "0955_small_bag_wallet.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0955_small_bag_wallet.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0955_small_bag_wallet.png",
     "examples": [
       {
         "km": "នាង បាន ទុក កាបូបលុយ របស់ នាង នៅ ក្នុង កាបូប ធំ មុន ពេល ចេញ ក្រៅ?",
@@ -45234,9 +45234,9 @@ window.KHMER_DATA = [
     "khmer": "kontrôk កន្ត្រក",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_956.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_956.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_956.png",
+    "img_file": "0956_basket.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0956_basket.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0956_basket.png",
     "examples": [
       {
         "km": "នាង ដាក់ ផ្លែឈើ ស្រស់ៗ ទាំង អស់ ចូល ទៅ ក្នុង កន្ត្រក?",
@@ -45277,9 +45277,9 @@ window.KHMER_DATA = [
     "khmer": "ban បាន",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_957.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_957.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_957.png",
+    "img_file": "0957_to_get.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0957_to_get.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0957_to_get.png",
     "examples": [
       {
         "km": "ខ្ញុំ បាន ទទួល សំបុត្រ មួយ ច្បាប់ ពី មិត្តភក្តិ របស់ ខ្ញុំ កាលពី ម្សិលមិញ?",
@@ -45320,9 +45320,9 @@ window.KHMER_DATA = [
     "khmer": "Phlov kaay ផ្លូវកាយ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_958.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_958.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_958.png",
+    "img_file": "0958_physical_adjective.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0958_physical_adjective.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0958_physical_adjective.png",
     "examples": [
       {
         "km": "ការ ហាត់ប្រាណ ទៀងទាត់ គឺ ល្អ ចំពោះ សុខភាព ផ្លូវកាយ និង ផ្លូវចិត្ត?",
@@ -45363,9 +45363,9 @@ window.KHMER_DATA = [
     "khmer": "plov cit ផ្លូវចិត្ត",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_959.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_959.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_959.png",
+    "img_file": "0959_mental_adjective.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0959_mental_adjective.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0959_mental_adjective.png",
     "examples": [
       {
         "km": "ការ បារម្ភ ហ ហេតុ ពេក អាច ធ្វើ ឱ្យ ប៉ះពាល់ ដល់ តុល្យភាព ផ្លូវចិត្ត របស់ យើង។",
@@ -45406,9 +45406,9 @@ window.KHMER_DATA = [
     "khmer": "sroh sray ស្រស់ស្រាយ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_960.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_960.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_960.png",
+    "img_file": "0960_fresh_feeling_to_feel_fresh_fo_feel_clea.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0960_fresh_feeling_to_feel_fresh_fo_feel_clea.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0960_fresh_feeling_to_feel_fresh_fo_feel_clea.png",
     "examples": [
       {
         "km": "ការ ដើរលេង កម្សាន្ត នៅ ព្រៃ ធម្មជាតិ ធ្វើ ឱ្យ ខ្ញុំ មាន អារម្មណ៍ ស្រស់ស្រាយ និង ធូរស្រាល ក្នុង ខ្លួន?",
@@ -45449,9 +45449,9 @@ window.KHMER_DATA = [
     "khmer": "coum nɨɨ ជំងឺ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_961.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_961.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_961.png",
+    "img_file": "0961_illness.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0961_illness.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0961_illness.png",
     "examples": [
       {
         "km": "ការ ញ៉ាំ អាហារ ស្អាត និង មាន អនាម័យ ជួយ ការពារ យើង ពី ជំងឺ ផ្សេងៗ?",
@@ -45492,9 +45492,9 @@ window.KHMER_DATA = [
     "khmer": "cie pik saek ជាពិសេស.",
     "pronunciation": "tchia pi(k) sé(h)",
     "note": "special (adjective) = pik saekពិសេស",
-    "img_file": "icone_mot_962.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_962.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_962.png",
+    "img_file": "0962_especially.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0962_especially.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0962_especially.png",
     "examples": [
       {
         "km": "គាត់ ចូលចិត្ត អាន សៀវភៅ ប្រវត្តិសាស្ត្រ ជាពិសេស គឺ សម័យ អង្គរ?",
@@ -45535,9 +45535,9 @@ window.KHMER_DATA = [
     "khmer": "ciet khlan ជាតិខ្លាញ់",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_963.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_963.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_963.png",
+    "img_file": "0963_fat_fat_things_cholesterol.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0963_fat_fat_things_cholesterol.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0963_fat_fat_things_cholesterol.png",
     "examples": [
       {
         "km": "ការ ញ៉ាំ អាហារ ដែលមាន ជាតិខ្លាញ់ ច្រើន ពេក អាច ធ្វើ ឱ្យ ប៉ះពាល់ ដល់ សុខភាព បេះដូង?",
@@ -45578,9 +45578,9 @@ window.KHMER_DATA = [
     "khmer": "qah nuh voet ហាត់ប្រាណ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_964.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_964.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_964.png",
+    "img_file": "0964_to_practice_practice.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0964_to_practice_practice.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0964_to_practice_practice.png",
     "examples": [
       {
         "km": "គាត់ តែងតែ ចំណាយ ពេល ហាត់ប្រាណ រៀងរាល់ ព្រឹក ដើម្បី រក្សា សុខភាព រាងកាយ ឱ្យ បាន ល្អ?",
@@ -45621,9 +45621,9 @@ window.KHMER_DATA = [
     "khmer": "o na ma my - qah na ma my អនាម័យ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_965.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_965.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_965.png",
+    "img_file": "0965_cleanliness.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0965_cleanliness.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0965_cleanliness.png",
     "examples": [
       {
         "km": "សាលារៀន យកចិត្តទុកដាក់ ខ្លាំង ណាស់ ចំពោះ អនាម័យ ចំណីអាហារ នៅ ក្នុង កន់ទីន។?",
@@ -45664,9 +45664,9 @@ window.KHMER_DATA = [
     "khmer": "nham ញ៉ាំ - houb ហូប",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_966.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_966.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_966.png",
+    "img_file": "0966_to_eat.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0966_to_eat.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0966_to_eat.png",
     "examples": [
       {
         "km": "ខ្ញុំចូលចិត្តញ៉ាំអាហារពេលព្រឹកជាមួយក្រុមគ្រួសារមុនពេលចេញទៅធ្វើការ",
@@ -45717,9 +45717,9 @@ window.KHMER_DATA = [
     "khmer": "dam tik ដាំទឹក",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_967.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_967.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_967.png",
+    "img_file": "0967_to_boil_water.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0967_to_boil_water.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0967_to_boil_water.png",
     "examples": [
       {
         "km": "សូម ដាំទឹក ឱ្យ ពុះ សិន មុន នឹង យក កាហ្វេ។",
@@ -45760,9 +45760,9 @@ window.KHMER_DATA = [
     "khmer": "chqin - chom en ចម្អិន",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_968.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_968.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_968.png",
+    "img_file": "0968_to_cook.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0968_to_cook.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0968_to_cook.png",
     "examples": [
       {
         "km": "តើ អ្នក ចេះ ចម្អិន ម្ហូប ខ្មែរ ឬទេ?",
@@ -45803,9 +45803,9 @@ window.KHMER_DATA = [
     "khmer": "pak rik than បរិស្ថាន",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_969.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_969.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_969.png",
+    "img_file": "0969_environment_life_environment.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0969_environment_life_environment.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0969_environment_life_environment.png",
     "examples": [
       {
         "km": "ការ ថែរក្សា ស្អាត ជា ភារកិច្ច របស់ មនុស្ស គ្រប់ រូប នៅ ក្នុង សង្គម។",
@@ -45846,9 +45846,9 @@ window.KHMER_DATA = [
     "khmer": "viy sey វាយសី",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_970.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_970.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_970.png",
+    "img_file": "0970_badminton.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0970_badminton.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0970_badminton.png",
     "examples": [
       {
         "km": "ក្មេងៗ ចូលចិត្ត លេង វាយសី ជាមួយ គ្នា នៅ មុខ ផ្ទះ ពេល ល្ងាច។",
@@ -45889,9 +45889,9 @@ window.KHMER_DATA = [
     "khmer": "sraoum caeng - srom cheung ស្រោមជើង",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_971.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_971.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_971.png",
+    "img_file": "0971_socks.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0971_socks.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0971_socks.png",
     "examples": [
       {
         "km": "គាត់ ពាក់ ស្រោមជើង ពណ៌ស មុន នឹង ពាក់ ស្បែកជើង ទៅ រៀន។",
@@ -45932,9 +45932,9 @@ window.KHMER_DATA = [
     "khmer": "kaatab កាបូប",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_972.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_972.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_972.png",
+    "img_file": "0972_backpack_middle_size_bag.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0972_backpack_middle_size_bag.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0972_backpack_middle_size_bag.png",
     "examples": [
       {
         "km": "សិស្ស គ្រប់រូប តែងតែ ពាយ កាបូប ទៅ សាលារៀន ជា រៀង រាល់ ថ្ងៃ?",
@@ -45975,9 +45975,9 @@ window.KHMER_DATA = [
     "khmer": "domloing barang ដំឡូងបារាំង",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_973.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_973.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_973.png",
+    "img_file": "0973_potato.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0973_potato.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0973_potato.png",
     "examples": [
       {
         "km": "បងស្រី ធ្វើ ស៊ុប មាន់ ជាមួយ ដំឡូងបារាំង សម្រាប់ អាហារ ពេល ល្ងាច។",
@@ -46018,9 +46018,9 @@ window.KHMER_DATA = [
     "khmer": "mahoub ម្ហូប - qaha អាហារ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_974.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_974.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_974.png",
+    "img_file": "0974_food.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0974_food.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0974_food.png",
     "examples": [
       {
         "km": "ម៉ាក់ កំពុង ចម្អិន ម្ហូប ខ្មែរ យ៉ាង ឆ្ងាញ់ សម្រាប់ ក្រុម គ្រួសារ។",
@@ -46071,9 +46071,9 @@ window.KHMER_DATA = [
     "khmer": "dombo mean ដំបូន្មាន",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_975.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_975.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_975.png",
+    "img_file": "0975_an_advice_a_piece_of_advice.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0975_an_advice_a_piece_of_advice.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0975_an_advice_a_piece_of_advice.png",
     "examples": [
       {
         "km": "ខ្ញុំ ស្ដាប់ ដំបូន្មាន របស់ ឪពុកម្ដាយ ទើប ខ្ញុំ មិន សូវ មាន បញ្ហា។",
@@ -46114,9 +46114,9 @@ window.KHMER_DATA = [
     "khmer": "phdol dombo-mean ផ្ដល់ដំបូន្មាន.",
     "pronunciation": "",
     "note": "phdolផ្ដល់= to give or to offer",
-    "img_file": "icone_mot_976.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_976.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_976.png",
+    "img_file": "0976_to_give_an_advice_to_advise.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0976_to_give_an_advice_to_advise.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0976_to_give_an_advice_to_advise.png",
     "examples": [
       {
         "km": "ឪពុកម្ដាយ តែងតែ ផ្ដល់ដំបូន្មាន ដល់ កូនៗ ឱ្យ ក្លាយ ជា មនុស្ស ល្អ។",
@@ -46157,9 +46157,9 @@ window.KHMER_DATA = [
     "khmer": "cien ចៀន",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_977.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_977.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_977.png",
+    "img_file": "0977_fried_food.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0977_fried_food.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0977_fried_food.png",
     "examples": [
       {
         "km": "បងស្រី កំពុង ចៀន ត្រី សម្រាប់ ធ្វើ ជា អាហារ ពេល ល្ងាច។",
@@ -46200,9 +46200,9 @@ window.KHMER_DATA = [
     "khmer": "Hang luɘk thnam ហាងលក់ថ្នាំ.",
     "pronunciation": "",
     "note": "hang ហាង = shop \n\nluɘkលក់ = to sell\n \nthnamថ្នាំ = medicine",
-    "img_file": "icone_mot_978.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_978.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_978.png",
+    "img_file": "0978_pharmacy.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0978_pharmacy.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0978_pharmacy.png",
     "examples": [
       {
         "km": "ខ្ញុំ ត្រូវ ទៅ ហាងលក់ថ្នាំ ដើម្បី ទិញ ថ្នាំ",
@@ -46243,9 +46243,9 @@ window.KHMER_DATA = [
     "khmer": "min ot thmut មិនអត់ធ្មត់",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_979.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_979.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_979.png",
+    "img_file": "0979_to_be_impatient.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0979_to_be_impatient.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0979_to_be_impatient.png",
     "examples": [
       {
         "km": "ភ្លែតមិនអត់ធ្មត់ទេ គោលដៅធ្វើការ។",
@@ -46291,9 +46291,9 @@ window.KHMER_DATA = [
     "khmer": "qon cɨt ខ្សន់ចិត្ត",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_980.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_980.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_980.png",
+    "img_file": "0980_to_be_upset.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0980_to_be_upset.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0980_to_be_upset.png",
     "examples": [
       {
         "km": "កូនក្នុងខ្សន់ចិត្តវែលម៉ោងទិញខេយុន។",
@@ -46339,9 +46339,9 @@ window.KHMER_DATA = [
     "khmer": "chɨɨ cab. ឈឺចាប់",
     "pronunciation": "tchou tchap",
     "note": "chɨɨ = to be sick",
-    "img_file": "icone_mot_981.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_981.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_981.png",
+    "img_file": "0981_to_hurt.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0981_to_hurt.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0981_to_hurt.png",
     "examples": [
       {
         "km": "ឈឺចាប់ក្នុងពេលដើរលេងជើង។",
@@ -46387,9 +46387,9 @@ window.KHMER_DATA = [
     "khmer": "chab chɨɨ cab ចាប់ឈឺចាប់.",
     "pronunciation": "",
     "note": "Chab = quickly",
-    "img_file": "icone_mot_982.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_982.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_982.png",
+    "img_file": "0982_sensitive.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0982_sensitive.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0982_sensitive.png",
     "examples": [
       {
         "km": "ខ្ញុំចាប់ឈឺចាប់នេះពេលនិយាយហើយ។?",
@@ -46435,9 +46435,9 @@ window.KHMER_DATA = [
     "khmer": "sqob ស្អប់",
     "pronunciation": "s'op",
     "note": "",
-    "img_file": "icone_mot_983.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_983.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_983.png",
+    "img_file": "0983_to_hate.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0983_to_hate.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0983_to_hate.png",
     "examples": [
       {
         "km": "ខ្ញុំស្អប់នេះពេលនិយាយមិនត្រូវ។",
@@ -46483,9 +46483,9 @@ window.KHMER_DATA = [
     "khmer": "muɘ maw មួម៉ៅ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_984.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_984.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_984.png",
+    "img_file": "0984_frustrated.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0984_frustrated.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0984_frustrated.png",
     "examples": [
       {
         "km": "ខ្ញុំមួម៉ៅនេះពេលធ្វើការមិនដើរ។?",
@@ -46531,9 +46531,9 @@ window.KHMER_DATA = [
     "khmer": "qom poul plaɘȠ កោំបូលភ្លើង",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_985.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_985.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_985.png",
+    "img_file": "0985_lamp.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0985_lamp.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0985_lamp.png",
     "examples": [
       {
         "km": "ខ្ញុំភ្លឺកោំបូលភ្លើងនេះពេលយប់។",
@@ -46579,9 +46579,9 @@ window.KHMER_DATA = [
     "khmer": "salon - saaloȠ សាឡុង",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_986.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_986.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_986.png",
+    "img_file": "0986_sofa.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0986_sofa.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0986_sofa.png",
     "examples": [
       {
         "km": "ខ្ញុំអង្គុយសាឡុងនេះពេលឆ្កុយ។",
@@ -46627,9 +46627,9 @@ window.KHMER_DATA = [
     "khmer": "baȠ quɘc បង្អួច",
     "pronunciation": "bong ouï(tch)",
     "note": "",
-    "img_file": "icone_mot_987.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_987.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_987.png",
+    "img_file": "0987_window.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0987_window.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0987_window.png",
     "examples": [
       {
         "km": "ខ្ញុំបញ្ឈះបង្អួចនេះពេលក្ដៅ។",
@@ -46675,9 +46675,9 @@ window.KHMER_DATA = [
     "khmer": "tviɘ ទ្វារ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_988.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_988.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_988.png",
+    "img_file": "0988_door.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0988_door.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0988_door.png",
     "examples": [
       {
         "km": "ខ្ញុំពេកទ្វារនេះពេលបញ្ចចប់។",
@@ -46723,9 +46723,9 @@ window.KHMER_DATA = [
     "khmer": "kōrúp គោរព",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_989.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_989.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_989.png",
+    "img_file": "0989_to_protect.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0989_to_protect.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0989_to_protect.png",
     "examples": [
       {
         "km": "គោរពច្បាប់?",
@@ -46771,9 +46771,9 @@ window.KHMER_DATA = [
     "khmer": "Baech tech vi tea បច្ចេកវិទ្យា",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_990.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_990.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_990.png",
+    "img_file": "0990_technology.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0990_technology.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0990_technology.png",
     "examples": [
       {
         "km": "ខ្ញុំចូលចិត្តសិក្សាអំពីបច្ចេកវិទ្យាថ្មីៗ។",
@@ -46814,9 +46814,9 @@ window.KHMER_DATA = [
     "khmer": "paa raa mean - \nPor tchearmean ព័ត៌មាន",
     "pronunciation": "pô ra min",
     "note": "",
-    "img_file": "icone_mot_991.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_991.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_991.png",
+    "img_file": "0991_information.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0991_information.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0991_information.png",
     "examples": [
       {
         "km": "សូមផ្តល់ព័ត៌មានបន្ថែមដល់ខ្ញុំ។",
@@ -46857,9 +46857,9 @@ window.KHMER_DATA = [
     "khmer": "sambot សំបុត្រ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_992.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_992.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_992.png",
+    "img_file": "0992_letter_message_email.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0992_letter_message_email.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0992_letter_message_email.png",
     "examples": [
       {
         "km": "ផ្ញើសំបុត្រ",
@@ -46910,9 +46910,9 @@ window.KHMER_DATA = [
     "khmer": "Daouy saa tae ដោយសារតែ - Pii proue ពីព្រោះ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_993.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_993.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_993.png",
+    "img_file": "0993_because.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0993_because.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0993_because.png",
     "examples": [
       {
         "km": "ខ្ញុំមិនបានមកការិយាល័យទេ ថ្ងៃនេះដោយសារតែខ្ញុំឈឺ។",
@@ -46963,9 +46963,9 @@ window.KHMER_DATA = [
     "khmer": "Pel kom not ពេលកំណត់",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_994.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_994.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_994.png",
+    "img_file": "0994_time_limit.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0994_time_limit.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0994_time_limit.png",
     "examples": [
       {
         "km": "ពេលកំណត់សម្រាប់ការដាក់ពាក្យគឺថ្ងៃស្អែក។",
@@ -47006,9 +47006,9 @@ window.KHMER_DATA = [
     "khmer": "ប្រធានបទ\nPrat thean bot",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_995.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_995.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_995.png",
+    "img_file": "0995_topic.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0995_topic.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0995_topic.png",
     "examples": [
       {
         "km": "តើប្រធានបទនៃកិច្ចប្រជុំថ្ងៃនេះជាអ្វី?",
@@ -47054,9 +47054,9 @@ window.KHMER_DATA = [
     "khmer": "Muoy jom nuon មួយចំនួន - muoy comnuɘn",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_996.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_996.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_996.png",
+    "img_file": "0996_many_or_some_a_number_of.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0996_many_or_some_a_number_of.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0996_many_or_some_a_number_of.png",
     "examples": [
       {
         "km": "នាងបានទិញផ្លែឈើមួយចំនួនពីផ្សារ។",
@@ -47102,9 +47102,9 @@ window.KHMER_DATA = [
     "khmer": "Kar pdal ការផ្តល់",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_997.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_997.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_997.png",
+    "img_file": "0997_to_provide.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0997_to_provide.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0997_to_provide.png",
     "examples": [
       {
         "km": "ការផ្តល់ព័ត៌មាននេះមានសារៈសំខាន់ណាស់សម្រាប់យើង។?",
@@ -47150,9 +47150,9 @@ window.KHMER_DATA = [
     "khmer": "Tam ro yeak តាមរยะ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_998.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_998.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_998.png",
+    "img_file": "0998_throughout.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0998_throughout.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0998_throughout.png",
     "examples": [
       {
         "km": "ខ្ញុំបានធ្វើដំណើរទូទាំងប្រទេសកម្ពុជាតាមរ ពេលមួយឆ្នាំ។",
@@ -47198,9 +47198,9 @@ window.KHMER_DATA = [
     "khmer": "Pô raa mean ព័ត៌មាន",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_999.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_999.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_999.png",
+    "img_file": "0999_news.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0999_news.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/0999_news.png",
     "examples": [
       {
         "km": "ខ្ញុំ ស្តាប់ព័ត៌មានពេលព្រឹកនៅលើទូរទស្សន៍។",
@@ -47241,9 +47241,9 @@ window.KHMER_DATA = [
     "khmer": "Chné sakmot ឆ្នេរសមុទ្រ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_1000.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1000.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1000.png",
+    "img_file": "1000_beach.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1000_beach.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1000_beach.png",
     "examples": [
       {
         "km": "យើងនឹងទៅលេងឆ្នេរសមុទ្រនៅថ្ងៃចុងសប្តាហ៍នេះ។",
@@ -47284,9 +47284,9 @@ window.KHMER_DATA = [
     "khmer": "Brae bruel ប្រែប្រួល -",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_1001.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1001.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1001.png",
+    "img_file": "1001_to_change_to_vary_to_shift_to_transform.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1001_to_change_to_vary_to_shift_to_transform.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1001_to_change_to_vary_to_shift_to_transform.png",
     "examples": [
       {
         "km": "មនុស្សយើងម្នាក់ៗតែងតែមានការប្រែប្រួលក្នុងជីវិត។",
@@ -47327,9 +47327,9 @@ window.KHMER_DATA = [
     "khmer": "Plas ផ្លាស់",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_1002.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1002.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1002.png",
+    "img_file": "1002_to_change_to_move_to_switch_to_replace.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1002_to_change_to_move_to_switch_to_replace.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1002_to_change_to_move_to_switch_to_replace.png",
     "examples": [
       {
         "km": "ខ្ញុំត្រូវផ្លាស់ខោអាវមុនពេលចេញទៅក្រៅ។",
@@ -47375,9 +47375,9 @@ window.KHMER_DATA = [
     "khmer": "sahak koum សហគមន៍",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_1003.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1003.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1003.png",
+    "img_file": "1003_community.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1003_community.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1003_community.png",
     "examples": [
       {
         "km": "កម្ពុជាមានសហគមន៍ល្អ។?",
@@ -47423,9 +47423,9 @@ window.KHMER_DATA = [
     "khmer": "neak kroup krong អ្នកគ្រប់គ្រង",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_1004.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1004.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1004.png",
+    "img_file": "1004_manager.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1004_manager.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1004_manager.png",
     "examples": [
       {
         "km": "អ្នកគ្រប់គ្រងធ្វើការអូនណាប់។?",
@@ -47471,9 +47471,9 @@ window.KHMER_DATA = [
     "khmer": "neak kroup krong tou tiw អ្នកគ្រប់គ្រងទូទៅ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_1005.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1005.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1005.png",
+    "img_file": "1005_general_manager.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1005_general_manager.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1005_general_manager.png",
     "examples": [
       {
         "km": "អ្នកគ្រប់គ្រងទូទៅបានជួបផ្ទាល់។",
@@ -47519,9 +47519,9 @@ window.KHMER_DATA = [
     "khmer": "maɘ cheak mondoul  មជ្ឈមណ្ឌល",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_1006.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1006.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1006.png",
+    "img_file": "1006_a_center_a_complex.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1006_a_center_a_complex.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1006_a_center_a_complex.png",
     "examples": [
       {
         "km": "ម៉ាលីទួលមជ្ឈមណ្ឌលល្អណាស់។?",
@@ -47567,9 +47567,9 @@ window.KHMER_DATA = [
     "khmer": "phciɘ bal ព្យាបាល",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_1007.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1007.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1007.png",
+    "img_file": "1007_to_treat_illness.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1007_to_treat_illness.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1007_to_treat_illness.png",
     "examples": [
       {
         "km": "គ្រូពេទ្យព្យាបាលអ្នកជំងឺ។",
@@ -47615,9 +47615,9 @@ window.KHMER_DATA = [
     "khmer": "kang saek ថ្ងៃខ្សែក",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_1008.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1008.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1008.png",
+    "img_file": "1008_the_day_after_tomorrow.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1008_the_day_after_tomorrow.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1008_the_day_after_tomorrow.png",
     "examples": [
       {
         "km": "ថ្ងៃខ្សែកនឹងធ្វើការ។",
@@ -47663,9 +47663,9 @@ window.KHMER_DATA = [
     "khmer": "youk tiw ចែករំលែក",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_1009.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1009.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1009.png",
+    "img_file": "1009_to_share.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1009_to_share.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1009_to_share.png",
     "examples": [
       {
         "km": "យើងយកទៅធ្វើបន្តិច។",
@@ -47711,9 +47711,9 @@ window.KHMER_DATA = [
     "khmer": "somphea reak សម្ភារៈ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_1010.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1010.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1010.png",
+    "img_file": "1010_material_noun_equipment.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1010_material_noun_equipment.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1010_material_noun_equipment.png",
     "examples": [
       {
         "km": "កម្ពុជាត្រូវការសម្ភារៈថ្មី។",
@@ -47759,9 +47759,9 @@ window.KHMER_DATA = [
     "khmer": "bak doub បាក់ឌុប - diplom ឌីប្លូម",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_1011.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1011.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1011.png",
+    "img_file": "1011_bacc_baccalaureate_highschool_graduation.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1011_bacc_baccalaureate_highschool_graduation.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1011_bacc_baccalaureate_highschool_graduation.png",
     "examples": [
       {
         "km": "យើងចូលរួមប្រឡងបាក់ឌុប។",
@@ -47802,9 +47802,9 @@ window.KHMER_DATA = [
     "khmer": "compuch ខំប្រឹង",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_1012.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1012.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1012.png",
+    "img_file": "1012_to_persevere_to_stick_with.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1012_to_persevere_to_stick_with.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1012_to_persevere_to_stick_with.png",
     "examples": [
       {
         "km": "ខំប្រឹងធ្វើការងារថ្ងៃនេះ។",
@@ -47845,9 +47845,9 @@ window.KHMER_DATA = [
     "khmer": "ប្រាកដប្រជា (prakat pracha)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_1013.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1013.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1013.png",
+    "img_file": "1013_serious.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1013_serious.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1013_serious.png",
     "examples": [
       {
         "km": "គាត់ជាបុគ្គលិកប្រាកដប្រជា",
@@ -47883,9 +47883,9 @@ window.KHMER_DATA = [
     "khmer": "ធ្ងន់ធ្ងរ (thgnon thngor)",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_1014.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1014.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1014.png",
+    "img_file": "1014_serious_grave_critical.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1014_serious_grave_critical.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1014_serious_grave_critical.png",
     "examples": [
       {
         "km": "គាត់មានជំងឺធ្ងន់ធ្ងរ",
@@ -47926,9 +47926,9 @@ window.KHMER_DATA = [
     "khmer": "prokot  ប្រាកដ\n- cbah ច្បាស់",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_1015.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1015.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1015.png",
+    "img_file": "1015_sure.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1015_sure.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1015_sure.png",
     "examples": [
       {
         "km": "ព័ត៌មាន នេះ ប្រាកដ ណាស់។?",
@@ -47969,9 +47969,9 @@ window.KHMER_DATA = [
     "khmer": "tou liay ទូលាយ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_1016.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1016.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1016.png",
+    "img_file": "1016_wide.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1016_wide.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1016_wide.png",
     "examples": [
       {
         "km": "ផ្លូវ នេះ ធំទូលាយ ណាស់។?",
@@ -48012,9 +48012,9 @@ window.KHMER_DATA = [
     "khmer": "thun ធុញ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_1017.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1017.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1017.png",
+    "img_file": "1017_boring.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1017_boring.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1017_boring.png",
     "examples": [
       {
         "km": "ថ្ងៃ នេះ ធុញ ណាស់។?",
@@ -48055,9 +48055,9 @@ window.KHMER_DATA = [
     "khmer": "kou qaoy srolaign គួរឱ្យស្រឡាញ់",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_1018.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1018.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1018.png",
+    "img_file": "1018_cute.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1018_cute.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1018_cute.png",
     "examples": [
       {
         "km": "ក្មេង តូច នេះ គួរ ឱ្យ ស្រឡាញ់ ណាស់។?",
@@ -48098,9 +48098,9 @@ window.KHMER_DATA = [
     "khmer": "lbey lbaign  ល្បីល្បាញ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_1019.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1019.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1019.png",
+    "img_file": "1019_famous.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1019_famous.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1019_famous.png",
     "examples": [
       {
         "km": "ទីក្រុង នេះ ល្បីល្បាញ ណាស់។?",
@@ -48141,9 +48141,9 @@ window.KHMER_DATA = [
     "khmer": "ngeu neudt ងងឹត",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_1020.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1020.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1020.png",
+    "img_file": "1020_dark.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1020_dark.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1020_dark.png",
     "examples": [
       {
         "km": "បន្ទប់ នេះ ងងឹត។",
@@ -48184,9 +48184,9 @@ window.KHMER_DATA = [
     "khmer": "ien អៀន",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_1021.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1021.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1021.png",
+    "img_file": "1021_shy.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1021_shy.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1021_shy.png",
     "examples": [
       {
         "km": "គាត់ ជា មនុស្ស អៀន។",
@@ -48227,9 +48227,9 @@ window.KHMER_DATA = [
     "khmer": "leu ឮ",
     "pronunciation": "lou",
     "note": "",
-    "img_file": "icone_mot_1022.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1022.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1022.png",
+    "img_file": "1022_loud.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1022_loud.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1022_loud.png",
     "examples": [
       {
         "km": "កុំ និយាយ ឮ ពេក។",
@@ -48270,9 +48270,9 @@ window.KHMER_DATA = [
     "khmer": "plɄ ភ្លឺ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_1023.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1023.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1023.png",
+    "img_file": "1023_bright.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1023_bright.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1023_bright.png",
     "examples": [
       {
         "km": "ពន្លឺ ថ្ងៃ នេះ ភ្លឺ ណាស់។?",
@@ -48313,9 +48313,9 @@ window.KHMER_DATA = [
     "khmer": "keu krek / ko khvak កខ្វក់",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_1024.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1024.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1024.png",
+    "img_file": "1024_dirty.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1024_dirty.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1024_dirty.png",
     "examples": [
       {
         "km": "ខោអាវ នេះ កខ្វក់។",
@@ -48356,9 +48356,9 @@ window.KHMER_DATA = [
     "khmer": "kom-plaeng កំប្លែង",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_1025.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1025.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1025.png",
+    "img_file": "1025_funny.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1025_funny.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1025_funny.png",
     "examples": [
       {
         "km": "គាត់ ជា មនុស្ស កំប្លែង។",
@@ -48399,9 +48399,9 @@ window.KHMER_DATA = [
     "khmer": "ah jaa / ah tcaa អស្ចារ្យ",
     "pronunciation": "ah tchaa",
     "note": "",
-    "img_file": "icone_mot_1026.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1026.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1026.png",
+    "img_file": "1026_great.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1026_great.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1026_great.png",
     "examples": [
       {
         "km": "ថ្ងៃ នេះ អស្ចារ្យ ណាស់។?",
@@ -48442,9 +48442,9 @@ window.KHMER_DATA = [
     "khmer": "thum ធំ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_1027.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1027.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1027.png",
+    "img_file": "1027_large.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1027_large.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1027_large.png",
     "examples": [
       {
         "km": "គាត់ មាន ឡាន ធំ។",
@@ -48485,9 +48485,9 @@ window.KHMER_DATA = [
     "khmer": "tieb ទាប",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_1028.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1028.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1028.png",
+    "img_file": "1028_low.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1028_low.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1028_low.png",
     "examples": [
       {
         "km": "ដើមឈើ នេះ ទាប។",
@@ -48528,9 +48528,9 @@ window.KHMER_DATA = [
     "khmer": "jet-ak-rak ចិត្តអាក្រក់",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_1029.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1029.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1029.png",
+    "img_file": "1029_mean_not_kind.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1029_mean_not_kind.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1029_mean_not_kind.png",
     "examples": [
       {
         "km": "មនុស្ស នេះ ចិត្តអាក្រក់។",
@@ -48571,9 +48571,9 @@ window.KHMER_DATA = [
     "khmer": "kroh - groh ក្រ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_1030.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1030.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1030.png",
+    "img_file": "1030_poor.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1030_poor.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1030_poor.png",
     "examples": [
       {
         "km": "គ្រួសារ នេះ ក្រ។",
@@ -48614,9 +48614,9 @@ window.KHMER_DATA = [
     "khmer": "mian មាន",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_1031.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1031.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1031.png",
+    "img_file": "1031_rich.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1031_rich.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1031_rich.png",
     "examples": [
       {
         "km": "គ្រួសារ នេះ មាន។",
@@ -48657,9 +48657,9 @@ window.KHMER_DATA = [
     "khmer": "koh ខុស",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_1032.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1032.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1032.png",
+    "img_file": "1032_wrong.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1032_wrong.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1032_wrong.png",
     "examples": [
       {
         "km": "ចម្លើយ នេះ ខុស។",
@@ -48700,9 +48700,9 @@ window.KHMER_DATA = [
     "khmer": "juu ជូរ",
     "pronunciation": "tchou",
     "note": "",
-    "img_file": "icone_mot_1033.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1033.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1033.png",
+    "img_file": "1033_sour.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1033_sour.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1033_sour.png",
     "examples": [
       {
         "km": "ទឹក ផ្លែឈើ នេះ ជូរ។",
@@ -48743,9 +48743,9 @@ window.KHMER_DATA = [
     "khmer": "linh ល្ហ្ង",
     "pronunciation": "lwiing",
     "note": "",
-    "img_file": "icone_mot_1034.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1034.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1034.png",
+    "img_file": "1034_bitter.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1034_bitter.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1034_bitter.png",
     "examples": [
       {
         "km": "ថ្នាំ នេះ ល្ហ្ង។",
@@ -48786,9 +48786,9 @@ window.KHMER_DATA = [
     "khmer": "niw leivនៅលីវ",
     "pronunciation": "now liew",
     "note": "",
-    "img_file": "icone_mot_1035.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1035.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1035.png",
+    "img_file": "1035_single.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1035_single.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1035_single.png",
     "examples": [
       {
         "km": "ខ្ញុំ នៅ លីវ។",
@@ -48829,9 +48829,9 @@ window.KHMER_DATA = [
     "khmer": "dtun ទន់",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_1036.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1036.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1036.png",
+    "img_file": "1036_soft.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1036_soft.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1036_soft.png",
     "examples": [
       {
         "km": "ខ្នើយ នេះ ទន់។",
@@ -48872,9 +48872,9 @@ window.KHMER_DATA = [
     "khmer": "srey tɨk ស្រេកទឹក",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_1037.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1037.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1037.png",
+    "img_file": "1037_thirsty.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1037_thirsty.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1037_thirsty.png",
     "examples": [
       {
         "km": "គាត់ ស្រេកទឹក។",
@@ -48915,9 +48915,9 @@ window.KHMER_DATA = [
     "khmer": "pɨt pra kot ពិតប្រាកដ",
     "pronunciation": "peut pra kot",
     "note": "",
-    "img_file": "icone_mot_1038.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1038.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1038.png",
+    "img_file": "1038_true.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1038_true.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1038_true.png",
     "examples": [
       {
         "km": "ព័ត៌មាន នេះ ពិតប្រាកដ។",
@@ -48958,9 +48958,9 @@ window.KHMER_DATA = [
     "khmer": "tam da ធម្មតា",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_1039.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1039.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1039.png",
+    "img_file": "1039_simple_ordinary_basic_plain_unpretentiou.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1039_simple_ordinary_basic_plain_unpretentiou.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1039_simple_ordinary_basic_plain_unpretentiou.png",
     "examples": [
       {
         "km": "នេះ ជា រឿង ធម្មតា។?",
@@ -49001,9 +49001,9 @@ window.KHMER_DATA = [
     "khmer": "jom laeg ចំលែក",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_1040.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1040.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1040.png",
+    "img_file": "1040_strange.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1040_strange.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1040_strange.png",
     "examples": [
       {
         "km": "ឥរិយាបថ នេះ ចំលែក។",
@@ -49044,9 +49044,9 @@ window.KHMER_DATA = [
     "khmer": "bdei ប្តី",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_1041.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1041.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1041.png",
+    "img_file": "1041_husband.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1041_husband.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1041_husband.png",
     "examples": [
       {
         "km": "ប្តីខ្ញុំធ្វើការជាគ្រូបង្រៀន។",
@@ -49092,9 +49092,9 @@ window.KHMER_DATA = [
     "khmer": "propun ប្រពន្ធ",
     "pronunciation": "",
     "note": "",
-    "img_file": "icone_mot_1042.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1042.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/icone_mot_1042.png",
+    "img_file": "1042_wife.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1042_wife.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1042_wife.png",
     "examples": [
       {
         "km": "ប្រពន្ធខ្ញុំធ្វើការនៅសណ្ឋាគារ។",
@@ -49140,9 +49140,9 @@ window.KHMER_DATA = [
     "khmer": "qaek kaou ឯកោ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1043_lonely.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1043_lonely.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1043_lonely.png",
+    "img_file": "1043_lonely.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1043_lonely.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1043_lonely.png",
     "examples": [
       {
         "km": "គាត់មានអារម្មណ៍ឯកោពេលនៅផ្ទះម្នាក់ឯង។",
@@ -49188,9 +49188,9 @@ window.KHMER_DATA = [
     "khmer": "cun dae yun  ជណ្តើរយន្ត",
     "pronunciation": "tchoun daï youn",
     "note": "",
-    "img_file": "png_360/1044_escalator.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1044_escalator.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1044_escalator.png",
+    "img_file": "1044_escalator.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1044_escalator.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1044_escalator.png",
     "examples": [
       {
         "km": "ជណ្តើរយន្តនេះខូច។?",
@@ -49236,9 +49236,9 @@ window.KHMER_DATA = [
     "khmer": "cun dae ជណ្តើរ",
     "pronunciation": "tchoun daï",
     "note": "",
-    "img_file": "png_360/1045_stairs.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1045_stairs.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1045_stairs.png",
+    "img_file": "1045_stairs.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1045_stairs.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1045_stairs.png",
     "examples": [
       {
         "km": "ខ្ញុំដើរឡើងជណ្តើរ។?",
@@ -49284,9 +49284,9 @@ window.KHMER_DATA = [
     "khmer": "Sam phiĕas - sompheak សម្ភាសន៍ - kaa sompheak",
     "pronunciation": "somphiɘ",
     "note": "",
-    "img_file": "png_360/1046_interview.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1046_interview.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1046_interview.png",
+    "img_file": "1046_interview.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1046_interview.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1046_interview.png",
     "examples": [
       {
         "km": "ការសម្ភាសន៍បានចប់ហើយ។",
@@ -49327,9 +49327,9 @@ window.KHMER_DATA = [
     "khmer": "Kraou pi ក្រៅពី",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1047_except.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1047_except.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1047_except.png",
+    "img_file": "1047_except.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1047_except.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1047_except.png",
     "examples": [
       {
         "km": "ក្រៅពីផ្លែប៉ោម ខ្ញុំចូលចិត្តញ៉ាំចេក។",
@@ -49375,9 +49375,9 @@ window.KHMER_DATA = [
     "khmer": "raec.",
     "pronunciation": "rou - tchrou rou",
     "note": "\"cruerues\" (formal) means also to choose",
-    "img_file": "png_360/1048_to_choose.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1048_to_choose.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1048_to_choose.png",
+    "img_file": "1048_to_choose.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1048_to_choose.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1048_to_choose.png",
     "examples": [
       {
         "km": "ក្រុមហ៊ុនរើសបុគ្គលិកថ្មី។",
@@ -49423,9 +49423,9 @@ window.KHMER_DATA = [
     "khmer": "cruerues / Chrĕis rĕis ជ្រើសរើស",
     "pronunciation": "tchrou rou",
     "note": "",
-    "img_file": "png_360/1049_to_choose.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1049_to_choose.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1049_to_choose.png",
+    "img_file": "1049_to_choose.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1049_to_choose.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1049_to_choose.png",
     "examples": [
       {
         "km": "តើអ្នកបានជ្រើសរើសរួចហើយឬនៅ?",
@@ -49466,9 +49466,9 @@ window.KHMER_DATA = [
     "khmer": "bokeuleuk  បុគ្គលិក",
     "pronunciation": "bokeuleuk",
     "note": "",
-    "img_file": "png_360/1050_staff.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1050_staff.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1050_staff.png",
+    "img_file": "1050_staff.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1050_staff.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1050_staff.png",
     "examples": [
       {
         "km": "គាត់ជាបុគ្គលិកថ្មី។",
@@ -49509,9 +49509,9 @@ window.KHMER_DATA = [
     "khmer": "ផ្នែក\nPhnaek",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1051_part.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1051_part.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1051_part.png",
+    "img_file": "1051_part.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1051_part.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1051_part.png",
     "examples": [
       {
         "km": "ក្រុមហ៊ុននេះ ផ្នែក។",
@@ -49562,9 +49562,9 @@ window.KHMER_DATA = [
     "khmer": "niw tae នៅតែ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1052_still.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1052_still.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1052_still.png",
+    "img_file": "1052_still.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1052_still.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1052_still.png",
     "examples": [
       {
         "km": "ខ្ញុំនៅតែរ ះនៅទីនេះ។",
@@ -49605,9 +49605,9 @@ window.KHMER_DATA = [
     "khmer": "Neak to-toul phnhieu អ្នកទទួលភ្ញៀវ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1053_receptionist.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1053_receptionist.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1053_receptionist.png",
+    "img_file": "1053_receptionist.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1053_receptionist.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1053_receptionist.png",
     "examples": [
       {
         "km": "គាត់ធ្វើការជាអ្នកទទួលភ្ញៀវ។",
@@ -49653,9 +49653,9 @@ window.KHMER_DATA = [
     "khmer": "Nae namណែនាំ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1054_to_introduce.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1054_to_introduce.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1054_to_introduce.png",
+    "img_file": "1054_to_introduce.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1054_to_introduce.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1054_to_introduce.png",
     "examples": [
       {
         "km": "សូមណែនាំខ្លួនអ្នក។",
@@ -49701,9 +49701,9 @@ window.KHMER_DATA = [
     "khmer": "Banh chob kar sĕk sa vi tyal aiបញ្ចប់ការសិក្សាវិទ្យាល័យ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1055_to_finish_highschool.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1055_to_finish_highschool.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1055_to_finish_highschool.png",
+    "img_file": "1055_to_finish_highschool.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1055_to_finish_highschool.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1055_to_finish_highschool.png",
     "examples": [
       {
         "km": "បន្ទាប់ពីបញ្ចប់ការសិក្សាវិទ្យាល័យ នាងទៅរៀនមហាវិទ្យាល័យ។?",
@@ -49749,9 +49749,9 @@ window.KHMER_DATA = [
     "khmer": "Thnak bo rĭn nya băt ថ្នាក់បរិញ្ញាបត្រ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1056_bachelor_degree.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1056_bachelor_degree.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1056_bachelor_degree.png",
+    "img_file": "1056_bachelor_degree.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1056_bachelor_degree.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1056_bachelor_degree.png",
     "examples": [
       {
         "km": "គាត់កំពុងសិក្សាថ្នាក់បរិញ្ញាបត្រ។",
@@ -49797,9 +49797,9 @@ window.KHMER_DATA = [
     "khmer": "Bot pĭk saut បទពិសោធន៍",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1057_experience.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1057_experience.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1057_experience.png",
+    "img_file": "1057_experience.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1057_experience.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1057_experience.png",
     "examples": [
       {
         "km": "ខ្ញុំមានបទពិសោធន៍ការងារច្រើនឆ្នាំ។",
@@ -49845,9 +49845,9 @@ window.KHMER_DATA = [
     "khmer": "Com neak ចំណែកឯ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1058_whereas.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1058_whereas.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1058_whereas.png",
+    "img_file": "1058_whereas.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1058_whereas.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1058_whereas.png",
     "examples": [
       {
         "km": "គាត់ធ្វើការងារនេះ ចំណែកឯខ្ញុំសម្រាក។",
@@ -49888,9 +49888,9 @@ window.KHMER_DATA = [
     "khmer": "Sa mat ta pheap សមត្ថភាព",
     "pronunciation": "sa ma ta piep",
     "note": "",
-    "img_file": "png_360/1059_ability.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1059_ability.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1059_ability.png",
+    "img_file": "1059_ability.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1059_ability.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1059_ability.png",
     "examples": [
       {
         "km": "ខ្ញុំចង់អភិវឌ្ឍសមត្ថភាពរបស់ខ្ញុំ។",
@@ -49931,9 +49931,9 @@ window.KHMER_DATA = [
     "khmer": "Kar rik chmrœn ការរីកចម្រើន : A noun meaning progress, growth, or development (the abstract concept or result of progressing).",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1060_development.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1060_development.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1060_development.png",
+    "img_file": "1060_development.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1060_development.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1060_development.png",
     "examples": [
       {
         "km": "ការរីកចម្រើន របស់ប្រទេសជាតិគឺជារឿងសំខាន់។",
@@ -49984,9 +49984,9 @@ window.KHMER_DATA = [
     "khmer": "Thgnay bon ទិវាបុណ្យ / ថ្ងៃបុណ្យ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1061_vacation.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1061_vacation.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1061_vacation.png",
+    "img_file": "1061_vacation.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1061_vacation.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1061_vacation.png",
     "examples": [
       {
         "km": "រោងចក្រនឹងបិទនៅ ថ្ងៃបុណ្យ ជាតិ។",
@@ -50027,9 +50027,9 @@ window.KHMER_DATA = [
     "khmer": "Laek khaan kania លក្ខខណ្ឌការងារ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1062_job_conditions.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1062_job_conditions.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1062_job_conditions.png",
+    "img_file": "1062_job_conditions.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1062_job_conditions.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1062_job_conditions.png",
     "examples": [
       {
         "km": "ពួកគេកំពុងពិភាក្សាអំពី លក្ខខណ្ឌការងារ។",
@@ -50075,9 +50075,9 @@ window.KHMER_DATA = [
     "khmer": "Luey tik cit លុយទឹកចិត្ត",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1063_incentive.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1063_incentive.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1063_incentive.png",
+    "img_file": "1063_incentive.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1063_incentive.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1063_incentive.png",
     "examples": [
       {
         "km": "ក្រុមហ៊ុនផ្តល់ លុយទឹកចិត្ត ដល់អ្នកធ្វើការល្អ។",
@@ -50123,9 +50123,9 @@ window.KHMER_DATA = [
     "khmer": "qou saa hak kam ឧស្សាហកម្ម",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1064_industry.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1064_industry.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1064_industry.png",
+    "img_file": "1064_industry.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1064_industry.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1064_industry.png",
     "examples": [
       {
         "km": "ឧស្សាហកម្ម នៅក្នុងប្រទេសកំពុងរីកចម្រើន។",
@@ -50176,9 +50176,9 @@ window.KHMER_DATA = [
     "khmer": "Ak ki să ni អគ្គិសនី",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1065_electric.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1065_electric.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1065_electric.png",
+    "img_file": "1065_electric.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1065_electric.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1065_electric.png",
     "examples": [
       {
         "km": "ផ្ទះនេះគ្មាន អគ្គិសនី ទេ។?",
@@ -50234,9 +50234,9 @@ window.KHMER_DATA = [
     "khmer": "pik saek ពិសេស.",
     "pronunciation": "pi(k) sé(h)",
     "note": "especially = cie pik saekជាពិសេស.",
-    "img_file": "png_360/1066_special.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1066_special.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1066_special.png",
+    "img_file": "1066_special.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1066_special.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1066_special.png",
     "examples": [
       {
         "km": "ថ្ងៃនេះជាថ្ងៃ ពិសេស សម្រាប់ខ្ញុំ។?",
@@ -50292,9 +50292,9 @@ window.KHMER_DATA = [
     "khmer": "Sŏm-bŏt សំបុត្រ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1067_letter.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1067_letter.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1067_letter.png",
+    "img_file": "1067_letter.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1067_letter.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1067_letter.png",
     "examples": [
       {
         "km": "ខ្ញុំបានទទួល សំបុត្រ ពីមិត្តភក្តិ។",
@@ -50340,9 +50340,9 @@ window.KHMER_DATA = [
     "khmer": "kam vĭ thii កម្មវិធី",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1068_program.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1068_program.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1068_program.png",
+    "img_file": "1068_program.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1068_program.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1068_program.png",
     "examples": [
       {
         "km": "តើ កម្មវិធី នេះចាប់ផ្តើមនៅម៉ោងប៉ុន្មាន?",
@@ -50393,9 +50393,9 @@ window.KHMER_DATA = [
     "khmer": "ro bay kaa របៀបការ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1069_method.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1069_method.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1069_method.png",
+    "img_file": "1069_method.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1069_method.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1069_method.png",
     "examples": [
       {
         "km": "តើ របៀបការ នេះដំណើរការយ៉ាងដូចម្តេច?",
@@ -50441,9 +50441,9 @@ window.KHMER_DATA = [
     "khmer": "tik tnaout ទឹកត្នោត",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1070_palm_juice.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1070_palm_juice.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1070_palm_juice.png",
+    "img_file": "1070_palm_juice.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1070_palm_juice.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1070_palm_juice.png",
     "examples": [
       {
         "km": "ខ្ញុំចូលចិត្តផឹក ទឹកត្នោត ស្រស់នៅពេលព្រឹក។?",
@@ -50494,9 +50494,9 @@ window.KHMER_DATA = [
     "khmer": "yul prom យល់ព្រម - sŏk cĕt សោកចិត្ត",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1071_to_agree.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1071_to_agree.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1071_to_agree.png",
+    "img_file": "1071_to_agree.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1071_to_agree.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1071_to_agree.png",
     "examples": [
       {
         "km": "តើអ្នក យល់ព្រម ទេ?",
@@ -50547,9 +50547,9 @@ window.KHMER_DATA = [
     "khmer": "kjil ខ្ជិល",
     "pronunciation": "ktcheu",
     "note": "",
-    "img_file": "png_360/1072_lazy.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1072_lazy.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1072_lazy.png",
+    "img_file": "1072_lazy.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1072_lazy.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1072_lazy.png",
     "examples": [
       {
         "km": "គាត់ ខ្ជិល ធ្វើការងារផ្ទះណាស់។?",
@@ -50595,9 +50595,9 @@ window.KHMER_DATA = [
     "khmer": "thuech sas naa vay dey / thosnâvâdei ទស្សនាវដ្តី",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1073_magazine.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1073_magazine.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1073_magazine.png",
+    "img_file": "1073_magazine.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1073_magazine.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1073_magazine.png",
     "examples": [
       {
         "km": "គាត់ធ្វើការនៅការិយាល័យទស្សនាវដ្តី។",
@@ -50643,9 +50643,9 @@ window.KHMER_DATA = [
     "khmer": "song saa  សង្សារ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1074_boyfriend.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1074_boyfriend.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1074_boyfriend.png",
+    "img_file": "1074_boyfriend.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1074_boyfriend.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1074_boyfriend.png",
     "examples": [
       {
         "km": "ជាសង្សាររបស់ខ្ញុំ?",
@@ -50686,9 +50686,9 @@ window.KHMER_DATA = [
     "khmer": "khmiĕn / kmean / kméan  គ្មាន - tôtê ទទេ.",
     "pronunciation": "",
     "note": "here, \"khmiĕn\" and \"tôtê\" mean  \"empty\" or \"nothing\"",
-    "img_file": "png_360/1075_nothing.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1075_nothing.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1075_nothing.png",
+    "img_file": "1075_nothing.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1075_nothing.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1075_nothing.png",
     "examples": [
       {
         "km": "គ្មានអីនៅផ្ទះទេ។?",
@@ -50749,9 +50749,9 @@ window.KHMER_DATA = [
     "khmer": "khmiĕn / kmean / kméan  គ្មាន - tôtê ទទេ.",
     "pronunciation": "",
     "note": "here, \"khmiĕn\" and \"tôtê\" mean  \"empty\" or \"nothing\"",
-    "img_file": "png_360/1076_empty.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1076_empty.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1076_empty.png",
+    "img_file": "1076_empty.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1076_empty.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1076_empty.png",
     "examples": [
       {
         "km": "ដបនេះគ្មានទេ។?",
@@ -50807,9 +50807,9 @@ window.KHMER_DATA = [
     "khmer": "vik nik yaouk / viniyokវិនិយោគ",
     "pronunciation": "viniyok / vi ni yoak",
     "note": "",
-    "img_file": "png_360/1077_to_invest.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1077_to_invest.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1077_to_invest.png",
+    "img_file": "1077_to_invest.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1077_to_invest.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1077_to_invest.png",
     "examples": [
       {
         "km": "ខ្ញុំចូលចិត្តវិនិយោគនៅលើភាគហ៊ុន។",
@@ -50860,9 +50860,9 @@ window.KHMER_DATA = [
     "khmer": "Ka viniyok \nการវិនិយោគ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1078_investment.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1078_investment.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1078_investment.png",
+    "img_file": "1078_investment.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1078_investment.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1078_investment.png",
     "examples": [
       {
         "km": "យើងត្រូវការការវិនិយោគច្រើន។",
@@ -50908,9 +50908,9 @@ window.KHMER_DATA = [
     "khmer": "Neak viniyok \nអ្នកវិនិយោគ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1079_investor.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1079_investor.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1079_investor.png",
+    "img_file": "1079_investor.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1079_investor.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1079_investor.png",
     "examples": [
       {
         "km": "អ្នកវិនិយោគបរទេសមករកស៊ីនៅកម្ពុជា។",
@@ -50956,9 +50956,9 @@ window.KHMER_DATA = [
     "khmer": "a sân hă ră vă tă  អចលនទ្រព្យ.",
     "pronunciation": "",
     "note": "A-sân-hă-ră-vă (or A-chan-la-na): Immobile / Non-moving\n\na-: prefix meaning 'not' or 'without' (negation).\n\nân hă ră: Movement, moving, or mobile.\n\na sân hă ră: Immobile or 'that which cannot move'.\n\nVă-tă: Property / Wealth / Possessions:\nRefers to goods, assets.",
-    "img_file": "png_360/1080_real_estate.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1080_real_estate.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1080_real_estate.png",
+    "img_file": "1080_real_estate.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1080_real_estate.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1080_real_estate.png",
     "examples": [
       {
         "km": "គាត់ជាអ្នកជំនាញអចលនទ្រព្យ។?",
@@ -51004,9 +51004,9 @@ window.KHMER_DATA = [
     "khmer": "taek toung ទាក់ទង.",
     "pronunciation": "",
     "note": "Taek (ទាក់): To hook, bind, catch, or engage.\n\nToung (ទង): A stem, vine, or connecting link (like what connects a fruit to a branch).\n\nMain Usages of \"Taek Toung\": \n** For Communication: Used when reaching out to someone via phone, email, or in person (e.g., contacting a company or a person).\n\n** For Relationships/Relevance: Used to express that a topic, issue, or question is related or connected to something else.",
-    "img_file": "png_360/1081_to_contact.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1081_to_contact.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1081_to_contact.png",
+    "img_file": "1081_to_contact.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1081_to_contact.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1081_to_contact.png",
     "examples": [
       {
         "km": "ខ្ញុំត្រូវទាក់ទងនឹងក្រុមហ៊ុននេះ។",
@@ -51052,9 +51052,9 @@ window.KHMER_DATA = [
     "khmer": "choul ni văt  - choul nik voet ចូលនិវត្តន៍",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1082_to_retire.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1082_to_retire.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1082_to_retire.png",
+    "img_file": "1082_to_retire.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1082_to_retire.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1082_to_retire.png",
     "examples": [
       {
         "km": "គាត់ជាអ្នកចូលនិវត្តន៍មានបទពិសោធន៍។",
@@ -51100,9 +51100,9 @@ window.KHMER_DATA = [
     "khmer": "saa kha   សាខា",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1083_subsidiary.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1083_subsidiary.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1083_subsidiary.png",
+    "img_file": "1083_subsidiary.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1083_subsidiary.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1083_subsidiary.png",
     "examples": [
       {
         "km": "ក្រុមហ៊ុននេះមានសាខាច្រើននៅកម្ពុជា។",
@@ -51148,9 +51148,9 @@ window.KHMER_DATA = [
     "khmer": "kan gáar krom - kagnia kromការងារក្រុម",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1084_teamwork.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1084_teamwork.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1084_teamwork.png",
+    "img_file": "1084_teamwork.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1084_teamwork.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1084_teamwork.png",
     "examples": [
       {
         "km": "ការងារក្រុមជួយក្រុមហ៊ុន។",
@@ -51196,9 +51196,9 @@ window.KHMER_DATA = [
     "khmer": "kom troo គាំទ្រ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1085_to_support_project.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1085_to_support_project.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1085_to_support_project.png",
+    "img_file": "1085_to_support_project.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1085_to_support_project.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1085_to_support_project.png",
     "examples": [
       {
         "km": "ខ្ញុំគាំទ្រអ្នក។",
@@ -51249,9 +51249,9 @@ window.KHMER_DATA = [
     "khmer": "vik-pheak វិភាគ",
     "pronunciation": "wi phiɘk",
     "note": "",
-    "img_file": "png_360/1086_to_analyze.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1086_to_analyze.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1086_to_analyze.png",
+    "img_file": "1086_to_analyze.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1086_to_analyze.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1086_to_analyze.png",
     "examples": [
       {
         "km": "ខ្ញុំត្រូវវិភាគទិន្នន័យ។?",
@@ -51302,9 +51302,9 @@ window.KHMER_DATA = [
     "khmer": "sa hak kaa - sahakkar សហការ.",
     "pronunciation": "",
     "note": "cooperation = Sahakkarpheapសហការភាព",
-    "img_file": "png_360/1087_to_cooperate.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1087_to_cooperate.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1087_to_cooperate.png",
+    "img_file": "1087_to_cooperate.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1087_to_cooperate.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1087_to_cooperate.png",
     "examples": [
       {
         "km": "យើងសហការគ្ន ក្នុងការងារ",
@@ -51350,9 +51350,9 @@ window.KHMER_DATA = [
     "khmer": "Sahakkarpheap សហការភាព",
     "pronunciation": "",
     "note": "to cooperate = sa hak kaa (sahakkar) សហការ.",
-    "img_file": "png_360/1088_cooperation.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1088_cooperation.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1088_cooperation.png",
+    "img_file": "1088_cooperation.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1088_cooperation.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1088_cooperation.png",
     "examples": [
       {
         "km": "យើងត្រូវការសហការភាពថ្មី។",
@@ -51398,9 +51398,9 @@ window.KHMER_DATA = [
     "khmer": "Raccana  រចនា",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1089_design.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1089_design.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1089_design.png",
+    "img_file": "1089_design.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1089_design.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1089_design.png",
     "examples": [
       {
         "km": "គ្រូបង្រៀនឱ្យយើងរចនាផែនទី។",
@@ -51446,9 +51446,9 @@ window.KHMER_DATA = [
     "khmer": "muk nie / mukh-ngéar  មុខងារ.",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1090_function.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1090_function.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1090_function.png",
+    "img_file": "1090_function.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1090_function.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1090_function.png",
     "examples": [
       {
         "km": "មុខងារនៃកន្លែងនេះគឺជ្រើសរើសអគ្គរាជទូតដែលបានបំពេញការងារល្អ។",
@@ -51494,9 +51494,9 @@ window.KHMER_DATA = [
     "khmer": "raoung cak / roong chak  โรงចក្រ",
     "pronunciation": "roung tcha",
     "note": "",
-    "img_file": "png_360/1091_factory.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1091_factory.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1091_factory.png",
+    "img_file": "1091_factory.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1091_factory.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1091_factory.png",
     "examples": [
       {
         "km": "ចក្រនេះធ្វើគ្រឿងស្រុក។",
@@ -51542,9 +51542,9 @@ window.KHMER_DATA = [
     "khmer": "qa tak thek cun / a-te-tech-unអតិថិជន.",
     "pronunciation": "ah té(k) té(k) tchoun",
     "note": "popular meaning of customer =ភ្ញៀវPhniev",
-    "img_file": "png_360/1092_client.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1092_client.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1092_client.png",
+    "img_file": "1092_client.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1092_client.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1092_client.png",
     "examples": [
       {
         "km": "អតិថិជននេះទិញទំនិញច្រើន។",
@@ -51590,9 +51590,9 @@ window.KHMER_DATA = [
     "khmer": "phukt phkung - phkŭət ផ្គត់ផ្គង់",
     "pronunciation": "phkou(k) phkoung",
     "note": "",
-    "img_file": "png_360/1093_to_supply.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1093_to_supply.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1093_to_supply.png",
+    "img_file": "1093_to_supply.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1093_to_supply.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1093_to_supply.png",
     "examples": [
       {
         "km": "រោងចក្រនេះផ្គត់ផ្គង់ទំនិញច្រើន។",
@@ -51628,9 +51628,9 @@ window.KHMER_DATA = [
     "khmer": "kar phkŭət phkŭəng ការផ្គត់ផ្គង់",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1094_supply.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1094_supply.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1094_supply.png",
+    "img_file": "1094_supply.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1094_supply.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1094_supply.png",
     "examples": [
       {
         "km": "គេត្រូវការការផ្គត់ផ្គង់ថ្មី។",
@@ -51671,9 +51671,9 @@ window.KHMER_DATA = [
     "khmer": "Neak phkŭət phkŭəng  អ្នកផ្គត់ផ្គង់",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1095_supplier.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1095_supplier.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1095_supplier.png",
+    "img_file": "1095_supplier.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1095_supplier.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1095_supplier.png",
     "examples": [
       {
         "km": "យើងត្រូវរបសអ្នកផ្គត់ផ្គង់ថ្មី។",
@@ -51714,9 +51714,9 @@ window.KHMER_DATA = [
     "khmer": "tha vik kaa ថវិកា",
     "pronunciation": "tha wi(kà kaa",
     "note": "",
-    "img_file": "png_360/1096_budget.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1096_budget.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1096_budget.png",
+    "img_file": "1096_budget.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1096_budget.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1096_budget.png",
     "examples": [
       {
         "km": "រោងចក្រនេះរៀបចំថវិកាធំមួយ។",
@@ -51757,9 +51757,9 @@ window.KHMER_DATA = [
     "khmer": "pong reugn - pâng rins  ពង្រឹង",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1097_to_improve.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1097_to_improve.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1097_to_improve.png",
+    "img_file": "1097_to_improve.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1097_to_improve.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1097_to_improve.png",
     "examples": [
       {
         "km": "យើងត្រូវពង្រឹងថវិកាថ្មី។",
@@ -51805,9 +51805,9 @@ window.KHMER_DATA = [
     "khmer": "phea raa kec -  phi-ra-kic̆  ភារកិច្ច",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1098_duty.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1098_duty.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1098_duty.png",
+    "img_file": "1098_duty.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1098_duty.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1098_duty.png",
     "examples": [
       {
         "km": "អតិថិជនគោរពភារកិច្ច។",
@@ -51848,9 +51848,9 @@ window.KHMER_DATA = [
     "khmer": "neak twee kaa \nអ្នកធ្វើការ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1099_co.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1099_co.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1099_co.png",
+    "img_file": "1099_co.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1099_co.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1099_co.png",
     "examples": [
       {
         "km": "អ្នកធ្វើការរបស់ខ្ញុំមានការងារច្រើន។",
@@ -51896,9 +51896,9 @@ window.KHMER_DATA = [
     "khmer": "ban chii បញ្ជី",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1100_list.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1100_list.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1100_list.png",
+    "img_file": "1100_list.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1100_list.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1100_list.png",
     "examples": [
       {
         "km": "យើងរៀបចំបញ្ជីសម្រាប់ការងារ។",
@@ -51944,9 +51944,9 @@ window.KHMER_DATA = [
     "khmer": "sii nié ស៊ីញ៉េ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1101_to_sign.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1101_to_sign.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1101_to_sign.png",
+    "img_file": "1101_to_sign.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1101_to_sign.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1101_to_sign.png",
     "examples": [
       {
         "km": "គាត់ស៊ីញ៉េលើកិច្ចសន្យា។",
@@ -51992,9 +51992,9 @@ window.KHMER_DATA = [
     "khmer": "hât thă lé kha ហត្ថលេខា",
     "pronunciation": "",
     "note": "\"hât thă lé kha\" is a compound word derived from Sanskrit roots \"hât-thă\" (hand) and \"lé-kha\" (writing or line), literally meaning \"handwriting\" or \"signature\".\n\nFor everyday or informal contexts, native speakers also frequently use the loanword derived from French \"sii nie\" ស៊ីញ៉េ, but \"hât-thă-lé-kha\" is standard for official documents, contracts, and administrative paperwork.",
-    "img_file": "png_360/1102_signature.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1102_signature.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1102_signature.png",
+    "img_file": "1102_signature.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1102_signature.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1102_signature.png",
     "examples": [
       {
         "km": "គាត់ដាក់ហត្ថលេខាលើកិច្ចសន្យា។",
@@ -52040,9 +52040,9 @@ window.KHMER_DATA = [
     "khmer": "Lok pruos (លោកប្រុស): Literally 'Sir' or 'the boss,' it is a very common and polite term to designate a chief, manager, or director.\n\nNeayok (នាយក): Director, president, or head of department (used for a company or factory director).\n\nMe (មេ): It is the familiar and direct word to say 'chief' or 'boss' (very commonly used among colleagues on a daily basis, often combined with the role, like me cnea / team leader).\n\npraa thiɘn ប្រធាន",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1103_boss.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1103_boss.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1103_boss.png",
+    "img_file": "1103_boss.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1103_boss.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1103_boss.png",
     "examples": [
       {
         "km": "លោកប្រុសស៊ីញ៉េលើកិច្ចសន្យា។",
@@ -52103,9 +52103,9 @@ window.KHMER_DATA = [
     "khmer": "sagnaa - sanh nhanh cha ra choan  សញ្ញាចរាចរណ៍",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1104_traffic_signs.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1104_traffic_signs.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1104_traffic_signs.png",
+    "img_file": "1104_traffic_signs.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1104_traffic_signs.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1104_traffic_signs.png",
     "examples": [
       {
         "km": "អ្នកបើកបរមើលសញ្ញាចរាចរណ៍។",
@@ -52151,9 +52151,9 @@ window.KHMER_DATA = [
     "khmer": "tok ka rik yaa lay  โต๊ะทำงาน",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1105_desk.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1105_desk.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1105_desk.png",
+    "img_file": "1105_desk.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1105_desk.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1105_desk.png",
     "examples": [
       {
         "km": "គាត់ដាក់ក្ដារខៀនលើកោតការងារលាយ",
@@ -52199,9 +52199,9 @@ window.KHMER_DATA = [
     "khmer": "lie choub - lea chhob   លាឈប់",
     "pronunciation": "",
     "note": "resignation = kaa lea chhobការលាឈប់",
-    "img_file": "png_360/1106_to_resign.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1106_to_resign.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1106_to_resign.png",
+    "img_file": "1106_to_resign.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1106_to_resign.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1106_to_resign.png",
     "examples": [
       {
         "km": "គាត់លាឈប់ពីការងារថ្ងៃនេះ។",
@@ -52247,9 +52247,9 @@ window.KHMER_DATA = [
     "khmer": "kaa lea chhob ការលាឈប់",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1107_resignation.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1107_resignation.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1107_resignation.png",
+    "img_file": "1107_resignation.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1107_resignation.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1107_resignation.png",
     "examples": [
       {
         "km": "គាត់ផ្ញើការលាឈប់ថ្ងៃនេះ។",
@@ -52295,9 +52295,9 @@ window.KHMER_DATA = [
     "khmer": "raey kaa / rãy kār រាយការណ៍",
     "pronunciation": "ri kaa",
     "note": "",
-    "img_file": "png_360/1108_to_report.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1108_to_report.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1108_to_report.png",
+    "img_file": "1108_to_report.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1108_to_report.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1108_to_report.png",
     "examples": [
       {
         "km": "ជំនួយការរាយការណ៍ថ្ងៃនេះ។",
@@ -52343,9 +52343,9 @@ window.KHMER_DATA = [
     "khmer": "kec son naa yaa / kic-să-n-nā  កិច្ចសន្យា",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1109_contract.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1109_contract.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1109_contract.png",
+    "img_file": "1109_contract.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1109_contract.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1109_contract.png",
     "examples": [
       {
         "km": "សុខាធ្វើកិច្ចសន្យាថ្មីមួយ។",
@@ -52391,9 +52391,9 @@ window.KHMER_DATA = [
     "khmer": "tvé bot bong hân / thvœœ bot-bong-hân   ทำបទបង្ហាញ).",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1110_to_present.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1110_to_present.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1110_to_present.png",
+    "img_file": "1110_to_present.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1110_to_present.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1110_to_present.png",
     "examples": [
       {
         "km": "តារាធ្វើបទបង្ហាញពីការងាររបស់ខ្លួន។",
@@ -52434,9 +52434,9 @@ window.KHMER_DATA = [
     "khmer": "pik pheak saa   / pek phea sa ពិភាក្សា",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1111_to_discuss.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1111_to_discuss.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1111_to_discuss.png",
+    "img_file": "1111_to_discuss.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1111_to_discuss.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1111_to_discuss.png",
     "examples": [
       {
         "km": "ឯ គាត់ត្រូវពិភាក្សាខ្លួនឯង។?",
@@ -52477,9 +52477,9 @@ window.KHMER_DATA = [
     "khmer": "ban tup pro chum  បន្ទប់ប្រជុំ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1112_meeting_room.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1112_meeting_room.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1112_meeting_room.png",
+    "img_file": "1112_meeting_room.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1112_meeting_room.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1112_meeting_room.png",
     "examples": [
       {
         "km": "ក្រុមប្រជុំកំពុងពិភាក្សាបញ្ហាថ្មីក្នុងបន្ទប់ប្រជុំ។",
@@ -52520,9 +52520,9 @@ window.KHMER_DATA = [
     "khmer": "neak truet pik nit អ្នកត្រួតពិនិត្យ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1113_supervisor.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1113_supervisor.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1113_supervisor.png",
+    "img_file": "1113_supervisor.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1113_supervisor.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1113_supervisor.png",
     "examples": [
       {
         "km": "អ្នកត្រួតពិនិត្យនឹងធ្វើបទបង្ហាញថ្ងៃស្អែក។?",
@@ -52568,9 +52568,9 @@ window.KHMER_DATA = [
     "khmer": "caa ca / chor chor (formal) ចរចា",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1114_to_negociate.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1114_to_negociate.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1114_to_negociate.png",
+    "img_file": "1114_to_negociate.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1114_to_negociate.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1114_to_negociate.png",
     "examples": [
       {
         "km": "អ្នកត្រួតពិនិត្យនឹងចរចាជាមួយបុគ្គលិកថ្ងៃស្អែក។?",
@@ -52611,9 +52611,9 @@ window.KHMER_DATA = [
     "khmer": "Krom ngan - krohom ngan ក្រុមងារ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1115_work_team.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1115_work_team.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1115_work_team.png",
+    "img_file": "1115_work_team.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1115_work_team.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1115_work_team.png",
     "examples": [
       {
         "km": "បុគ្គលិកនៅក្នុងក្រុមងារបានធ្វើបទបង្ហាញថ្ងៃនេះ។",
@@ -52649,9 +52649,9 @@ window.KHMER_DATA = [
     "khmer": "cieh veang ជៀសវាង",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1116_to_avoid.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1116_to_avoid.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1116_to_avoid.png",
+    "img_file": "1116_to_avoid.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1116_to_avoid.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1116_to_avoid.png",
     "examples": [
       {
         "km": "យើងត្រូវតែជៀសវាងធ្វើការច្រើនពេក",
@@ -52697,9 +52697,9 @@ window.KHMER_DATA = [
     "khmer": "baan taang os បានទាំងអស់",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1117_all_good.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1117_all_good.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1117_all_good.png",
+    "img_file": "1117_all_good.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1117_all_good.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1117_all_good.png",
     "examples": [
       {
         "km": "ធ្វើការបានទាំងអស់ហើយ",
@@ -52745,9 +52745,9 @@ window.KHMER_DATA = [
     "khmer": "praa kat naah! ប្រាកដណាស់!",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1118_sure.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1118_sure.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1118_sure.png",
+    "img_file": "1118_sure.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1118_sure.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1118_sure.png",
     "examples": [
       {
         "km": "គាត់នឹងមកចូលរួមប្រាកដណាស់?",
@@ -52793,9 +52793,9 @@ window.KHMER_DATA = [
     "khmer": "mên te ? មែនទេ ? - pit mên ?  ពិតមែន ? - pit teen ?  ពិតទែន ?",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1119_really.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1119_really.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1119_really.png",
+    "img_file": "1119_really.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1119_really.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1119_really.png",
     "examples": [
       {
         "km": "មែនទេ យើងត្រូវតែទៅក្នុងពេលនេះ?",
@@ -52841,9 +52841,9 @@ window.KHMER_DATA = [
     "khmer": "chkuat (informal) ឆ្កួត - chngarn nah មិនគួរឱ្យជឿ(meaning incredible)",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1120_crazy.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1120_crazy.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1120_crazy.png",
+    "img_file": "1120_crazy.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1120_crazy.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1120_crazy.png",
     "examples": [
       {
         "km": "គាត់ធ្វើការឆ្កួតណាស់រោងពេលនេះ?",
@@ -52894,9 +52894,9 @@ window.KHMER_DATA = [
     "khmer": "aschar  អស្ចារ្យ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1121_awesome.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1121_awesome.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1121_awesome.png",
+    "img_file": "1121_awesome.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1121_awesome.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1121_awesome.png",
     "examples": [
       {
         "km": "ការងារនេះអស្ចារ្យណាស់!",
@@ -52932,9 +52932,9 @@ window.KHMER_DATA = [
     "khmer": "suupaa  ស៊ុបពើ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1122_super.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1122_super.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1122_super.png",
+    "img_file": "1122_super.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1122_super.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1122_super.png",
     "examples": [
       {
         "km": "ស៊ុបពើ យើងបានធ្វើការនេះហើយ!",
@@ -52970,9 +52970,9 @@ window.KHMER_DATA = [
     "khmer": "bat sé  (formal) បដិសេធ - min yul tork  មិនយល់ព្រម - min yul មិនយល់",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1123_to_refuse.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1123_to_refuse.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1123_to_refuse.png",
+    "img_file": "1123_to_refuse.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1123_to_refuse.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1123_to_refuse.png",
     "examples": [
       {
         "km": "គាត់បានបដិសេធការស្នើសុំនេះ",
@@ -53028,9 +53028,9 @@ window.KHMER_DATA = [
     "khmer": "cham meul  ចាំមើល",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1124_we_ll_see.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1124_we_ll_see.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1124_we_ll_see.png",
+    "img_file": "1124_we_ll_see.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1124_we_ll_see.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1124_we_ll_see.png",
     "examples": [
       {
         "km": "ចាំមើលសាច់ការនឹង!",
@@ -53071,9 +53071,9 @@ window.KHMER_DATA = [
     "khmer": "char a ko sa l គួរឱ្យស្តាយ - daoy krak ជាអកុសល",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1125_unfortunately.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1125_unfortunately.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1125_unfortunately.png",
+    "img_file": "1125_unfortunately.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1125_unfortunately.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1125_unfortunately.png",
     "examples": [
       {
         "km": "គួរឱ្យស្តាយណាស់ គាត់មិនបានចូលរួមទេ?",
@@ -53124,9 +53124,9 @@ window.KHMER_DATA = [
     "khmer": "sam nang lqaa សំណាងល្អ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1126_fortunately.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1126_fortunately.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1126_fortunately.png",
+    "img_file": "1126_fortunately.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1126_fortunately.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1126_fortunately.png",
     "examples": [
       {
         "km": "សំណាងល្អណាស់ យើងបានជួបគ្នាក្នុងករណីនេះ!",
@@ -53172,9 +53172,9 @@ window.KHMER_DATA = [
     "khmer": "leung saen sran លេងឱ្យសប្បាយ - ryk-reay baan heuy រីករាយ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1127_have_fun.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1127_have_fun.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1127_have_fun.png",
+    "img_file": "1127_have_fun.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1127_have_fun.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1127_have_fun.png",
     "examples": [
       {
         "km": "នៅពេលទៅស្រុកឆ្ងាយ សូមលេងឱ្យសប្បាយឱ្យបានច្រើន!",
@@ -53225,9 +53225,9 @@ window.KHMER_DATA = [
     "khmer": "Nyam oy chraen chraen ញ៉ាំអោយច្រើនៗ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1128_enjoy_your_meal.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1128_enjoy_your_meal.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1128_enjoy_your_meal.png",
+    "img_file": "1128_enjoy_your_meal.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1128_enjoy_your_meal.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1128_enjoy_your_meal.png",
     "examples": [
       {
         "km": "ថ្ងៃនេះខ្ញុំធ្វើហើយ ញ៉ាំអោយច្រើនៗ ណា!",
@@ -53263,9 +53263,9 @@ window.KHMER_DATA = [
     "khmer": "Chul kaev ! ជល់កែវ - Choun por ! ជូនពរ",
     "pronunciation": "",
     "note": "chulជល់= to bump, to hit, to collide.\n\nChounជូន= To give, to offer, or to present. \n\nPorពរ= A blessing, a wish, or good fortune.",
-    "img_file": "png_360/1129_cheers.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1129_cheers.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1129_cheers.png",
+    "img_file": "1129_cheers.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1129_cheers.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1129_cheers.png",
     "examples": [
       {
         "km": "មកយើងជល់កែវសម្រាប់ការសម្រេចដោយមែន!",
@@ -53321,9 +53321,9 @@ window.KHMER_DATA = [
     "khmer": "kôm barâm កុំបារម្ភ",
     "pronunciation": "kom barom",
     "note": "",
-    "img_file": "png_360/1130_don_worry.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1130_don_worry.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1130_don_worry.png",
+    "img_file": "1130_don_worry.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1130_don_worry.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1130_don_worry.png",
     "examples": [
       {
         "km": "កុំបារម្ភ ការងារនេះនឹងបានសម្រេច!",
@@ -53364,9 +53364,9 @@ window.KHMER_DATA = [
     "khmer": "jiêu ជឿ",
     "pronunciation": "tchou",
     "note": "",
-    "img_file": "png_360/1131_to_believe.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1131_to_believe.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1131_to_believe.png",
+    "img_file": "1131_to_believe.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1131_to_believe.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1131_to_believe.png",
     "examples": [
       {
         "km": "ខ្ញុំជឿអ្នកដោយមែន!",
@@ -53412,9 +53412,9 @@ window.KHMER_DATA = [
     "khmer": "slap ស្លាប់",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1132_to_die.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1132_to_die.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1132_to_die.png",
+    "img_file": "1132_to_die.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1132_to_die.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1132_to_die.png",
     "examples": [
       {
         "km": "គាត់បានស្លាប់នៅស្រុកខ្មែរ",
@@ -53460,9 +53460,9 @@ window.KHMER_DATA = [
     "khmer": "kohak កុហក - koh កុហ (informal)",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1133_to_lie.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1133_to_lie.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1133_to_lie.png",
+    "img_file": "1133_to_lie.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1133_to_lie.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1133_to_lie.png",
     "examples": [
       {
         "km": "កុំបារម្ភ ខ្ញុំមិនដែលកុហកអ្នកទេ!",
@@ -53523,9 +53523,9 @@ window.KHMER_DATA = [
     "khmer": "tov daer oy sok sabay ទៅដើរឱ្យសុខសប្បាយ",
     "pronunciation": "",
     "note": "\"tov daer oy sok sabay\" ទៅដើរឱ្យសុខសប្បាយ literally means: \"Go walk/travel and be peaceful and happy.\"",
-    "img_file": "png_360/1134_have_nice_trip.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1134_have_nice_trip.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1134_have_nice_trip.png",
+    "img_file": "1134_have_nice_trip.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1134_have_nice_trip.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1134_have_nice_trip.png",
     "examples": [
       {
         "km": "ទៅដើរឱ្យសុខសប្បាយ ណា កុំបារម្ភពីការងារទេ!",
@@ -53571,9 +53571,9 @@ window.KHMER_DATA = [
     "khmer": "Mœl thae kluon aeng  មើលថែខ្លួនឯង",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1135_take_care.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1135_take_care.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1135_take_care.png",
+    "img_file": "1135_take_care.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1135_take_care.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1135_take_care.png",
     "examples": [
       {
         "km": "កុំបារម្ភ មើលថែខ្លួនឯងទៅ!",
@@ -53609,9 +53609,9 @@ window.KHMER_DATA = [
     "khmer": "sa-nav  សើច",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1136_to_laugh.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1136_to_laugh.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1136_to_laugh.png",
+    "img_file": "1136_to_laugh.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1136_to_laugh.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1136_to_laugh.png",
     "examples": [
       {
         "km": "គាត់បានសើចនឹងពេលដែលយើងនិយាយគ្នា",
@@ -53657,9 +53657,9 @@ window.KHMER_DATA = [
     "khmer": "doas ដោះ - doas khao ao ដោះខោអាវ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1137_to_take_off.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1137_to_take_off.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1137_to_take_off.png",
+    "img_file": "1137_to_take_off.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1137_to_take_off.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1137_to_take_off.png",
     "examples": [
       {
         "km": "សូមដោះស្បែកជើងមុនចូលក្នុងផ្ទះ។",
@@ -53710,9 +53710,9 @@ window.KHMER_DATA = [
     "khmer": "mean arom  មានអារម្មណ៍",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1138_to_feel.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1138_to_feel.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1138_to_feel.png",
+    "img_file": "1138_to_feel.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1138_to_feel.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1138_to_feel.png",
     "examples": [
       {
         "km": "ខ្ញុំមានអារម្មណ៍ថាថ្ងៃនេះល្អណាស់?",
@@ -53753,9 +53753,9 @@ window.KHMER_DATA = [
     "khmer": "1. ព្យាយាម (phea-yeam) : To try / To strive / To make an effort\n / To attempt\n\n2. សាកល្បង (sak-lbong) : To test / To try out / To experiment\n\nសាក (sak) = To test / To check\n\nល្បង (lbong) = To test / To trial \n\n3. សាក...មើល (sak ... meul) : To give (something) a try / To try doing \n\nStructure : សាក (sak = to test) + action Verb  + មើល (meul = to look at /to see)",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1139_to_try.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1139_to_try.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1139_to_try.png",
+    "img_file": "1139_to_try.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1139_to_try.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1139_to_try.png",
     "examples": [
       {
         "km": "កុំបារម្ភ ព្យាយាមមើលថែខ្លួនឯង ណា!",
@@ -53816,9 +53816,9 @@ window.KHMER_DATA = [
     "khmer": "sman  ស្មាន",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1140_to_guess.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1140_to_guess.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1140_to_guess.png",
+    "img_file": "1140_to_guess.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1140_to_guess.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1140_to_guess.png",
     "examples": [
       {
         "km": "ខ្ញុំមិនដែលស្មានថាគាត់នឹងនិយាយមែនទេ?",
@@ -53859,9 +53859,9 @@ window.KHMER_DATA = [
     "khmer": "lat tha phiep លទ្ធភាព",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1141_possibility.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1141_possibility.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1141_possibility.png",
+    "img_file": "1141_possibility.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1141_possibility.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1141_possibility.png",
     "examples": [
       {
         "km": "គ្មានលទ្ធភាពទេ",
@@ -53917,9 +53917,9 @@ window.KHMER_DATA = [
     "khmer": "khcel ខ្ជិល",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1142_lazy.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1142_lazy.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1142_lazy.png",
+    "img_file": "1142_lazy.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1142_lazy.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1142_lazy.png",
     "examples": [
       {
         "km": "ថ្ងៃនេះខ្ញុំខ្ជិលធ្វើការណាស់?",
@@ -53965,9 +53965,9 @@ window.KHMER_DATA = [
     "khmer": "chhlœuy  ឈ្លើយ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1143_rude.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1143_rude.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1143_rude.png",
+    "img_file": "1143_rude.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1143_rude.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1143_rude.png",
     "examples": [
       {
         "km": "កុំនិយាយបែបចំហ្លើយណាស់ មិនល្អទេ?",
@@ -54013,9 +54013,9 @@ window.KHMER_DATA = [
     "khmer": "kuor som  គួរសម",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1144_polite.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1144_polite.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1144_polite.png",
+    "img_file": "1144_polite.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1144_polite.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1144_polite.png",
     "examples": [
       {
         "km": "គាត់ចេះនិយាយដោយគួរសមនឹងគ្រូ",
@@ -54061,9 +54061,9 @@ window.KHMER_DATA = [
     "khmer": "min-kuor-som  មិនគួរសម - chhlœuy  ឈ្លើយ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1145_impolite.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1145_impolite.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1145_impolite.png",
+    "img_file": "1145_impolite.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1145_impolite.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1145_impolite.png",
     "examples": [
       {
         "km": "កុំឈ្លើយ ព្យាយាមនិយាយឱ្យគួរសម!",
@@ -54104,9 +54104,9 @@ window.KHMER_DATA = [
     "khmer": "qu saa",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1146_diligent.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1146_diligent.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1146_diligent.png",
+    "img_file": "1146_diligent.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1146_diligent.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1146_diligent.png",
     "examples": [
       {
         "km": "គាត់ជាអ្នកឧស្សាហ៍ណាស់។?",
@@ -54142,9 +54142,9 @@ window.KHMER_DATA = [
     "khmer": "niyey craen និយាយច្រើន",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1147_talkative.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1147_talkative.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1147_talkative.png",
+    "img_file": "1147_talkative.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1147_talkative.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1147_talkative.png",
     "examples": [
       {
         "km": "គាត់ជាមនុស្សនិយាយច្រើន។",
@@ -54180,9 +54180,9 @@ window.KHMER_DATA = [
     "khmer": "praa can ប្រចណ្ឌ",
     "pronunciation": "",
     "note": "To be envious (of someone) or To envy (someone) = chro-naenច្រណែន",
-    "img_file": "png_360/1148_to_be_jealous.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1148_to_be_jealous.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1148_to_be_jealous.png",
+    "img_file": "1148_to_be_jealous.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1148_to_be_jealous.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1148_to_be_jealous.png",
     "examples": [
       {
         "km": "គាត់ប្រចណ្ឌប្រពន្ធរបស់គាត់ណាស់។?",
@@ -54228,9 +54228,9 @@ window.KHMER_DATA = [
     "khmer": "loy nah ! ឡូយណាស់ !",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1149_so_cool.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1149_so_cool.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1149_so_cool.png",
+    "img_file": "1149_so_cool.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1149_so_cool.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1149_so_cool.png",
     "examples": [
       {
         "km": "អាវនេះឡូយណាស់ !",
@@ -54281,9 +54281,9 @@ window.KHMER_DATA = [
     "khmer": "khnum min praa kan tee ខ្ញុំមិនប្រកាន់ទេ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1150_don_mind.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1150_don_mind.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1150_don_mind.png",
+    "img_file": "1150_don_mind.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1150_don_mind.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1150_don_mind.png",
     "examples": [
       {
         "km": "ខ្ញុំមិនប្រកាន់ទេ",
@@ -54319,9 +54319,9 @@ window.KHMER_DATA = [
     "khmer": "khmien qwey baan mook daoy niey tee គ្មានអ្វីបានមកដោយងាយទេ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1151_nothing_comes_easy.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1151_nothing_comes_easy.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1151_nothing_comes_easy.png",
+    "img_file": "1151_nothing_comes_easy.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1151_nothing_comes_easy.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1151_nothing_comes_easy.png",
     "examples": [
       {
         "km": "គ្មានអ្វីបានមកដោយងាយទេ?",
@@ -54357,9 +54357,9 @@ window.KHMER_DATA = [
     "khmer": "kom qien qey កុំអៀនអី",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1152_don_be_shy.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1152_don_be_shy.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1152_don_be_shy.png",
+    "img_file": "1152_don_be_shy.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1152_don_be_shy.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1152_don_be_shy.png",
     "examples": [
       {
         "km": "កុំអៀនអី",
@@ -54395,9 +54395,9 @@ window.KHMER_DATA = [
     "khmer": "cii wit kii cia kaa taa suu ជីវិតគឺជារឿងការតស៊ូ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1153_life_is_struggle.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1153_life_is_struggle.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1153_life_is_struggle.png",
+    "img_file": "1153_life_is_struggle.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1153_life_is_struggle.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1153_life_is_struggle.png",
     "examples": [
       {
         "km": "ជីវិតគឺជារឿងការតស៊ូ",
@@ -54433,9 +54433,9 @@ window.KHMER_DATA = [
     "khmer": "kuu kum nuu គំនូរ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1154_painting.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1154_painting.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1154_painting.png",
+    "img_file": "1154_painting.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1154_painting.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1154_painting.png",
     "examples": [
       {
         "km": "ខ្ញុំចូលចិត្តមើលគំនូរ។",
@@ -54471,9 +54471,9 @@ window.KHMER_DATA = [
     "khmer": "khnum qat khwal tee ខ្ញុំអត់ខ្វល់ទេ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1155_don_care.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1155_don_care.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1155_don_care.png",
+    "img_file": "1155_don_care.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1155_don_care.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1155_don_care.png",
     "examples": [
       {
         "km": "ខ្ញុំអត់ខ្វល់ទេ",
@@ -54509,9 +54509,9 @@ window.KHMER_DATA = [
     "khmer": "peel wee lie dae lien nah ពេលវេលាដើរលឿនណាស់",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1156_time_flies.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1156_time_flies.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1156_time_flies.png",
+    "img_file": "1156_time_flies.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1156_time_flies.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1156_time_flies.png",
     "examples": [
       {
         "km": "ពេលវេលាដើរលឿនណាស់?",
@@ -54547,9 +54547,9 @@ window.KHMER_DATA = [
     "khmer": "kom khceah chciey peel wee lie robuh neak កុំខាតពេលពេលវេលារបស់អ្នក",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1157_don_waste_your.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1157_don_waste_your.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1157_don_waste_your.png",
+    "img_file": "1157_don_waste_your.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1157_don_waste_your.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1157_don_waste_your.png",
     "examples": [
       {
         "km": "កុំខាតពេលពេលវេលារបស់អ្នក",
@@ -54585,9 +54585,9 @@ window.KHMER_DATA = [
     "khmer": "kdaw haey saem ក្តៅហុយសែង",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1158_hot_and_humid.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1158_hot_and_humid.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1158_hot_and_humid.png",
+    "img_file": "1158_hot_and_humid.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1158_hot_and_humid.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1158_hot_and_humid.png",
     "examples": [
       {
         "km": "ថ្ងៃនេះអាកាសធាតុក្តៅហុយសែង។",
@@ -54623,9 +54623,9 @@ window.KHMER_DATA = [
     "khmer": "rↄↄ douw រដូវ / khae ខែ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1159_season.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1159_season.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1159_season.png",
+    "img_file": "1159_season.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1159_season.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1159_season.png",
     "examples": [
       {
         "km": "កម្ពុជាមានរដូវពីរ។",
@@ -54661,9 +54661,9 @@ window.KHMER_DATA = [
     "khmer": "rↄↄ douw wↄↄ saa រដូវវស្សា / rↄↄ douw pliɘȠ រដូវភ្លៀង",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1160_rainy_season.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1160_rainy_season.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1160_rainy_season.png",
+    "img_file": "1160_rainy_season.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1160_rainy_season.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1160_rainy_season.png",
     "examples": [
       {
         "km": "រដូវវស្សាមានភ្លៀងច្រើន។",
@@ -54699,9 +54699,9 @@ window.KHMER_DATA = [
     "khmer": "rↄↄ douw praȠ រដូវប្រាំង / rↄↄ douw kdaw រដូវក្តៅ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1161_dry_season.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1161_dry_season.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1161_dry_season.png",
+    "img_file": "1161_dry_season.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1161_dry_season.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1161_dry_season.png",
     "examples": [
       {
         "km": "រដូវប្រាំង",
@@ -54742,9 +54742,9 @@ window.KHMER_DATA = [
     "khmer": "praa cam thgnay ប្រចាំថ្ងៃ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1162_daily.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1162_daily.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1162_daily.png",
+    "img_file": "1162_daily.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1162_daily.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1162_daily.png",
     "examples": [
       {
         "km": "ប្រចាំថ្ងៃ",
@@ -54780,9 +54780,9 @@ window.KHMER_DATA = [
     "khmer": "praa cam khae ប្រចាំខែ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1163_monthly.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1163_monthly.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1163_monthly.png",
+    "img_file": "1163_monthly.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1163_monthly.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1163_monthly.png",
     "examples": [
       {
         "km": "ប្រចាំខែ",
@@ -54818,9 +54818,9 @@ window.KHMER_DATA = [
     "khmer": "praa cam sap pa daa ប្រចាំសប្តាហ៍",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1164_weekly.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1164_weekly.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1164_weekly.png",
+    "img_file": "1164_weekly.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1164_weekly.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1164_weekly.png",
     "examples": [
       {
         "km": "ប្រចាំសប្តាហ៍",
@@ -54856,9 +54856,9 @@ window.KHMER_DATA = [
     "khmer": "praa cam chnam ប្រចាំឆ្នាំ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1165_yearly.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1165_yearly.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1165_yearly.png",
+    "img_file": "1165_yearly.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1165_yearly.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1165_yearly.png",
     "examples": [
       {
         "km": "ប្រចាំឆ្នាំ",
@@ -54894,9 +54894,9 @@ window.KHMER_DATA = [
     "khmer": "tum loep praa cam thgnay ធ្លាប់ប្រចាំថ្ងៃ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1166_daily_routine.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1166_daily_routine.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1166_daily_routine.png",
+    "img_file": "1166_daily_routine.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1166_daily_routine.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1166_daily_routine.png",
     "examples": [
       {
         "km": "ទម្លាប់ប្រចាំថ្ងៃរបស់ខ្ញុំគឺការក្រោកឡើងម៉ោង៦ព្រឹក។?",
@@ -54942,9 +54942,9 @@ window.KHMER_DATA = [
     "khmer": "cam naȠ cam noul cet ចំណង់ចំណូលចិត្ត",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1167_hobby.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1167_hobby.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1167_hobby.png",
+    "img_file": "1167_hobby.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1167_hobby.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1167_hobby.png",
     "examples": [
       {
         "km": "តើចំណង់ចំណូលចិត្តរបស់អ្នកគឺជាអ្វី?",
@@ -54995,9 +54995,9 @@ window.KHMER_DATA = [
     "khmer": "kom ko hak កុំកុហក",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1168_don_lie.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1168_don_lie.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1168_don_lie.png",
+    "img_file": "1168_don_lie.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1168_don_lie.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1168_don_lie.png",
     "examples": [
       {
         "km": "កុំកុហក",
@@ -55033,9 +55033,9 @@ window.KHMER_DATA = [
     "khmer": "kdɘy sraa may khlaay cie kaa pit ក្តីស្រមៃក្លាយជាការពិត",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1169_dreams_come_true.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1169_dreams_come_true.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1169_dreams_come_true.png",
+    "img_file": "1169_dreams_come_true.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1169_dreams_come_true.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1169_dreams_come_true.png",
     "examples": [
       {
         "km": "ក្តីស្រមៃក្លាយជាការពិត",
@@ -55071,9 +55071,9 @@ window.KHMER_DATA = [
     "khmer": "kom bah baȠ kdɘy sraa may robuh neak កុំបោះបង់ក្តីស្រមៃរបស់អ្នក",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1170_don_give_up.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1170_don_give_up.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1170_don_give_up.png",
+    "img_file": "1170_don_give_up.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1170_don_give_up.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1170_don_give_up.png",
     "examples": [
       {
         "km": "កុំបោះបង់ក្តីស្រមៃរបស់អ្នក",
@@ -55109,9 +55109,9 @@ window.KHMER_DATA = [
     "khmer": "mean nat មានណាត់",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1171_to_have_an.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1171_to_have_an.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1171_to_have_an.png",
+    "img_file": "1171_to_have_an.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1171_to_have_an.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1171_to_have_an.png",
     "examples": [
       {
         "km": "ខ្ញុំមានណាត់នៅម៉ោងដប់ព្រឹក។?",
@@ -55147,9 +55147,9 @@ window.KHMER_DATA = [
     "khmer": "qao kah ឱកាស",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1172_opportunity.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1172_opportunity.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1172_opportunity.png",
+    "img_file": "1172_opportunity.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1172_opportunity.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1172_opportunity.png",
     "examples": [
       {
         "km": "នេះជាឱកាសល្អសម្រាប់យើង។?",
@@ -55185,9 +55185,9 @@ window.KHMER_DATA = [
     "khmer": "day kuu ដៃគូ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1173_partner.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1173_partner.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1173_partner.png",
+    "img_file": "1173_partner.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1173_partner.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1173_partner.png",
     "examples": [
       {
         "km": "គាត់ជាដៃគូអាជីវកម្មរបស់ខ្ញុំ។",
@@ -55223,9 +55223,9 @@ window.KHMER_DATA = [
     "khmer": "krom kaania ក្រុមការងារ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1174_team.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1174_team.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1174_team.png",
+    "img_file": "1174_team.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1174_team.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1174_team.png",
     "examples": [
       {
         "km": "ក្រុមការងារយើងធ្វើការជាមួយគ្នា។",
@@ -55261,9 +55261,9 @@ window.KHMER_DATA = [
     "khmer": "niɘ yuɘk praa te bat នាយកប្រតិបត្តិ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1175_ceo.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1175_ceo.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1175_ceo.png",
+    "img_file": "1175_ceo.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1175_ceo.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1175_ceo.png",
     "examples": [
       {
         "km": "គាត់ជានាយកប្រតិបត្តិក្រុមហ៊ុន។",
@@ -55299,9 +55299,9 @@ window.KHMER_DATA = [
     "khmer": "mcah krom hun ម្ចាស់ក្រុមហ៊ុន",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1176_company_owner.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1176_company_owner.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1176_company_owner.png",
+    "img_file": "1176_company_owner.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1176_company_owner.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1176_company_owner.png",
     "examples": [
       {
         "km": "គាត់ជាម្ចាស់ក្រុមហ៊ុនតូចមួយ។",
@@ -55337,9 +55337,9 @@ window.KHMER_DATA = [
     "khmer": "tweu baan lqaa nah ធ្វើបានល្អណាស់",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1177_well_done.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1177_well_done.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1177_well_done.png",
+    "img_file": "1177_well_done.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1177_well_done.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1177_well_done.png",
     "examples": [
       {
         "km": "ទោះបីពិបាក តែអ្នកធ្វើបានល្អណាស់។?",
@@ -55385,9 +55385,9 @@ window.KHMER_DATA = [
     "khmer": "meul tuu rɘ tuɘh មើលទូរទស្សន៍",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1178_watch_tv.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1178_watch_tv.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1178_watch_tv.png",
+    "img_file": "1178_watch_tv.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1178_watch_tv.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1178_watch_tv.png",
     "examples": [
       {
         "km": "ពេលល្ងាចខ្ញុំមើលទូរទស្សន៍។?",
@@ -55423,9 +55423,9 @@ window.KHMER_DATA = [
     "khmer": "karnhloanh nis  ក្នុងករណីនេះ",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1179_in_this_case.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1179_in_this_case.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1179_in_this_case.png",
+    "img_file": "1179_in_this_case.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1179_in_this_case.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1179_in_this_case.png",
     "examples": [
       {
         "km": "ក្នុងករណីនេះ យើងត្រូវតែប្រយ័ត្ន!",
@@ -55471,9 +55471,9 @@ window.KHMER_DATA = [
     "khmer": "chro-naen ច្រណែន",
     "pronunciation": "",
     "note": "to be jealous, to be possessive = praa canប្រចណ្ឌ",
-    "img_file": "png_360/1180_to_be_envious.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1180_to_be_envious.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1180_to_be_envious.png",
+    "img_file": "1180_to_be_envious.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1180_to_be_envious.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1180_to_be_envious.png",
     "examples": [
       {
         "km": "គាត់ច្រណែនអ្នកផ្សេងដែលមានការងារល្អ។?",
@@ -55524,9 +55524,9 @@ window.KHMER_DATA = [
     "khmer": "To nak to nung ទំនាក់ទំនង",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1181_relationship.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1181_relationship.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1181_relationship.png",
+    "img_file": "1181_relationship.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1181_relationship.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1181_relationship.png",
     "examples": [
       {
         "km": "ទំនាក់ទំនងរវាងខ្ញុំនិងគ្រួសារល្អខ្លាំង",
@@ -55572,9 +55572,9 @@ window.KHMER_DATA = [
     "khmer": "Ro-veang  រវាង",
     "pronunciation": "",
     "note": "",
-    "img_file": "png_360/1182_between.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1182_between.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1182_between.png",
+    "img_file": "1182_between.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1182_between.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1182_between.png",
     "examples": [
       {
         "km": "ទំនាក់ទំនងរវាងខ្ញុំនិងគាត់ល្អណាស់។?",
@@ -55625,9 +55625,9 @@ window.KHMER_DATA = [
     "khmer": "Tuoh-bei-chea ... kor-doy - ទោះបីជា ... ក៏ដោយ",
     "pronunciation": "",
     "note": "Nevertheless = tou yea nang ka doyទោះយ៉ាងណាក៏ដោយ",
-    "img_file": "png_360/1183_december.png",
-    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1183_december.png",
-    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/png_360/1183_december.png",
+    "img_file": "1183_even_though.png",
+    "img": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1183_even_though.png",
+    "image": "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/1183_even_though.png",
     "examples": [
       {
         "km": "ទោះបីពិបាក ក៏ខ្ញុំនៅតែធ្វើដែរ។?",
