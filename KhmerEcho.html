@@ -45,7 +45,7 @@
     .screen { display: none; flex-direction: column; gap: 10px; flex: 1; min-height: 0; overflow: hidden; position: relative; z-index: 2; background: #000000; }
     .screen.active { display: flex; }
     #screen-menu.active, #screen-quit.active { justify-content: center; overflow-y: auto; }
-    #screen-quiz.active { justify-content: space-between; }
+    #screen-quiz.active, #screen-dialogue.active { justify-content: space-between; }
     .menu-box { text-align: center; display: flex; flex-direction: column; align-items: center; gap: 16px; padding: 26px 18px; background: #08080a; border: 1px solid var(--border); border-radius: 26px; box-shadow: var(--panel-3d); }
     .hero-logo-wrap { width: 124px; height: 124px; border-radius: 28px; padding: 8px; background: #050506; border: 1px solid var(--accent-border); box-shadow: 0 8px 0 #000000, 0 16px 32px rgba(0, 0, 0, 0.85), 0 0 28px rgba(247, 220, 121, 0.16); display: flex; align-items: center; justify-content: center; }
     .hero-logo { width: 100%; height: 100%; object-fit: contain; border-radius: 20px; display: block; -webkit-user-drag: none; }
@@ -53,7 +53,8 @@
     .brand-title span { color: var(--accent-bright); }
     .sync-status { font-size: 0.8rem; color: var(--muted); min-height: 1em; }
     .menu-actions { width: 100%; max-width: 320px; display: flex; flex-direction: column; gap: 14px; }
-    button { appearance: none; -webkit-appearance: none; font-family: "DM Sans", sans-serif; border: 1px solid rgba(255, 255, 255, 0.18); background: #1c1e26; color: var(--text); font-size: 0.94rem; font-weight: 700; padding: 11px 16px; border-radius: 15px; cursor: pointer; transform: perspective(750px) rotateX(3deg) translateY(0); box-shadow: var(--btn-3d-dark); transition: transform 0.12s ease, box-shadow 0.12s ease, border-color 0.15s ease, background 0.15s ease, opacity 0.15s ease; opacity: 1; }
+    button, input { font-family: "DM Sans", sans-serif; }
+    button { appearance: none; -webkit-appearance: none; border: 1px solid rgba(255, 255, 255, 0.18); background: #1c1e26; color: var(--text); font-size: 0.94rem; font-weight: 700; padding: 11px 16px; border-radius: 15px; cursor: pointer; transform: perspective(750px) rotateX(3deg) translateY(0); box-shadow: var(--btn-3d-dark); transition: transform 0.12s ease, box-shadow 0.12s ease, border-color 0.15s ease, background 0.15s ease, opacity 0.15s ease; opacity: 1; }
     button:active:not(:disabled) { transform: perspective(750px) rotateX(0deg) translateY(4px); box-shadow: var(--btn-3d-dark-active); }
     button:disabled { opacity: 0.38; cursor: not-allowed; pointer-events: none; box-shadow: none; transform: none; }
     button.primary { border: 1px solid var(--accent-border); background: #4a370a; color: var(--accent-bright); box-shadow: var(--btn-3d-gold); opacity: 1; }
@@ -116,6 +117,23 @@
     .example-khmer { color: #ffffff; font-weight: 600; font-size: 0.88rem; line-height: 1.3; overflow-wrap: anywhere; }
     .example-phonetic { color: var(--accent-bright); font-weight: 600; font-size: 0.79rem; line-height: 1.25; overflow-wrap: anywhere; }
     .example-english { color: var(--text-secondary); font-size: 0.78rem; line-height: 1.25; overflow-wrap: anywhere; }
+    .dialogue-header-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-shrink: 0; padding-bottom: 6px; border-bottom: 1px solid rgba(255, 255, 255, 0.14); }
+    .dialogue-brand-group { display: flex; align-items: center; gap: 8px; }
+    .dialogue-mini-logo { width: 28px; height: 28px; object-fit: contain; border-radius: 8px; border: 1px solid var(--accent-border); background: #08080a; padding: 2px; }
+    .dialogue-topic-pill { font-size: 0.76rem; color: var(--accent-bright); background: #261f0e; border: 1px solid var(--accent-border); border-radius: 999px; padding: 3px 10px; font-weight: 700; }
+    .chat-log { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; padding: 4px 2px; -webkit-user-select: text; user-select: text; }
+    .chat-msg { max-width: 90%; padding: 9px 12px; border-radius: 14px; font-size: 0.84rem; line-height: 1.35; border: 1px solid rgba(255, 255, 255, 0.14); display: flex; flex-direction: column; gap: 3px; }
+    .chat-msg.ai { align-self: flex-start; background: #0e0e12; border-color: var(--accent-border); }
+    .chat-msg.user { align-self: flex-end; background: #4a370a; border-color: var(--accent-bright); color: #fff8d6; }
+    .chat-meta { font-size: 0.7rem; color: var(--accent-bright); font-weight: 800; }
+    .chat-rom { color: var(--accent-bright); font-weight: 700; font-size: 0.82rem; }
+    .chat-km { color: #ffffff; font-size: 0.86rem; }
+    .chat-en { color: var(--text-secondary); font-size: 0.77rem; }
+    .chat-inline-actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+    .chat-chip { padding: 4px 9px; font-size: 0.72rem; border-radius: 10px; border: 1px solid var(--accent-border); background: #261f0e; color: var(--accent-bright); box-shadow: none; transform: none; }
+    .chat-input-row { display: grid; grid-template-columns: 1fr auto auto; gap: 7px; flex-shrink: 0; align-items: center; }
+    .chat-input { width: 100%; background: #08080a; color: #ffffff; border: 1px solid var(--accent-border); border-radius: 13px; padding: 10px 12px; font-size: 0.86rem; outline: none; -webkit-user-select: text; user-select: text; }
+    .chat-input-row button { padding: 10px 12px; font-size: 0.8rem; }
     .bottom-action { width: 100%; min-height: 54px; padding: 4px 0 10px; flex-shrink: 0; display: flex; align-items: flex-start; position: relative; z-index: 3; }
     .bottom-action button { width: 100%; }
     .modal-backdrop { position: fixed; inset: 0; z-index: 999; background: rgba(0, 0, 0, 0.86); backdrop-filter: blur(6px); display: flex; align-items: center; justify-content: center; padding: 16px; }
@@ -145,6 +163,7 @@
         <div id="sync-status" class="sync-status"></div>
         <div class="menu-actions">
           <button id="btn-go-quiz" type="button" class="primary">Go to quiz</button>
+          <button id="btn-go-dialogue" type="button" class="primary">Free Dialogue (EN → KM)</button>
           <button id="btn-quit" type="button" class="quit-btn">Quit</button>
         </div>
       </div>
@@ -198,6 +217,23 @@
       </div>
       <div class="bottom-action">
         <button id="btn-next" type="button" class="primary hidden">Next word / expression</button>
+      </div>
+    </section>
+    <section id="screen-dialogue" class="screen">
+      <div class="card">
+        <div class="dialogue-header-row">
+          <div class="dialogue-brand-group">
+            <img src="KhmerEcho Logo1 détouré.png" alt="KhmerEcho Logo" class="dialogue-mini-logo" />
+            <div class="fire-title" style="margin-bottom:0;">DIALOGUE</div>
+          </div>
+          <span id="dialogue-topic-pill" class="dialogue-topic-pill">Topic: Open</span>
+        </div>
+        <div id="dialogue-log" class="chat-log"></div>
+        <div class="chat-input-row">
+          <input id="dialogue-input" class="chat-input" type="text" placeholder="Type in English (or topic market / food)..." autocomplete="off" />
+          <button id="btn-dialogue-mic" type="button">Mic</button>
+          <button id="btn-dialogue-send" type="button" class="primary">Send</button>
+        </div>
       </div>
     </section>
     <section id="screen-quit" class="screen">
@@ -276,6 +312,7 @@
       const syncStatusEl = document.getElementById("sync-status");
       const screenMenu = document.getElementById("screen-menu");
       const screenQuiz = document.getElementById("screen-quiz");
+      const screenDialogue = document.getElementById("screen-dialogue");
       const screenQuit = document.getElementById("screen-quit");
       const btnMenu = document.getElementById("btn-menu");
       const quizCard = document.getElementById("quiz-card");
@@ -542,10 +579,10 @@
       function showScreen(target) {
         if (!target || modalOpen) return;
         stopAudio();
-        [screenMenu, screenQuiz, screenQuit].forEach(s => s && s.classList.remove("active"));
+        [screenMenu, screenQuiz, screenDialogue, screenQuit].forEach(s => s && s.classList.remove("active"));
         target.classList.add("active");
         appRoot.classList.toggle("is-menu", target === screenMenu);
-        btnMenu.classList.toggle("hidden", target !== screenQuiz);
+        btnMenu.classList.toggle("hidden", target !== screenQuiz && target !== screenDialogue);
       }
       function shuffleIndices(len) {
         const arr = Array.from({ length: len }, (_, i) => i);
@@ -715,6 +752,120 @@
           if (!modalOpen) setNextButtonState(true);
         }
       }
+
+      const dialogueLogEl = document.getElementById("dialogue-log");
+      const dialogueInputEl = document.getElementById("dialogue-input");
+      const dialogueTopicPill = document.getElementById("dialogue-topic-pill");
+      const btnDialogueSend = document.getElementById("btn-dialogue-send");
+      const btnDialogueMic = document.getElementById("btn-dialogue-mic");
+      const TOPICS = {
+        open: { label: "Open", en: "Free conversation in English. Pick a topic inside chat anytime or ask anything.", rom: "sŏuos-dey! yoeung niyay ban.", km: "សួស្តី! យើងនិយាយបាន។" },
+        market: { label: "Market", en: "Market: ask prices, bargain, or say what you want to buy.", rom: "bâng châng tinh avey?", km: "បងចង់ទិញអ្វី?" },
+        tuktuk: { label: "Tuk-Tuk", en: "Tuk-tuk: ask directions or where to go.", rom: "bâng tov na?", km: "បងទៅណា?" },
+        food: { label: "Food", en: "Food: order drinks or ask about sweetness.", rom: "bâng châng pisaa avey?", km: "បងចង់ពិសាអ្វី?" },
+        daily: { label: "Daily life", en: "Daily life: greetings and routines.", rom: "sŏkh sabbay te?", km: "សុខសប្បាយទេ?" }
+      };
+      let currentTopic = "open";
+      let dialogueInitialized = false;
+      let recInstance = null;
+      function setDialogueTopic(topicKey) {
+        currentTopic = TOPICS[topicKey] ? topicKey : "open";
+        dialogueTopicPill.textContent = `Topic: ${TOPICS[currentTopic].label}`;
+      }
+      function addDialogueBubble(role, label, en, rom, km, chips = []) {
+        const div = document.createElement("div");
+        div.className = `chat-msg ${role}`;
+        const meta = document.createElement("div"); meta.className = "chat-meta"; meta.textContent = label; div.appendChild(meta);
+        if (en) { const p = document.createElement("div"); p.className = "chat-en"; p.textContent = en; div.appendChild(p); }
+        if (rom) { const p = document.createElement("div"); p.className = "chat-rom"; p.textContent = rom; div.appendChild(p); }
+        if (km) { const p = document.createElement("div"); p.className = "chat-km"; p.textContent = km; div.appendChild(p); }
+        const actions = document.createElement("div"); actions.className = "chat-inline-actions";
+        if (km) {
+          const listenBtn = document.createElement("button"); listenBtn.type = "button"; listenBtn.className = "chat-chip"; listenBtn.textContent = "Listen KM";
+          listenBtn.addEventListener("click", () => speakOneSentence(km, ++playbackToken, true));
+          actions.appendChild(listenBtn);
+        }
+        chips.forEach(ch => {
+          const b = document.createElement("button"); b.type = "button"; b.className = "chat-chip"; b.textContent = ch.label;
+          b.addEventListener("click", () => handleDialogueMessage(ch.text));
+          actions.appendChild(b);
+        });
+        if (actions.childNodes.length) div.appendChild(actions);
+        dialogueLogEl.appendChild(div);
+        dialogueLogEl.scrollTop = dialogueLogEl.scrollHeight;
+      }
+      function findDatasetMatch(query) {
+        if (!Array.isArray(words) || !words.length) return null;
+        const q = query.toLowerCase();
+        const tokens = q.split(/[^a-z0-9]+/).filter(t => t.length >= 3);
+        let best = null, bestScore = 0;
+        for (const item of words) {
+          const en = getEnglishValue(item).toLowerCase();
+          if (!en) continue;
+          let score = 0;
+          if (q.includes(en)) score += 10;
+          for (const t of tokens) if (en.includes(t)) score += 2;
+          if (score > bestScore) { bestScore = score; best = item; }
+        }
+        return bestScore >= 2 ? best : null;
+      }
+      function buildDialogueReply(rawText) {
+        const lower = rawText.trim().toLowerCase();
+        const m = lower.match(/\b(?:topic|theme)\s+(market|tuktuk|tuk-tuk|food|daily|open)\b/);
+        if (m) {
+          const k = m[1].replace("-", "");
+          setDialogueTopic(k);
+          const t = TOPICS[k];
+          return { en: t.en, rom: t.rom, km: t.km, speak: true };
+        }
+        const matched = findDatasetMatch(lower);
+        if (matched) {
+          const ex = Array.isArray(matched.examples) && matched.examples[0] ? matched.examples[0] : null;
+          return { en: `For "${getEnglishValue(matched)}":`, rom: (ex && ex.ph) || matched.pronunciation || getKhmerValue(matched), km: (ex && ex.km) || getKhmerValue(matched), speak: true };
+        }
+        if (/price|cost|how much|cheap|discount|bargain|buy/.test(lower)) { setDialogueTopic("market"); return { en: "Ask price or discount:", rom: "tae vea mean domlay pon-mīan? / som cŏh thlaï ban te?", km: "តើវាមានតម្លៃប៉ុន្មាន? / សុំចុះថ្លៃបានទេ?", speak: true }; }
+        if (/tuk|taxi|left|right|where|go|hotel/.test(lower)) { setDialogueTopic("tuktuk"); return { en: "Directions:", rom: "bât chhveng nov phlouv kaeng.", km: "បត់ឆ្វេងនៅផ្លូវកែង។", speak: true }; }
+        if (/coffee|eat|food|water|sweet|drink/.test(lower)) { setDialogueTopic("food"); return { en: "Order:", rom: "khnhom châng ban kafae teuk-kok, kom pha-em pek.", km: "ខ្ញុំចង់បានកាហ្វេទឹកកក កុំផ្អែមពេក។", speak: true }; }
+        const t = TOPICS[currentTopic];
+        return { en: `Topic ${t.label} active:`, rom: t.rom, km: t.km, speak: false };
+      }
+      function handleDialogueMessage(text) {
+        const clean = (text || "").trim();
+        if (!clean || modalOpen) return;
+        addDialogueBubble("user", "You", clean, "", "");
+        const r = buildDialogueReply(clean);
+        addDialogueBubble("ai", "Partner (KM)", r.en, r.rom, r.km);
+        if (r.speak && r.km) speakOneSentence(r.km, ++playbackToken, true);
+      }
+      function startDialogue() {
+        if (modalOpen) return;
+        if (!words.length && Array.isArray(window.KHMER_DATA)) words = window.KHMER_DATA;
+        showScreen(screenDialogue);
+        if (!dialogueInitialized) {
+          dialogueInitialized = true;
+          setDialogueTopic("open");
+          addDialogueBubble("ai", "Partner (KM)", TOPICS.open.en, TOPICS.open.rom, TOPICS.open.km, [
+            { label: "Topic: Market", text: "topic market" },
+            { label: "Topic: Tuk-Tuk", text: "topic tuktuk" },
+            { label: "Topic: Food", text: "topic food" },
+            { label: "Topic: Daily life", text: "topic daily" }
+          ]);
+        }
+      }
+      document.getElementById("btn-go-dialogue").addEventListener("click", startDialogue);
+      btnDialogueSend.addEventListener("click", () => { const v = dialogueInputEl.value; dialogueInputEl.value = ""; handleDialogueMessage(v); });
+      dialogueInputEl.addEventListener("keydown", e => { if (e.key === "Enter") { const v = dialogueInputEl.value; dialogueInputEl.value = ""; handleDialogueMessage(v); } });
+      btnDialogueMic.addEventListener("click", () => {
+        const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+        if (!SR) { addDialogueBubble("ai", "Partner", "Voice input not supported here; type in English.", "", ""); return; }
+        try {
+          if (recInstance) { try { recInstance.stop(); } catch (_) {} }
+          recInstance = new SR(); recInstance.lang = "en-US";
+          recInstance.onresult = ev => { const t = ev.results?.[0]?.[0]?.transcript || ""; if (t) handleDialogueMessage(t); };
+          recInstance.start();
+        } catch (_) {}
+      });
+
       document.getElementById("btn-go-quiz").addEventListener("click", startQuiz);
       document.getElementById("btn-quit").addEventListener("click", () => { if (!modalOpen) { stopAudio(); try { window.close(); } catch (_) {} showScreen(screenQuit); } });
       document.getElementById("btn-back-menu").addEventListener("click", () => showScreen(screenMenu));
