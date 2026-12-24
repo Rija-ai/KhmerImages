@@ -26,6 +26,7 @@
       --accent-border: rgba(247, 220, 121, 0.72);
       --danger: #ef4444;
       --danger-border: rgba(239, 68, 68, 0.65);
+      --ok: #22c55e;
       --feu-bg: url("https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/feu.png");
       --btn-3d-dark: 0 6px 0 #000000, 0 13px 24px rgba(0, 0, 0, 0.9), inset 0 1px 0 rgba(255, 255, 255, 0.2);
       --btn-3d-dark-active: 0 1px 0 #000000, 0 3px 6px rgba(0, 0, 0, 0.75), inset 0 2px 6px rgba(0, 0, 0, 0.8);
@@ -45,16 +46,16 @@
     .screen { display: none; flex-direction: column; gap: 10px; flex: 1; min-height: 0; overflow: hidden; position: relative; z-index: 2; background: #000000; }
     .screen.active { display: flex; }
     #screen-menu.active, #screen-quit.active { justify-content: center; overflow-y: auto; }
-    #screen-quiz.active, #screen-dialogue.active { justify-content: space-between; }
-    .menu-box { text-align: center; display: flex; flex-direction: column; align-items: center; gap: 16px; padding: 26px 18px; background: #08080a; border: 1px solid var(--border); border-radius: 26px; box-shadow: var(--panel-3d); }
-    .hero-logo-wrap { width: 124px; height: 124px; border-radius: 28px; padding: 8px; background: #050506; border: 1px solid var(--accent-border); box-shadow: 0 8px 0 #000000, 0 16px 32px rgba(0, 0, 0, 0.85), 0 0 28px rgba(247, 220, 121, 0.16); display: flex; align-items: center; justify-content: center; }
+    #screen-quiz.active, #screen-echo.active, #screen-oral.active { justify-content: space-between; }
+    .menu-box { text-align: center; display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 22px 18px; background: #08080a; border: 1px solid var(--border); border-radius: 26px; box-shadow: var(--panel-3d); }
+    .hero-logo-wrap { width: 112px; height: 112px; border-radius: 28px; padding: 8px; background: #050506; border: 1px solid var(--accent-border); box-shadow: 0 8px 0 #000000, 0 16px 32px rgba(0, 0, 0, 0.85), 0 0 28px rgba(247, 220, 121, 0.16); display: flex; align-items: center; justify-content: center; }
     .hero-logo { width: 100%; height: 100%; object-fit: contain; border-radius: 20px; display: block; -webkit-user-drag: none; }
-    .brand-title { font-size: 2.05rem; font-weight: 800; letter-spacing: 0.04em; color: var(--text); margin: 0; }
+    .brand-title { font-size: 2rem; font-weight: 800; letter-spacing: 0.04em; color: var(--text); margin: 0; }
     .brand-title span { color: var(--accent-bright); }
     .sync-status { font-size: 0.8rem; color: var(--muted); min-height: 1em; }
-    .menu-actions { width: 100%; max-width: 320px; display: flex; flex-direction: column; gap: 14px; }
-    button, input { font-family: "DM Sans", sans-serif; }
-    button { appearance: none; -webkit-appearance: none; border: 1px solid rgba(255, 255, 255, 0.18); background: #1c1e26; color: var(--text); font-size: 0.94rem; font-weight: 700; padding: 11px 16px; border-radius: 15px; cursor: pointer; transform: perspective(750px) rotateX(3deg) translateY(0); box-shadow: var(--btn-3d-dark); transition: transform 0.12s ease, box-shadow 0.12s ease, border-color 0.15s ease, background 0.15s ease, opacity 0.15s ease; opacity: 1; }
+    .menu-actions { width: 100%; max-width: 340px; display: flex; flex-direction: column; gap: 12px; }
+    button, input, textarea { font-family: "DM Sans", sans-serif; }
+    button { appearance: none; -webkit-appearance: none; border: 1px solid rgba(255, 255, 255, 0.18); background: #1c1e26; color: var(--text); font-size: 0.92rem; font-weight: 700; padding: 10px 14px; border-radius: 15px; cursor: pointer; transform: perspective(750px) rotateX(3deg) translateY(0); box-shadow: var(--btn-3d-dark); transition: transform 0.12s ease, box-shadow 0.12s ease, border-color 0.15s ease, background 0.15s ease, opacity 0.15s ease; opacity: 1; }
     button:active:not(:disabled) { transform: perspective(750px) rotateX(0deg) translateY(4px); box-shadow: var(--btn-3d-dark-active); }
     button:disabled { opacity: 0.38; cursor: not-allowed; pointer-events: none; box-shadow: none; transform: none; }
     button.primary { border: 1px solid var(--accent-border); background: #4a370a; color: var(--accent-bright); box-shadow: var(--btn-3d-gold); opacity: 1; }
@@ -62,6 +63,8 @@
     button.quit-btn { border: 1px solid var(--danger-border); background: #5c1616; color: #fecaca; box-shadow: var(--btn-3d-danger); opacity: 1; }
     button.quit-btn:active:not(:disabled) { transform: perspective(750px) rotateX(0deg) translateY(4px); box-shadow: var(--btn-3d-danger-active); }
     button#btn-menu { font-size: 0.82rem; padding: 6px 12px; border-radius: 12px; color: var(--text-secondary); background: #1c1e26; transform: perspective(700px) rotateX(4deg) rotateY(4deg); opacity: 1; }
+    button.mic-icon-btn { width: 48px; height: 48px; padding: 0; display: inline-flex; align-items: center; justify-content: center; font-size: 1.25rem; border-radius: 14px; border: 1px solid var(--accent-border); background: #261f0e; color: var(--accent-bright); box-shadow: var(--btn-3d-gold); flex-shrink: 0; }
+    button.mic-icon-btn.is-listening { border-color: var(--danger); background: #6b1a1a; color: #fecaca; box-shadow: var(--btn-3d-danger); }
     button.audio-btn { border: 1px solid var(--accent-border); background: #4a370a; color: var(--accent-bright); padding: 8px 10px; font-size: 0.8rem; border-radius: 13px; box-shadow: var(--btn-3d-gold); width: 100%; line-height: 1.2; opacity: 1; }
     button.stop-active { border-color: var(--danger); color: #fecaca; background: #6b1a1a; box-shadow: var(--btn-3d-danger); opacity: 1; }
     button.note-mini-btn { font-size: 0.8rem; padding: 8px 12px; border-radius: 13px; border: 1px solid var(--accent-border); background: #261f0e; color: var(--accent-bright); box-shadow: var(--btn-3d-gold); width: 100%; opacity: 1; }
@@ -71,7 +74,7 @@
     .quiz-answer-bg-img { display: none; position: absolute; top: 16%; left: 50%; width: min(320px, 84%); height: 360px; transform: translateX(-50%); object-fit: cover; border-radius: 18px; opacity: 0.34; pointer-events: none; z-index: 0; -webkit-user-drag: none; }
     .card.is-answered .quiz-answer-bg-img.has-img { display: block; }
     .card > :not(.quiz-answer-bg-img) { position: relative; z-index: 1; }
-    .fire-title { display: inline-block; font-family: "DM Sans", sans-serif; font-size: 0.88rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; line-height: 1.15; color: #ffffff; background-image: linear-gradient(180deg, rgba(0, 0, 0, 0.25) 0%, rgba(0, 0, 0, 0.42) 100%), var(--feu-bg); background-size: cover; background-position: center; padding: 4px 12px 5px; margin: 0 0 6px; white-space: nowrap; width: fit-content; }
+    .fire-title { display: inline-block; font-family: "DM Sans", sans-serif; font-size: 0.84rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; line-height: 1.15; color: #ffffff; background-image: linear-gradient(180deg, rgba(0, 0, 0, 0.25) 0%, rgba(0, 0, 0, 0.42) 100%), var(--feu-bg); background-size: cover; background-position: center; padding: 4px 12px 5px; margin: 0 0 6px; white-space: nowrap; width: fit-content; }
     .word-box { width: 100%; height: 94px; padding: 10px 12px; border-radius: 16px; background: #08080a; border: 1px solid rgba(255, 255, 255, 0.14); box-shadow: inset 0 4px 10px rgba(0, 0, 0, 0.65); display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-start; text-align: left; overflow-y: auto; overflow-x: hidden; flex-shrink: 0; }
     .word-text { width: 100%; font-size: 1.06rem; font-weight: 700; color: #ffffff; margin: 0; line-height: 1.3; white-space: normal; overflow-wrap: anywhere; word-break: break-word; text-shadow: 0 1px 4px rgba(0, 0, 0, 0.95); }
     .question-image-stage { flex: 1; min-height: 0; width: 100%; display: flex; align-items: center; justify-content: center; }
@@ -117,23 +120,24 @@
     .example-khmer { color: #ffffff; font-weight: 600; font-size: 0.88rem; line-height: 1.3; overflow-wrap: anywhere; }
     .example-phonetic { color: var(--accent-bright); font-weight: 600; font-size: 0.79rem; line-height: 1.25; overflow-wrap: anywhere; }
     .example-english { color: var(--text-secondary); font-size: 0.78rem; line-height: 1.25; overflow-wrap: anywhere; }
-    .dialogue-header-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-shrink: 0; padding-bottom: 6px; border-bottom: 1px solid rgba(255, 255, 255, 0.14); }
-    .dialogue-brand-group { display: flex; align-items: center; gap: 8px; }
-    .dialogue-mini-logo { width: 28px; height: 28px; object-fit: contain; border-radius: 8px; border: 1px solid var(--accent-border); background: #08080a; padding: 2px; }
-    .dialogue-topic-pill { font-size: 0.76rem; color: var(--accent-bright); background: #261f0e; border: 1px solid var(--accent-border); border-radius: 999px; padding: 3px 10px; font-weight: 700; }
-    .chat-log { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; padding: 4px 2px; -webkit-user-select: text; user-select: text; }
-    .chat-msg { max-width: 90%; padding: 9px 12px; border-radius: 14px; font-size: 0.84rem; line-height: 1.35; border: 1px solid rgba(255, 255, 255, 0.14); display: flex; flex-direction: column; gap: 3px; }
-    .chat-msg.ai { align-self: flex-start; background: #0e0e12; border-color: var(--accent-border); }
-    .chat-msg.user { align-self: flex-end; background: #4a370a; border-color: var(--accent-bright); color: #fff8d6; }
-    .chat-meta { font-size: 0.7rem; color: var(--accent-bright); font-weight: 800; }
-    .chat-rom { color: var(--accent-bright); font-weight: 700; font-size: 0.82rem; }
-    .chat-km { color: #ffffff; font-size: 0.86rem; }
-    .chat-en { color: var(--text-secondary); font-size: 0.77rem; }
-    .chat-inline-actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
-    .chat-chip { padding: 4px 9px; font-size: 0.72rem; border-radius: 10px; border: 1px solid var(--accent-border); background: #261f0e; color: var(--accent-bright); box-shadow: none; transform: none; }
-    .chat-input-row { display: grid; grid-template-columns: 1fr auto auto; gap: 7px; flex-shrink: 0; align-items: center; }
-    .chat-input { width: 100%; background: #08080a; color: #ffffff; border: 1px solid var(--accent-border); border-radius: 13px; padding: 10px 12px; font-size: 0.86rem; outline: none; -webkit-user-select: text; user-select: text; }
-    .chat-input-row button { padding: 10px 12px; font-size: 0.8rem; }
+    .module-hint { font-size: 0.8rem; color: var(--text-secondary); line-height: 1.35; margin: 0; }
+    .module-badge { font-size: 0.74rem; color: var(--accent-bright); background: #261f0e; border: 1px solid var(--accent-border); border-radius: 999px; padding: 3px 10px; font-weight: 700; }
+    .module-scroll { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 9px; padding-right: 2px; -webkit-user-select: text; user-select: text; }
+    .panel-box { background: #08080a; border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 16px; padding: 10px 12px; display: flex; flex-direction: column; gap: 6px; }
+    .input-row { display: flex; gap: 8px; align-items: center; }
+    .text-input { flex: 1; min-width: 0; background: #050506; color: #ffffff; border: 1px solid var(--accent-border); border-radius: 13px; padding: 10px 12px; font-size: 0.9rem; outline: none; -webkit-user-select: text; user-select: text; }
+    .seg-row { display: flex; flex-wrap: wrap; gap: 6px; }
+    .seg-ok { padding: 4px 8px; border-radius: 9px; border: 1px solid rgba(34, 197, 94, 0.55); background: rgba(34, 197, 94, 0.14); color: #bbf7d0; font-weight: 700; font-size: 0.88rem; }
+    .seg-bad { padding: 4px 8px; border-radius: 9px; border: 1px solid rgba(239, 68, 68, 0.75); background: rgba(239, 68, 68, 0.22); color: #fecaca; font-weight: 700; font-size: 0.88rem; }
+    .verdict-ok { color: #86efac; font-weight: 800; font-size: 0.88rem; }
+    .verdict-bad { color: #fca5a5; font-weight: 800; font-size: 0.88rem; }
+    .oral-turn { border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 14px; padding: 9px 11px; display: flex; flex-direction: column; gap: 3px; }
+    .oral-turn.user { background: #1c1608; border-color: var(--accent-border); }
+    .oral-turn.ai { background: #0e0e12; border-color: rgba(255, 255, 255, 0.2); }
+    .oral-role { font-size: 0.72rem; font-weight: 800; color: var(--accent-bright); text-transform: uppercase; }
+    .oral-km { font-size: 0.96rem; font-weight: 700; color: #ffffff; }
+    .oral-rom { font-size: 0.82rem; color: var(--accent-bright); }
+    .oral-en { font-size: 0.8rem; color: var(--text-secondary); }
     .bottom-action { width: 100%; min-height: 54px; padding: 4px 0 10px; flex-shrink: 0; display: flex; align-items: flex-start; position: relative; z-index: 3; }
     .bottom-action button { width: 100%; }
     .modal-backdrop { position: fixed; inset: 0; z-index: 999; background: rgba(0, 0, 0, 0.86); backdrop-filter: blur(6px); display: flex; align-items: center; justify-content: center; padding: 16px; }
@@ -154,6 +158,7 @@
         <img id="corner-logo" src="KhmerEcho Logo1 détouré.png" alt="KhmerEcho Logo" class="corner-logo" />
       </div>
     </header>
+
     <section id="screen-menu" class="screen active">
       <div class="menu-box">
         <div class="hero-logo-wrap">
@@ -163,11 +168,13 @@
         <div id="sync-status" class="sync-status"></div>
         <div class="menu-actions">
           <button id="btn-go-quiz" type="button" class="primary">Go to quiz</button>
-          <button id="btn-go-dialogue" type="button" class="primary">Free Dialogue (EN → KM)</button>
+          <button id="btn-go-echo" type="button" class="primary">Echo &amp; Pronunciation</button>
+          <button id="btn-go-oral" type="button" class="primary">Oral Khmer Partner</button>
           <button id="btn-quit" type="button" class="quit-btn">Quit</button>
         </div>
       </div>
     </section>
+
     <section id="screen-quiz" class="screen">
       <div class="quiz-top-group">
         <div id="quiz-card" class="card">
@@ -219,23 +226,55 @@
         <button id="btn-next" type="button" class="primary hidden">Next word / expression</button>
       </div>
     </section>
-    <section id="screen-dialogue" class="screen">
+
+    <section id="screen-echo" class="screen">
       <div class="card">
-        <div class="dialogue-header-row">
-          <div class="dialogue-brand-group">
-            <img src="KhmerEcho Logo1 détouré.png" alt="KhmerEcho Logo" class="dialogue-mini-logo" />
-            <div class="fire-title" style="margin-bottom:0;">DIALOGUE</div>
-          </div>
-          <span id="dialogue-topic-pill" class="dialogue-topic-pill">Topic: Open</span>
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
+          <div class="fire-title" style="margin-bottom:0;">ECHO LAB</div>
+          <span id="echo-lang-badge" class="module-badge">Auto: --</span>
         </div>
-        <div id="dialogue-log" class="chat-log"></div>
-        <div class="chat-input-row">
-          <input id="dialogue-input" class="chat-input" type="text" placeholder="Type in English (or topic market / food)..." autocomplete="off" />
-          <button id="btn-dialogue-mic" type="button">Mic</button>
-          <button id="btn-dialogue-send" type="button" class="primary">Send</button>
+        <p class="module-hint">Type a sentence in English or Khmer script (Khmer characters only), or press the microphone to speak and verify recognition.</p>
+        <div class="module-scroll">
+          <div class="panel-box">
+            <div class="input-row">
+              <input id="echo-input" class="text-input" type="text" placeholder="Type in English or Khmer script..." autocomplete="off" />
+              <button id="btn-echo-mic" type="button" class="mic-icon-btn" title="Microphone" aria-label="Microphone">🎤</button>
+              <button id="btn-echo-prepare" type="button" class="primary">Read</button>
+            </div>
+          </div>
+          <div class="panel-box">
+            <div class="fire-title" style="margin-bottom:2px;">TARGET KHMER</div>
+            <div id="echo-target-km" class="oral-km">—</div>
+            <div id="echo-target-rom" class="oral-rom"></div>
+            <div id="echo-target-en" class="oral-en"></div>
+            <div class="input-row" style="margin-top:4px;">
+              <button id="btn-echo-listen" type="button" class="audio-btn">Listen Khmer</button>
+              <button id="btn-echo-repeat-mic" type="button" class="mic-icon-btn" title="Repeat aloud" aria-label="Repeat aloud">🎤</button>
+            </div>
+          </div>
+          <div class="panel-box">
+            <div class="fire-title" style="margin-bottom:2px;">PRONUNCIATION CHECK</div>
+            <div id="echo-verdict" class="module-hint">Press the microphone to repeat the Khmer sentence.</div>
+            <div id="echo-segments" class="seg-row"></div>
+          </div>
         </div>
       </div>
     </section>
+
+    <section id="screen-oral" class="screen">
+      <div class="card">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
+          <div class="fire-title" style="margin-bottom:0;">ORAL KHMER</div>
+          <span class="module-badge">Voice only</span>
+        </div>
+        <p class="module-hint">Speak in Khmer only using the microphone. Text below is only a visual reference for your speech and the reply.</p>
+        <div id="oral-log" class="module-scroll"></div>
+        <div class="input-row" style="justify-content:center;padding-top:4px;">
+          <button id="btn-oral-mic" type="button" class="mic-icon-btn" style="width:68px;height:54px;font-size:1.5rem;" title="Speak in Khmer" aria-label="Speak in Khmer">🎤</button>
+        </div>
+      </div>
+    </section>
+
     <section id="screen-quit" class="screen">
       <div class="menu-box">
         <p class="field-tag">Session ended. You can close this tab or app.</p>
@@ -245,6 +284,7 @@
       </div>
     </section>
   </main>
+
   <div id="note-modal-backdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="note-modal-title">
     <div class="modal-card">
       <div class="modal-header">
@@ -272,6 +312,7 @@
       <button id="btn-idle-ok" type="button" class="primary">OK</button>
     </div>
   </div>
+
   <script src="data_khmer.js"></script>
   <script>
     (function () {
@@ -309,10 +350,12 @@
       let idleTimerId = null;
       const resolvedUrlCache = new Map();
       const prefetchDone = new Set();
+
       const syncStatusEl = document.getElementById("sync-status");
       const screenMenu = document.getElementById("screen-menu");
       const screenQuiz = document.getElementById("screen-quiz");
-      const screenDialogue = document.getElementById("screen-dialogue");
+      const screenEcho = document.getElementById("screen-echo");
+      const screenOral = document.getElementById("screen-oral");
       const screenQuit = document.getElementById("screen-quit");
       const btnMenu = document.getElementById("btn-menu");
       const quizCard = document.getElementById("quiz-card");
@@ -340,6 +383,7 @@
       const examplesBox = document.getElementById("examples-box");
       const examplesList = document.getElementById("examples-list");
       const btnNext = document.getElementById("btn-next");
+
       function resetIdleTimer() {
         if (idleTimerId) clearTimeout(idleTimerId);
         if (idleModalBackdrop && !idleModalBackdrop.classList.contains("hidden")) return;
@@ -362,6 +406,7 @@
         setAllAppButtonsBlocked(false);
         showScreen(screenQuit);
       });
+
       function readColField(obj, key) {
         if (!obj || typeof obj !== "object") return "";
         const val = obj[key] ?? obj[key.toUpperCase()];
@@ -372,8 +417,7 @@
       function getNoteValue(item) { return item ? String(item.note || "").trim() : ""; }
       function getItemKey(item, fallbackIndex) {
         const rawNum = item ? String(item.num ?? item.id ?? "").trim() : "";
-        const digits = rawNum.replace(/\D/g, "");
-        return digits || String(fallbackIndex);
+        return rawNum.replace(/\D/g, "") || String(fallbackIndex);
       }
       function getImageCandidates(item, fallbackIndex) {
         const candidates = [];
@@ -393,26 +437,18 @@
         }
         return [...new Set(candidates)];
       }
-      function clearAnimClasses(el) {
-        if (!el) return;
-        for (let i = 0; i < ANIMATION_COUNT; i++) el.classList.remove(`img-anim-${i}`);
-      }
+      function clearAnimClasses(el) { if (!el) return; for (let i = 0; i < ANIMATION_COUNT; i++) el.classList.remove(`img-anim-${i}`); }
       function pickNextAnimationClass() { return `img-anim-${(animCursor++) % ANIMATION_COUNT}`; }
       function resetImageEl(imgEl, wrapEl, isBg = false) {
         if (!imgEl) return;
-        imgEl.onload = null;
-        imgEl.onerror = null;
-        imgEl.style.animation = "none";
-        imgEl.style.opacity = "0";
+        imgEl.onload = null; imgEl.onerror = null; imgEl.style.animation = "none"; imgEl.style.opacity = "0";
         clearAnimClasses(imgEl);
         if (isBg) imgEl.classList.remove("has-img");
         if (wrapEl) wrapEl.classList.add("hidden");
-        imgEl.removeAttribute("src");
-        imgEl.src = BLANK_IMG;
+        imgEl.removeAttribute("src"); imgEl.src = BLANK_IMG;
       }
       function clearAllImages() {
-        imageToken++;
-        appliedAnimToken = -1;
+        imageToken++; appliedAnimToken = -1;
         resetImageEl(imgQuestionEl, imgQuestionWrap, false);
         resetImageEl(imgAnswerEl, imgAnswerWrap, false);
         resetImageEl(imgBgEl, null, true);
@@ -422,13 +458,8 @@
         if (token !== imageToken || !url) return;
         const alreadyAnimated = (appliedAnimToken === token);
         [imgQuestionEl, imgAnswerEl, imgBgEl].forEach(el => {
-          el.onload = null;
-          el.onerror = null;
-          if (!alreadyAnimated) {
-            el.style.animation = "none";
-            el.style.opacity = "0";
-            clearAnimClasses(el);
-          }
+          el.onload = null; el.onerror = null;
+          if (!alreadyAnimated) { el.style.animation = "none"; el.style.opacity = "0"; clearAnimClasses(el); }
         });
         if (imgQuestionEl.src !== url) imgQuestionEl.src = url;
         if (imgAnswerEl.src !== url) imgAnswerEl.src = url;
@@ -438,27 +469,15 @@
           if (imgQuestionWrap) imgQuestionWrap.classList.remove("hidden");
           if (imgAnswerWrap) imgAnswerWrap.classList.remove("hidden");
           imgBgEl.classList.add("has-img");
-          imgQuestionEl.style.opacity = "";
-          imgAnswerEl.style.opacity = "";
-          imgBgEl.style.opacity = "";
+          imgQuestionEl.style.opacity = ""; imgAnswerEl.style.opacity = ""; imgBgEl.style.opacity = "";
           if (!alreadyAnimated) {
-            appliedAnimToken = token;
-            imgQuestionEl.style.animation = "";
-            imgAnswerEl.style.animation = "";
-            requestAnimationFrame(() => {
-              if (token !== imageToken) return;
-              imgQuestionEl.classList.add(animClass);
-              imgAnswerEl.classList.add(animClass);
-            });
+            appliedAnimToken = token; imgQuestionEl.style.animation = ""; imgAnswerEl.style.animation = "";
+            requestAnimationFrame(() => { if (token !== imageToken) return; imgQuestionEl.classList.add(animClass); imgAnswerEl.classList.add(animClass); });
           }
         };
-        if (imgQuestionEl.complete && imgQuestionEl.naturalWidth > 0) {
-          reveal();
-        } else if (typeof imgQuestionEl.decode === "function") {
-          imgQuestionEl.decode().then(reveal).catch(reveal);
-        } else {
-          imgQuestionEl.onload = reveal;
-        }
+        if (imgQuestionEl.complete && imgQuestionEl.naturalWidth > 0) reveal();
+        else if (typeof imgQuestionEl.decode === "function") imgQuestionEl.decode().then(reveal).catch(reveal);
+        else imgQuestionEl.onload = reveal;
       }
       function applyImageWithFallback(item, fallbackIndex) {
         clearAllImages();
@@ -468,35 +487,21 @@
         if (!candidates.length) return;
         const animClass = pickNextAnimationClass();
         const cached = resolvedUrlCache.get(key);
-        if (cached) {
-          paintLoadedUrl(cached, animClass, myToken);
-          return;
-        }
+        if (cached) { paintLoadedUrl(cached, animClass, myToken); return; }
         let idx = 0;
         const tryNext = () => {
           if (myToken !== imageToken) return;
           const url = candidates[idx];
-          const probe = new Image();
-          probe.decoding = "async";
-          probe.onload = () => {
-            if (myToken !== imageToken) return;
-            resolvedUrlCache.set(key, url);
-            paintLoadedUrl(url, animClass, myToken);
-          };
-          probe.onerror = () => {
-            if (myToken !== imageToken) return;
-            idx++;
-            if (idx < candidates.length) tryNext();
-            else clearAllImages();
-          };
+          const probe = new Image(); probe.decoding = "async";
+          probe.onload = () => { if (myToken !== imageToken) return; resolvedUrlCache.set(key, url); paintLoadedUrl(url, animClass, myToken); };
+          probe.onerror = () => { if (myToken !== imageToken) return; idx++; if (idx < candidates.length) tryNext(); else clearAllImages(); };
           probe.src = url;
         };
         tryNext();
       }
       function prefetchNextWordImage() {
         if (!words.length || !order.length) return;
-        const nextIdx = (currentIndex + 1) % words.length;
-        const nextWordIdx = order[nextIdx];
+        const nextWordIdx = order[(currentIndex + 1) % words.length];
         const nextItem = words[nextWordIdx];
         if (!nextItem) return;
         const key = getItemKey(nextItem, nextWordIdx);
@@ -504,12 +509,8 @@
         prefetchDone.add(key);
         const candidates = getImageCandidates(nextItem, nextWordIdx);
         if (!candidates.length) return;
-        const pre = new Image();
-        pre.decoding = "async";
-        pre.onload = () => {
-          resolvedUrlCache.set(key, candidates[0]);
-          if (typeof pre.decode === "function") pre.decode().catch(() => {});
-        };
+        const pre = new Image(); pre.decoding = "async";
+        pre.onload = () => { resolvedUrlCache.set(key, candidates[0]); if (typeof pre.decode === "function") pre.decode().catch(() => {}); };
         pre.src = candidates[0];
       }
       function getAllSentencesForItem(item) {
@@ -517,23 +518,15 @@
         const result = [];
         for (let i = 0; i < COLUMNS_E_TO_V_SPEC.length; i++) {
           const [cKm, cPh, cEn] = COLUMNS_E_TO_V_SPEC[i];
-          const km = readColField(item, cKm);
-          const ph = readColField(item, cPh);
-          const en = readColField(item, cEn);
+          const km = readColField(item, cKm); const ph = readColField(item, cPh); const en = readColField(item, cEn);
           if (km || ph || en) result.push({ km, ph, en });
         }
-        if (!result.length && Array.isArray(item.examples)) {
-          return item.examples.slice(0, MAX_EXAMPLES);
-        }
-        return result.slice(0, MAX_EXAMPLES);
+        return result.length ? result.slice(0, MAX_EXAMPLES) : (Array.isArray(item.examples) ? item.examples.slice(0, MAX_EXAMPLES) : []);
       }
       function getAudioKmListForItem(item) {
         if (!item) return [];
         const list = AUDIO_KM_COLUMNS.map(col => readColField(item, col)).filter(Boolean);
-        if (!list.length && Array.isArray(item.examples)) {
-          return item.examples.map(ex => String(ex.km || "").trim()).filter(Boolean).slice(0, MAX_EXAMPLES);
-        }
-        return list.slice(0, MAX_EXAMPLES);
+        return list.length ? list.slice(0, MAX_EXAMPLES) : (Array.isArray(item.examples) ? item.examples.map(ex => String(ex.km || "").trim()).filter(Boolean).slice(0, MAX_EXAMPLES) : []);
       }
       function setAllAppButtonsBlocked(blocked) {
         appRoot.querySelectorAll("button").forEach(btn => {
@@ -547,11 +540,8 @@
         stopAudio(); modalOpen = true; examplesModalBody.innerHTML = "";
         sentences.forEach((d, i) => {
           const card = createExampleCard(d);
-          const tag = document.createElement("span");
-          tag.className = "example-phonetic";
-          tag.textContent = `#${i + 1}${d.ph ? " · " + d.ph : ""}`;
-          card.replaceChild(tag, card.children[1]);
-          examplesModalBody.appendChild(card);
+          const tag = document.createElement("span"); tag.className = "example-phonetic"; tag.textContent = `#${i + 1}${d.ph ? " · " + d.ph : ""}`;
+          card.replaceChild(tag, card.children[1]); examplesModalBody.appendChild(card);
         });
         examplesModalBackdrop.classList.remove("hidden"); setAllAppButtonsBlocked(true); btnCloseExamples.focus();
       }
@@ -568,21 +558,19 @@
         examplesList.classList.toggle("is-blurred", shouldShow);
       }
       function createExampleCard(d) {
-        const div = document.createElement("div");
-        div.className = "example-item";
+        const div = document.createElement("div"); div.className = "example-item";
         const kmEl = document.createElement("span"); kmEl.className = "example-khmer"; kmEl.textContent = d.km || "";
         const phEl = document.createElement("span"); phEl.className = "example-phonetic"; phEl.textContent = d.ph || "";
         const enEl = document.createElement("span"); enEl.className = "example-english"; enEl.textContent = d.en || "";
-        div.append(kmEl, phEl, enEl);
-        return div;
+        div.append(kmEl, phEl, enEl); return div;
       }
       function showScreen(target) {
         if (!target || modalOpen) return;
         stopAudio();
-        [screenMenu, screenQuiz, screenDialogue, screenQuit].forEach(s => s && s.classList.remove("active"));
+        [screenMenu, screenQuiz, screenEcho, screenOral, screenQuit].forEach(s => s && s.classList.remove("active"));
         target.classList.add("active");
         appRoot.classList.toggle("is-menu", target === screenMenu);
-        btnMenu.classList.toggle("hidden", target !== screenQuiz && target !== screenDialogue);
+        btnMenu.classList.toggle("hidden", target === screenMenu || target === screenQuit);
       }
       function shuffleIndices(len) {
         const arr = Array.from({ length: len }, (_, i) => i);
@@ -593,53 +581,33 @@
         if (modalOpen) return;
         if (!words.length && Array.isArray(window.KHMER_DATA)) words = window.KHMER_DATA;
         if (!words.length) { syncStatusEl.textContent = "data_khmer.js not found or empty."; return; }
-        order = shuffleIndices(words.length);
-        currentIndex = 0;
-        syncStatusEl.textContent = "";
-        showScreen(screenQuiz);
-        renderQuestion();
+        order = shuffleIndices(words.length); currentIndex = 0; syncStatusEl.textContent = "";
+        showScreen(screenQuiz); renderQuestion();
       }
       function renderQuestion() {
-        stopAudio();
-        clearAllImages();
-        hasPlayedOnce = false;
-        updateAudioButton();
-        const item = words[order[currentIndex]];
-        if (!item) return;
+        stopAudio(); clearAllImages(); hasPlayedOnce = false; updateAudioButton();
+        const item = words[order[currentIndex]]; if (!item) return;
         quizCard.classList.remove("is-answered");
         const enText = getEnglishValue(item);
-        englishWordEl.textContent = enText;
-        englishWordAnswerEl.textContent = enText;
-        khmerWordEl.textContent = "";
-        btnNote.classList.add("hidden");
-        btnSeeAnswer.classList.remove("hidden");
-        btnAllExamples.classList.add("hidden");
-        examplesList.classList.remove("is-blurred");
-        setNextButtonState(false);
-        applyImageWithFallback(item, order[currentIndex]);
-        prefetchNextWordImage();
+        englishWordEl.textContent = enText; englishWordAnswerEl.textContent = enText; khmerWordEl.textContent = "";
+        btnNote.classList.add("hidden"); btnSeeAnswer.classList.remove("hidden"); btnAllExamples.classList.add("hidden");
+        examplesList.classList.remove("is-blurred"); setNextButtonState(false);
+        applyImageWithFallback(item, order[currentIndex]); prefetchNextWordImage();
       }
       function renderExamplesList(item) {
-        const allList = getAllSentencesForItem(item);
-        examplesList.innerHTML = "";
+        const allList = getAllSentencesForItem(item); examplesList.innerHTML = "";
         if (allList.length > 0) { examplesBox.classList.remove("hidden"); allList.forEach(d => examplesList.appendChild(createExampleCard(d))); }
         else examplesBox.classList.add("hidden");
         updateAllExamplesButton();
       }
       function revealAnswer() {
         if (modalOpen) return;
-        const item = words[order[currentIndex]];
-        if (!item) return;
-        resetImageEl(imgQuestionEl, imgQuestionWrap, false);
-        void imgQuestionEl.offsetHeight;
-        quizCard.classList.add("is-answered");
-        btnSeeAnswer.classList.add("hidden");
-        setNextButtonState(false);
+        const item = words[order[currentIndex]]; if (!item) return;
+        resetImageEl(imgQuestionEl, imgQuestionWrap, false); void imgQuestionEl.offsetHeight;
+        quizCard.classList.add("is-answered"); btnSeeAnswer.classList.add("hidden"); setNextButtonState(false);
         khmerWordEl.textContent = getKhmerValue(item);
-        const cleanNote = getNoteValue(item);
-        btnNote.classList.toggle("hidden", !cleanNote);
-        renderExamplesList(item);
-        playSentences(getAudioKmListForItem(item));
+        const cleanNote = getNoteValue(item); btnNote.classList.toggle("hidden", !cleanNote);
+        renderExamplesList(item); playSentences(getAudioKmListForItem(item));
       }
       function updateAudioButton() {
         if (isPlaying) { btnAudio.textContent = "Stop sound"; btnAudio.classList.add("stop-active"); }
@@ -653,8 +621,7 @@
         playbackToken++; isPlaying = false; clearSpeakingState();
         if ("speechSynthesis" in window) { try { window.speechSynthesis.cancel(); } catch (_) {} }
         if (currentAudioEl) { try { currentAudioEl.pause(); currentAudioEl.removeAttribute("src"); currentAudioEl.load(); } catch (_) {} currentAudioEl = null; }
-        audioStatusEl.textContent = "";
-        updateAudioButton(); updateAllExamplesButton();
+        audioStatusEl.textContent = ""; updateAudioButton(); updateAllExamplesButton();
         if (quizCard.classList.contains("is-answered") && !modalOpen) setNextButtonState(true);
       }
       function speakWithSpeechSynthesis(text, token, isFirst) {
@@ -666,15 +633,10 @@
             const utter = new SpeechSynthesisUtterance(text);
             if (khmerVoice) utter.voice = khmerVoice;
             utter.lang = "km-KH"; utter.rate = SPEECH_RATE;
-            let doneFlag = false;
-            const done = ok => { if (!doneFlag) { doneFlag = true; resolve(ok); } };
+            let doneFlag = false; const done = ok => { if (!doneFlag) { doneFlag = true; resolve(ok); } };
             utter.onend = () => done(true); utter.onerror = () => done(false);
-            const launch = () => {
-              if (token !== playbackToken) return done(false);
-              window.speechSynthesis.speak(utter);
-            };
-            if (isFirst) setTimeout(launch, FIRST_SENTENCE_WARMUP_MS);
-            else launch();
+            const launch = () => { if (token !== playbackToken) return done(false); window.speechSynthesis.speak(utter); };
+            if (isFirst) setTimeout(launch, FIRST_SENTENCE_WARMUP_MS); else launch();
             setTimeout(() => done(false), 14000);
           } catch (_) { resolve(false); }
         });
@@ -683,39 +645,23 @@
         return new Promise(resolve => {
           if (token !== playbackToken) return resolve(false);
           try {
-            const audio = new Audio();
-            audio.preload = "auto";
-            audio.referrerPolicy = "no-referrer";
-            currentAudioEl = audio;
-            let doneFlag = false;
-            let started = false;
-            const finish = ok => {
-              if (!doneFlag) {
-                doneFlag = true;
-                if (currentAudioEl === audio) currentAudioEl = null;
-                resolve(ok);
-              }
-            };
-            audio.onended = () => finish(true);
-            audio.onerror = () => finish(false);
-            audio.onabort = () => finish(false);
+            const audio = new Audio(); audio.preload = "auto"; audio.referrerPolicy = "no-referrer"; currentAudioEl = audio;
+            let doneFlag = false, started = false;
+            const finish = ok => { if (!doneFlag) { doneFlag = true; if (currentAudioEl === audio) currentAudioEl = null; resolve(ok); } };
+            audio.onended = () => finish(true); audio.onerror = () => finish(false); audio.onabort = () => finish(false);
             const startPlayback = () => {
               if (started || doneFlag || token !== playbackToken) return;
               started = true;
               const doPlay = () => {
                 if (doneFlag || token !== playbackToken) return;
                 try { audio.playbackRate = AUDIO_PLAYBACK_RATE; } catch (_) {}
-                const p = audio.play();
-                if (p && typeof p.then === "function") p.then(() => {}).catch(() => finish(false));
+                const p = audio.play(); if (p && typeof p.then === "function") p.then(() => {}).catch(() => finish(false));
               };
-              if (isFirst) setTimeout(doPlay, FIRST_SENTENCE_WARMUP_MS);
-              else doPlay();
+              if (isFirst) setTimeout(doPlay, FIRST_SENTENCE_WARMUP_MS); else doPlay();
             };
             audio.addEventListener("canplaythrough", startPlayback, { once: true });
             audio.src = `https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=km&q=${encodeURIComponent(text)}`;
-            audio.load();
-            setTimeout(startPlayback, 850);
-            setTimeout(() => finish(false), 16000);
+            audio.load(); setTimeout(startPlayback, 850); setTimeout(() => finish(false), 16000);
           } catch (_) { resolve(false); }
         });
       }
@@ -727,146 +673,215 @@
       async function playSentences(sentences) {
         stopAudio(); setNextButtonState(false);
         if (!sentences || !sentences.length) {
-          audioStatusEl.textContent = "No audio sentence available.";
-          hasPlayedOnce = true; updateAudioButton(); updateAllExamplesButton();
-          if (!modalOpen) setNextButtonState(true);
-          return;
+          audioStatusEl.textContent = "No audio sentence available."; hasPlayedOnce = true; updateAudioButton(); updateAllExamplesButton();
+          if (!modalOpen) setNextButtonState(true); return;
         }
-        const myToken = ++playbackToken;
-        isPlaying = true; hasPlayedOnce = true;
-        updateAudioButton(); updateAllExamplesButton();
-        const cards = Array.from(examplesList.querySelectorAll(".example-item"));
-        examplesList.classList.add("is-reading");
+        const myToken = ++playbackToken; isPlaying = true; hasPlayedOnce = true; updateAudioButton(); updateAllExamplesButton();
+        const cards = Array.from(examplesList.querySelectorAll(".example-item")); examplesList.classList.add("is-reading");
         for (let i = 0; i < sentences.length; i++) {
           if (myToken !== playbackToken) break;
           cards.forEach(c => c.classList.remove("is-speaking"));
-          const activeCard = cards[i];
-          if (activeCard) { activeCard.classList.add("is-speaking"); activeCard.scrollIntoView({ behavior: "smooth", block: "nearest" }); }
+          const activeCard = cards[i]; if (activeCard) { activeCard.classList.add("is-speaking"); activeCard.scrollIntoView({ behavior: "smooth", block: "nearest" }); }
           audioStatusEl.textContent = `Reading sentence ${i + 1} of ${sentences.length}...`;
           await speakOneSentence(sentences[i], myToken, i === 0);
           if (myToken === playbackToken && i < sentences.length - 1) await new Promise(r => setTimeout(r, INTER_SENTENCE_PAUSE_MS));
         }
         if (myToken === playbackToken) {
-          isPlaying = false; clearSpeakingState(); audioStatusEl.textContent = "";
-          updateAudioButton(); updateAllExamplesButton();
+          isPlaying = false; clearSpeakingState(); audioStatusEl.textContent = ""; updateAudioButton(); updateAllExamplesButton();
           if (!modalOpen) setNextButtonState(true);
         }
       }
 
-      const dialogueLogEl = document.getElementById("dialogue-log");
-      const dialogueInputEl = document.getElementById("dialogue-input");
-      const dialogueTopicPill = document.getElementById("dialogue-topic-pill");
-      const btnDialogueSend = document.getElementById("btn-dialogue-send");
-      const btnDialogueMic = document.getElementById("btn-dialogue-mic");
-      const TOPICS = {
-        open: { label: "Open", en: "Free conversation in English. Pick a topic inside chat anytime or ask anything.", rom: "sŏuos-dey! yoeung niyay ban.", km: "សួស្តី! យើងនិយាយបាន។" },
-        market: { label: "Market", en: "Market: ask prices, bargain, or say what you want to buy.", rom: "bâng châng tinh avey?", km: "បងចង់ទិញអ្វី?" },
-        tuktuk: { label: "Tuk-Tuk", en: "Tuk-tuk: ask directions or where to go.", rom: "bâng tov na?", km: "បងទៅណា?" },
-        food: { label: "Food", en: "Food: order drinks or ask about sweetness.", rom: "bâng châng pisaa avey?", km: "បងចង់ពិសាអ្វី?" },
-        daily: { label: "Daily life", en: "Daily life: greetings and routines.", rom: "sŏkh sabbay te?", km: "សុខសប្បាយទេ?" }
-      };
-      let currentTopic = "open";
-      let dialogueInitialized = false;
-      let recInstance = null;
-      function setDialogueTopic(topicKey) {
-        currentTopic = TOPICS[topicKey] ? topicKey : "open";
-        dialogueTopicPill.textContent = `Topic: ${TOPICS[currentTopic].label}`;
-      }
-      function addDialogueBubble(role, label, en, rom, km, chips = []) {
-        const div = document.createElement("div");
-        div.className = `chat-msg ${role}`;
-        const meta = document.createElement("div"); meta.className = "chat-meta"; meta.textContent = label; div.appendChild(meta);
-        if (en) { const p = document.createElement("div"); p.className = "chat-en"; p.textContent = en; div.appendChild(p); }
-        if (rom) { const p = document.createElement("div"); p.className = "chat-rom"; p.textContent = rom; div.appendChild(p); }
-        if (km) { const p = document.createElement("div"); p.className = "chat-km"; p.textContent = km; div.appendChild(p); }
-        const actions = document.createElement("div"); actions.className = "chat-inline-actions";
-        if (km) {
-          const listenBtn = document.createElement("button"); listenBtn.type = "button"; listenBtn.className = "chat-chip"; listenBtn.textContent = "Listen KM";
-          listenBtn.addEventListener("click", () => speakOneSentence(km, ++playbackToken, true));
-          actions.appendChild(listenBtn);
-        }
-        chips.forEach(ch => {
-          const b = document.createElement("button"); b.type = "button"; b.className = "chat-chip"; b.textContent = ch.label;
-          b.addEventListener("click", () => handleDialogueMessage(ch.text));
-          actions.appendChild(b);
-        });
-        if (actions.childNodes.length) div.appendChild(actions);
-        dialogueLogEl.appendChild(div);
-        dialogueLogEl.scrollTop = dialogueLogEl.scrollHeight;
-      }
-      function findDatasetMatch(query) {
-        if (!Array.isArray(words) || !words.length) return null;
-        const q = query.toLowerCase();
-        const tokens = q.split(/[^a-z0-9]+/).filter(t => t.length >= 3);
-        let best = null, bestScore = 0;
+      /* --- Shared language helpers (no topics/categories) --- */
+      const KHMER_SCRIPT_RE = /[\u1780-\u17FF]/;
+      function hasKhmerScript(str) { return KHMER_SCRIPT_RE.test(str || ""); }
+      function stripNonKhmer(str) { return (str || "").replace(/[^\u1780-\u17FF\s]/g, " ").replace(/\s+/g, " ").trim(); }
+      function lookupDatasetEntry(query, mode) {
+        if (!words.length) return null;
+        const q = (query || "").trim().toLowerCase();
+        if (!q) return null;
         for (const item of words) {
+          const km = getKhmerValue(item);
           const en = getEnglishValue(item).toLowerCase();
-          if (!en) continue;
-          let score = 0;
-          if (q.includes(en)) score += 10;
-          for (const t of tokens) if (en.includes(t)) score += 2;
-          if (score > bestScore) { bestScore = score; best = item; }
+          if (mode === "km" && km && km.includes(query.trim())) return item;
+          if (mode === "en" && en && (en === q || q.includes(en) || en.includes(q))) return item;
         }
-        return bestScore >= 2 ? best : null;
+        return null;
       }
-      function buildDialogueReply(rawText) {
-        const lower = rawText.trim().toLowerCase();
-        const m = lower.match(/\b(?:topic|theme)\s+(market|tuktuk|tuk-tuk|food|daily|open)\b/);
-        if (m) {
-          const k = m[1].replace("-", "");
-          setDialogueTopic(k);
-          const t = TOPICS[k];
-          return { en: t.en, rom: t.rom, km: t.km, speak: true };
-        }
-        const matched = findDatasetMatch(lower);
-        if (matched) {
-          const ex = Array.isArray(matched.examples) && matched.examples[0] ? matched.examples[0] : null;
-          return { en: `For "${getEnglishValue(matched)}":`, rom: (ex && ex.ph) || matched.pronunciation || getKhmerValue(matched), km: (ex && ex.km) || getKhmerValue(matched), speak: true };
-        }
-        if (/price|cost|how much|cheap|discount|bargain|buy/.test(lower)) { setDialogueTopic("market"); return { en: "Ask price or discount:", rom: "tae vea mean domlay pon-mīan? / som cŏh thlaï ban te?", km: "តើវាមានតម្លៃប៉ុន្មាន? / សុំចុះថ្លៃបានទេ?", speak: true }; }
-        if (/tuk|taxi|left|right|where|go|hotel/.test(lower)) { setDialogueTopic("tuktuk"); return { en: "Directions:", rom: "bât chhveng nov phlouv kaeng.", km: "បត់ឆ្វេងនៅផ្លូវកែង។", speak: true }; }
-        if (/coffee|eat|food|water|sweet|drink/.test(lower)) { setDialogueTopic("food"); return { en: "Order:", rom: "khnhom châng ban kafae teuk-kok, kom pha-em pek.", km: "ខ្ញុំចង់បានកាហ្វេទឹកកក កុំផ្អែមពេក។", speak: true }; }
-        const t = TOPICS[currentTopic];
-        return { en: `Topic ${t.label} active:`, rom: t.rom, km: t.km, speak: false };
-      }
-      function handleDialogueMessage(text) {
-        const clean = (text || "").trim();
-        if (!clean || modalOpen) return;
-        addDialogueBubble("user", "You", clean, "", "");
-        const r = buildDialogueReply(clean);
-        addDialogueBubble("ai", "Partner (KM)", r.en, r.rom, r.km);
-        if (r.speak && r.km) speakOneSentence(r.km, ++playbackToken, true);
-      }
-      function startDialogue() {
-        if (modalOpen) return;
-        if (!words.length && Array.isArray(window.KHMER_DATA)) words = window.KHMER_DATA;
-        showScreen(screenDialogue);
-        if (!dialogueInitialized) {
-          dialogueInitialized = true;
-          setDialogueTopic("open");
-          addDialogueBubble("ai", "Partner (KM)", TOPICS.open.en, TOPICS.open.rom, TOPICS.open.km, [
-            { label: "Topic: Market", text: "topic market" },
-            { label: "Topic: Tuk-Tuk", text: "topic tuktuk" },
-            { label: "Topic: Food", text: "topic food" },
-            { label: "Topic: Daily life", text: "topic daily" }
-          ]);
-        }
-      }
-      document.getElementById("btn-go-dialogue").addEventListener("click", startDialogue);
-      btnDialogueSend.addEventListener("click", () => { const v = dialogueInputEl.value; dialogueInputEl.value = ""; handleDialogueMessage(v); });
-      dialogueInputEl.addEventListener("keydown", e => { if (e.key === "Enter") { const v = dialogueInputEl.value; dialogueInputEl.value = ""; handleDialogueMessage(v); } });
-      btnDialogueMic.addEventListener("click", () => {
-        const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-        if (!SR) { addDialogueBubble("ai", "Partner", "Voice input not supported here; type in English.", "", ""); return; }
+      async function translateViaWeb(text, sl, tl) {
         try {
-          if (recInstance) { try { recInstance.stop(); } catch (_) {} }
-          recInstance = new SR(); recInstance.lang = "en-US";
-          recInstance.onresult = ev => { const t = ev.results?.[0]?.[0]?.transcript || ""; if (t) handleDialogueMessage(t); };
-          recInstance.start();
-        } catch (_) {}
+          const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=${encodeURIComponent(sl)}&tl=${encodeURIComponent(tl)}&dt=t&q=${encodeURIComponent(text)}`;
+          const res = await fetch(url);
+          if (!res.ok) return "";
+          const data = await res.json();
+          const parts = Array.isArray(data?.[0]) ? data[0].map(p => p?.[0] || "").join("") : "";
+          return parts.trim();
+        } catch (_) { return ""; }
+      }
+      async function resolveKhmerAndEnglish(rawInput) {
+        const clean = (rawInput || "").trim();
+        if (hasKhmerScript(clean)) {
+          const km = stripNonKhmer(clean) || clean;
+          const hit = lookupDatasetEntry(km, "km");
+          const en = hit ? getEnglishValue(hit) : await translateViaWeb(km, "km", "en");
+          const rom = hit?.pronunciation || "";
+          return { detected: "KHMER", km, en, rom };
+        }
+        const hit = lookupDatasetEntry(clean, "en");
+        const km = hit ? getKhmerValue(hit) : await translateViaWeb(clean, "en", "km");
+        const rom = hit?.pronunciation || "";
+        return { detected: "ENGLISH", km: km || clean, en: clean, rom };
+      }
+      function splitKhmerSegments(kmText) {
+        const parts = (kmText || "").trim().split(/\s+/).filter(Boolean);
+        if (parts.length > 1) return parts;
+        const chars = Array.from(kmText || "").filter(ch => !/\s/.test(ch));
+        const chunks = [];
+        for (let i = 0; i < chars.length; i += 3) chunks.push(chars.slice(i, i + 3).join(""));
+        return chunks.length ? chunks : [kmText];
+      }
+      function evaluatePronunciation(targetKm, spokenRaw) {
+        const targetSegs = splitKhmerSegments(targetKm);
+        const spokenNorm = (spokenRaw || "").replace(/\s+/g, "").toLowerCase();
+        const spokenSegs = splitKhmerSegments(spokenRaw || "");
+        let goodCount = 0;
+        const details = targetSegs.map((seg, idx) => {
+          const segCompact = seg.replace(/\s+/g, "").toLowerCase();
+          const spSeg = (spokenSegs[idx] || "").replace(/\s+/g, "").toLowerCase();
+          const ok = Boolean(spokenNorm && (spokenNorm.includes(segCompact) || (spSeg && spSeg === segCompact)));
+          if (ok) goodCount++;
+          return { seg, ok };
+        });
+        const ratio = targetSegs.length ? goodCount / targetSegs.length : 0;
+        return { isGood: ratio >= 0.75, ratio, details };
+      }
+
+      /* --- Module 1: Echo & Pronunciation Lab --- */
+      const echoInputEl = document.getElementById("echo-input");
+      const echoLangBadge = document.getElementById("echo-lang-badge");
+      const echoTargetKm = document.getElementById("echo-target-km");
+      const echoTargetRom = document.getElementById("echo-target-rom");
+      const echoTargetEn = document.getElementById("echo-target-en");
+      const echoVerdictEl = document.getElementById("echo-verdict");
+      const echoSegmentsEl = document.getElementById("echo-segments");
+      const btnEchoMic = document.getElementById("btn-echo-mic");
+      const btnEchoPrepare = document.getElementById("btn-echo-prepare");
+      const btnEchoListen = document.getElementById("btn-echo-listen");
+      const btnEchoRepeatMic = document.getElementById("btn-echo-repeat-mic");
+      let activeTargetKm = "";
+
+      function startSpeechCapture(lang, btnEl, onResult) {
+        const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+        if (!SR) { echoVerdictEl.textContent = "Speech recognition is not supported on this browser."; return; }
+        stopAudio();
+        const rec = new SR();
+        rec.lang = lang;
+        rec.interimResults = false;
+        rec.maxAlternatives = 1;
+        if (btnEl) btnEl.classList.add("is-listening");
+        rec.onresult = ev => { const transcript = ev.results?.[0]?.[0]?.transcript || ""; onResult(transcript); };
+        rec.onerror = () => { if (btnEl) btnEl.classList.remove("is-listening"); };
+        rec.onend = () => { if (btnEl) btnEl.classList.remove("is-listening"); };
+        try { rec.start(); } catch (_) { if (btnEl) btnEl.classList.remove("is-listening"); }
+      }
+
+      async function prepareEchoSentence(rawText) {
+        const clean = (rawText || "").trim();
+        if (!clean) return;
+        const info = await resolveKhmerAndEnglish(clean);
+        activeTargetKm = info.km;
+        echoLangBadge.textContent = `Auto: ${info.detected}`;
+        echoTargetKm.textContent = info.km || "—";
+        echoTargetRom.textContent = info.rom ? `Phonetic: ${info.rom}` : "";
+        echoTargetEn.textContent = info.en ? `(${info.en})` : "";
+        echoVerdictEl.textContent = "Listen to Khmer, then press the microphone to repeat.";
+        echoSegmentsEl.innerHTML = "";
+        if (activeTargetKm) await speakOneSentence(activeTargetKm, ++playbackToken, true);
+      }
+
+      btnEchoPrepare.addEventListener("click", () => prepareEchoSentence(echoInputEl.value));
+      echoInputEl.addEventListener("keydown", e => { if (e.key === "Enter") prepareEchoSentence(echoInputEl.value); });
+      btnEchoListen.addEventListener("click", () => { if (activeTargetKm) speakOneSentence(activeTargetKm, ++playbackToken, true); });
+      btnEchoMic.addEventListener("click", () => {
+        startSpeechCapture("km-KH", btnEchoMic, async transcript => {
+          const kmOnly = stripNonKhmer(transcript) || transcript;
+          const en = await translateViaWeb(kmOnly, "km", "en");
+          echoInputEl.value = kmOnly;
+          echoLangBadge.textContent = "Mic: KHMER";
+          activeTargetKm = kmOnly;
+          echoTargetKm.textContent = kmOnly || "—";
+          echoTargetRom.textContent = "";
+          echoTargetEn.textContent = en ? `(${en})` : "";
+          echoVerdictEl.textContent = "Recognized Khmer. Repeat to check pronunciation.";
+          echoSegmentsEl.innerHTML = "";
+          if (activeTargetKm) await speakOneSentence(activeTargetKm, ++playbackToken, true);
+        });
+      });
+      btnEchoRepeatMic.addEventListener("click", () => {
+        if (!activeTargetKm) { echoVerdictEl.textContent = "Enter or listen to a Khmer sentence first."; return; }
+        startSpeechCapture("km-KH", btnEchoRepeatMic, transcript => {
+          const res = evaluatePronunciation(activeTargetKm, transcript);
+          echoVerdictEl.className = res.isGood ? "verdict-ok" : "verdict-bad";
+          echoVerdictEl.textContent = res.isGood
+            ? `Good pronunciation (${Math.round(res.ratio * 100)}%). Heard: ${transcript}`
+            : `Bad pronunciation (${Math.round(res.ratio * 100)}%). Check highlighted parts. Heard: ${transcript}`;
+          echoSegmentsEl.innerHTML = "";
+          res.details.forEach(d => {
+            const span = document.createElement("span");
+            span.className = d.ok ? "seg-ok" : "seg-bad";
+            span.textContent = d.seg;
+            echoSegmentsEl.appendChild(span);
+          });
+        });
+      });
+
+      /* --- Module 2: Oral Khmer Partner (voice only, visual reference) --- */
+      const oralLogEl = document.getElementById("oral-log");
+      const btnOralMic = document.getElementById("btn-oral-mic");
+      function appendOralTurn(roleLabel, cls, km, rom, en) {
+        const div = document.createElement("div");
+        div.className = `oral-turn ${cls}`;
+        const r = document.createElement("div"); r.className = "oral-role"; r.textContent = roleLabel;
+        const k = document.createElement("div"); k.className = "oral-km"; k.textContent = km || "—";
+        const p = document.createElement("div"); p.className = "oral-rom"; p.textContent = rom || "";
+        const e = document.createElement("div"); e.className = "oral-en"; e.textContent = en ? `(${en})` : "";
+        div.append(r, k); if (rom) div.append(p); if (en) div.append(e);
+        oralLogEl.appendChild(div);
+        oralLogEl.scrollTop = oralLogEl.scrollHeight;
+      }
+      async function buildCoherentKhmerReply(userKm, userEn) {
+        const q = (userEn || "").toLowerCase();
+        if (/hello|hi|how are you|greeting/.test(q)) {
+          return { km: "សួស្តី! ខ្ញុំសុខសប្បាយទេ។ ថ្ងៃនេះអ្នកចង់និយាយពីអ្វី?", rom: "sŏuos-dey! khnhom sŏkh sabbay te. thngai nih neak châng niyay pi avey?", en: "Hello! I am doing well. What would you like to talk about today?" };
+        }
+        if (/price|cost|how much|buy/.test(q)) {
+          return { km: "តើអ្នកចង់ទិញអ្វី ហើយអ្នកមានថវិកាប៉ុន្មាន?", rom: "tae neak châng tinh avey haey neak mean thavika pon-mīan?", en: "What do you want to buy, and what is your budget?" };
+        }
+        const hit = lookupDatasetEntry(userKm, "km") || lookupDatasetEntry(userEn, "en");
+        if (hit) {
+          const ex = getAllSentencesForItem(hit)[0];
+          if (ex && ex.km) return { km: ex.km, rom: ex.ph || "", en: ex.en || getEnglishValue(hit) };
+        }
+        const enReply = userEn ? `I understood "${userEn}". Can you tell me more?` : "Can you say that again?";
+        const kmReply = await translateViaWeb(enReply, "en", "km");
+        return { km: kmReply || "ខ្ញុំយល់ហើយ។ សូមប្រាប់បន្ថែមទៀត។", rom: "", en: enReply };
+      }
+      btnOralMic.addEventListener("click", () => {
+        startSpeechCapture("km-KH", btnOralMic, async transcript => {
+          const userKm = stripNonKhmer(transcript) || transcript;
+          const userHit = lookupDatasetEntry(userKm, "km");
+          const userEn = userHit ? getEnglishValue(userHit) : await translateViaWeb(userKm, "km", "en");
+          const userRom = userHit?.pronunciation || "";
+          appendOralTurn("You (KM)", "user", userKm, userRom, userEn);
+          const reply = await buildCoherentKhmerReply(userKm, userEn);
+          appendOralTurn("KhmerEcho (KM)", "ai", reply.km, reply.rom, reply.en);
+          if (reply.km) await speakOneSentence(reply.km, ++playbackToken, true);
+        });
       });
 
       document.getElementById("btn-go-quiz").addEventListener("click", startQuiz);
+      document.getElementById("btn-go-echo").addEventListener("click", () => showScreen(screenEcho));
+      document.getElementById("btn-go-oral").addEventListener("click", () => showScreen(screenOral));
       document.getElementById("btn-quit").addEventListener("click", () => { if (!modalOpen) { stopAudio(); try { window.close(); } catch (_) {} showScreen(screenQuit); } });
       document.getElementById("btn-back-menu").addEventListener("click", () => showScreen(screenMenu));
       btnMenu.addEventListener("click", () => showScreen(screenMenu));
