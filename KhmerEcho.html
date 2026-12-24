@@ -26,7 +26,6 @@
       --accent-border: rgba(247, 220, 121, 0.72);
       --danger: #ef4444;
       --danger-border: rgba(239, 68, 68, 0.65);
-      --ok: #22c55e;
       --feu-bg: url("https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/feu.png");
       --btn-3d-dark: 0 6px 0 #000000, 0 13px 24px rgba(0, 0, 0, 0.9), inset 0 1px 0 rgba(255, 255, 255, 0.2);
       --btn-3d-dark-active: 0 1px 0 #000000, 0 3px 6px rgba(0, 0, 0, 0.75), inset 0 2px 6px rgba(0, 0, 0, 0.8);
@@ -54,7 +53,7 @@
     .brand-title span { color: var(--accent-bright); }
     .sync-status { font-size: 0.8rem; color: var(--muted); min-height: 1em; }
     .menu-actions { width: 100%; max-width: 340px; display: flex; flex-direction: column; gap: 12px; }
-    button, input, textarea { font-family: "DM Sans", sans-serif; }
+    button, input { font-family: "DM Sans", sans-serif; }
     button { appearance: none; -webkit-appearance: none; border: 1px solid rgba(255, 255, 255, 0.18); background: #1c1e26; color: var(--text); font-size: 0.92rem; font-weight: 700; padding: 10px 14px; border-radius: 15px; cursor: pointer; transform: perspective(750px) rotateX(3deg) translateY(0); box-shadow: var(--btn-3d-dark); transition: transform 0.12s ease, box-shadow 0.12s ease, border-color 0.15s ease, background 0.15s ease, opacity 0.15s ease; opacity: 1; }
     button:active:not(:disabled) { transform: perspective(750px) rotateX(0deg) translateY(4px); box-shadow: var(--btn-3d-dark-active); }
     button:disabled { opacity: 0.38; cursor: not-allowed; pointer-events: none; box-shadow: none; transform: none; }
@@ -122,8 +121,8 @@
     .example-english { color: var(--text-secondary); font-size: 0.78rem; line-height: 1.25; overflow-wrap: anywhere; }
     .module-hint { font-size: 0.8rem; color: var(--text-secondary); line-height: 1.35; margin: 0; }
     .module-badge { font-size: 0.74rem; color: var(--accent-bright); background: #261f0e; border: 1px solid var(--accent-border); border-radius: 999px; padding: 3px 10px; font-weight: 700; }
-    .module-scroll { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 9px; padding-right: 2px; -webkit-user-select: text; user-select: text; }
-    .panel-box { background: #08080a; border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 16px; padding: 10px 12px; display: flex; flex-direction: column; gap: 6px; }
+    .module-scroll { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 10px; padding: 4px 3px 8px; perspective: 900px; -webkit-user-select: text; user-select: text; }
+    .panel-box { background: #08080a; border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 16px; padding: 10px 12px; display: flex; flex-direction: column; gap: 6px; box-shadow: 0 5px 0 #000000, 0 10px 18px rgba(0, 0, 0, 0.8); }
     .input-row { display: flex; gap: 8px; align-items: center; }
     .text-input { flex: 1; min-width: 0; background: #050506; color: #ffffff; border: 1px solid var(--accent-border); border-radius: 13px; padding: 10px 12px; font-size: 0.9rem; outline: none; -webkit-user-select: text; user-select: text; }
     .seg-row { display: flex; flex-wrap: wrap; gap: 6px; }
@@ -131,12 +130,17 @@
     .seg-bad { padding: 4px 8px; border-radius: 9px; border: 1px solid rgba(239, 68, 68, 0.75); background: rgba(239, 68, 68, 0.22); color: #fecaca; font-weight: 700; font-size: 0.88rem; }
     .verdict-ok { color: #86efac; font-weight: 800; font-size: 0.88rem; }
     .verdict-bad { color: #fca5a5; font-weight: 800; font-size: 0.88rem; }
-    .oral-turn { border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 14px; padding: 9px 11px; display: flex; flex-direction: column; gap: 3px; }
-    .oral-turn.user { background: #1c1608; border-color: var(--accent-border); }
-    .oral-turn.ai { background: #0e0e12; border-color: rgba(255, 255, 255, 0.2); }
-    .oral-role { font-size: 0.72rem; font-weight: 800; color: var(--accent-bright); text-transform: uppercase; }
-    .oral-km { font-size: 0.96rem; font-weight: 700; color: #ffffff; }
-    .oral-rom { font-size: 0.82rem; color: var(--accent-bright); }
+    .oral-turn { border: 1px solid rgba(255, 255, 255, 0.16); border-radius: 16px; padding: 10px 12px; display: flex; flex-direction: column; gap: 3px; transform: perspective(800px) rotateX(2deg); }
+    .oral-turn.user { background: #261d08; border-color: var(--accent-bright); box-shadow: 0 6px 0 var(--accent-deep), 0 12px 22px rgba(212, 175, 55, 0.25); }
+    .oral-turn.user.is-captured { outline: 2px solid var(--accent-bright); animation: turnCaptured3D 0.65s ease-out both; }
+    .oral-turn.ai { background: #101116; border-color: rgba(255, 255, 255, 0.26); box-shadow: 0 6px 0 #000000, 0 14px 26px rgba(0, 0, 0, 0.92), inset 0 1px 0 rgba(255, 255, 255, 0.14); }
+    .oral-turn.ai.is-reply-pop { animation: replyPop3D 0.55s cubic-bezier(0.2, 0.9, 0.3, 1) both; }
+    .oral-thinking { align-self: flex-start; padding: 8px 12px; border-radius: 14px; border: 1px dashed var(--accent-border); background: #181307; color: var(--accent-bright); font-size: 0.82rem; font-weight: 700; box-shadow: 0 4px 0 #000000; }
+    @keyframes turnCaptured3D { 0% { transform: perspective(800px) scale(0.96) rotateX(6deg); box-shadow: 0 0 0 rgba(247, 220, 121, 0); } 50% { transform: perspective(800px) scale(1.02) rotateX(0deg); box-shadow: 0 0 24px rgba(247, 220, 121, 0.65); } 100% { transform: perspective(800px) scale(1) rotateX(2deg); } }
+    @keyframes replyPop3D { 0% { opacity: 0; transform: perspective(800px) translateY(14px) rotateX(-12deg) scale(0.95); } 65% { opacity: 1; transform: perspective(800px) translateY(-2px) rotateX(3deg) scale(1.02); } 100% { opacity: 1; transform: perspective(800px) translateY(0) rotateX(2deg) scale(1); } }
+    .oral-role { font-size: 0.72rem; font-weight: 800; color: var(--accent-bright); text-transform: uppercase; letter-spacing: 0.04em; }
+    .oral-km { font-size: 0.98rem; font-weight: 700; color: #ffffff; }
+    .oral-rom { font-size: 0.84rem; font-weight: 700; color: var(--accent-bright); }
     .oral-en { font-size: 0.8rem; color: var(--text-secondary); }
     .bottom-action { width: 100%; min-height: 54px; padding: 4px 0 10px; flex-shrink: 0; display: flex; align-items: flex-start; position: relative; z-index: 3; }
     .bottom-action button { width: 100%; }
@@ -233,28 +237,28 @@
           <div class="fire-title" style="margin-bottom:0;">ECHO LAB</div>
           <span id="echo-lang-badge" class="module-badge">Auto: --</span>
         </div>
-        <p class="module-hint">Type a sentence in English or Khmer script (Khmer characters only), or press the microphone to speak and verify recognition.</p>
+        <p class="module-hint">Step 1: Type in English or Khmer script (or tap 🎤 to test voice recognition). Step 2: Listen to Khmer. Step 3: Tap the second 🎤 to repeat and see errors.</p>
         <div class="module-scroll">
           <div class="panel-box">
             <div class="input-row">
               <input id="echo-input" class="text-input" type="text" placeholder="Type in English or Khmer script..." autocomplete="off" />
-              <button id="btn-echo-mic" type="button" class="mic-icon-btn" title="Microphone" aria-label="Microphone">🎤</button>
+              <button id="btn-echo-mic" type="button" class="mic-icon-btn" title="Speak to test recognition" aria-label="Speak to test recognition">🎤</button>
               <button id="btn-echo-prepare" type="button" class="primary">Read</button>
             </div>
           </div>
           <div class="panel-box">
             <div class="fire-title" style="margin-bottom:2px;">TARGET KHMER</div>
-            <div id="echo-target-km" class="oral-km">—</div>
-            <div id="echo-target-rom" class="oral-rom"></div>
+            <div id="echo-target-rom" class="oral-rom">—</div>
+            <div id="echo-target-km" class="oral-km"></div>
             <div id="echo-target-en" class="oral-en"></div>
             <div class="input-row" style="margin-top:4px;">
               <button id="btn-echo-listen" type="button" class="audio-btn">Listen Khmer</button>
-              <button id="btn-echo-repeat-mic" type="button" class="mic-icon-btn" title="Repeat aloud" aria-label="Repeat aloud">🎤</button>
+              <button id="btn-echo-repeat-mic" type="button" class="mic-icon-btn" title="Repeat to check pronunciation" aria-label="Repeat to check pronunciation">🎤</button>
             </div>
           </div>
           <div class="panel-box">
             <div class="fire-title" style="margin-bottom:2px;">PRONUNCIATION CHECK</div>
-            <div id="echo-verdict" class="module-hint">Press the microphone to repeat the Khmer sentence.</div>
+            <div id="echo-verdict" class="module-hint">Tap the second 🎤 after listening to check your pronunciation.</div>
             <div id="echo-segments" class="seg-row"></div>
           </div>
         </div>
@@ -265,12 +269,14 @@
       <div class="card">
         <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
           <div class="fire-title" style="margin-bottom:0;">ORAL KHMER</div>
-          <span class="module-badge">Voice only</span>
+          <span class="module-badge">Oral + fallback</span>
         </div>
-        <p class="module-hint">Speak in Khmer only using the microphone. Text below is only a visual reference for your speech and the reply.</p>
+        <p class="module-hint">Speak in Khmer using 🎤, or type in English / Khmer script if your accent is misrecognized. Text shows Khmer, phonetic, and (English) reference.</p>
         <div id="oral-log" class="module-scroll"></div>
-        <div class="input-row" style="justify-content:center;padding-top:4px;">
-          <button id="btn-oral-mic" type="button" class="mic-icon-btn" style="width:68px;height:54px;font-size:1.5rem;" title="Speak in Khmer" aria-label="Speak in Khmer">🎤</button>
+        <div class="input-row" style="padding-top:4px;">
+          <input id="oral-input" class="text-input" type="text" placeholder="Type in English or Khmer script..." autocomplete="off" />
+          <button id="btn-oral-send" type="button" class="primary">Send</button>
+          <button id="btn-oral-mic" type="button" class="mic-icon-btn" title="Speak in Khmer" aria-label="Speak in Khmer">🎤</button>
         </div>
       </div>
     </section>
@@ -324,6 +330,8 @@
       const AUDIO_PLAYBACK_RATE = 0.88;
       const IDLE_TIMEOUT_MS = 30 * 60 * 1000;
       const ANIMATION_COUNT = 10;
+      const ORAL_REPLY_LATENCY_MS = 750;
+      const FREE_LLM_ENDPOINT = window.KHMER_FREE_LLM_URL || "";
       const IMAGE_BASES = [
         window.KHMER_IMAGE_BASE || "https://raw.githubusercontent.com/Rija-ai/KhmerImages/refs/heads/png-360/",
         "https://raw.githubusercontent.com/Rija-ai/KhmerImages/png-360/",
@@ -692,10 +700,25 @@
         }
       }
 
-      /* --- Shared language helpers (no topics/categories) --- */
+      /* --- Shared language & phonetics helpers --- */
       const KHMER_SCRIPT_RE = /[\u1780-\u17FF]/;
       function hasKhmerScript(str) { return KHMER_SCRIPT_RE.test(str || ""); }
       function stripNonKhmer(str) { return (str || "").replace(/[^\u1780-\u17FF\s]/g, " ").replace(/\s+/g, " ").trim(); }
+      const KM_CONSONANT_MAP = {
+        "ក": "k", "ខ": "kh", "គ": "k", "ឃ": "kh", "ង": "ng",
+        "ច": "ch", "ឆ": "chh", "ជ": "ch", "ឈ": "chh", "ញ": "nh",
+        "ដ": "d", "ឋ": "th", "ឌ": "d", "ឍ": "th", "ណ": "n",
+        "ត": "t", "ថ": "th", "ទ": "t", "ធ": "th", "ន": "n",
+        "ប": "p", "ផ": "ph", "ព": "p", "ភ": "ph", "ម": "m",
+        "យ": "y", "រ": "r", "ល": "l", "វ": "v", "ស": "s", "ហ": "h", "ឡ": "l", "អ": "a"
+      };
+      function romanizeKhmerFallback(km) {
+        const clean = (km || "").trim();
+        if (!clean) return "";
+        let out = "";
+        for (const ch of clean) out += KM_CONSONANT_MAP[ch] || (/\s/.test(ch) ? " " : "");
+        return out.replace(/\s+/g, " ").trim();
+      }
       function lookupDatasetEntry(query, mode) {
         if (!words.length) return null;
         const q = (query || "").trim().toLowerCase();
@@ -724,13 +747,42 @@
           const km = stripNonKhmer(clean) || clean;
           const hit = lookupDatasetEntry(km, "km");
           const en = hit ? getEnglishValue(hit) : await translateViaWeb(km, "km", "en");
-          const rom = hit?.pronunciation || "";
+          const exPh = hit ? (getAllSentencesForItem(hit)[0]?.ph || "") : "";
+          const rom = (hit && hit.pronunciation) || exPh || romanizeKhmerFallback(km);
           return { detected: "KHMER", km, en, rom };
         }
         const hit = lookupDatasetEntry(clean, "en");
         const km = hit ? getKhmerValue(hit) : await translateViaWeb(clean, "en", "km");
-        const rom = hit?.pronunciation || "";
+        const exPh = hit ? (getAllSentencesForItem(hit)[0]?.ph || "") : "";
+        const rom = (hit && hit.pronunciation) || exPh || romanizeKhmerFallback(km);
         return { detected: "ENGLISH", km: km || clean, en: clean, rom };
+      }
+
+      /* --- Module 1: Echo & Pronunciation Lab --- */
+      const echoInputEl = document.getElementById("echo-input");
+      const echoLangBadge = document.getElementById("echo-lang-badge");
+      const echoTargetKm = document.getElementById("echo-target-km");
+      const echoTargetRom = document.getElementById("echo-target-rom");
+      const echoTargetEn = document.getElementById("echo-target-en");
+      const echoVerdictEl = document.getElementById("echo-verdict");
+      const echoSegmentsEl = document.getElementById("echo-segments");
+      const btnEchoMic = document.getElementById("btn-echo-mic");
+      const btnEchoPrepare = document.getElementById("btn-echo-prepare");
+      const btnEchoListen = document.getElementById("btn-echo-listen");
+      const btnEchoRepeatMic = document.getElementById("btn-echo-repeat-mic");
+      let activeTargetKm = "";
+
+      function startSpeechCapture(lang, btnEl, onResult) {
+        const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+        if (!SR) { echoVerdictEl.textContent = "Speech recognition is not supported here. Use text input."; return; }
+        stopAudio();
+        const rec = new SR();
+        rec.lang = lang; rec.interimResults = false; rec.maxAlternatives = 1;
+        if (btnEl) btnEl.classList.add("is-listening");
+        rec.onresult = ev => { const transcript = ev.results?.[0]?.[0]?.transcript || ""; onResult(transcript); };
+        rec.onerror = () => { if (btnEl) btnEl.classList.remove("is-listening"); };
+        rec.onend = () => { if (btnEl) btnEl.classList.remove("is-listening"); };
+        try { rec.start(); } catch (_) { if (btnEl) btnEl.classList.remove("is-listening"); }
       }
       function splitKhmerSegments(kmText) {
         const parts = (kmText || "").trim().split(/\s+/).filter(Boolean);
@@ -755,64 +807,34 @@
         const ratio = targetSegs.length ? goodCount / targetSegs.length : 0;
         return { isGood: ratio >= 0.75, ratio, details };
       }
-
-      /* --- Module 1: Echo & Pronunciation Lab --- */
-      const echoInputEl = document.getElementById("echo-input");
-      const echoLangBadge = document.getElementById("echo-lang-badge");
-      const echoTargetKm = document.getElementById("echo-target-km");
-      const echoTargetRom = document.getElementById("echo-target-rom");
-      const echoTargetEn = document.getElementById("echo-target-en");
-      const echoVerdictEl = document.getElementById("echo-verdict");
-      const echoSegmentsEl = document.getElementById("echo-segments");
-      const btnEchoMic = document.getElementById("btn-echo-mic");
-      const btnEchoPrepare = document.getElementById("btn-echo-prepare");
-      const btnEchoListen = document.getElementById("btn-echo-listen");
-      const btnEchoRepeatMic = document.getElementById("btn-echo-repeat-mic");
-      let activeTargetKm = "";
-
-      function startSpeechCapture(lang, btnEl, onResult) {
-        const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-        if (!SR) { echoVerdictEl.textContent = "Speech recognition is not supported on this browser."; return; }
-        stopAudio();
-        const rec = new SR();
-        rec.lang = lang;
-        rec.interimResults = false;
-        rec.maxAlternatives = 1;
-        if (btnEl) btnEl.classList.add("is-listening");
-        rec.onresult = ev => { const transcript = ev.results?.[0]?.[0]?.transcript || ""; onResult(transcript); };
-        rec.onerror = () => { if (btnEl) btnEl.classList.remove("is-listening"); };
-        rec.onend = () => { if (btnEl) btnEl.classList.remove("is-listening"); };
-        try { rec.start(); } catch (_) { if (btnEl) btnEl.classList.remove("is-listening"); }
-      }
-
       async function prepareEchoSentence(rawText) {
         const clean = (rawText || "").trim();
         if (!clean) return;
         const info = await resolveKhmerAndEnglish(clean);
         activeTargetKm = info.km;
         echoLangBadge.textContent = `Auto: ${info.detected}`;
-        echoTargetKm.textContent = info.km || "—";
-        echoTargetRom.textContent = info.rom ? `Phonetic: ${info.rom}` : "";
+        echoTargetRom.textContent = info.rom || "—";
+        echoTargetKm.textContent = info.km || "";
         echoTargetEn.textContent = info.en ? `(${info.en})` : "";
-        echoVerdictEl.textContent = "Listen to Khmer, then press the microphone to repeat.";
+        echoVerdictEl.className = "module-hint";
+        echoVerdictEl.textContent = "Step 2 done: audio playing. Step 3: tap the second 🎤 to repeat.";
         echoSegmentsEl.innerHTML = "";
         if (activeTargetKm) await speakOneSentence(activeTargetKm, ++playbackToken, true);
       }
-
       btnEchoPrepare.addEventListener("click", () => prepareEchoSentence(echoInputEl.value));
       echoInputEl.addEventListener("keydown", e => { if (e.key === "Enter") prepareEchoSentence(echoInputEl.value); });
       btnEchoListen.addEventListener("click", () => { if (activeTargetKm) speakOneSentence(activeTargetKm, ++playbackToken, true); });
       btnEchoMic.addEventListener("click", () => {
         startSpeechCapture("km-KH", btnEchoMic, async transcript => {
-          const kmOnly = stripNonKhmer(transcript) || transcript;
-          const en = await translateViaWeb(kmOnly, "km", "en");
-          echoInputEl.value = kmOnly;
+          const info = await resolveKhmerAndEnglish(transcript);
+          echoInputEl.value = info.km;
           echoLangBadge.textContent = "Mic: KHMER";
-          activeTargetKm = kmOnly;
-          echoTargetKm.textContent = kmOnly || "—";
-          echoTargetRom.textContent = "";
-          echoTargetEn.textContent = en ? `(${en})` : "";
-          echoVerdictEl.textContent = "Recognized Khmer. Repeat to check pronunciation.";
+          activeTargetKm = info.km;
+          echoTargetRom.textContent = info.rom || "—";
+          echoTargetKm.textContent = info.km || "";
+          echoTargetEn.textContent = info.en ? `(${info.en})` : "";
+          echoVerdictEl.className = "module-hint";
+          echoVerdictEl.textContent = "Voice recognized. Tap the second 🎤 to repeat and check.";
           echoSegmentsEl.innerHTML = "";
           if (activeTargetKm) await speakOneSentence(activeTargetKm, ++playbackToken, true);
         });
@@ -835,12 +857,16 @@
         });
       });
 
-      /* --- Module 2: Oral Khmer Partner (voice only, visual reference) --- */
+      /* --- Module 2: Oral Khmer Partner (3D feedback + latency + EN/KM fallback) --- */
       const oralLogEl = document.getElementById("oral-log");
+      const oralInputEl = document.getElementById("oral-input");
+      const btnOralSend = document.getElementById("btn-oral-send");
       const btnOralMic = document.getElementById("btn-oral-mic");
-      function appendOralTurn(roleLabel, cls, km, rom, en) {
+      const oralHistory = [];
+
+      function appendOralTurn(roleLabel, cls, km, rom, en, animClass) {
         const div = document.createElement("div");
-        div.className = `oral-turn ${cls}`;
+        div.className = `oral-turn ${cls} ${animClass || ""}`.trim();
         const r = document.createElement("div"); r.className = "oral-role"; r.textContent = roleLabel;
         const k = document.createElement("div"); k.className = "oral-km"; k.textContent = km || "—";
         const p = document.createElement("div"); p.className = "oral-rom"; p.textContent = rom || "";
@@ -849,33 +875,76 @@
         oralLogEl.appendChild(div);
         oralLogEl.scrollTop = oralLogEl.scrollHeight;
       }
-      async function buildCoherentKhmerReply(userKm, userEn) {
-        const q = (userEn || "").toLowerCase();
-        if (/hello|hi|how are you|greeting/.test(q)) {
-          return { km: "សួស្តី! ខ្ញុំសុខសប្បាយទេ។ ថ្ងៃនេះអ្នកចង់និយាយពីអ្វី?", rom: "sŏuos-dey! khnhom sŏkh sabbay te. thngai nih neak châng niyay pi avey?", en: "Hello! I am doing well. What would you like to talk about today?" };
-        }
-        if (/price|cost|how much|buy/.test(q)) {
-          return { km: "តើអ្នកចង់ទិញអ្វី ហើយអ្នកមានថវិកាប៉ុន្មាន?", rom: "tae neak châng tinh avey haey neak mean thavika pon-mīan?", en: "What do you want to buy, and what is your budget?" };
-        }
-        const hit = lookupDatasetEntry(userKm, "km") || lookupDatasetEntry(userEn, "en");
-        if (hit) {
-          const ex = getAllSentencesForItem(hit)[0];
-          if (ex && ex.km) return { km: ex.km, rom: ex.ph || "", en: ex.en || getEnglishValue(hit) };
-        }
-        const enReply = userEn ? `I understood "${userEn}". Can you tell me more?` : "Can you say that again?";
-        const kmReply = await translateViaWeb(enReply, "en", "km");
-        return { km: kmReply || "ខ្ញុំយល់ហើយ។ សូមប្រាប់បន្ថែមទៀត។", rom: "", en: enReply };
+      function showOralThinking() {
+        removeOralThinking();
+        const div = document.createElement("div");
+        div.id = "oral-thinking-indicator";
+        div.className = "oral-thinking";
+        div.textContent = "KhmerEcho is replying...";
+        oralLogEl.appendChild(div);
+        oralLogEl.scrollTop = oralLogEl.scrollHeight;
       }
+      function removeOralThinking() {
+        const el = document.getElementById("oral-thinking-indicator");
+        if (el) el.remove();
+      }
+      async function buildCoherentKhmerReply(userKm, userEn) {
+        if (FREE_LLM_ENDPOINT) {
+          try {
+            const res = await fetch(FREE_LLM_ENDPOINT, {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({
+                system: "Reply in natural conversational Khmer addressed to the user (never echo 1st-person diary statements as questions). Return JSON {km, rom, en}.",
+                history: oralHistory.slice(-6),
+                userKm,
+                userEn
+              })
+            });
+            if (res.ok) {
+              const data = await res.json();
+              if (data && data.km) return { km: data.km, rom: data.rom || romanizeKhmerFallback(data.km), en: data.en || "" };
+            }
+          } catch (_) {}
+        }
+        const q = (userEn || "").toLowerCase();
+        if (/hello|hi|good morning|good evening|how are you/.test(q)) {
+          return { km: "សួស្តី! តើថ្ងៃនេះអ្នកមានគម្រោងធ្វើអ្វីដែរ?", rom: "sŏuos-dey! tae thngai nih neak mean kâmraông thveu avey daer?", en: "Hello! What are your plans today?" };
+        }
+        if (/name|who are you/.test(q)) {
+          return { km: "ខ្ញុំជាដៃគូហាត់និយាយភាសាខ្មែរ។ ចុះអ្នកឈ្មោះអ្វីដែរ?", rom: "khnhom chea daiko hat niyay pheap-sa khmaer. chŏh neak chhmŏh avey daer?", en: "I am your Khmer speaking partner. What is your name?" };
+        }
+        if (/live|city|phnom penh|kampong cham|from/.test(q)) {
+          return { km: "គួរឱ្យចាប់អារម្មណ៍ណាស់។ តើអ្នករស់នៅទីនោះយូរហើយឬនៅ?", rom: "kuor aoy chap-arom nah. tae neak rŏs nov ti nŏh yuu haey rue nov?", en: "That is interesting. Have you lived there long?" };
+        }
+        if (/family|work|job|study/.test(q)) {
+          return { km: "តើអ្នកចង់ប្រាប់ខ្ញុំបន្ថែមអំពីរឿងនោះបានទេ?", rom: "tae neak châng prap khnhom bânthem âmpi rueang nŏh ban te?", en: "Would you like to tell me more about that?" };
+        }
+        const baseEn = userEn ? `That sounds interesting about "${userEn}". What do you think next?` : "Can you explain a little more?";
+        const kmReply = await translateViaWeb(baseEn, "en", "km");
+        const finalKm = kmReply || "តើអ្នកអាចប្រាប់បន្ថែមបានទេ?";
+        return { km: finalKm, rom: romanizeKhmerFallback(finalKm), en: baseEn };
+      }
+      async function processOralInput(rawText, sourceLabel) {
+        const clean = (rawText || "").trim();
+        if (!clean || modalOpen) return;
+        stopAudio();
+        const info = await resolveKhmerAndEnglish(clean);
+        appendOralTurn(sourceLabel, "user", info.km, info.rom, info.en, "is-captured");
+        oralHistory.push({ role: "user", km: info.km, en: info.en });
+        showOralThinking();
+        await new Promise(r => setTimeout(r, ORAL_REPLY_LATENCY_MS));
+        const reply = await buildCoherentKhmerReply(info.km, info.en);
+        removeOralThinking();
+        appendOralTurn("KhmerEcho (KM)", "ai", reply.km, reply.rom, reply.en, "is-reply-pop");
+        oralHistory.push({ role: "assistant", km: reply.km, en: reply.en });
+        if (reply.km) await speakOneSentence(reply.km, ++playbackToken, true);
+      }
+      btnOralSend.addEventListener("click", () => { const v = oralInputEl.value; oralInputEl.value = ""; processOralInput(v, "You (Text)"); });
+      oralInputEl.addEventListener("keydown", e => { if (e.key === "Enter") { const v = oralInputEl.value; oralInputEl.value = ""; processOralInput(v, "You (Text)"); } });
       btnOralMic.addEventListener("click", () => {
-        startSpeechCapture("km-KH", btnOralMic, async transcript => {
-          const userKm = stripNonKhmer(transcript) || transcript;
-          const userHit = lookupDatasetEntry(userKm, "km");
-          const userEn = userHit ? getEnglishValue(userHit) : await translateViaWeb(userKm, "km", "en");
-          const userRom = userHit?.pronunciation || "";
-          appendOralTurn("You (KM)", "user", userKm, userRom, userEn);
-          const reply = await buildCoherentKhmerReply(userKm, userEn);
-          appendOralTurn("KhmerEcho (KM)", "ai", reply.km, reply.rom, reply.en);
-          if (reply.km) await speakOneSentence(reply.km, ++playbackToken, true);
+        startSpeechCapture("km-KH", btnOralMic, transcript => {
+          if (transcript) processOralInput(transcript, "You (KM)");
         });
       });
 
