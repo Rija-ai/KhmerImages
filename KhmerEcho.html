@@ -2,12 +2,15 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="KhmerEcho" />
   <meta name="theme-color" content="#000000" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="KhmerEcho Logo1 détouré.png" />
+  <link rel="apple-touch-icon" href="KhmerEcho Logo1 détouré.png" />
   <title>KhmerEcho</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -36,8 +39,8 @@
       --panel-3d: 0 10px 0 #000000, 0 18px 36px rgba(0, 0, 0, 0.92), inset 0 1px 0 rgba(255, 255, 255, 0.1);
     }
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; -webkit-user-select: none; user-select: none; }
-    html, body { margin: 0; padding: 0; background: #000000; color: var(--text); font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; height: 100dvh; overflow: hidden; }
-    .app { max-width: 560px; margin: 0 auto; height: 100dvh; padding: 10px 14px 16px; display: flex; flex-direction: column; gap: 8px; overflow: hidden; background: #000000; perspective: 1100px; }
+    html, body { margin: 0; padding: 0; background: #000000; color: var(--text); font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; height: 100vh; height: 100dvh; width: 100vw; overflow: hidden; overscroll-behavior: none; }
+    .app { max-width: 560px; margin: 0 auto; height: 100vh; height: 100dvh; padding: max(10px, env(safe-area-inset-top)) max(14px, env(safe-area-inset-right)) max(16px, env(safe-area-inset-bottom)) max(14px, env(safe-area-inset-left)); display: flex; flex-direction: column; gap: 8px; overflow: hidden; background: #000000; perspective: 1100px; }
     .top-bar { width: 100%; min-height: 40px; display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-shrink: 0; position: relative; z-index: 3; }
     .app.is-menu .top-bar { display: none; }
     .top-bar-right { margin-left: auto; display: flex; align-items: center; padding: 4px 7px; border-radius: 13px; background: #141418; border: 1px solid var(--border); transform: perspective(700px) rotateX(4deg) rotateY(-5deg); box-shadow: 0 4px 0 #000000, 0 8px 16px rgba(0, 0, 0, 0.85), inset 0 1px 0 rgba(255, 255, 255, 0.16); }
@@ -162,7 +165,6 @@
         <img id="corner-logo" src="KhmerEcho Logo1 détouré.png" alt="KhmerEcho Logo" class="corner-logo" />
       </div>
     </header>
-
     <section id="screen-menu" class="screen active">
       <div class="menu-box">
         <div class="hero-logo-wrap">
@@ -178,7 +180,6 @@
         </div>
       </div>
     </section>
-
     <section id="screen-quiz" class="screen">
       <div class="quiz-top-group">
         <div id="quiz-card" class="card">
@@ -230,7 +231,6 @@
         <button id="btn-next" type="button" class="primary hidden">Next word / expression</button>
       </div>
     </section>
-
     <section id="screen-echo" class="screen">
       <div class="card">
         <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
@@ -264,7 +264,6 @@
         </div>
       </div>
     </section>
-
     <section id="screen-oral" class="screen">
       <div class="card">
         <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
@@ -280,7 +279,6 @@
         </div>
       </div>
     </section>
-
     <section id="screen-quit" class="screen">
       <div class="menu-box">
         <p class="field-tag">Session ended. You can close this tab or app.</p>
@@ -290,7 +288,6 @@
       </div>
     </section>
   </main>
-
   <div id="note-modal-backdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="note-modal-title">
     <div class="modal-card">
       <div class="modal-header">
@@ -318,10 +315,38 @@
       <button id="btn-idle-ok" type="button" class="primary">OK</button>
     </div>
   </div>
-
   <script src="data_khmer.js"></script>
   <script>
     (function () {
+      /* --- Fullscreen Enforcement (hides URL bar across all phases) --- */
+      function enterFullscreenSafe() {
+        const el = document.documentElement;
+        const isFs = document.fullscreenElement || document.webkitFullscreenElement || document.mozFullScreenElement || document.msFullscreenElement;
+        if (isFs) return;
+        const req = el.requestFullscreen || el.webkitRequestFullscreen || el.mozRequestFullScreen || el.msRequestFullscreen;
+        if (typeof req === "function") {
+          try {
+            const p = req.call(el, { navigationUI: "hide" });
+            if (p && typeof p.catch === "function") p.catch(() => {});
+          } catch (_) {
+            try { req.call(el); } catch (__) {}
+          }
+        }
+        try { window.scrollTo(0, 1); } catch (_) {}
+      }
+      function bindFullscreenGuards() {
+        enterFullscreenSafe();
+        ["pointerdown", "touchstart", "click", "keydown"].forEach(evt => {
+          window.addEventListener(evt, () => { enterFullscreenSafe(); }, { passive: true });
+        });
+        ["fullscreenchange", "webkitfullscreenchange"].forEach(evt => {
+          document.addEventListener(evt, () => {
+            try { window.scrollTo(0, 1); } catch (_) {}
+          });
+        });
+      }
+      bindFullscreenGuards();
+
       const BLANK_IMG = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";
       const MAX_EXAMPLES = 6;
       const INTER_SENTENCE_PAUSE_MS = 550;
@@ -358,7 +383,6 @@
       let idleTimerId = null;
       const resolvedUrlCache = new Map();
       const prefetchDone = new Set();
-
       const syncStatusEl = document.getElementById("sync-status");
       const screenMenu = document.getElementById("screen-menu");
       const screenQuiz = document.getElementById("screen-quiz");
@@ -391,7 +415,6 @@
       const examplesBox = document.getElementById("examples-box");
       const examplesList = document.getElementById("examples-list");
       const btnNext = document.getElementById("btn-next");
-
       function resetIdleTimer() {
         if (idleTimerId) clearTimeout(idleTimerId);
         if (idleModalBackdrop && !idleModalBackdrop.classList.contains("hidden")) return;
@@ -414,7 +437,6 @@
         setAllAppButtonsBlocked(false);
         showScreen(screenQuit);
       });
-
       function readColField(obj, key) {
         if (!obj || typeof obj !== "object") return "";
         const val = obj[key] ?? obj[key.toUpperCase()];
@@ -574,6 +596,7 @@
       }
       function showScreen(target) {
         if (!target || modalOpen) return;
+        enterFullscreenSafe();
         stopAudio();
         [screenMenu, screenQuiz, screenEcho, screenOral, screenQuit].forEach(s => s && s.classList.remove("active"));
         target.classList.add("active");
@@ -699,7 +722,6 @@
           if (!modalOpen) setNextButtonState(true);
         }
       }
-
       /* --- Shared language & phonetics helpers --- */
       const KHMER_SCRIPT_RE = /[\u1780-\u17FF]/;
       function hasKhmerScript(str) { return KHMER_SCRIPT_RE.test(str || ""); }
@@ -757,7 +779,6 @@
         const rom = (hit && hit.pronunciation) || exPh || romanizeKhmerFallback(km);
         return { detected: "ENGLISH", km: km || clean, en: clean, rom };
       }
-
       /* --- Module 1: Echo & Pronunciation Lab --- */
       const echoInputEl = document.getElementById("echo-input");
       const echoLangBadge = document.getElementById("echo-lang-badge");
@@ -771,7 +792,6 @@
       const btnEchoListen = document.getElementById("btn-echo-listen");
       const btnEchoRepeatMic = document.getElementById("btn-echo-repeat-mic");
       let activeTargetKm = "";
-
       function startSpeechCapture(lang, btnEl, onResult) {
         const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
         if (!SR) { echoVerdictEl.textContent = "Speech recognition is not supported here. Use text input."; return; }
@@ -856,14 +876,12 @@
           });
         });
       });
-
       /* --- Module 2: Oral Khmer Partner (3D feedback + latency + EN/KM fallback) --- */
       const oralLogEl = document.getElementById("oral-log");
       const oralInputEl = document.getElementById("oral-input");
       const btnOralSend = document.getElementById("btn-oral-send");
       const btnOralMic = document.getElementById("btn-oral-mic");
       const oralHistory = [];
-
       function appendOralTurn(roleLabel, cls, km, rom, en, animClass) {
         const div = document.createElement("div");
         div.className = `oral-turn ${cls} ${animClass || ""}`.trim();
@@ -947,7 +965,6 @@
           if (transcript) processOralInput(transcript, "You (KM)");
         });
       });
-
       document.getElementById("btn-go-quiz").addEventListener("click", startQuiz);
       document.getElementById("btn-go-echo").addEventListener("click", () => showScreen(screenEcho));
       document.getElementById("btn-go-oral").addEventListener("click", () => showScreen(screenOral));
